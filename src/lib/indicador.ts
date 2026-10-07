@@ -45,7 +45,8 @@ export function ehPercentual(unidade: string): boolean {
 }
 
 export function analisar(s: SerieIndicador, mandatos: Mandato[]) {
-  const anual = serieAnual(s);
+  // 1994 (ano do Plano Real, com hiperinflação no 1º semestre) fica fora da análise por mandato.
+  const anual = serieAnual(s).filter((p) => Number(p.periodo) >= 1995);
   const resumo = resumoPorMandato(anual, mandatos);
   const pct = ehPercentual(s.unidade);
   const casas = s.casas_decimais;
@@ -92,7 +93,8 @@ export function leitura(s: SerieIndicador, linhas: LinhaTabela[], choques: Choqu
     const b = c.fim ? Number(c.fim.slice(0, 4)) : a;
     return { a, b, txt: a === b ? String(a) : `${a}–${b}` };
   };
-  const relevantes = choques.filter((c) => {
+  const PRINCIPAIS = ['boom-commodities', ...CHOQUES_GRAFICO];
+  const relevantes = choques.filter((c) => PRINCIPAIS.includes(c.id)).filter((c) => {
     const { a, b } = anosDe(c);
     for (let x = a; x <= b; x++) if (anosCobertos.has(x)) return true;
     return false;
@@ -101,7 +103,7 @@ export function leitura(s: SerieIndicador, linhas: LinhaTabela[], choques: Choqu
     ? `Choques e crises nos mandatos comparados: ${relevantes.map((c) => `${c.rotulo.replace(/\s\d{4}(–\d{4})?$/, '')} (${anosDe(c).txt})`).join('; ')}.`
     : '';
   const ressalva = [
-    'A comparação mostra a evolução do indicador em cada mandato, mas não mede, isoladamente, o efeito das decisões de cada governo, que dependem também do cenário internacional, do Congresso, do Banco Central e de decisões anteriores.',
+    'A evolução do indicador em um mandato não mede, sozinha, o efeito das decisões daquele governo.',
     ...(s.quebras ?? []),
   ].join(' ');
   return { fato, contexto, ressalva, ultimoAno };

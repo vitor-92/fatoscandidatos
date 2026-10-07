@@ -124,7 +124,7 @@ export default function TermShadedChart({ titulo, dados, mandatos, choques = [],
   return (
     <div className="h-64 w-full md:h-80" role="img" aria-label={`Gráfico: ${titulo}, ${unidade}. A tabela abaixo traz os mesmos dados.`}>
       <ResponsiveContainer width="100%" height="100%">
-        <LineChart data={pts} margin={{ top: 22, right: 12, bottom: 4, left: estreito ? -8 : 4 }}>
+        <LineChart data={pts} margin={{ top: 22, right: 8, bottom: 4, left: 4 }}>
           <CartesianGrid vertical={false} stroke={tk['--line']} strokeWidth={1} />
           {mandatos.map((m, i) => (
             <ReferenceArea

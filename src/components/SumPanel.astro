@@ -21,7 +21,7 @@ const descEscopo = {
         <table class="data-table">
           <caption class="sr-only">Somatória por tipo de valor — escopo {ROTULO_ESCOPO[e]}</caption>
           <thead>
-            <tr><th scope="col">Tipo de valor</th><th scope="col">Nominal</th><th scope="col">Corrigido pelo IPCA{anoRef ? ` (dez/${anoRef})` : ''}</th><th scope="col">Parcelas</th></tr>
+            <tr><th scope="col">Tipo de valor</th><th scope="col">Nominal</th><th scope="col">Corrigido{anoRef ? ` (IPCA, dez/${anoRef})` : ''}</th><th scope="col" class="hidden sm:table-cell">Parcelas</th></tr>
           </thead>
           <tbody>
             {ORDEM_TIPOS.filter((t) => agregados[e][t]).map((t) => {
@@ -31,7 +31,7 @@ const descEscopo = {
                   <th scope="row">{ROTULO_TIPO_VALOR[t]}</th>
                   <td>{reais(c.nominal)}</td>
                   <td>{reais(c.corrigido)}</td>
-                  <td>{c.parcelas.length}</td>
+                  <td class="hidden sm:table-cell">{c.parcelas.length}</td>
                 </tr>
               );
             })}

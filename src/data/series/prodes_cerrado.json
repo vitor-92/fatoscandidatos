@@ -1,0 +1,123 @@
+{
+  "id": "prodes_cerrado",
+  "nome": "Desmatamento anual no Cerrado (PRODES Cerrado)",
+  "grupo": "C",
+  "unidade": "km² por ano",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": false,
+  "casas_decimais": 0,
+  "fonte": {
+    "orgao": "INPE — PRODES Cerrado (TerraBrasilis)",
+    "url_api": "https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/deforestation/files/data/prodes_cerrado.json",
+    "serie_id": "PRODES Cerrado — incrementos de desmatamento por período (data/prodes_cerrado.json, soma por UF)",
+    "url_humana": "https://terrabrasilis.dpi.inpe.br/app/dashboard/deforestation/biomes/cerrado/increments",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "2001",
+      "valor": 26933
+    },
+    {
+      "periodo": "2002",
+      "valor": 26933
+    },
+    {
+      "periodo": "2003",
+      "valor": 28770
+    },
+    {
+      "periodo": "2004",
+      "valor": 28770
+    },
+    {
+      "periodo": "2005",
+      "valor": 16877
+    },
+    {
+      "periodo": "2006",
+      "valor": 16877
+    },
+    {
+      "periodo": "2007",
+      "valor": 13312
+    },
+    {
+      "periodo": "2008",
+      "valor": 13312
+    },
+    {
+      "periodo": "2009",
+      "valor": 9910
+    },
+    {
+      "periodo": "2010",
+      "valor": 9910
+    },
+    {
+      "periodo": "2011",
+      "valor": 8976
+    },
+    {
+      "periodo": "2012",
+      "valor": 8976
+    },
+    {
+      "periodo": "2013",
+      "valor": 13482
+    },
+    {
+      "periodo": "2014",
+      "valor": 10904
+    },
+    {
+      "periodo": "2015",
+      "valor": 11132
+    },
+    {
+      "periodo": "2016",
+      "valor": 7497
+    },
+    {
+      "periodo": "2017",
+      "valor": 7117
+    },
+    {
+      "periodo": "2018",
+      "valor": 7260
+    },
+    {
+      "periodo": "2019",
+      "valor": 6319
+    },
+    {
+      "periodo": "2020",
+      "valor": 7903
+    },
+    {
+      "periodo": "2021",
+      "valor": 8531
+    },
+    {
+      "periodo": "2022",
+      "valor": 10689
+    },
+    {
+      "periodo": "2023",
+      "valor": 11012
+    },
+    {
+      "periodo": "2024",
+      "valor": 8174
+    },
+    {
+      "periodo": "2025",
+      "valor": 7235
+    }
+  ],
+  "quebras": [
+    "Até 2012 o PRODES Cerrado é bienal (ago/2000–jul/2002, …, ago/2010–jul/2012). Para obter série anual, o incremento de cada biênio foi dividido por 2 e atribuído aos dois anos do biênio (ex.: ago/2000–jul/2002 → 2001 e 2002). Os valores de 2001–2012 são, portanto, médias anuais do biênio, não medições anuais. A partir de 2013 o mapeamento é anual."
+  ],
+  "observacoes": "Ano PRODES: o valor rotulado AAAA cobre 1º de agosto de AAAA−1 a 31 de julho de AAAA. Série começa em 2001 (o primeiro mapeamento acumula o desmatamento até jul/2000 e não é taxa anual). Valores = soma dos incrementos por UF (recorte \"uf\") no arquivo de dados do painel TerraBrasilis."
+}

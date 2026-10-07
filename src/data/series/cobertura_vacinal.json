@@ -1,0 +1,136 @@
+{
+  "id": "cobertura_vacinal",
+  "nome": "Cobertura vacinal contra poliomielite em menores de 1 ano",
+  "grupo": "B",
+  "unidade": "% da população-alvo",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": true,
+  "casas_decimais": 1,
+  "fonte": {
+    "orgao": "Ministério da Saúde — SI-PNI (DataSUS/TabNet)",
+    "url_api": "http://tabnet.datasus.gov.br/cgi/webtabx.exe?bd_pni/cpnibr.def",
+    "serie_id": "TabNet \"Imunizações - Cobertura - Brasil\" (bd_pni/cpnibr.def), Linha=Ano, Incremento=Poliomielite (CO_IMUNO 074), todos os anos e UFs",
+    "url_humana": "http://tabnet.datasus.gov.br/cgi/dhdat.exe?bd_pni/cpnibr.def",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "1995",
+      "valor": 77.8253
+    },
+    {
+      "periodo": "1996",
+      "valor": 80.861
+    },
+    {
+      "periodo": "1997",
+      "valor": 89.2703
+    },
+    {
+      "periodo": "1998",
+      "valor": 95.3014
+    },
+    {
+      "periodo": "1999",
+      "valor": 99.0805
+    },
+    {
+      "periodo": "2000",
+      "valor": 101.435
+    },
+    {
+      "periodo": "2001",
+      "valor": 102.8305
+    },
+    {
+      "periodo": "2002",
+      "valor": 100.0098
+    },
+    {
+      "periodo": "2003",
+      "valor": 100.4758
+    },
+    {
+      "periodo": "2004",
+      "valor": 104.3045
+    },
+    {
+      "periodo": "2005",
+      "valor": 105.1249
+    },
+    {
+      "periodo": "2006",
+      "valor": 105.2532
+    },
+    {
+      "periodo": "2007",
+      "valor": 105.4268
+    },
+    {
+      "periodo": "2008",
+      "valor": 100.1754
+    },
+    {
+      "periodo": "2009",
+      "valor": 103.6617
+    },
+    {
+      "periodo": "2010",
+      "valor": 99.345
+    },
+    {
+      "periodo": "2011",
+      "valor": 101.3336
+    },
+    {
+      "periodo": "2012",
+      "valor": 96.5455
+    },
+    {
+      "periodo": "2013",
+      "valor": 100.7088
+    },
+    {
+      "periodo": "2014",
+      "valor": 96.7619
+    },
+    {
+      "periodo": "2015",
+      "valor": 98.2948
+    },
+    {
+      "periodo": "2016",
+      "valor": 84.4326
+    },
+    {
+      "periodo": "2017",
+      "valor": 84.7433
+    },
+    {
+      "periodo": "2018",
+      "valor": 89.5435
+    },
+    {
+      "periodo": "2019",
+      "valor": 84.1872
+    },
+    {
+      "periodo": "2020",
+      "valor": 76.791
+    },
+    {
+      "periodo": "2021",
+      "valor": 71.0362
+    },
+    {
+      "periodo": "2022",
+      "valor": 77.2048
+    }
+  ],
+  "quebras": [
+    "A base do TabNet cobre 1994–2022 (última atualização: maio/2023). Os dados a partir de 2023 estão apenas nos painéis de cobertura vacinal do Ministério da Saúde, com outra base de cálculo (SI-PNI novo/RNDS), e não foram incluídos aqui.",
+    "Em 2016 o esquema da poliomielite passou a usar a vacina inativada (VIP) nas doses do 1º ano; o indicador continua sendo a cobertura da vacinação contra pólio em menores de 1 ano."
+  ],
+  "observacoes": "Escolha da vacina: poliomielite em menores de 1 ano é o imunobiológico com série contínua desde 1994 no TabNet e meta nacional estável (95%); a tríplice viral só tem série coerente a partir de 2000 e a DTP foi substituída pela tetravalente/pentavalente (2002–2003 sem dado comparável). Cobertura = doses aplicadas ÷ população-alvo × 100; pode passar de 100% por erro de denominador (estimativas populacionais) ou vacinação de residentes de outras áreas. Consulta POST gravada em research/raw/series/cobertura_vacinal.post.txt; resposta HTML em cobertura_vacinal.html."
+}

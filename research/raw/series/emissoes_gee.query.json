@@ -1,0 +1,1 @@
+{"query":"query($e:[Int!],$g:[Int!]){ emissionsSummary(emissionTypeId:$e, gasId:$g, grouping: Sector, ranking: Country, language: pt_BR){ data territorial } collectionVersion }","variables":{"e":[1],"g":[8]}}

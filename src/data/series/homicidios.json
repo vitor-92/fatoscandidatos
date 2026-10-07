@@ -1,0 +1,144 @@
+{
+  "id": "homicidios",
+  "nome": "Taxa de homicídios por 100 mil habitantes",
+  "grupo": "D",
+  "unidade": "homicídios por 100 mil habitantes",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": false,
+  "casas_decimais": 1,
+  "fonte": {
+    "orgao": "Ipea — Atlas da Violência (a partir do SIM/Ministério da Saúde)",
+    "url_api": "http://www.ipeadata.gov.br/ExibeSerieR.aspx?stub=1&serid=1611149422&MINDATA=1979&MAXDATA=2025&TNIVID=0&TPAID=1&module=R",
+    "serie_id": "Ipeadata AVIOL12_THOMIC — Taxa de homicídios (100.000 habitantes), nível Brasil",
+    "url_humana": "http://www.ipeadata.gov.br/api/odata4/Metadados('AVIOL12_THOMIC')",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "1995",
+      "valor": 23.84
+    },
+    {
+      "periodo": "1996",
+      "valor": 24.78
+    },
+    {
+      "periodo": "1997",
+      "valor": 25.39
+    },
+    {
+      "periodo": "1998",
+      "valor": 25.94
+    },
+    {
+      "periodo": "1999",
+      "valor": 26.2
+    },
+    {
+      "periodo": "2000",
+      "valor": 27.35
+    },
+    {
+      "periodo": "2001",
+      "valor": 27.86
+    },
+    {
+      "periodo": "2002",
+      "valor": 28.53
+    },
+    {
+      "periodo": "2003",
+      "valor": 29.14
+    },
+    {
+      "periodo": "2004",
+      "valor": 26.94
+    },
+    {
+      "periodo": "2005",
+      "valor": 26.13
+    },
+    {
+      "periodo": "2006",
+      "valor": 26.61
+    },
+    {
+      "periodo": "2007",
+      "valor": 26.2
+    },
+    {
+      "periodo": "2008",
+      "valor": 26.72
+    },
+    {
+      "periodo": "2009",
+      "valor": 27.18
+    },
+    {
+      "periodo": "2010",
+      "valor": 27.8
+    },
+    {
+      "periodo": "2011",
+      "valor": 27.45
+    },
+    {
+      "periodo": "2012",
+      "valor": 29.41
+    },
+    {
+      "periodo": "2013",
+      "valor": 28.55
+    },
+    {
+      "periodo": "2014",
+      "valor": 30.2
+    },
+    {
+      "periodo": "2015",
+      "valor": 29.3
+    },
+    {
+      "periodo": "2016",
+      "valor": 30.8
+    },
+    {
+      "periodo": "2017",
+      "valor": 32.1
+    },
+    {
+      "periodo": "2018",
+      "valor": 28.2
+    },
+    {
+      "periodo": "2019",
+      "valor": 22
+    },
+    {
+      "periodo": "2020",
+      "valor": 23.9
+    },
+    {
+      "periodo": "2021",
+      "valor": 22.8
+    },
+    {
+      "periodo": "2022",
+      "valor": 22.1
+    },
+    {
+      "periodo": "2023",
+      "valor": 21.7
+    },
+    {
+      "periodo": "2024",
+      "valor": 20.1
+    }
+  ],
+  "quebras": [
+    "Mudança de classificação de causas de morte de CID-9 para CID-10 em 1996.",
+    "Os valores de 2016 em diante vêm publicados com uma casa decimal; os anteriores, com duas."
+  ],
+  "observacoes": "Óbitos por homicídio registrados no SIM/Ministério da Saúde (critério: residência), por 100 mil habitantes, com população das tabelas 6407 e 6706 do IBGE, segundo os metadados; série do Atlas da Violência no Ipeadata, atualizada em 08/07/2026, cobrindo 1980–2024. O endpoint OData (ValoresSerie) não respondeu em 15 min; usou-se a visualização oficial do Ipeadata filtrada para o nível Brasil (HTML gravado em research/raw/series/homicidios.html). Atenção: o campo de comentário dos metadados do Ipeadata para esta série reproduz por engano códigos CID de suicídio (X60–X84); o nome e os valores correspondem à taxa de homicídios. Diferente da série de MVI do FBSP (registros policiais)."
+}

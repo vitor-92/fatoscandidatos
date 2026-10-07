@@ -1,0 +1,71 @@
+{
+  "id": "mortes_intervencao_policial",
+  "nome": "Mortes decorrentes de intervenções policiais",
+  "grupo": "D",
+  "unidade": "número de vítimas por ano",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": false,
+  "casas_decimais": 0,
+  "fonte": {
+    "orgao": "Fórum Brasileiro de Segurança Pública — Anuário Brasileiro de Segurança Pública",
+    "url_api": "https://forumseguranca.org.br/wp-content/uploads/2026/07/anuario-2026.xlsx",
+    "serie_id": "20º Anuário (2026), planilha, aba \"P03\" (Painel 03 — Letalidade policial), série 2016–2025; 2014–2015 do 19º Anuário (2025), aba \"P03\", linha MDIP",
+    "url_humana": "https://forumseguranca.org.br/publicacoes/anuario-brasileiro-de-seguranca-publica/",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "2014",
+      "valor": 3070
+    },
+    {
+      "periodo": "2015",
+      "valor": 3350
+    },
+    {
+      "periodo": "2016",
+      "valor": 4240
+    },
+    {
+      "periodo": "2017",
+      "valor": 5179
+    },
+    {
+      "periodo": "2018",
+      "valor": 6175
+    },
+    {
+      "periodo": "2019",
+      "valor": 6351
+    },
+    {
+      "periodo": "2020",
+      "valor": 6413
+    },
+    {
+      "periodo": "2021",
+      "valor": 6493
+    },
+    {
+      "periodo": "2022",
+      "valor": 6455
+    },
+    {
+      "periodo": "2023",
+      "valor": 6413
+    },
+    {
+      "periodo": "2024",
+      "valor": 6237
+    },
+    {
+      "periodo": "2025",
+      "valor": 6602
+    }
+  ],
+  "quebras": [
+    "2014–2015 vêm do 19º Anuário (2025, https://forumseguranca.org.br/wp-content/uploads/2025/09/anuario-2025.xlsx); 2016–2025 do 20º Anuário (2026). O FBSP revisa anos anteriores a cada edição (ex.: 2016 = 4.252 na edição 2025 e 4.240 na edição 2026; 2024 = 6.243 e 6.237)."
+  ],
+  "observacoes": "Inclui mortes por intervenção de policiais civis e militares, em serviço e fora de serviço (Tabela 08 do 20º Anuário detalha 2024–2025). 2013 não incluído: não consta nas planilhas das duas últimas edições."
+}

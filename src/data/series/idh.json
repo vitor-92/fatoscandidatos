@@ -1,0 +1,139 @@
+{
+  "id": "idh",
+  "nome": "Índice de Desenvolvimento Humano (IDH) do Brasil",
+  "grupo": "B",
+  "unidade": "índice (0 a 1)",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": true,
+  "casas_decimais": 3,
+  "fonte": {
+    "orgao": "PNUD — Human Development Report Office",
+    "url_api": "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Composite_indices_complete_time_series.csv",
+    "serie_id": "HDR 2025 — Composite indices complete time series, iso3 = BRA, colunas hdi_AAAA",
+    "url_humana": "https://hdr.undp.org/data-center/documentation-and-downloads",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "1995",
+      "valor": 0.666
+    },
+    {
+      "periodo": "1996",
+      "valor": 0.671
+    },
+    {
+      "periodo": "1997",
+      "valor": 0.676
+    },
+    {
+      "periodo": "1998",
+      "valor": 0.68
+    },
+    {
+      "periodo": "1999",
+      "valor": 0.684
+    },
+    {
+      "periodo": "2000",
+      "valor": 0.69
+    },
+    {
+      "periodo": "2001",
+      "valor": 0.694
+    },
+    {
+      "periodo": "2002",
+      "valor": 0.7
+    },
+    {
+      "periodo": "2003",
+      "valor": 0.705
+    },
+    {
+      "periodo": "2004",
+      "valor": 0.712
+    },
+    {
+      "periodo": "2005",
+      "valor": 0.718
+    },
+    {
+      "periodo": "2006",
+      "valor": 0.725
+    },
+    {
+      "periodo": "2007",
+      "valor": 0.732
+    },
+    {
+      "periodo": "2008",
+      "valor": 0.739
+    },
+    {
+      "periodo": "2009",
+      "valor": 0.742
+    },
+    {
+      "periodo": "2010",
+      "valor": 0.748
+    },
+    {
+      "periodo": "2011",
+      "valor": 0.753
+    },
+    {
+      "periodo": "2012",
+      "valor": 0.758
+    },
+    {
+      "periodo": "2013",
+      "valor": 0.762
+    },
+    {
+      "periodo": "2014",
+      "valor": 0.765
+    },
+    {
+      "periodo": "2015",
+      "valor": 0.764
+    },
+    {
+      "periodo": "2016",
+      "valor": 0.765
+    },
+    {
+      "periodo": "2017",
+      "valor": 0.77
+    },
+    {
+      "periodo": "2018",
+      "valor": 0.774
+    },
+    {
+      "periodo": "2019",
+      "valor": 0.776
+    },
+    {
+      "periodo": "2020",
+      "valor": 0.77
+    },
+    {
+      "periodo": "2021",
+      "valor": 0.768
+    },
+    {
+      "periodo": "2022",
+      "valor": 0.78
+    },
+    {
+      "periodo": "2023",
+      "valor": 0.786
+    }
+  ],
+  "quebras": [
+    "Cada Relatório de Desenvolvimento Humano recalcula toda a série com dados e métodos atualizados; os valores não são comparáveis com os publicados em relatórios anteriores."
+  ],
+  "observacoes": "Série do Relatório de Desenvolvimento Humano 2025 (dados até 2023), a mais recente disponível em 2026-10-07. O IDH combina expectativa de vida, escolaridade (anos esperados e médios) e renda nacional bruta per capita (PPC)."
+}

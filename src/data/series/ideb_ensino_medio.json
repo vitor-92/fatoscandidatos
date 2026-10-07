@@ -1,0 +1,68 @@
+{
+  "id": "ideb_ensino_medio",
+  "nome": "IDEB — ensino médio (Brasil, rede total)",
+  "grupo": "B",
+  "unidade": "índice (0 a 10)",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": true,
+  "casas_decimais": 1,
+  "fonte": {
+    "orgao": "Inep/MEC",
+    "url_api": "https://download.inep.gov.br/ideb/resultados/divulgacao_brasil_ideb_2025.zip",
+    "serie_id": "Inep — divulgacao_brasil_ideb_2025.xlsx, aba \"Brasil (EM)\", linha Brasil/Total, VL_OBSERVADO",
+    "url_humana": "https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "2005",
+      "valor": 3.4
+    },
+    {
+      "periodo": "2007",
+      "valor": 3.5
+    },
+    {
+      "periodo": "2009",
+      "valor": 3.6
+    },
+    {
+      "periodo": "2011",
+      "valor": 3.7
+    },
+    {
+      "periodo": "2013",
+      "valor": 3.7
+    },
+    {
+      "periodo": "2015",
+      "valor": 3.7
+    },
+    {
+      "periodo": "2017",
+      "valor": 3.8
+    },
+    {
+      "periodo": "2019",
+      "valor": 4.2
+    },
+    {
+      "periodo": "2021",
+      "valor": 4.2
+    },
+    {
+      "periodo": "2023",
+      "valor": 4.3
+    },
+    {
+      "periodo": "2025",
+      "valor": 4.5
+    }
+  ],
+  "quebras": [
+    "IDEB é bienal (anos ímpares, 2005–2025); anos pares não têm dado.",
+    "Ideb 2021 afetado pela pandemia de Covid-19 (taxas de aprovação e participação no Saeb atípicas); o Inep recomenda cautela — ver nota informativa do Ideb 2021."
+  ],
+  "observacoes": "Valor observado, Brasil, rede Total (pública + privada), da planilha divulgacao_brasil_ideb_2025.xlsx (dentro do .zip). Os resultados de 2025 foram os mais recentes disponíveis em 2026-10-07. IDEB = nota padronizada do Saeb × indicador de rendimento (aprovação)."
+}

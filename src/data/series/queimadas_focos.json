@@ -1,0 +1,128 @@
+{
+  "id": "queimadas_focos",
+  "nome": "Focos de calor (queimadas) detectados no Brasil",
+  "grupo": "C",
+  "unidade": "número de focos ativos por ano (satélite de referência)",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": false,
+  "casas_decimais": 0,
+  "fonte": {
+    "orgao": "INPE — Programa Queimadas",
+    "url_api": "https://data.inpe.br/queimadas/estatisticas/media/estatistica/paises/brasil.json",
+    "serie_id": "BDQueimadas — estatísticas por país, Brasil, satélite de referência (historico_mensal somado por ano)",
+    "url_humana": "https://data.inpe.br/queimadas/estatisticas/?tipo=paises&item=brasil",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "1999",
+      "valor": 134612
+    },
+    {
+      "periodo": "2000",
+      "valor": 101530
+    },
+    {
+      "periodo": "2001",
+      "valor": 145484
+    },
+    {
+      "periodo": "2002",
+      "valor": 321414
+    },
+    {
+      "periodo": "2003",
+      "valor": 341237
+    },
+    {
+      "periodo": "2004",
+      "valor": 380445
+    },
+    {
+      "periodo": "2005",
+      "valor": 362563
+    },
+    {
+      "periodo": "2006",
+      "valor": 249179
+    },
+    {
+      "periodo": "2007",
+      "valor": 393915
+    },
+    {
+      "periodo": "2008",
+      "valor": 211933
+    },
+    {
+      "periodo": "2009",
+      "valor": 155102
+    },
+    {
+      "periodo": "2010",
+      "valor": 319383
+    },
+    {
+      "periodo": "2011",
+      "valor": 158099
+    },
+    {
+      "periodo": "2012",
+      "valor": 217234
+    },
+    {
+      "periodo": "2013",
+      "valor": 128145
+    },
+    {
+      "periodo": "2014",
+      "valor": 175892
+    },
+    {
+      "periodo": "2015",
+      "valor": 216778
+    },
+    {
+      "periodo": "2016",
+      "valor": 184217
+    },
+    {
+      "periodo": "2017",
+      "valor": 207508
+    },
+    {
+      "periodo": "2018",
+      "valor": 132870
+    },
+    {
+      "periodo": "2019",
+      "valor": 197632
+    },
+    {
+      "periodo": "2020",
+      "valor": 222797
+    },
+    {
+      "periodo": "2021",
+      "valor": 184081
+    },
+    {
+      "periodo": "2022",
+      "valor": 200763
+    },
+    {
+      "periodo": "2023",
+      "valor": 189901
+    },
+    {
+      "periodo": "2024",
+      "valor": 278299
+    },
+    {
+      "periodo": "2025",
+      "valor": 136393
+    }
+  ],
+  "observacoes": "Total anual de focos ativos detectados pelo satélite de referência do INPE (série usada nas estatísticas oficiais do Programa Queimadas). Soma dos 12 meses de todos os estados/biomas no arquivo brasil.json (snapshot 2026-10-06). 1998 excluído por estar incompleto (dados só a partir de junho/1998); 2026 excluído por ser ano em curso. Focos de calor não equivalem a área queimada: um incêndio pode gerar vários focos e queimadas pequenas ou sob nuvens podem não ser detectadas."
+}

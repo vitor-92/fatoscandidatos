@@ -1,6 +1,6 @@
 {
   "name": "fatoscandidatos",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Site comparativo, factual e com fontes sobre os candidatos do 2º turno da eleição presidencial de 2026.",

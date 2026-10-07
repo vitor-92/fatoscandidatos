@@ -65,5 +65,18 @@ Formato: `- [ ] ID — tarefa`; ao concluir: `- [x] ID — tarefa (AAAA-MM-DD HH
 ## Fase 6 — Deploy e relatório
 - [x] F6.1 ship-gate (2026-10-07 06:28) (docs/SHIP-GATE.md: CLEAR TO SHIP)
 - [x] F6.2 README de deploy (2026-10-07 06:18)
-- [ ] F6.3 RELATORIO-FINAL
-- [ ] F6.4 release v1.0.0 + stop do loop
+- [x] F6.3 RELATORIO-FINAL (2026-10-07 07:15) (docs/RELATORIO-FINAL.md)
+- [x] F6.4 release v1.0.0 + stop do loop (2026-10-07 07:16) (release v1.0.0; push desligado por PUSH_PARA_ORIGIN = nao)
+
+## Critérios de aceite (briefing §15) — 2026-10-07
+- [x] check, lint, test, validate:data, build verdes; check:links 99,0% (restante em docs/LINKS.md e LACUNAS)
+- [x] Fatos: Flávio 84, Lula 67 (≥ 40); casos jurídicos encontrados com registro de lacunas; 20 posições com evidência por candidato; planos do TSE extraídos
+- [x] 41 séries (≥ 25) com gráfico, tabela por mandato e leitura
+- [x] 100% dos fatos com fonte verificada e trecho; 100% dos casos com status datado
+- [x] Re-verificação F2.2 aprovada (revisão de 100% onde a amostra falhou); simetria F2.4 registrada
+- [x] Revisão editorial: 0 ALTA na 2ª rodada
+- [x] Lighthouse mobile: todas as rotas com desempenho ≥ 87, acessibilidade/boas práticas/SEO 100
+- [x] Screenshots 390/1440 claro/escuro revisadas
+- [x] Servidor com PORT: todas as rotas 200, 404 funciona (também no container)
+- [x] railway.json, Dockerfile, README de deploy; ship-gate CLEAR TO SHIP
+- [x] RELATORIO-FINAL escrito; PROGRESSO 100%; release v1.0.0

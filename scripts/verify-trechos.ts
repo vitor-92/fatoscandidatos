@@ -90,7 +90,9 @@ function baixar(url: string) {
           const head = new TextDecoder('latin1').decode(buf.slice(0, 4096));
           const declarado = ct.match(/charset=([\w-]+)/i)?.[1] ?? head.match(/<meta[^>]+charset=["']?([\w-]+)/i)?.[1];
           let body: string;
-          try {
+          if (buf[0] === 0xff && buf[1] === 0xfe) body = new TextDecoder('utf-16le').decode(buf);
+          else if (buf[0] === 0xfe && buf[1] === 0xff) body = new TextDecoder('utf-16be').decode(buf);
+          else try {
             body = new TextDecoder(declarado && !/utf-?8/i.test(declarado) ? 'windows-1252' : 'utf-8', { fatal: true }).decode(buf);
           } catch {
             body = new TextDecoder('windows-1252').decode(buf);

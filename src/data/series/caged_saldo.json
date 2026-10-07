@@ -1,0 +1,47 @@
+{
+  "id": "caged_saldo",
+  "nome": "Emprego formal — saldo do Novo Caged",
+  "grupo": "A",
+  "unidade": "mil vagas no ano",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": true,
+  "casas_decimais": 0,
+  "fonte": {
+    "orgao": "Ministério do Trabalho — Novo Caged (via Ipeadata)",
+    "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='CAGED12_SALDON12')",
+    "serie_id": "Ipeadata CAGED12_SALDON12",
+    "url_humana": "http://www.ipeadata.gov.br/api/odata4/Metadados('CAGED12_SALDON12')",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "2020",
+      "valor": 171.266
+    },
+    {
+      "periodo": "2021",
+      "valor": 2852.413
+    },
+    {
+      "periodo": "2022",
+      "valor": 2011.366
+    },
+    {
+      "periodo": "2023",
+      "valor": 1478.34
+    },
+    {
+      "periodo": "2024",
+      "valor": 1676.514
+    },
+    {
+      "periodo": "2025",
+      "valor": 1256.997
+    }
+  ],
+  "quebras": [
+    "O Novo Caged (desde 2020) usa o eSocial e não é diretamente comparável ao Caged anterior."
+  ],
+  "observacoes": "Soma dos saldos mensais sem ajuste. Ano corrente omitido até completar 12 meses."
+}

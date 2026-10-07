@@ -1,0 +1,418 @@
+{
+  "candidato": "flavio",
+  "titulo_documento": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030",
+  "url_pdf_tse": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+  "url_pagina_tse": "https://dadosabertos.tse.jus.br/dataset/candidatos-2026",
+  "arquivo_local": "research/raw/plano-flavio-2026.pdf",
+  "paginas": 76,
+  "temas": [
+    {
+      "tema_id": "economia-regra-fiscal",
+      "tema": "Economia e regra fiscal",
+      "propostas": [
+        {
+          "texto": "Apresentaremos uma reformulação nas atuais regras fiscais, com regras claras focadas na estabilização e na redução da dívida pública conforme determina a Constituição.",
+          "pagina": 71
+        },
+        {
+          "texto": "Vamos construir o equilíbrio fiscal duradouro, entregando superávits primários e limitando o crédito subsidiado com recursos do Tesouro, mitigando pressões inflacionárias. E haverá uma regra clara de controle de gastos discricionários dos três Poderes da União.",
+          "pagina": 71
+        },
+        {
+          "texto": "Isso inclui o corte de no mínimo 10 ministérios, a redução de cargos comissionados e de despesas administrativas e o combate aos penduricalhos e supersalários que corroem o orçamento",
+          "pagina": 69
+        },
+        {
+          "texto": "Ao estabilizar e reduzir a dívida pública, nosso governo vai criar as condições para que os juros básicos fiquem em linha com a média internacional e para que a inflação volte ao centro da meta.",
+          "pagina": 33
+        },
+        {
+          "texto": "Nossa meta é dobrar esse ritmo e alcançar um crescimento sustentado de 4% ao ano ao longo da próxima década, apoiado no investimento privado, na segurança jurídica e na competitividade do agro, da indústria e dos serviços.",
+          "pagina": 49
+        }
+      ]
+    },
+    {
+      "tema_id": "impostos-ir",
+      "tema": "Impostos e isenção do IR",
+      "propostas": [
+        {
+          "texto": "Vamos promover a revisão e o redimensionamento da reforma tributária em curso e da majoração de impostos efetuada pelo atual governo, com o objetivo de reduzir efetivamente a carga sobre a produção e o consumo.",
+          "pagina": 30
+        },
+        {
+          "texto": "Vamos corrigir suas distorções, reduzir o IVA, hoje projetado num dos patamares mais altos do mundo, e assegurar a não cumulatividade, para que não se cobre imposto sobre imposto.",
+          "pagina": 30
+        },
+        {
+          "texto": "Vamos reduzir impostos sobre energia elétrica e combustíveis",
+          "pagina": 31
+        },
+        {
+          "texto": "O passo mais urgente é retomar o cronograma interrompido de adesão à OCDE, incluindo o fim gradual do IOF sobre o câmbio, que é condição obrigatória do processo.",
+          "pagina": 63
+        }
+      ]
+    },
+    {
+      "tema_id": "estatais-privatizacoes",
+      "tema": "Petrobras, estatais e privatizações",
+      "propostas": [
+        {
+          "texto": "E vamos retomar o Programa Nacional de Desestatização com critério, avaliando caso a caso onde a presença do Estado deixou de fazer sentido.",
+          "pagina": 70
+        },
+        {
+          "texto": "Tentaram enfraquecê-la; nós vamos fortalecê-la.",
+          "pagina": 70
+        },
+        {
+          "texto": "Vamos blindar os fundos de pensão das estatais da indicação política",
+          "pagina": 70
+        },
+        {
+          "texto": "A CAIXA deixará de ser apenas a operadora de benefícios para se tornar o Banco da Prosperidade.",
+          "pagina": 46
+        }
+      ]
+    },
+    {
+      "tema_id": "salario-minimo-programas-sociais",
+      "tema": "Salário mínimo e programas sociais",
+      "propostas": [
+        {
+          "texto": "vamos manter os programas sociais existentes, com aperfeiçoamento da gestão, correção de distorções e combate às fraudes.",
+          "pagina": 42
+        },
+        {
+          "texto": "o beneficiário de programa social terá prioridade em todas as ações do Estado voltadas ao trabalho: prioridade nos programas de primeiro emprego, nas ações de qualificação profissional e na intermediação de mão de obra.",
+          "pagina": 43
+        },
+        {
+          "texto": "E garantiremos o retorno imediato e sem fila ao benefício após o seguro-desemprego, mantidas as condições de elegibilidade",
+          "pagina": 43
+        },
+        {
+          "texto": "Vamos proibir o uso dos recursos dos programas sociais para apostas",
+          "pagina": 33
+        }
+      ]
+    },
+    {
+      "tema_id": "trabalho-clt",
+      "tema": "Trabalho e CLT",
+      "propostas": [
+        {
+          "texto": "Vamos reduzir gradualmente o custo do trabalho, sem retirar direitos, para que mais brasileiros tenham carteira assinada e a proteção que vem com ela.",
+          "pagina": 43
+        },
+        {
+          "texto": "vamos criar um contrato mais atrativo para a contratação de pessoas com 50 anos ou mais desempregadas há pelo menos 12 meses",
+          "pagina": 44
+        },
+        {
+          "texto": "Por isso defendemos o negociado sobre o legislado, ou seja, permitir que trabalhador e empresa combinem diretamente as condições de trabalho que funcionam para os dois, dentro da lei, em vez de seguir uma regra única imposta a todos.",
+          "pagina": 44
+        },
+        {
+          "texto": "Nosso projeto garante a manutenção das oportunidades de renda e de trabalho trazidas pelo trabalho por aplicativos.",
+          "pagina": 45
+        }
+      ]
+    },
+    {
+      "tema_id": "seguranca-armas",
+      "tema": "Segurança pública e armas",
+      "propostas": [
+        {
+          "texto": "PCC, CV, milícias e todas as outras facções serão declaradas como organizações narcoterroristas.",
+          "pagina": 13
+        },
+        {
+          "texto": "O novo governo do Brasil vai apoiar e sancionar a redução da maioridade penal de 18 para 16 anos.",
+          "pagina": 13
+        },
+        {
+          "texto": "O Brasil terá 5 novos presídios de segurança máxima no modelo adotado por El Salvador.",
+          "pagina": 14
+        },
+        {
+          "texto": "O novo governo do Brasil vai dobrar os investimentos federais em segurança pública ao longo do mandato.",
+          "pagina": 15
+        },
+        {
+          "texto": "o novo Governo do Brasil vai usar toda a sua força para acabar com a progressão de regime de quem comete crimes hediondos.",
+          "pagina": 15
+        }
+      ]
+    },
+    {
+      "tema_id": "drogas",
+      "tema": "Drogas",
+      "propostas": [
+        {
+          "texto": "Nós vamos usar tropas especiais da Marinha e da Aeronáutica para ocupar e monitorar, de forma permanente, os portos e aeroportos brasileiros.",
+          "pagina": 15
+        },
+        {
+          "texto": "Fuzis e drogas que abastecem 100% das facções serão interceptados por terra, pelos portos e pelo espaço aéreo.",
+          "pagina": 14
+        }
+      ]
+    },
+    {
+      "tema_id": "aborto",
+      "tema": "Aborto",
+      "propostas": [
+        {
+          "texto": "Nossa forma de governar permanece fiel a valores que consideramos inegociáveis e que sustentam a sociedade brasileira: o respeito à liberdade, à família, à vida desde a concepção, à propriedade privada, à democracia, à liberdade de expressão e à liberdade religiosa.",
+          "pagina": 9
+        }
+      ]
+    },
+    {
+      "tema_id": "meio-ambiente-amazonia",
+      "tema": "Meio ambiente e Amazônia",
+      "propostas": [
+        {
+          "texto": "Teremos a meta de zerar o desmatamento ilegal até 2029, retomando e levando até o fim o compromisso que já assumimos no Governo Bolsonaro perante o mundo",
+          "pagina": 58
+        },
+        {
+          "texto": "Vamos eliminar superposições entre Ibama, Funai e ICMBio, dando eficiência à fiscalização, e exigir transparência de financiadores e de projetos das ONGs que recebem recursos internacionais e judicializam ações contra a União",
+          "pagina": 59
+        },
+        {
+          "texto": "Se não decidir nem se manifestar dentro desse prazo, a licença deve ser concedida, porque a demora do Estado não pode ser um castigo para quem fez a sua parte.",
+          "pagina": 50
+        },
+        {
+          "texto": "E vamos consolidar o mercado regulado de carbono com segurança jurídica, posicionando o Brasil como fornecedor global de ativos ambientais",
+          "pagina": 57
+        }
+      ]
+    },
+    {
+      "tema_id": "agro-marco-temporal",
+      "tema": "Agronegócio e marco temporal",
+      "propostas": [
+        {
+          "texto": "E traremos segurança jurídica sólida, irreversível e sem margem para relativizações do direito de propriedade, porque ninguém planta e investe no que teme perder.",
+          "pagina": 54
+        },
+        {
+          "texto": "Será conferida autonomia aos povos indígenas e quilombolas para decidir sobre atividades produtivas em suas terras, com respeito ao desenvolvimento sustentável e às regras ambientais, e com indenização de eventuais restrições ao usufruto e mecanismos de compensação",
+          "pagina": 50
+        },
+        {
+          "texto": "Vamos ampliar o Seguro Rural e trazer ferramentas de securitização e reorganização das dívidas do setor",
+          "pagina": 54
+        },
+        {
+          "texto": "Vamos retomar esse ritmo e promover ampla regularização e titulação do pequeno proprietário rural",
+          "pagina": 54
+        }
+      ]
+    },
+    {
+      "tema_id": "educacao",
+      "tema": "Educação",
+      "propostas": [
+        {
+          "texto": "Vamos priorizar o método fônico",
+          "pagina": 35
+        },
+        {
+          "texto": "Vamos ampliar as Escolas Cívico-Militares",
+          "pagina": 35
+        },
+        {
+          "texto": "A educação será orientada pelo conhecimento e livre de doutrinação político-partidária, respeitando a liberdade de consciência e o papel das famílias.",
+          "pagina": 35
+        },
+        {
+          "texto": "onde faltar vaga na rede pública, a família receberá um voucher educacional para matricular o filho em outra escola",
+          "pagina": 36
+        },
+        {
+          "texto": "No ensino superior, vamos transferir a governança para o Ministério da Ciência, Tecnologia e Inovações, unificando ciência e ensino superior sob o mesmo teto.",
+          "pagina": 36
+        }
+      ]
+    },
+    {
+      "tema_id": "saude-sus",
+      "tema": "Saúde e SUS",
+      "propostas": [
+        {
+          "texto": "Vamos garantir as condições para que seja possível a correção efetiva da tabela SUS.",
+          "pagina": 37
+        },
+        {
+          "texto": "Vamos ampliar a Estratégia Saúde da Família, levando o cuidado para perto de casa, e criar o Programa de Atendimento aos Idosos",
+          "pagina": 37
+        },
+        {
+          "texto": "vamos contratar serviços e exames na rede privada nos horários ociosos",
+          "pagina": 37
+        },
+        {
+          "texto": "Vamos implantar o prontuário eletrônico único, vinculado ao CPF e integrado ao Gov.br, interoperável entre as redes pública e privada",
+          "pagina": 26
+        }
+      ]
+    },
+    {
+      "tema_id": "politica-externa",
+      "tema": "Política externa",
+      "propostas": [
+        {
+          "texto": "Nossa proposta é o oposto: uma diplomacia guiada pelo profissionalismo e pelo pragmatismo, não pela ideologia.",
+          "pagina": 62
+        },
+        {
+          "texto": "Nos últimos anos, as relações com países como Argentina, Estados Unidos e Israel foram levadas ao limite do rompimento. Vamos reverter esse quadro com profissionalismo e foco no interesse do Brasil.",
+          "pagina": 62
+        },
+        {
+          "texto": "Negociaremos com todos os que interessam ao Brasil, da China à União Europeia, dos Estados Unidos aos mercados asiáticos",
+          "pagina": 62
+        },
+        {
+          "texto": "O governo recebeu com honras o ditador venezuelano Nicolás Maduro, fraudador do processo eleitoral e preso por narcotráfico e narcoterrorismo.",
+          "pagina": 61
+        }
+      ]
+    },
+    {
+      "tema_id": "stf-instituicoes",
+      "tema": "STF e instituições",
+      "propostas": [
+        {
+          "texto": "Fim das competências criminais originárias do STF, permitindo que parlamentares sejam julgados por instâncias inferiores, como o STJ ou os TRFs",
+          "pagina": 65
+        },
+        {
+          "texto": "Limitação das decisões monocráticas do STF, privilegiando as decisões colegiadas e presumindo a constitucionalidade do processo legislativo",
+          "pagina": 65
+        },
+        {
+          "texto": "Revisão do escopo das ADPFs e dos legitimados ativos para a proposição de ADPFs, ADIs e ADCs.",
+          "pagina": 65
+        },
+        {
+          "texto": "Quarentena de 1 ano para que Ministros de Estado possam ser indicados ao STF.",
+          "pagina": 65
+        }
+      ]
+    },
+    {
+      "tema_id": "reforma-politica-voto",
+      "tema": "Reforma política e voto",
+      "propostas": [
+        {
+          "texto": "A reforma política é urgente e será prioridade.",
+          "pagina": 66
+        },
+        {
+          "texto": "E propomos o fim da reeleição para o cargo de Presidente da República.",
+          "pagina": 66
+        },
+        {
+          "texto": "daremos mais transparência, controle e rastreabilidade às emendas parlamentares, priorizando sua alocação em políticas públicas prioritárias do Plano Plurianual",
+          "pagina": 69
+        }
+      ]
+    },
+    {
+      "tema_id": "lgbtqia-costumes",
+      "tema": "Direitos LGBTQIA+ e pautas de costumes",
+      "propostas": [
+        {
+          "texto": "Vamos assegurar que a categoria feminina, da base ao alto rendimento, seja disputada por atletas do sexo feminino",
+          "pagina": 41
+        },
+        {
+          "texto": "Escola é lugar de aprender a pensar, não de aprender o que pensar, e quem decide sobre os valores que o filho recebe são os pais.",
+          "pagina": 35
+        }
+      ]
+    },
+    {
+      "tema_id": "redes-sociais-big-techs",
+      "tema": "Regulação de redes sociais e big techs",
+      "propostas": [
+        {
+          "texto": "Vamos fazer um Tesouraço da Censura: acabar com qualquer estrutura estatal que funcione como um “Ministério da Verdade\", encarregada de vigiar, rotular ou punir o que as pessoas dizem.",
+          "pagina": 66
+        },
+        {
+          "texto": "E vamos revogar todos os atos que o atual governo produziu para silenciar seus críticos",
+          "pagina": 66
+        },
+        {
+          "texto": "Proporemos uma legislação voltada à liberdade de criar e inovar, inspirada nas melhores práticas internacionais",
+          "pagina": 56
+        }
+      ]
+    },
+    {
+      "tema_id": "previdencia",
+      "tema": "Previdência",
+      "propostas": [
+        {
+          "texto": "Reeditaremos um pacote antifraude na Previdência, nos moldes do que fizemos em 2019",
+          "pagina": 72
+        },
+        {
+          "texto": "Vamos mudar a governança do consignado para que a fraude não se repita",
+          "pagina": 72
+        },
+        {
+          "texto": "Vamos investir em tecnologia e digitalizar os processos do INSS, dando continuidade ao caminho do Meu INSS, e profissionalizar a gestão do órgão.",
+          "pagina": 26
+        }
+      ]
+    },
+    {
+      "tema_id": "infraestrutura-logistica",
+      "tema": "Infraestrutura e logística",
+      "propostas": [
+        {
+          "texto": "Vamos investir R$ 900 bilhões em quatro anos em rodovias, hidrovias, portos, aeroportos e ferrovias.",
+          "pagina": 51
+        },
+        {
+          "texto": "No transporte ferroviário, vamos destravar a Ferrogrão",
+          "pagina": 51
+        }
+      ]
+    },
+    {
+      "tema_id": "energia",
+      "tema": "Energia",
+      "propostas": [
+        {
+          "texto": "permitir a exploração do gás não convencional (fracking) com responsabilidade ambiental e cumprindo a lei",
+          "pagina": 52
+        },
+        {
+          "texto": "promover a redução gradual da CDE e das fontes incentivadas, mantida a tarifa social.",
+          "pagina": 53
+        }
+      ]
+    },
+    {
+      "tema_id": "habitacao-saneamento",
+      "tema": "Habitação e saneamento",
+      "propostas": [
+        {
+          "texto": "Vamos retomar o Casa Verde e Amarela, com meta de 2,5 milhões de residências e a menor taxa de juros possível no financiamento.",
+          "pagina": 47
+        }
+      ]
+    }
+  ],
+  "verificado_em": "2026-10-07",
+  "observacao": "Arquivo BR/2026BR280002551544_01.pdf dentro do ZIP oficial do TSE (SQ_CANDIDATO 280002551544, Flávio Nantes Bolsonaro, PL, nº 22). Título lido na capa (imagem, p. 1). O DivulgaCandContas retornou HTTP 403 nesta coleta."
+}

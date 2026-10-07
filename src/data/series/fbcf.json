@@ -1,0 +1,147 @@
+{
+  "id": "fbcf",
+  "nome": "Formação bruta de capital fixo (investimento)",
+  "grupo": "A",
+  "unidade": "% do PIB",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": true,
+  "casas_decimais": 1,
+  "fonte": {
+    "orgao": "Banco Mundial — World Development Indicators",
+    "url_api": "https://api.worldbank.org/v2/country/BR/indicator/NE.GDI.FTOT.ZS?format=json&per_page=200&date=1990:2026",
+    "serie_id": "NE.GDI.FTOT.ZS",
+    "url_humana": "https://data.worldbank.org/indicator/NE.GDI.FTOT.ZS?locations=BR",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "1994",
+      "valor": 20.7481
+    },
+    {
+      "periodo": "1995",
+      "valor": 20.2863
+    },
+    {
+      "periodo": "1996",
+      "valor": 18.6407
+    },
+    {
+      "periodo": "1997",
+      "valor": 19.1229
+    },
+    {
+      "periodo": "1998",
+      "valor": 18.5423
+    },
+    {
+      "periodo": "1999",
+      "valor": 17.0163
+    },
+    {
+      "periodo": "2000",
+      "valor": 18.3045
+    },
+    {
+      "periodo": "2001",
+      "valor": 18.4181
+    },
+    {
+      "periodo": "2002",
+      "valor": 17.9263
+    },
+    {
+      "periodo": "2003",
+      "valor": 16.6048
+    },
+    {
+      "periodo": "2004",
+      "valor": 17.3202
+    },
+    {
+      "periodo": "2005",
+      "valor": 17.0562
+    },
+    {
+      "periodo": "2006",
+      "valor": 17.2103
+    },
+    {
+      "periodo": "2007",
+      "valor": 17.9958
+    },
+    {
+      "periodo": "2008",
+      "valor": 19.3853
+    },
+    {
+      "periodo": "2009",
+      "valor": 19.102
+    },
+    {
+      "periodo": "2010",
+      "valor": 20.5347
+    },
+    {
+      "periodo": "2011",
+      "valor": 20.609
+    },
+    {
+      "periodo": "2012",
+      "valor": 20.7167
+    },
+    {
+      "periodo": "2013",
+      "valor": 20.9119
+    },
+    {
+      "periodo": "2014",
+      "valor": 19.873
+    },
+    {
+      "periodo": "2015",
+      "valor": 17.8358
+    },
+    {
+      "periodo": "2016",
+      "valor": 15.5243
+    },
+    {
+      "periodo": "2017",
+      "valor": 14.559
+    },
+    {
+      "periodo": "2018",
+      "valor": 15.0969
+    },
+    {
+      "periodo": "2019",
+      "valor": 15.4712
+    },
+    {
+      "periodo": "2020",
+      "valor": 16.561
+    },
+    {
+      "periodo": "2021",
+      "valor": 17.9178
+    },
+    {
+      "periodo": "2022",
+      "valor": 17.8004
+    },
+    {
+      "periodo": "2023",
+      "valor": 16.411
+    },
+    {
+      "periodo": "2024",
+      "valor": 16.9094
+    },
+    {
+      "periodo": "2025",
+      "valor": 16.839
+    }
+  ]
+}

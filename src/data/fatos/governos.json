@@ -1,0 +1,2549 @@
+[
+  {
+    "id": "lula1-bolsa-familia-2004",
+    "governo": "lula_1",
+    "area": "social",
+    "tipo": "lei",
+    "titulo": "Lei 10.836/2004 criou o Programa Bolsa Família",
+    "resumo": "A Lei 10.836, de 9 de janeiro de 2004 (conversão da MP 132/2003), criou o Bolsa Família, que unificou programas de transferência de renda com condicionalidades. A lei foi revogada em 2021 pela Lei 14.284, que instituiu o Auxílio Brasil.",
+    "resultado": "Em junho de 2006, o programa ultrapassou a meta de 11,1 milhões de famílias atendidas, segundo o Congresso em Foco; parte da expansão decorreu da elevação do limite de renda de R$ 100 para R$ 120 por pessoa.",
+    "critica": "O Congresso em Foco registrou que a ampliação ocorreu a 90 dias da eleição presidencial de 2006, em parte por mudança no critério de inclusão.",
+    "data_inicio": "2004-01-09",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 10.836, de 9 de janeiro de 2004",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.836.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2004-01-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 1º Fica criado, no âmbito da Presidência da República, o Programa Bolsa Família, destinado às ações de transferência de renda com condicionalidades."
+      },
+      {
+        "titulo": "A 90 dias da eleição, governo amplia Bolsa Família",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/103999/a-90-dias-da-eleicao-governo-amplia-bolsa-familia",
+        "tipo": "secundaria",
+        "data_publicacao": "2006",
+        "data_acesso": "2026-10-07",
+        "trecho": "A 90 dias da eleição, governo amplia Bolsa Família"
+      },
+      {
+        "titulo": "A 90 dias da eleição, governo amplia Bolsa Família",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/103999/a-90-dias-da-eleicao-governo-amplia-bolsa-familia",
+        "tipo": "secundaria",
+        "data_publicacao": "2006",
+        "data_acesso": "2026-10-07",
+        "trecho": "o governo conseguiu ultrapassar neste mês a meta fixada para o ano de 11,1 milhões de famílias atendidas pelo Bolsa-Família, que paga entre R$ 15 e R$ 95 por mês. Os números resultam, em parte, de uma mudança no critério para a inclusão no programa."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-prouni-2005",
+    "governo": "lula_1",
+    "area": "educacao",
+    "tipo": "lei",
+    "titulo": "Lei 11.096/2005 instituiu o ProUni",
+    "resumo": "A Lei 11.096, de 13 de janeiro de 2005 (conversão da MP 213/2004), instituiu o Programa Universidade para Todos (ProUni), que concede bolsas integrais e parciais em instituições privadas de ensino superior em troca de isenções tributárias.",
+    "resultado": "Segundo dados do MEC citados pela ABMES em 2014, o ProUni beneficiou 1,49 milhão de alunos em dez anos.",
+    "data_inicio": "2005-01-13",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.096, de 13 de janeiro de 2005",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11096.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2005-01-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa Universidade para Todos - PROUNI, regula a atuação de entidades beneficentes de assistência social no ensino superior; altera a Lei nº 10.891, de 9 de julho de 2004, e dá outras providências."
+      },
+      {
+        "titulo": "Em seminário da ABMES, especialistas debatem os 10 anos do ProUni e as perspectivas para os próximos anos",
+        "veiculo": "ABMES",
+        "url": "https://abmes.org.br/noticias/detalhe/1169/em-seminario-da-abmes-especialistas-debatem-os-10-anos-do-prouni-e-as-perspectivas-para-os-proximos-anos",
+        "tipo": "secundaria",
+        "data_publicacao": "2014",
+        "data_acesso": "2026-10-07",
+        "trecho": "ao longo de uma década, o ProUni já beneficiou 1,49 milhão de alunos brasileiros em cursos de graduação e sequenciais de formação específica."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-luz-para-todos-2003",
+    "governo": "lula_1",
+    "area": "infraestrutura",
+    "tipo": "programa",
+    "titulo": "Decreto 4.873/2003 instituiu o programa Luz para Todos",
+    "resumo": "O Decreto 4.873, de 11 de novembro de 2003, instituiu o Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica, \"Luz para Todos\". O decreto foi revogado em 2019 pelo Decreto 10.087.",
+    "data_inicio": "2003-11-11",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 4.873, de 11 de novembro de 2003",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/2003/d4873.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2003-11-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "DECRETO Nº 4.873, DE 11 DE NOVEMBRO DE 2003. Institui o Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica - \"LUZ PARA TODOS\" e dá outras providências."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-credito-consignado-2003",
+    "governo": "lula_1",
+    "area": "economia",
+    "tipo": "lei",
+    "titulo": "Lei 10.820/2003 autorizou o crédito consignado em folha",
+    "resumo": "A Lei 10.820, de 17 de dezembro de 2003 (conversão da MP 130/2003), autorizou o desconto de prestações de empréstimos em folha de pagamento, modalidade conhecida como crédito consignado.",
+    "data_inicio": "2003-12-17",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 10.820, de 17 de dezembro de 2003",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.820.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2003-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre a autorização para desconto de prestações em folha de pagamento, e dá outras providências."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-reforma-previdencia-servidores-2003",
+    "governo": "lula_1",
+    "area": "previdencia",
+    "tipo": "lei",
+    "titulo": "EC 41/2003 reformou a Previdência dos servidores públicos",
+    "resumo": "A Emenda Constitucional 41, de 19 de dezembro de 2003, alterou o regime previdenciário dos servidores públicos e passou a prever contribuição de servidores ativos, inativos e pensionistas.",
+    "data_inicio": "2003-12-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Emenda Constitucional nº 41, de 19 de dezembro de 2003",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc41.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2003-12-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "mediante contribuição do respectivo ente público, dos servidores ativos e inativos e dos pensionistas, observados critérios que preservem o equilíbrio financeiro e atua"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-estatuto-desarmamento-2003",
+    "governo": "lula_1",
+    "area": "seguranca",
+    "tipo": "lei",
+    "titulo": "Lei 10.826/2003 instituiu o Estatuto do Desarmamento",
+    "resumo": "A Lei 10.826, de 22 de dezembro de 2003, conhecida como Estatuto do Desarmamento, passou a regular registro, posse e comercialização de armas de fogo e munição e o Sistema Nacional de Armas (Sinarm), e definiu crimes.",
+    "data_inicio": "2003-12-22",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 10.826, de 22 de dezembro de 2003",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2003-12-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre registro, posse e comercialização de armas de fogo e munição, sobre o Sistema Nacional de Armas"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-gestao-florestas-publicas-2006",
+    "governo": "lula_1",
+    "area": "ambiente",
+    "tipo": "lei",
+    "titulo": "Lei 11.284/2006 regulou a gestão de florestas públicas",
+    "resumo": "A Lei 11.284, de 2 de março de 2006, dispôs sobre a gestão de florestas públicas para produção sustentável, incluindo concessões florestais, e criou o Serviço Florestal Brasileiro na estrutura do Ministério do Meio Ambiente.",
+    "data_inicio": "2006-03-02",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.284, de 2 de março de 2006",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11284.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2006-03-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre a gestão de florestas públicas para a produção sustentável; institui, na estrutura do Ministério do Meio Ambiente, o Serviço Floresta"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-lei-falencias-2005",
+    "governo": "lula_1",
+    "area": "economia",
+    "tipo": "lei",
+    "titulo": "Lei 11.101/2005 criou a recuperação judicial de empresas",
+    "resumo": "A Lei 11.101, de 9 de fevereiro de 2005, passou a regular a recuperação judicial, a recuperação extrajudicial e a falência de empresários e sociedades empresárias.",
+    "data_inicio": "2005-02-09",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.101, de 9 de fevereiro de 2005",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2005-02-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Regula a recuperação judicial, a extrajudicial e a falência do empresário e da sociedade empresária."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-simples-nacional-2006",
+    "governo": "lula_1",
+    "area": "tributacao",
+    "tipo": "lei",
+    "titulo": "LC 123/2006 instituiu o Estatuto da Microempresa (Simples Nacional)",
+    "resumo": "A Lei Complementar 123, de 14 de dezembro de 2006, instituiu o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte, que criou o regime unificado de arrecadação de tributos conhecido como Simples Nacional.",
+    "data_inicio": "2006-12-14",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei Complementar nº 123, de 14 de dezembro de 2006",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2006-12-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte; altera dispositivos das Leis n o 8.212 e 8.213, ambas de 24 de julho de 1991"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-lei-maria-da-penha-2006",
+    "governo": "lula_1",
+    "area": "seguranca",
+    "tipo": "lei",
+    "titulo": "Lei 11.340/2006 (Maria da Penha) contra violência doméstica",
+    "resumo": "A Lei 11.340, de 7 de agosto de 2006, conhecida como Lei Maria da Penha, criou mecanismos para coibir a violência doméstica e familiar contra a mulher.",
+    "data_inicio": "2006-08-07",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.340, de 7 de agosto de 2006",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2006-08-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 11.340, DE 7 DE AGOSTO DE 2006 Vigência (Vide ADI nº 4424) (Vide Lei nº 14.149, de 2021) Cria mecanismos para coibir a violência doméstica e familiar contra a mulher"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-fundeb-2006",
+    "governo": "lula_1",
+    "area": "educacao",
+    "tipo": "lei",
+    "titulo": "EC 53/2006 criou o Fundeb",
+    "resumo": "A Emenda Constitucional 53, de 19 de dezembro de 2006, criou o Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), fundo de natureza contábil em cada estado e no Distrito Federal.",
+    "data_inicio": "2006-12-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Emenda Constitucional nº 53, de 19 de dezembro de 2006",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc53.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2006-12-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "de um Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação - FUNDEB, de natureza contábil"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-farmacia-popular-2004",
+    "governo": "lula_1",
+    "area": "saude",
+    "tipo": "lei",
+    "titulo": "Lei 10.858/2004 criou a base legal da Farmácia Popular",
+    "resumo": "A Lei 10.858, de 13 de abril de 2004 (conversão da MP 154/2003), autorizou a Fundação Oswaldo Cruz a disponibilizar medicamentos mediante ressarcimento, base legal do programa Farmácia Popular.",
+    "data_inicio": "2004-04-13",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 10.858, de 13 de abril de 2004",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.858.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2004-04-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Autoriza a Fundação Oswaldo Cruz - Fiocruz a disponibilizar medicamentos, mediante ressarcimento, e dá outras providências."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-lei-biosseguranca-2005",
+    "governo": "lula_1",
+    "area": "agro",
+    "tipo": "lei",
+    "titulo": "Lei 11.105/2005 regulou organismos geneticamente modificados",
+    "resumo": "A Lei 11.105, de 24 de março de 2005 (Lei de Biossegurança), estabeleceu normas de segurança e mecanismos de fiscalização para atividades com organismos geneticamente modificados, incluindo o cultivo de transgênicos.",
+    "data_inicio": "2005-03-24",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.105, de 24 de março de 2005",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11105.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2005-03-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "estabelece normas de segurança e mecanismos de fiscalização de atividades que envolvam orga"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-agricultura-familiar-2006",
+    "governo": "lula_1",
+    "area": "agro",
+    "tipo": "lei",
+    "titulo": "Lei 11.326/2006 definiu a Política Nacional da Agricultura Familiar",
+    "resumo": "A Lei 11.326, de 24 de julho de 2006, estabeleceu as diretrizes para a formulação da Política Nacional da Agricultura Familiar e Empreendimentos Familiares Rurais.",
+    "data_inicio": "2006-07-24",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.326, de 24 de julho de 2006",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11326.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2006-07-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Estabelece as diretrizes para a formulação da Política Nacional da Agricultura Familiar e Empreendimentos Familiares Rurais."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-primeiro-emprego-2003",
+    "governo": "lula_1",
+    "area": "trabalho",
+    "tipo": "lei",
+    "titulo": "Lei 10.748/2003 criou o Programa Primeiro Emprego",
+    "resumo": "A Lei 10.748, de 22 de outubro de 2003, criou o Programa Nacional de Estímulo ao Primeiro Emprego para os Jovens (PNPE). A lei foi revogada pela MP 411/2007, convertida na Lei 11.692/2008.",
+    "critica": "Em abril de 2006, o ministro do Trabalho, Luiz Marinho, afirmou que o programa seria mantido \"apesar do atraso no repasse de recursos\", segundo a Agência Brasil.",
+    "data_inicio": "2003-10-22",
+    "data_fim": "2008",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 10.748, de 22 de outubro de 2003",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.748.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2003-10-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Revogado pela Medida Provisória nº 411, de 2007 Revogado pela Lei nº 11.692, de 2008 Texto para impressão. Cria o Programa Nacional de Estímulo ao Primeiro Emprego para os Jovens - PNPE"
+      },
+      {
+        "titulo": "Ministro do Trabalho garante que Primeiro Emprego será mantido pelo governo",
+        "veiculo": "Tribuna do Paraná (Agência Brasil)",
+        "url": "https://www.tribunapr.com.br/noticias/ministro-do-trabalho-garante-que-primeiro-emprego-sera-mantido-pelo-governo/amp/",
+        "tipo": "secundaria",
+        "data_publicacao": "2006-04-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ministro do Trabalho e Emprego, Luiz Marinho, garantiu hoje (24) que o Programa Nacional de Estímulo ao Primeiro Emprego (PNPE) será mantido pelo governo federal, \"apesar do atraso no repasse de recursos\"."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-quitacao-fmi-2005",
+    "governo": "lula_1",
+    "area": "economia",
+    "tipo": "ato",
+    "titulo": "Governo quitou antecipadamente US$ 15,5 bilhões devidos ao FMI",
+    "resumo": "Em dezembro de 2005, o governo decidiu pagar antecipadamente US$ 15,5 bilhões ao Fundo Monetário Internacional, dívida que venceria em parcelas até 2007. Segundo a Agência Brasil, Lula declarou que a decisão mostrava que o país podia controlar o próprio destino.",
+    "data_inicio": "2005-12",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula praises decision to pay off IMF debt",
+        "veiculo": "Agência Brasil",
+        "url": "https://memoria.ebc.com.br/agenciabrasil//noticia/2005-12-15/lula-praises-decision-pay-imf-debt",
+        "tipo": "secundaria",
+        "data_publicacao": "2005-12-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "declared that the decision to anticipate paying off an IMF debt of US$15.5 billion shows that the country can control its own destiny."
+      },
+      {
+        "titulo": "Por que pagamos antecipado ao FMI",
+        "veiculo": "IstoÉ Dinheiro",
+        "url": "https://istoedinheiro.com.br/por-que-pagamos-antecipado-ao-fmi",
+        "tipo": "secundaria",
+        "data_publicacao": "2005-12-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "decidiu quitar a dívida do País com o FMI. Numa tacada, US$ 15,5 bilhões, e dois anos antes do prazo combinado."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-mensalao-2005",
+    "governo": "lula_1",
+    "area": "instituicoes",
+    "tipo": "crise",
+    "titulo": "Crise do mensalão (2005) resultou em 25 condenações no STF",
+    "resumo": "Em 2005, denúncias de pagamentos a parlamentares da base aliada originaram a Ação Penal 470 (mensalão). O STF concluiu o julgamento em 17 de dezembro de 2012, após 53 sessões, com a condenação de 25 réus. O detalhamento jurídico fica na trilha de casos jurídicos.",
+    "data_inicio": "2005",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Supremo conclui julgamento do mensalão",
+        "veiculo": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/169687/supremo-conclui-julgamento-do-mensalao",
+        "tipo": "secundaria",
+        "data_publicacao": "2012-12-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Supremo concluiu nesta segunda-feira, 17/12, o julgamento do mensalão, após 53 sessões de julgamentos e condenação de 25 réus."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula1-minustah-2004",
+    "governo": "lula_1",
+    "area": "politica_externa",
+    "tipo": "ato",
+    "titulo": "Brasil assumiu o comando militar da missão da ONU no Haiti",
+    "resumo": "Em 2004, o Brasil assumiu o comando militar da Missão das Nações Unidas para Estabilização do Haiti (Minustah), após a renúncia do presidente Jean-Bertrand Aristide. A operação durou 13 anos.",
+    "data_inicio": "2004",
+    "data_fim": "2017",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Após 13 anos, missão no Haiti comandada pelo Brasil se aproxima do fim",
+        "veiculo": "IstoÉ Dinheiro (Agência Brasil)",
+        "url": "https://istoedinheiro.com.br/apos-13-anos-missao-no-haiti-comandada-pelo-brasil-se-aproxima-do-fim",
+        "tipo": "secundaria",
+        "data_publicacao": "2017",
+        "data_acesso": "2026-10-07",
+        "trecho": "Explodia a violência em Porto Príncipe, em 2004, quando o Brasil assumiu o comando militar da missão das Nações Unidas para Estabilização do Haiti (Minustah)."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-pac-2007",
+    "governo": "lula_2",
+    "area": "infraestrutura",
+    "tipo": "programa",
+    "titulo": "Decreto 6.025/2007 instituiu o Programa de Aceleração do Crescimento",
+    "resumo": "O Decreto 6.025, de 22 de janeiro de 2007, instituiu o Programa de Aceleração do Crescimento (PAC) e seu Comitê Gestor, reunindo investimentos em infraestrutura, habitação e saneamento.",
+    "resultado": "Segundo o governo, empreendimentos concluídos somaram R$ 444 bilhões até 2010, 82% do previsto para o período 2007–2010 (Diário Online, dez/2010).",
+    "critica": "A coordenadora do programa, Miriam Belchior, admitiu que 18% dos projetos previstos para 2010, equivalentes a R$ 97,8 bilhões, ficariam para os anos seguintes.",
+    "data_inicio": "2007-01-22",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 6.025, de 22 de janeiro de 2007",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6025.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2007-01-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa de Aceleração do Crescimento - PAC, o seu Comitê Gestor, e dá outras providências."
+      },
+      {
+        "titulo": "Governo admite atraso em obras do programa",
+        "veiculo": "Diário Online (DOL)",
+        "url": "https://dol.com.br/noticias/brasil/noticia-124097-governo-admite-atraso-em-obras-do-programa.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2010",
+        "data_acesso": "2026-10-07",
+        "trecho": "De acordo com ela, 18% dos projetos previstos para serem entregues em 2010 ficarão para os próximos anos, o que representa um total de R$ 97,8 bilhões - os 82% finalizados somaram R$ 444 bilhões."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-minha-casa-minha-vida-2009",
+    "governo": "lula_2",
+    "area": "social",
+    "tipo": "lei",
+    "titulo": "Lei 11.977/2009 criou o Minha Casa, Minha Vida",
+    "resumo": "A Lei 11.977, de 7 de julho de 2009 (conversão da MP 459/2009), criou o Programa Minha Casa, Minha Vida (PMCMV), de subsídio e financiamento habitacional, e regras de regularização fundiária urbana.",
+    "resultado": "Segundo a Caixa, o programa contratou 1 milhão de unidades entre 2009 e 2010, com R$ 51,31 bilhões em subsídios e financiamentos (Agência Estado, fev/2011).",
+    "data_inicio": "2009-07-07",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.977, de 7 de julho de 2009",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11977.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2009-07-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre o Programa Minha Casa, Minha Vida – PMCMV e a regularização fundiária de assentamentos localizados em áreas urbanas"
+      },
+      {
+        "titulo": "Caixa financia 1 milhão de unidades no \"Minha Casa\"",
+        "veiculo": "Gazeta do Povo (Agência Estado)",
+        "url": "https://www.gazetadopovo.com.br/economia/caixa-financia-1-milhao-de-unidades-no-minha-casa-dbqaucjbyglsmdo95tse91utq",
+        "tipo": "secundaria",
+        "data_publicacao": "2011-02-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "O total de operações dentro do programa habitacional \"Minha Casa Minha Vida\" atingiu R$ 51,31 bilhões desde o seu lançamento, em 2009. O valor é referente à contratação de 1 milhão de unidades e inclui subsídios e financiamentos"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-reuni-2007",
+    "governo": "lula_2",
+    "area": "educacao",
+    "tipo": "programa",
+    "titulo": "Decreto 6.096/2007 instituiu o Reuni nas universidades federais",
+    "resumo": "O Decreto 6.096, de 24 de abril de 2007, instituiu o Programa de Apoio a Planos de Reestruturação e Expansão das Universidades Federais (Reuni).",
+    "data_inicio": "2007-04-24",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 6.096, de 24 de abril de 2007",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6096.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2007-04-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "DECRETO Nº 6.096, DE 24 DE ABRIL DE 2007. Institui o Programa de Apoio a Planos de Reestruturação e Expansão das Universidades Federais - REUNI."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-institutos-federais-2008",
+    "governo": "lula_2",
+    "area": "educacao",
+    "tipo": "lei",
+    "titulo": "Lei 11.892/2008 criou os Institutos Federais",
+    "resumo": "A Lei 11.892, de 29 de dezembro de 2008, instituiu a Rede Federal de Educação Profissional, Científica e Tecnológica e criou os Institutos Federais de Educação, Ciência e Tecnologia.",
+    "data_inicio": "2008-12-29",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.892, de 29 de dezembro de 2008",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11892.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2008-12-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui a Rede Federal de Educação Profissional, Científica e Tecnológica, cria os Institutos Federais de Educação, Ciência e Tecnologia, e dá outras providências."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-presal-partilha-2010",
+    "governo": "lula_2",
+    "area": "economia",
+    "tipo": "lei",
+    "titulo": "Lei 12.351/2010 criou o regime de partilha do pré-sal",
+    "resumo": "Após a Petrobras anunciar, em 8 de novembro de 2007, o potencial do campo de Tupi (5 a 8 bilhões de barris recuperáveis, segundo a estatal), a Lei 12.351, de 22 de dezembro de 2010, instituiu o regime de partilha de produção no pré-sal e criou o Fundo Social.",
+    "data_inicio": "2010-12-22",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 12.351, de 22 de dezembro de 2010",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12351.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2010-12-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre a exploração e a produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos, sob o regime de partilha de produção, em áreas do pré-sal e em áreas estratégicas; cria o Fundo Social"
+      },
+      {
+        "titulo": "O anúncio do potencial do pré-sal que mudou a história da Petrobras e levou as ações às alturas",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/mercados/o-anuncio-do-potencial-do-pre-sal-que-mudou-a-historia-da-petrobras-e-levou-as-acoes-as-alturas/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-11-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "a estatal apontava para um volume recuperável de óleo leve estimado entre 5 e 8 bilhões de barris de petróleo e gás natural."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-lei-estagio-2008",
+    "governo": "lula_2",
+    "area": "trabalho",
+    "tipo": "lei",
+    "titulo": "Lei 11.788/2008 reformulou as regras do estágio",
+    "resumo": "A Lei 11.788, de 25 de setembro de 2008, passou a regular o estágio de estudantes, alterou a CLT e revogou a legislação anterior de 1977.",
+    "data_inicio": "2008-09-25",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.788, de 25 de setembro de 2008",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11788.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2008-09-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 11.788, DE 25 DE SETEMBRO DE 2008. Dispõe sobre o estágio de estudantes; altera a redação do art. 428 da Consolidação das Leis do Trabalho – CLT"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-licenca-compulsoria-efavirenz-2007",
+    "governo": "lula_2",
+    "area": "saude",
+    "tipo": "ato",
+    "titulo": "Decreto 6.108/2007 licenciou compulsoriamente patentes do Efavirenz",
+    "resumo": "O Decreto 6.108, de 4 de maio de 2007, concedeu licenciamento compulsório, por interesse público, das patentes do antirretroviral Efavirenz, usado no tratamento do HIV, para uso público não comercial.",
+    "data_inicio": "2007-05-04",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 6.108, de 4 de maio de 2007",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6108.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2007-05-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Concede licenciamento compulsório, por interesse público, de patentes referentes ao Efavirenz, para fins de uso público não-comercial."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-pronasci-2007",
+    "governo": "lula_2",
+    "area": "seguranca",
+    "tipo": "lei",
+    "titulo": "Lei 11.530/2007 instituiu o Pronasci",
+    "resumo": "A Lei 11.530, de 24 de outubro de 2007 (conversão da MP 384/2007), instituiu o Programa Nacional de Segurança Pública com Cidadania (Pronasci).",
+    "data_inicio": "2007-10-24",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.530, de 24 de outubro de 2007",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11530.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2007-10-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa Nacional de Segurança Pública com Cidadania - PRONASCI e dá outras providências."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-lei-seca-2008",
+    "governo": "lula_2",
+    "area": "seguranca",
+    "tipo": "lei",
+    "titulo": "Lei 11.705/2008 (Lei Seca) endureceu regras sobre álcool ao volante",
+    "resumo": "A Lei 11.705, de 19 de junho de 2008 (conversão da MP 415/2008), alterou o Código de Trânsito Brasileiro, endurecendo regras sobre consumo de bebida alcoólica por motoristas.",
+    "data_inicio": "2008-06-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.705, de 19 de junho de 2008",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11705.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2008-06-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 11.705, DE 19 DE JUNHO DE 2008. Mensagem de Veto Conversão da Medida Provisória nº 415, de 2008 Altera a Lei n o 9.503, de 23 de setembro de 1997"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-fundo-amazonia-2008",
+    "governo": "lula_2",
+    "area": "ambiente",
+    "tipo": "programa",
+    "titulo": "Decreto 6.527/2008 criou o Fundo Amazônia no BNDES",
+    "resumo": "O Decreto 6.527, de 1º de agosto de 2008, autorizou o BNDES a estabelecer e gerir o Fundo Amazônia, destinado a captar doações para ações de prevenção, monitoramento e combate ao desmatamento.",
+    "resultado": "Segundo a revista Pesquisa Fapesp, o desmatamento na Amazônia caiu de 27,7 mil km² em 2004 para cerca de 4,5 mil km² em 2012 (dados PRODES/Inpe); o período abrange Lula I, Lula II e o início do governo Dilma.",
+    "data_inicio": "2008-08-01",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 6.527, de 1º de agosto de 2008",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6527.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2008-08-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Fica o Banco Nacional de Desenvolvimento Econômico e Social - BNDES autorizado a adotar as providências necessárias ao estabelecimento e gestão do Fundo Amazônia, destinado a captar doações para investimentos não reembolsáveis em ações de prevenção"
+      },
+      {
+        "titulo": "Desmatamento na encruzilhada",
+        "veiculo": "Revista Pesquisa Fapesp",
+        "url": "https://revistapesquisa.fapesp.br/2019/09/06/desmatamento-na-encruzilhada/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-09-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 2004 foram desmatados 27,7 mil quilômetros quadrados (km²), número que caiu para cerca de 4,5 mil km² em 2012"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-politica-clima-2009",
+    "governo": "lula_2",
+    "area": "ambiente",
+    "tipo": "lei",
+    "titulo": "Lei 12.187/2009 instituiu a Política Nacional sobre Mudança do Clima",
+    "resumo": "A Lei 12.187, de 29 de dezembro de 2009, instituiu a Política Nacional sobre Mudança do Clima (PNMC) e estabeleceu seus princípios, objetivos, diretrizes e instrumentos.",
+    "data_inicio": "2009-12-29",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 12.187, de 29 de dezembro de 2009",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12187.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2009-12-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui a Política Nacional sobre Mudança do Clima - PNMC e dá outras providências."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-ficha-limpa-2010",
+    "governo": "lula_2",
+    "area": "instituicoes",
+    "tipo": "lei",
+    "titulo": "LC 135/2010 (Ficha Limpa) ampliou hipóteses de inelegibilidade",
+    "resumo": "A Lei Complementar 135, de 4 de junho de 2010, conhecida como Lei da Ficha Limpa, alterou a LC 64/1990 para incluir hipóteses de inelegibilidade voltadas a proteger a probidade administrativa.",
+    "data_inicio": "2010-06-04",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei Complementar nº 135, de 4 de junho de 2010",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp135.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2010-06-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "para incluir hipóteses de inelegibilidade que visam a proteger a probidade administr"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-terra-legal-2009",
+    "governo": "lula_2",
+    "area": "agro",
+    "tipo": "lei",
+    "titulo": "Lei 11.952/2009 regularizou ocupações em terras da União na Amazônia",
+    "resumo": "A Lei 11.952, de 25 de junho de 2009 (conversão da MP 458/2009), dispôs sobre a regularização fundiária de ocupações em terras da União na Amazônia Legal, com limite de até 15 módulos fiscais e 1.500 hectares.",
+    "data_inicio": "2009-06-25",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.952, de 25 de junho de 2009",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11952.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2009-06-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Serão regularizadas as ocupações de áreas de até 15 (quinze) módulos fiscais e não superiores a 1.500ha (mil e quinhentos hectares), respeitada a fração mínima de parcelamento."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-piso-magisterio-2008",
+    "governo": "lula_2",
+    "area": "educacao",
+    "tipo": "lei",
+    "titulo": "Lei 11.738/2008 instituiu o piso nacional do magistério",
+    "resumo": "A Lei 11.738, de 16 de julho de 2008, instituiu o piso salarial profissional nacional para os profissionais do magistério público da educação básica. A lei foi questionada no STF (ADI 4167).",
+    "data_inicio": "2008-07-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.738, de 16 de julho de 2008",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11738.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2008-07-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "para instituir o piso salarial profissional nacional para os profissionais do magistério público da educação básica."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-estatuto-igualdade-racial-2010",
+    "governo": "lula_2",
+    "area": "social",
+    "tipo": "lei",
+    "titulo": "Lei 12.288/2010 instituiu o Estatuto da Igualdade Racial",
+    "resumo": "A Lei 12.288, de 20 de julho de 2010, instituiu o Estatuto da Igualdade Racial e alterou leis sobre discriminação.",
+    "data_inicio": "2010-07-20",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 12.288, de 20 de julho de 2010",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12288.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2010-07-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 12.288, DE 20 DE JULHO DE 2010. Vigência (Vide Decreto nº 8.136, de 2013) Institui o Estatuto da Igualdade Racial"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-fundo-soberano-2008",
+    "governo": "lula_2",
+    "area": "economia",
+    "tipo": "lei",
+    "titulo": "Lei 11.887/2008 criou o Fundo Soberano do Brasil",
+    "resumo": "A Lei 11.887, de 24 de dezembro de 2008, criou o Fundo Soberano do Brasil (FSB), vinculado ao Ministério da Fazenda. A lei foi revogada em 2019 pela Lei 13.874.",
+    "data_inicio": "2008-12-24",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.887, de 24 de dezembro de 2008",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11887.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2008-12-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Fica criado o Fundo Soberano do Brasil - FSB, fundo especial de natureza contábil e financeira, vinculado ao Ministério da Fazenda"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-saneamento-diretrizes-2007",
+    "governo": "lula_2",
+    "area": "infraestrutura",
+    "tipo": "lei",
+    "titulo": "Lei 11.445/2007 estabeleceu diretrizes nacionais para o saneamento",
+    "resumo": "A Lei 11.445, de 5 de janeiro de 2007, estabeleceu diretrizes nacionais para o saneamento básico. Em 2020, foi alterada pelo novo marco legal do saneamento (Lei 14.026).",
+    "data_inicio": "2007-01-05",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.445, de 5 de janeiro de 2007",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11445.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2007-01-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 11.445, DE 5 DE JANEIRO DE 2007. Texto compilado Mensagem de Veto Regulamento Estabelece diretrizes nacionais para o saneamento básico"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-veto-fator-previdenciario-2010",
+    "governo": "lula_2",
+    "area": "previdencia",
+    "tipo": "lei",
+    "titulo": "Lei 12.254/2010: reajuste de 7,7% e veto ao fim do fator previdenciário",
+    "resumo": "Em 15 de junho de 2010, Lula sancionou a Lei 12.254 (conversão da MP 475/2009) com reajuste de 7,7% para aposentadorias acima do salário mínimo, aprovado pelo Congresso, e vetou o fim do fator previdenciário incluído no texto.",
+    "critica": "O fim do fator previdenciário havia sido aprovado pelo Congresso; o veto manteve o redutor criado em 1999 para desestimular aposentadorias precoces.",
+    "data_inicio": "2010-06-15",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 12.254, de 15 de junho de 2010",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12254.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2010-06-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre o reajuste dos benefícios mantidos pela Previdência Social em 2010 e 2011 e altera a Lei n o 8.213, de 24 de julho de 1991."
+      },
+      {
+        "titulo": "Lula mantém reajuste de 7,7% para aposentados",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/77138/lula-mantem-reajuste-de-7-7-para-aposentados",
+        "tipo": "secundaria",
+        "data_publicacao": "2010-06-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "vetar o fim do chamado fator previdenciário. As duas mudanças foram feitas pelo Congresso durante a votação da Medida Provisória 475/09, que previa aumento de 6,14% para as aposentadorias."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-fim-cpmf-2007",
+    "governo": "lula_2",
+    "area": "tributacao",
+    "tipo": "evento",
+    "titulo": "Senado rejeitou a prorrogação da CPMF em dezembro de 2007",
+    "resumo": "Em dezembro de 2007, o Senado rejeitou a proposta do governo de prorrogar a CPMF até 2011: foram 45 votos favoráveis, quando eram necessários 49. A contribuição deixou de ser cobrada a partir de 2008.",
+    "critica": "O Congresso em Foco descreveu o resultado como uma das principais derrotas do governo nos dois mandatos de Lula.",
+    "data_inicio": "2007-12-13",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Senado rejeita prorrogação da CPMF e aprova DRU",
+        "veiculo": "Congresso em Foco",
+        "url": "https://congressoemfoco.com.br/noticias/senado-rejeita-prorrogacao-da-cpmf-e-aprova-dru",
+        "tipo": "secundaria",
+        "data_publicacao": "2007-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "O governo conseguiu apenas 45 votos favoráveis à prorrogação da cobrança da Contribuição Provisória sobre Movimentação Financeira (CPMF) até 2011. Para que o imposto do cheque fosse aprovado, seriam necessários 49 votos."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-reducao-ipi-crise-2008",
+    "governo": "lula_2",
+    "area": "economia",
+    "tipo": "ato",
+    "titulo": "Decreto 6.687/2008 reduziu IPI de veículos na crise financeira",
+    "resumo": "Em resposta à crise financeira global, o Decreto 6.687, de 11 de dezembro de 2008, alterou a tabela do IPI e reduziu alíquotas sobre veículos, medida depois prorrogada.",
+    "resultado": "Segundo o IBGE, o PIB cresceu 7,5% em 2010, maior taxa desde 1986, após retração em 2009 (Agência Brasil, mar/2011).",
+    "data_inicio": "2008-12-11",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 6.687, de 11 de dezembro de 2008",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6687.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2008-12-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "DECRETO Nº 6.687, DE 11 DE DEZEMBRO DE 2008. Revogado pelo Decreto nº 7.660, de 2011. Texto para impressão. Produção de efeito Altera a Tabela de Incidência do Imposto sobre Produtos Industrializados - TIPI"
+      },
+      {
+        "titulo": "Economia brasileira cresceu 7,5% em 2010, maior taxa desde 1986",
+        "veiculo": "Sinduscon-PR (Agência Brasil)",
+        "url": "https://sindusconpr.com.br/economia-brasileira-cresceu-75-em-2010-maior-taxa-desde-1986/",
+        "tipo": "secundaria",
+        "data_publicacao": "2011-03-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Produto Interno Bruto (PIB), que é a soma de todos os bens e serviços produzidos no país, fechou 2010 com crescimento de 7,5 % em relação ao ano anterior. De acordo com o Instituto Brasileiro de Geografia e Estatística (IBGE), que divulgou hoje (3) os dados, esse é o maior resultado desde 1986"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula2-declaracao-teera-2010",
+    "governo": "lula_2",
+    "area": "politica_externa",
+    "tipo": "ato",
+    "titulo": "Brasil e Turquia negociaram com o Irã a Declaração de Teerã",
+    "resumo": "Em maio de 2010, Brasil e Turquia firmaram com o Irã a Declaração de Teerã, acordo sobre o programa nuclear iraniano que previa o envio de urânio enriquecido à Turquia.",
+    "critica": "Segundo o Poder360, o acordo foi depois rejeitado pelos Estados Unidos.",
+    "data_inicio": "2010-05-17",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Em conversa com Amorim, Lula resgata mediação brasileira com o Irã",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-governo/em-conversa-com-amorim-lula-resgata-mediacao-brasileira-com-o-ira/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "retomou a Declaração de Teerã, acordo de 2010 encabeçado pelo Brasil e depois rejeitado pelos EUA"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-reforma-previdencia-2019",
+    "governo": "bolsonaro",
+    "area": "previdencia",
+    "tipo": "lei",
+    "titulo": "EC 103/2019 reformou a Previdência",
+    "resumo": "A Emenda Constitucional 103, promulgada em 12 de novembro de 2019, alterou o sistema de previdência social e estabeleceu regras de transição. A proposta foi aprovada no Senado por 60 votos a 19.",
+    "resultado": "Com a reforma, o governo esperava economia de cerca de R$ 800 bilhões em dez anos (estimativa, segundo a Agência Senado).",
+    "data_inicio": "2019-11-12",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Emenda Constitucional nº 103, de 12 de novembro de 2019",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2019-11-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "EMENDA CONSTITUCIONAL Nº 103, DE 12 DE NOVEMBRO DE 2019 Vigência Altera o sistema de previdência social e estabelece regras de transição e disposições transitórias."
+      },
+      {
+        "titulo": "Congresso promulga hoje a reforma da Previdência",
+        "veiculo": "Jornal do Brasil (Agência Senado)",
+        "url": "https://www.jb.com.br/pais/2019/11/amp/1020194-congresso-promulga-hoje-a-reforma-da-previdencia.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-11-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "A proposta de emenda à Constituição (PEC) foi aprovada por 60 votos contra 19. Com a reforma, o governo espera fazer uma economia de cerca de R$ 800 bilhões nos próximos dez anos."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-autonomia-banco-central-2021",
+    "governo": "bolsonaro",
+    "area": "instituicoes",
+    "tipo": "lei",
+    "titulo": "LC 179/2021 estabeleceu a autonomia do Banco Central",
+    "resumo": "A Lei Complementar 179, de 24 de fevereiro de 2021, definiu os objetivos do Banco Central e dispôs sobre sua autonomia e sobre a nomeação e exoneração de presidente e diretores, com mandatos fixos.",
+    "data_inicio": "2021-02-24",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei Complementar nº 179, de 24 de fevereiro de 2021",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-02-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Define os objetivos do Banco Central do Brasil e dispõe sobre sua autonomia e sobre a nomeação e a exoneração de seu Presidente e de seus Diretores"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-liberdade-economica-2019",
+    "governo": "bolsonaro",
+    "area": "economia",
+    "tipo": "lei",
+    "titulo": "Lei 13.874/2019 instituiu a Declaração de Direitos de Liberdade Econômica",
+    "resumo": "A Lei 13.874, de 20 de setembro de 2019 (conversão da MP 881/2019), instituiu a Declaração de Direitos de Liberdade Econômica e estabeleceu garantias de livre mercado, alterando o Código Civil e outras leis.",
+    "data_inicio": "2019-09-20",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 13.874, de 20 de setembro de 2019",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2019-09-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui a Declaração de Direitos de Liberdade Econômica; estabelece garantias de livre mercado"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-marco-saneamento-2020",
+    "governo": "bolsonaro",
+    "area": "infraestrutura",
+    "tipo": "lei",
+    "titulo": "Lei 14.026/2020 atualizou o marco legal do saneamento",
+    "resumo": "A Lei 14.026, de 15 de julho de 2020, atualizou o marco legal do saneamento básico e atribuiu à Agência Nacional de Águas e Saneamento Básico (ANA) a competência para editar normas de referência para o setor.",
+    "data_inicio": "2020-07-15",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.026, de 15 de julho de 2020",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14026.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2020-07-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Atualiza o marco legal do saneamento básico e altera a Lei nº 9.984, de 17 de julho de 2000, para atribuir à Agência Nacional de Águas e Saneamento Básico (ANA) competência para editar normas de referência sobre o serviço de saneamento"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-pix-bcb-2020",
+    "governo": "bolsonaro",
+    "area": "economia",
+    "tipo": "politica",
+    "titulo": "Pix, criado pelo Banco Central, começou a operar em novembro de 2020",
+    "resumo": "O Pix, sistema de pagamentos instantâneos do Banco Central, foi lançado oficialmente pelo BCB em 5 de outubro de 2020 e passou a funcionar integralmente em 16 de novembro de 2020. O projeto foi concebido por servidores do BCB a partir de 2016.",
+    "resultado": "Na primeira semana de funcionamento, o Pix movimentou R$ 11,8 bilhões, e as chaves cadastradas chegaram a 83,4 milhões (A Gazeta, nov/2020).",
+    "critica": "Em 2025, Jair Bolsonaro afirmou nas redes sociais ter criado o Pix; o Diário do Nordeste registrou que a plataforma foi pensada por servidores do Banco Central em 2016.",
+    "data_inicio": "2020-11-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Pix movimenta R$ 11,8 bi na 1ª semana e chaves vão a 83,4 milhões",
+        "veiculo": "A Gazeta",
+        "url": "https://www.agazeta.com.br/economia/pix-movimenta-r-118-bi-na-1-semana-e-chaves-vao-a-834-milhoes-1120",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-11-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Pix movimenta R$ 11,8 bi na 1ª semana e chaves vão a 83,4 milhões"
+      },
+      {
+        "titulo": "Pix movimenta R$ 11,8 bi na 1ª semana e chaves vão a 83,4 milhões",
+        "veiculo": "A Gazeta",
+        "url": "https://www.agazeta.com.br/economia/pix-movimenta-r-118-bi-na-1-semana-e-chaves-vao-a-834-milhoes-1120",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-11-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "lançado oficialmente pelo Banco Central no dia 5 de outubro de 2020, com início de funcionamento integral em 16 de novembro"
+      },
+      {
+        "titulo": "Pix não é criação de Bolsonaro, mas de servidores do Banco Central; entenda",
+        "veiculo": "Diário do Nordeste",
+        "url": "https://diariodonordeste.verdesmares.com.br/negocios/pix-nao-e-criacao-de-bolsonaro-mas-de-servidores-do-banco-central-entenda-1.3606170",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "a afirmação não é verdadeira, pois a plataforma foi pensada por servidores do Banco Central (BC), em 2016."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-auxilio-emergencial-2020",
+    "governo": "bolsonaro",
+    "area": "social",
+    "tipo": "lei",
+    "titulo": "Lei 13.982/2020 criou o Auxílio Emergencial na pandemia",
+    "resumo": "A Lei 13.982, de 2 de abril de 2020, estabeleceu medidas excepcionais de proteção social durante a pandemia de Covid-19, entre elas o Auxílio Emergencial pago a trabalhadores informais e de baixa renda.",
+    "resultado": "Até 25 de setembro de 2020, a Caixa havia pago R$ 207,9 bilhões a 67,2 milhões de pessoas (Agência Brasil). Segundo a FGV Social, 15 milhões de pessoas saíram da linha da pobreza até agosto de 2020, queda descrita como temporária.",
+    "data_inicio": "2020-04-02",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 13.982, de 2 de abril de 2020",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13982.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2020-04-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "estabelece medidas excepcionais de proteção social a serem adotadas"
+      },
+      {
+        "titulo": "Auxílio emergencial chega a R$ 207,9 bi para 67,2 milhões de pessoas",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2020-09/auxilio-emergencial-chega-r-2079-bi-para-672-milhoes-de-pessoas",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-09-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Caixa alcança hoje (25) a marca de 304,5 milhões de pagamentos do auxílio emergencial, atendendo 67,2 milhões de pessoas. Os pagamentos somam um montante de R$ 207,9 bilhões"
+      },
+      {
+        "titulo": "Auxílio emergencial reduziu a pobreza em 23%",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2020-10/auxilio-emergencial-reduziu-pobreza-em-23",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-10-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "o auxílio emergencial contribuiu para a queda temporária da pobreza no Brasil."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-auxilio-brasil-2021",
+    "governo": "bolsonaro",
+    "area": "social",
+    "tipo": "lei",
+    "titulo": "Lei 14.284/2021 substituiu o Bolsa Família pelo Auxílio Brasil",
+    "resumo": "A Lei 14.284, de 29 de dezembro de 2021 (conversão da MP 1.061/2021), instituiu o Programa Auxílio Brasil e o Alimenta Brasil, definiu metas para taxas de pobreza e revogou a lei do Bolsa Família.",
+    "data_inicio": "2021-12-29",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.284, de 29 de dezembro de 2021",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14284.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-12-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa Auxílio Brasil e o Programa Alimenta Brasil; define metas para taxas de pobreza; altera a Lei nº 8.742, de 7 de dezembro de 1993; revoga a Lei nº 10.836, de 9 de janeiro de"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-privatizacao-eletrobras-2022",
+    "governo": "bolsonaro",
+    "area": "infraestrutura",
+    "tipo": "lei",
+    "titulo": "Lei 14.182/2021 autorizou a privatização da Eletrobras, concluída em 2022",
+    "resumo": "A Lei 14.182, de 12 de julho de 2021 (conversão da MP 1.031/2021), dispôs sobre a desestatização da Eletrobras. A privatização foi concluída em junho de 2022 por meio de oferta de ações de R$ 33,7 bilhões, a R$ 42 por ação.",
+    "data_inicio": "2021-07-12",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.182, de 12 de julho de 2021",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14182.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-07-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre a desestatização da empresa Centrais Elétricas Brasileiras S.A. (Eletrobras)"
+      },
+      {
+        "titulo": "Bolsonaro privatiza Eletrobras por R$ 33,7 bilhões",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/economia/bolsonaro-privatiza-eletrobras-por-r-337-bilhoes/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "Bolsonaro privatiza Eletrobras por R$ 33,7 bilhões O preço por ação foi fixado em R$ 42"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-decretos-armas-2019",
+    "governo": "bolsonaro",
+    "area": "seguranca",
+    "tipo": "ato",
+    "titulo": "Decretos de 2019 flexibilizaram a compra e o porte de armas",
+    "resumo": "A partir do Decreto 9.785, de 7 de maio de 2019 (depois revogado e substituído por outros decretos no mesmo ano), o governo alterou a regulamentação do Estatuto do Desarmamento sobre aquisição, registro, posse, porte e comercialização de armas e munições.",
+    "resultado": "Segundo o Anuário Brasileiro de Segurança Pública, as armas com registro ativo no Sinarm chegaram a 1,5 milhão em 2022 (+47,5% sobre 2019); as de cidadãos comuns somaram 803 mil (+116%).",
+    "critica": "O Anuário atribuiu o crescimento à série de flexibilizações normativas e ao incentivo do governo; em 2023, o governo seguinte revogou os decretos.",
+    "data_inicio": "2019-05-07",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 9.785, de 7 de maio de 2019",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9785.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2019-05-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "Regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre a aquisição, o cadastro, o registro, a posse, o porte e a comercialização de armas de fogo e de munição"
+      },
+      {
+        "titulo": "Sob Bolsonaro, número de armas de cidadãos comuns mais que dobra",
+        "veiculo": "ABC do ABC",
+        "url": "https://abcdoabc.com.br/sob-bolsonaro-numero-de-armas-de-cidadaos-comuns-mais-que-dobra/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-07-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "O número total de armas com registro ativo no Sinarm (Sistema Nacional de Armas, da Polícia Federal) chegou a 1,5 milhão em 2022, um crescimento de 47,5% em relação a 2019."
+      },
+      {
+        "titulo": "Sob Bolsonaro, número de armas de cidadãos comuns mais que dobra",
+        "veiculo": "ABC do ABC",
+        "url": "https://abcdoabc.com.br/sob-bolsonaro-numero-de-armas-de-cidadaos-comuns-mais-que-dobra/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-07-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os números refletem a série de flexibilizações normativas nos últimos anos e o incentivo sistemático por parte do governo passado."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-pandemia-covid-2020",
+    "governo": "bolsonaro",
+    "area": "saude",
+    "tipo": "crise",
+    "titulo": "Pandemia de Covid-19: 691 mil mortes registradas até dezembro de 2022",
+    "resumo": "A pandemia de Covid-19 atingiu o Brasil a partir de 2020. Segundo dados do Ministério da Saúde divulgados pela Agência Brasil, o país havia registrado 691 mil mortes pela doença até 12 de dezembro de 2022.",
+    "data_inicio": "2020-02",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Brasil registra 66,2 mil casos de covid-19 e 261 mortes em 24 horas",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2022-12/brasil-registra-662-mil-casos-de-covid-19-e-261-mortes-em-24-horas",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-12-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Desde o início da pandemia, país registrou 691 mil mortes pela doença"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-cpi-covid-2021",
+    "governo": "bolsonaro",
+    "area": "saude",
+    "tipo": "evento",
+    "titulo": "CPI da Covid aprovou relatório pedindo indiciamento de Bolsonaro",
+    "resumo": "Em 26 de outubro de 2021, a CPI da Pandemia do Senado aprovou, por 7 votos a 4, relatório final que recomenda o indiciamento de 78 pessoas e duas empresas, entre elas o presidente Jair Bolsonaro.",
+    "critica": "Senadores governistas votaram contra o relatório; o desdobramento judicial das recomendações fica na trilha de casos jurídicos.",
+    "data_inicio": "2021-10-26",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Com pedido de indiciamento de Bolsonaro, CPI aprova relatório final",
+        "veiculo": "Rádio Senado",
+        "url": "https://www12.senado.leg.br/radio/1/noticia/2021/10/26/com-pedido-de-indiciamento-de-bolsonaro-cpi-aprova-relatorio-final",
+        "tipo": "primaria",
+        "data_publicacao": "2021-10-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "Aprovado por 7 votos a 4, o relatório final da CPI da Pandemia recomenda o indiciamento de 78 pessoas e duas empresas. Entre elas o presidente Jair Bolsonaro e o governador do Amazonas, Wilson Lima."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-desmatamento-amazonia-2019-2022",
+    "governo": "bolsonaro",
+    "area": "ambiente",
+    "tipo": "evento",
+    "titulo": "Desmatamento na Amazônia ficou acima de 11 mil km² ao ano",
+    "resumo": "Segundo o Prodes/Inpe, o desmatamento na Amazônia Legal foi de 11.088 km² entre agosto de 2019 e julho de 2020, alta de 9,5%. Pelo sistema de monitoramento do Imazon, 2022 teve o maior desmatamento desde 2008 (10.573 km²).",
+    "critica": "A Agência Brasil registrou que o período coincide com o mandato de Jair Bolsonaro, \"que costumava desacreditar dados sobre o desmatamento\".",
+    "data_inicio": "2019",
+    "data_fim": "2022",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Desmatamento da Amazônia sobe 9,5% e atinge 11 mil km2",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2020-11/desmatamento-da-amazonia-sobe-95-e-atinge-11-mil-km2",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-11-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "O desmatamento na Amazônia foi de 11.088 quilômetros quadrados (km2) entre agosto de 2019 e julho de 2020, divulgou hoje (30) o Instituto Nacional de Pesquisas Espaciais (Inpe)"
+      },
+      {
+        "titulo": "Em 2022, Amazônia teve maior desmatamento em 15 anos, diz Imazon",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2023-01/em-2022-amazonia-teve-maior-desmatamento-em-15-anos-diz-imazon",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-01-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "O desmatamento na Amazônia bateu novo recorde em 2022, ano em que a cobertura vegetal da floresta perdeu 10.573 km²"
+      },
+      {
+        "titulo": "Em 2022, Amazônia teve maior desmatamento em 15 anos, diz Imazon",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2023-01/em-2022-amazonia-teve-maior-desmatamento-em-15-anos-diz-imazon",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-01-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "O período coincide com o mandato do ex-presidente Jair Bolsonaro, que costumava desacreditar dados sobre o desmatamento."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-pec-kamikaze-2022",
+    "governo": "bolsonaro",
+    "area": "social",
+    "tipo": "lei",
+    "titulo": "EC 123/2022 criou estado de emergência e ampliou benefícios em ano eleitoral",
+    "resumo": "A Emenda Constitucional 123, de 14 de julho de 2022, reconheceu estado de emergência pela alta dos combustíveis e previu R$ 41,25 bilhões até o fim de 2022 para ampliar o Auxílio Brasil e o vale-gás e criar auxílios a caminhoneiros e taxistas.",
+    "critica": "Segundo a Agência Senado, o estado de emergência servia para que os pagamentos não violassem a legislação eleitoral, que proíbe criar benefícios a pessoas físicas em ano de eleição.",
+    "data_inicio": "2022-07-14",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Emenda Constitucional nº 123, de 14 de julho de 2022",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc123.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2022-07-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "reconhecer o estado de emergência decorrente da elevação extraordinária e imprevisível dos preços do petróleo, combustíveis e seus derivados e dos impactos sociais dela decorrentes"
+      },
+      {
+        "titulo": "Senado aprova PEC do estado de emergência ampliando o pagamento de benefícios",
+        "veiculo": "Diário do Nordeste (Agência Senado)",
+        "url": "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/germano-ribeiro/senado-aprova-pec-do-estado-de-emergencia-ampliando-o-pagamento-de-beneficios-1.3250445",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "O reconhecimento de estado de emergência serve para que os pagamentos não violem a legislação eleitoral. A criação de benefícios destinados a pessoas físicas é proibida em ano de eleições."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-pec-precatorios-2021",
+    "governo": "bolsonaro",
+    "area": "economia",
+    "tipo": "lei",
+    "titulo": "EC 114/2021 limitou precatórios e alterou o teto de gastos",
+    "resumo": "A Emenda Constitucional 114, de 16 de dezembro de 2021, estabeleceu novo regime de pagamento de precatórios e modificou normas do Novo Regime Fiscal (teto de gastos), abrindo espaço para o Auxílio Brasil.",
+    "critica": "Segundo o Congresso em Foco, o texto abriu folga fiscal de cerca de R$ 106 bilhões, permitindo ao governo parcelar e atrasar o pagamento de parte dos precatórios.",
+    "data_inicio": "2021-12-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Emenda Constitucional nº 114, de 16 de dezembro de 2021",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc114.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-12-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "estabelecer o novo regime de pagamentos de precatórios, modificar normas relativas ao Novo Regime Fiscal"
+      },
+      {
+        "titulo": "Congresso promulga a PEC dos Precatórios",
+        "veiculo": "Congresso em Foco",
+        "url": "https://congressoemfoco.com.br/noticia/12930/sessao-no-congresso-promulga-a-pec-dos-precatorios",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-12-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "O texto abre uma folga fiscal ao governo de cerca de R$ 106 bilhões ao governo federal, que poderá parcelar e atrasar o pagamento de parte dos precatórios"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-orcamento-secreto-2022",
+    "governo": "bolsonaro",
+    "area": "instituicoes",
+    "tipo": "crise",
+    "titulo": "STF declarou inconstitucional o orçamento secreto (emendas de relator)",
+    "resumo": "As emendas de relator (RP9), conhecidas como orçamento secreto, foram usadas nos exercícios de 2020 a 2022. Em 19 de dezembro de 2022, o STF declarou a prática inconstitucional por 6 votos a 5 e mandou divulgar os dados das despesas.",
+    "critica": "Segundo o STF, as emendas violavam os princípios de impessoalidade e publicidade ao ocultar os parlamentares que requereram as despesas.",
+    "data_inicio": "2020",
+    "data_fim": "2022-12-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Por maioria, STF declara inconstitucionalidade do orçamento secreto",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2022-dez-19/maioria-stf-declara-inconstitucionalidade-orcamento-secreto//?print=1",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-12-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "ao ocultar os parlamentares que requereram as despesas. Além disso, violam a exigência de publicidade dos atos públicos. Com esse entendimento, o Plenário do Supremo Tribunal Federal, por seis votos a cinco, declarou nesta segunda-feira (19/12) a inconstitucionalidade do orçamento secreto."
+      },
+      {
+        "titulo": "STF derruba orçamento secreto",
+        "veiculo": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/378849/stf-derruba-orcamento-secreto",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-12-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "inconstitucional as emendas do relator ao orçamento geral da União, que ficaram conhecidas como orçamento secreto."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-saida-celac-2020",
+    "governo": "bolsonaro",
+    "area": "politica_externa",
+    "tipo": "ato",
+    "titulo": "Brasil suspendeu sua participação na Celac em 2020",
+    "resumo": "Em 15 de janeiro de 2020, o governo formalizou a suspensão da participação do Brasil na Comunidade de Estados Latino-Americanos e Caribenhos (Celac). O Itamaraty argumentou que a Celac não tinha condições de atuar no \"atual contexto de crise regional\".",
+    "data_inicio": "2020-01-15",
+    "data_fim": "2023-01-05",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Brasil suspende participação na Celac",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/governo/brasil-suspende-participacao-na-celac/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-01-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Palácio do Itamaraty argumenta que a Celac não está em condições de atuar no “atual contexto de crise regional”"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-teto-icms-combustiveis-2022",
+    "governo": "bolsonaro",
+    "area": "tributacao",
+    "tipo": "lei",
+    "titulo": "LC 194/2022 limitou o ICMS sobre combustíveis, energia e comunicações",
+    "resumo": "A Lei Complementar 194, de 23 de junho de 2022, passou a considerar essenciais os bens e serviços de combustíveis, energia elétrica, comunicações e transporte coletivo, limitando a alíquota de ICMS cobrada pelos estados. A lei foi questionada no STF (ADI 7191).",
+    "data_inicio": "2022-06-23",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei Complementar nº 194, de 23 de junho de 2022",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp194.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2022-06-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "para considerar bens e serviços essenciais os relativos aos combustíveis, à energia elétrica, às comunicações e ao transporte coletivo"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-bem-manutencao-emprego-2020",
+    "governo": "bolsonaro",
+    "area": "trabalho",
+    "tipo": "lei",
+    "titulo": "Lei 14.020/2020 permitiu redução de jornada e suspensão de contratos",
+    "resumo": "A Lei 14.020, de 6 de julho de 2020 (conversão da MP 936/2020), instituiu o Programa Emergencial de Manutenção do Emprego e da Renda, com benefício pago pelo governo a trabalhadores com jornada reduzida ou contrato suspenso.",
+    "resultado": "Segundo o Ministério da Economia, até agosto de 2020 foram celebrados 16,3 milhões de acordos e 10 milhões de empregos foram preservados (Jovem Pan).",
+    "data_inicio": "2020-07-06",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.020, de 6 de julho de 2020",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14020.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2020-07-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa Emergencial de Manutenção do Emprego e da Renda"
+      },
+      {
+        "titulo": "Governo prorroga programa de corte de salário e suspensão de contratos por mais 2 meses",
+        "veiculo": "Jovem Pan",
+        "url": "https://jovempan.com.br/noticias/brasil/governo-prorroga-programa-de-corte-de-salario-e-suspensao-de-contratos-por-mais-2-meses.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-08-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo Ministério da Economia, já foram celebrados 16,3 milhões de contratos e 10 milhões de empregos foram preservados"
+      },
+      {
+        "titulo": "Publicado decreto que prorroga Benefício Emergencial de Preservação do Emprego",
+        "veiculo": "Bem Paraná",
+        "url": "https://www.bemparana.com.br/noticia/publicado-decreto-que-prorroga-beneficio-emergencial-de-preservacao-do-emprego-136",
+        "tipo": "secundaria",
+        "data_publicacao": "2020",
+        "data_acesso": "2026-10-07",
+        "trecho": "o programa registra 16 milhões de acordos celebrados para suspensão de contratos ou a redução de salários e jornada de trabalho, com impacto para 9,6 milhões de trabalhadores."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-novo-fundeb-2020",
+    "governo": "bolsonaro",
+    "area": "educacao",
+    "tipo": "lei",
+    "titulo": "Lei 14.113/2020 regulamentou o Fundeb permanente",
+    "resumo": "A Lei 14.113, de 25 de dezembro de 2020, regulamentou o Fundeb previsto no art. 212-A da Constituição, tornado permanente por emenda constitucional aprovada pelo Congresso em 2020.",
+    "data_inicio": "2020-12-25",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.113, de 25 de dezembro de 2020",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14113.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2020-12-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Regulamenta o Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), de que trata o art. 212-A da Constituição Federal"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-escolas-civico-militares-2019",
+    "governo": "bolsonaro",
+    "area": "educacao",
+    "tipo": "programa",
+    "titulo": "Decreto 10.004/2019 criou o programa de escolas cívico-militares",
+    "resumo": "O Decreto 10.004, de 5 de setembro de 2019, instituiu o Programa Nacional das Escolas Cívico-Militares. O decreto foi revogado em 2023.",
+    "data_inicio": "2019-09-05",
+    "data_fim": "2023",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 10.004, de 5 de setembro de 2019",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d10004.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2019-09-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa Nacional das Escolas Cívico-Militares."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-medicos-pelo-brasil-2019",
+    "governo": "bolsonaro",
+    "area": "saude",
+    "tipo": "lei",
+    "titulo": "Lei 13.958/2019 instituiu o Programa Médicos pelo Brasil",
+    "resumo": "A Lei 13.958, de 18 de dezembro de 2019 (conversão da MP 890/2019), instituiu o Programa Médicos pelo Brasil na atenção primária do SUS e autorizou a criação de serviço social autônomo para executá-lo.",
+    "data_inicio": "2019-12-18",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 13.958, de 18 de dezembro de 2019",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13958.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2019-12-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa Médicos pelo Brasil, no âmbito da atenção primária à saúde no Sistema Único de Saúde (SUS)"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-pacote-anticrime-2019",
+    "governo": "bolsonaro",
+    "area": "seguranca",
+    "tipo": "lei",
+    "titulo": "Lei 13.964/2019 (pacote anticrime) alterou a legislação penal",
+    "resumo": "A Lei 13.964, de 24 de dezembro de 2019, conhecida como pacote anticrime, alterou a legislação penal e processual penal. O presidente vetou trechos, e parte dos vetos foi depois derrubada pelo Congresso.",
+    "data_inicio": "2019-12-24",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 13.964, de 24 de dezembro de 2019",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13964.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2019-12-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 13.964, DE 24 DE DEZEMBRO DE 2019 Mensagem de veto Vigência Promulgação das partes vetadas Aperfeiçoa a legislação penal e processual penal."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-lei-ferrovias-2021",
+    "governo": "bolsonaro",
+    "area": "infraestrutura",
+    "tipo": "lei",
+    "titulo": "Lei 14.273/2021 estabeleceu a Lei das Ferrovias",
+    "resumo": "A Lei 14.273, de 23 de dezembro de 2021, estabeleceu a Lei das Ferrovias, com novas regras para exploração do transporte ferroviário, incluindo o regime de autorização.",
+    "data_inicio": "2021-12-23",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.273, de 23 de dezembro de 2021",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14273.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-12-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 14.273, DE 23 DE DEZEMBRO DE 2021 Mensagem de veto Vigência Regulamento (Promulgação partes vetadas) (Promulgação partes vetadas) Estabelece a Lei das Ferrovias"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-leilao-5g-2021",
+    "governo": "bolsonaro",
+    "area": "infraestrutura",
+    "tipo": "evento",
+    "titulo": "Leilão do 5G movimentou R$ 47 bilhões em novembro de 2021",
+    "resumo": "Em novembro de 2021, a Anatel realizou o leilão de frequências para a quinta geração de telefonia móvel (5G), que movimentou R$ 46,79 bilhões e levou seis novas operadoras ao mercado, segundo a Agência Brasil.",
+    "data_inicio": "2021-11-05",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Primeiro leilão do 5G movimenta R$ 46,79 bilhões",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2021-11/primeiro-leilao-do-5g-movimenta-r-4679-bilhoes",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-11-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "Primeiro leilão do 5G movimenta R$ 47 bilhões Seis novas operadoras entrarão no mercado de telefonia móvel"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-lei-do-agro-2020",
+    "governo": "bolsonaro",
+    "area": "agro",
+    "tipo": "lei",
+    "titulo": "Lei 13.986/2020 (Lei do Agro) criou instrumentos de crédito rural",
+    "resumo": "A Lei 13.986, de 7 de abril de 2020 (conversão da MP 897/2019), instituiu o Fundo Garantidor Solidário, o patrimônio rural em afetação e a Cédula Imobiliária Rural, com regras para títulos do crédito do agronegócio.",
+    "data_inicio": "2020-04-07",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 13.986, de 7 de abril de 2020",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13986.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2020-04-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Fundo Garantidor Solidário (FGS); dispõe sobre o patrimônio rural em afetação, a Cédula Imobiliária Rural (CIR)"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-lei-estado-democratico-2021",
+    "governo": "bolsonaro",
+    "area": "instituicoes",
+    "tipo": "lei",
+    "titulo": "Lei 14.197/2021 revogou a Lei de Segurança Nacional",
+    "resumo": "A Lei 14.197, de 1º de setembro de 2021, incluiu no Código Penal os crimes contra o Estado Democrático de Direito e revogou a Lei de Segurança Nacional (Lei 7.170/1983). O presidente vetou trechos do projeto aprovado pelo Congresso.",
+    "data_inicio": "2021-09-01",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.197, de 1º de setembro de 2021",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14197.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-09-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "relativo aos crimes contra o Estado Democrático de Direito; e revoga a Lei nº 7.170, de 14 de dezembro de 1983 (Lei de Segurança Nacional)"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-casa-verde-amarela-2021",
+    "governo": "bolsonaro",
+    "area": "social",
+    "tipo": "lei",
+    "titulo": "Lei 14.118/2021 criou o Casa Verde e Amarela",
+    "resumo": "A Lei 14.118, de 12 de janeiro de 2021 (conversão da MP 996/2020), instituiu o Programa Casa Verde e Amarela, programa habitacional que sucedeu o Minha Casa, Minha Vida.",
+    "data_inicio": "2021-01-12",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.118, de 12 de janeiro de 2021",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14118.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-01-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa Casa Verde e Amarela"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-fundo-amazonia-paralisado-2019",
+    "governo": "bolsonaro",
+    "area": "ambiente",
+    "tipo": "ato",
+    "titulo": "Fundo Amazônia ficou paralisado após extinção de colegiados em 2019",
+    "resumo": "O Decreto 9.759, de 11 de abril de 2019, extinguiu colegiados da administração federal, entre eles os comitês de governança do Fundo Amazônia, que deixou de financiar novos projetos. Em 3 de novembro de 2022, o STF determinou a reativação do fundo em 60 dias.",
+    "critica": "Segundo o STF, são inconstitucionais os decretos que alteraram o formato do fundo e impediram o financiamento de novos projetos (ADO 59).",
+    "data_inicio": "2019-04-11",
+    "data_fim": "2022-11-03",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 9.759, de 11 de abril de 2019",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9759.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2019-04-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Extingue e estabelece diretrizes, regras e limitações para colegiados da administração pública federal."
+      },
+      {
+        "titulo": "STF finaliza julgamento e Fundo Amazônia deve ser reativado em 60 dias",
+        "veiculo": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/376500/stf-finaliza-julgamento-e-fundo-amazonia-deve-ser-reativado-em-60-dias",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-11-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "o STF, por maioria, determinou que a União providencie , em 60 dias, a reativação do Fundo Amazônia . De acordo com o Supremo, é inconstitucional os decretos que alteraram seu formato e impediram o financiamento de novos projetos."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-arcabouco-fiscal-2023",
+    "governo": "lula_3",
+    "area": "economia",
+    "tipo": "lei",
+    "titulo": "LC 200/2023 instituiu o novo arcabouço fiscal",
+    "resumo": "A Lei Complementar 200, de 30 de agosto de 2023, instituiu o regime fiscal sustentável que substituiu o teto de gastos. O crescimento real da despesa fica limitado a uma proporção (70% ou 50%) do crescimento real da receita, conforme o cumprimento da meta de resultado primário.",
+    "resultado": "Em 2023, o governo central registrou déficit primário de R$ 230,5 bilhões (2,1% do PIB), valor que inclui o pagamento de estoque de precatórios, segundo o Tesouro Nacional (B3 Bora Investir).",
+    "data_inicio": "2023-08-30",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei Complementar nº 200, de 30 de agosto de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-08-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui regime fiscal sustentável para garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico"
+      },
+      {
+        "titulo": "Lei Complementar nº 200, de 30 de agosto de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-08-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "às seguintes proporções: I - 70% (setenta por cento), caso a meta de resultado primário apurada no exercício anterior ao da elaboração da lei orçamentária anual tenha sido cumprida"
+      },
+      {
+        "titulo": "Governo Central tem déficit de R$ 230,5 bilhões em 2023",
+        "veiculo": "B3 Bora Investir",
+        "url": "https://borainvestir.b3.com.br/noticias/governo-central-tem-deficit-de-r-2305-bilhoes-em-2023/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-01-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "No ano passado, a diferença entre as receitas e as despesas ficou negativa em R$ 230,535 bilhões, equivalentes a -2,1% do Produto Interno Bruto (PIB). O saldo melhora se for retirado o valor de pagamento de precatórios"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-reforma-tributaria-2023",
+    "governo": "lula_3",
+    "area": "tributacao",
+    "tipo": "lei",
+    "titulo": "EC 132/2023 aprovou a reforma tributária sobre o consumo",
+    "resumo": "A Emenda Constitucional 132, promulgada em 20 de dezembro de 2023, alterou o Sistema Tributário Nacional, prevendo a substituição de tributos sobre consumo por um imposto sobre valor agregado dual (IBS e CBS) e um Imposto Seletivo.",
+    "data_inicio": "2023-12-20",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Emenda Constitucional nº 132, de 20 de dezembro de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-12-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "EMENDA CONSTITUCIONAL Nº 132, DE 20 DE DEZEMBRO DE 2023 Vigência Altera o Sistema Tributário Nacional."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-regulamentacao-reforma-tributaria-2025",
+    "governo": "lula_3",
+    "area": "tributacao",
+    "tipo": "lei",
+    "titulo": "LC 214/2025 regulamentou IBS, CBS e Imposto Seletivo",
+    "resumo": "A Lei Complementar 214, de 16 de janeiro de 2025, instituiu o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo, regulamentando a reforma tributária. O presidente vetou trechos do texto.",
+    "data_inicio": "2025-01-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei Complementar nº 214, de 16 de janeiro de 2025",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2025-01-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS)"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-isencao-ir-5-mil-2025",
+    "governo": "lula_3",
+    "area": "tributacao",
+    "tipo": "lei",
+    "titulo": "Lei 15.270/2025 isentou do IR quem ganha até R$ 5 mil",
+    "resumo": "A Lei 15.270, de 26 de novembro de 2025, reduziu o Imposto de Renda devido por quem ganha até R$ 5 mil mensais e criou tributação mínima para altas rendas. As novas regras entraram em vigor em 1º de janeiro de 2026.",
+    "resultado": "Segundo a Agência Brasil, a faixa de isenção alcança cerca de 15 milhões de pessoas; quem ganha a partir de R$ 50 mil por mês passou a pagar mais imposto.",
+    "data_inicio": "2025-11-26",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 15.270, de 26 de novembro de 2025",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2025-11-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "para instituir a redução do imposto sobre a renda devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas"
+      },
+      {
+        "titulo": "Isenção de IR para quem ganha até R$ 5 mil entra em vigor",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-12/isencao-de-ir-para-quem-ganha-ate-r-5-mil-entra-em-vigor",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Sancionada em novembro, a reforma do Imposto de Renda (IR) entra em vigor nesta quinta-feira (1º)."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-novo-pac-2023",
+    "governo": "lula_3",
+    "area": "infraestrutura",
+    "tipo": "programa",
+    "titulo": "Decreto 11.632/2023 instituiu o Novo PAC",
+    "resumo": "O Decreto 11.632, de 11 de agosto de 2023, instituiu o Programa de Aceleração do Crescimento – Novo PAC, com comitê gestor e grupo executivo, e revogou o decreto do PAC de 2007.",
+    "critica": "Em setembro de 2025, o TCU apontou necessidade de melhorias em critérios de seleção de projetos e clareza das informações e deu 180 dias para a Casa Civil detalhar dados do programa.",
+    "data_inicio": "2023-08-11",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 11.632, de 11 de agosto de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11632.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-08-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa de Aceleração do Crescimento - Novo PAC, o Comitê Gestor do Programa de Aceleração do Crescimento e o Grupo Executivo do Programa de Aceleração do Crescimento."
+      },
+      {
+        "titulo": "TCU dá 180 dias para Casa Civil detalhar dados do Novo PAC",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-governo/tcu-da-180-dias-para-casa-civil-detalhar-dados-do-novo-pac/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-09-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "O TCU (Tribunal de Contas da União) determinou que a Casa Civil , chefiada pelo ministro Rui Costa , inclua informações detalhadas no portal do Novo PAC (Programa de Aceleração do Crescimento) em até 180 dias."
+      },
+      {
+        "titulo": "Casa Civil deve detalhar informações e ampliar transparência do Novo PAC",
+        "veiculo": "TCU",
+        "url": "https://portal.tcu.gov.br/imprensa/noticias/casa-civil-deve-detalhar-informacoes-e-ampliar-transparencia-do-novo-pac",
+        "tipo": "primaria",
+        "data_publicacao": "2025-09-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "A unidade técnica do TCU identificou necessidade de melhorias em pontos como, por exemplo, critérios para seleção de projetos, atuação da Casa Civil, acompanhamento das obras, clareza das informações divulgadas"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-desenrola-2023",
+    "governo": "lula_3",
+    "area": "economia",
+    "tipo": "lei",
+    "titulo": "Lei 14.690/2023 criou o Desenrola Brasil",
+    "resumo": "A Lei 14.690, de 3 de outubro de 2023, instituiu o Programa Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes – Desenrola Brasil, com garantia pública para renegociação de dívidas.",
+    "resultado": "Segundo o Ministério da Fazenda, o programa beneficiou 15,06 milhões de pessoas e renegociou R$ 53,07 bilhões em dívidas até maio de 2024 (Agência Brasil).",
+    "data_inicio": "2023-10-03",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.690, de 3 de outubro de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14690.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-10-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes – Desenrola Brasil"
+      },
+      {
+        "titulo": "Desenrola Brasil beneficiou 15 milhões de pessoas, informa Fazenda",
+        "veiculo": "Folha de Pernambuco (Agência Brasil)",
+        "url": "https://www.folhape.com.br/economia/desenrola-brasil-beneficiou-15-milhoes-de-pessoas-informa-fazenda/337240/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-05-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em dez meses de renegociações, o Programa Desenrola Brasil beneficiou 15,06 milhões de pessoas e renegociou R$ 53,07 bilhões em dívidas, informou nesta terça-feira (21) o Ministério da Fazenda."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-pe-de-meia-2024",
+    "governo": "lula_3",
+    "area": "educacao",
+    "tipo": "lei",
+    "titulo": "Lei 14.818/2024 criou o Pé-de-Meia para alunos do ensino médio",
+    "resumo": "A Lei 14.818, de 16 de janeiro de 2024, instituiu incentivo financeiro-educacional, na modalidade de poupança, para estudantes do ensino médio público, programa conhecido como Pé-de-Meia.",
+    "critica": "Em janeiro de 2025, o TCU bloqueou recursos do programa por considerar que os valores, por não passarem pela conta única do Tesouro, estavam fora do Orçamento e burlavam o limite do arcabouço fiscal. Em fevereiro, liberou os pagamentos e deu 120 dias para a regularização.",
+    "data_inicio": "2024-01-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.818, de 16 de janeiro de 2024",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14818.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2024-01-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui incentivo financeiro-educacional, na modalidade de poupança, aos estudantes matriculados no ensino médio público"
+      },
+      {
+        "titulo": "TCU decide liberar pagamentos do programa Pé-de-Meia",
+        "veiculo": "CUT (Agência Brasil)",
+        "url": "https://www.cut.org.br/noticias/tcu-decide-liberar-pagamentos-do-programa-pe-de-meia-3abc/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "os valores utilizados para o crédito do programa estavam fora do Orçamento porque, ao não passarem pela conta única do Tesouro Nacional, os recursos dos fundos burlavam o limite de gastos do arcabouço fiscal"
+      },
+      {
+        "titulo": "TCU decide liberar pagamentos do programa Pé-de-Meia",
+        "veiculo": "CUT (Agência Brasil)",
+        "url": "https://www.cut.org.br/noticias/tcu-decide-liberar-pagamentos-do-programa-pe-de-meia-3abc/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "O tribunal também concedeu ao governo federal prazo de 120 dias para regularizar o programa e inserir os gastos no Orçamento de 2025"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-bolsa-familia-2023",
+    "governo": "lula_3",
+    "area": "social",
+    "tipo": "lei",
+    "titulo": "Lei 14.601/2023 recriou o Bolsa Família",
+    "resumo": "A Lei 14.601, de 19 de junho de 2023 (conversão da MP 1.164/2023), instituiu novamente o Programa Bolsa Família, em substituição ao Auxílio Brasil.",
+    "resultado": "Segundo o IBGE, citado pela Agência Brasil, 8,6 milhões de pessoas saíram da pobreza em 2024 e a proporção caiu de 27,3% (2023) para 23,1%, o menor nível desde 2012. O Ipea associou o resultado à retomada do trabalho e da assistência.",
+    "data_inicio": "2023-06-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.601, de 19 de junho de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14601.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-06-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 14.601, DE 19 DE JUNHO DE 2023 Vigência Conversão da Medida Provisória nº 1.164, de 2023 Regulamento Institui o Programa Bolsa Família"
+      },
+      {
+        "titulo": "Más de 8,6 millones de brasileños superan umbral de la pobreza",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/es/economia/noticia/2025-12/mas-de-86-millones-de-brasilenos-superan-umbral-de-la-pobreza",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Más de 8,6 millones de brasileños superaron el umbral de la pobreza en 2024. Este logro socioeconómico redujo la proporción de la población en situación de pobreza del 27,3% en 2023 al 23,1%. Este es el nivel más bajo registrado desde 2012"
+      },
+      {
+        "titulo": "Brasil tem melhor renda, menor pobreza e desigualdade desde 1995",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-11/brasil-tem-melhor-renda-menor-pobreza-e-desigualdade-desde-1995",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-11-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ipea aponta avanço após crises e retomada do trabalho e da assistência"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-mais-medicos-2023",
+    "governo": "lula_3",
+    "area": "saude",
+    "tipo": "lei",
+    "titulo": "Lei 14.621/2023 relançou e ampliou o Mais Médicos",
+    "resumo": "A Lei 14.621, de 14 de julho de 2023 (conversão da MP 1.165/2023), instituiu a Estratégia Nacional de Formação de Especialistas para a Saúde no âmbito do Programa Mais Médicos, retomado em 2023.",
+    "resultado": "Em maio de 2025, o programa contava com cerca de 24,9 mil médicos em 4,2 mil municípios, segundo a Agência Brasil.",
+    "data_inicio": "2023-07-14",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.621, de 14 de julho de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14621.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-07-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui a Estratégia Nacional de Formação de Especialistas para a Saúde no âmbito do Programa Mais Médicos"
+      },
+      {
+        "titulo": "Mais Médicos bate recorde de inscritos com mais de 45,7 mil candidatos",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2025-05/mais-medicos-bate-recorde-de-inscritos-com-mais-de-457-mil-candidatos",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-05-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Atualmente, o programa conta com cerca de 24,9 mil médicos atuando em 4,2 mil municípios, o que representa 77% do território nacional."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-farmacia-popular-gratuita-2025",
+    "governo": "lula_3",
+    "area": "saude",
+    "tipo": "programa",
+    "titulo": "Farmácia Popular passou a oferecer todos os itens gratuitamente",
+    "resumo": "A partir de 14 de fevereiro de 2025, todos os itens oferecidos pelo Programa Farmácia Popular passaram a ser distribuídos gratuitamente em estabelecimentos credenciados, segundo anúncio do Ministério da Saúde. Em julho de 2024, a gratuidade havia sido ampliada para 95% dos itens.",
+    "data_inicio": "2025-02-14",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Farmácia Popular: saiba como retirar remédios e fraldas geriátricas",
+        "veiculo": "O Povo (Agência Brasil)",
+        "url": "https://www.opovo.com.br/noticias/saude/2025/02/15/farmacia-popular-saiba-como-retirar-remedios-e-fraldas-geriatricas.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-02-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "A partir desta sexta-feira (14), todos os itens oferecidos pelo Programa Farmácia Popular passam a ser distribuídos gratuitamente em estabelecimentos credenciados. O anúncio foi feito esta semana pelo Ministério da Saúde."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-valorizacao-salario-minimo-2023",
+    "governo": "lula_3",
+    "area": "trabalho",
+    "tipo": "lei",
+    "titulo": "Lei 14.663/2023 retomou a política de valorização do salário mínimo",
+    "resumo": "A Lei 14.663, de 28 de agosto de 2023 (conversão da MP 1.172/2023), definiu o salário mínimo a partir de maio de 2023 e estabeleceu política de valorização permanente a partir de 2024: inflação (INPC) mais o crescimento do PIB de dois anos antes.",
+    "data_inicio": "2023-08-28",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.663, de 28 de agosto de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14663.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-08-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "Define o valor do salário mínimo a partir de 1º de maio de 2023; estabelece a política de valorização permanente do salário mínimo a vigorar a partir de 1º de janeiro de 2024"
+      },
+      {
+        "titulo": "Lula sanciona regra que limita aumento do salário mínimo; veja valor",
+        "veiculo": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/economia/2024/12/29/lula-sanciona-regra-que-limita-aumento-do-salario-minimo-veja-valor.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-12-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "Desde 2023, o salário mínimo é corrigido pela soma da inflação medida pelo Í"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-limite-salario-minimo-2024",
+    "governo": "lula_3",
+    "area": "economia",
+    "tipo": "lei",
+    "titulo": "Lei 15.077/2024 limitou o ganho real do salário mínimo a 2,5%",
+    "resumo": "Como parte do pacote de corte de gastos obrigatórios, a Lei 15.077, de 27 de dezembro de 2024, limitou o reajuste do salário mínimo a 2,5% acima da inflação de 2025 a 2030, para adequá-lo aos limites do arcabouço fiscal, e alterou regras do BPC e do Bolsa Família.",
+    "critica": "A medida reduziu o ritmo de ganho real previsto na política de valorização aprovada em 2023, que passou a variar entre 0,6% e 2,5% acima da inflação.",
+    "data_inicio": "2024-12-27",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 15.077, de 27 de dezembro de 2024",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15077.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2024-12-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "14.601, de 19 de junho de 2023 (Lei do Programa Bolsa Família), e 14.995, de 10 de outubro de 2024, para dispor sobre pol"
+      },
+      {
+        "titulo": "Lula sanciona regra que limita aumento do salário mínimo; veja valor",
+        "veiculo": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/economia/2024/12/29/lula-sanciona-regra-que-limita-aumento-do-salario-minimo-veja-valor.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-12-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente Luiz Inácio Lula da Silva sancionou a lei que limita o reajuste do salário mínimo a 2,5% acima da inflação de 2025 a 2030. A medida faz parte do pacote de corte de gastos obrigatórios"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-plano-safra-2025",
+    "governo": "lula_3",
+    "area": "agro",
+    "tipo": "programa",
+    "titulo": "Plano Safra 2025/26 destinou R$ 516,2 bilhões à agricultura empresarial",
+    "resumo": "Em 1º de julho de 2025, o governo lançou o Plano Safra 2025/26 para a agricultura empresarial, com R$ 516,2 bilhões em crédito rural para custeio, comercialização e investimento.",
+    "critica": "Segundo o Poder360, apesar do crescimento nominal, não houve aumento real do volume disponibilizado em relação à safra anterior.",
+    "data_inicio": "2025-07-01",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Governo anuncia R$ 516,2 bilhões para agricultura empresarial",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-governo/governo-anuncia-r-5162-bilhoes-para-agricultura-empresarial/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Mesmo com crescimento nominal, não houve aumento real no volume disponibilizado"
+      },
+      {
+        "titulo": "Governo anuncia R$ 516,2 bilhões para agricultura empresarial",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-governo/governo-anuncia-r-5162-bilhoes-para-agricultura-empresarial/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "O governo federal lançou nesta 3ª feira (01.jul.2025) o Plano Safra 2025/26 para a Agricultura Empresarial, que tem R$ 516,2 bilhões"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-desmatamento-amazonia-2023-2025",
+    "governo": "lula_3",
+    "area": "ambiente",
+    "tipo": "evento",
+    "titulo": "Desmatamento na Amazônia caiu três anos seguidos (Prodes 2023–2025)",
+    "resumo": "Segundo o Prodes/Inpe, o desmatamento na Amazônia Legal caiu 21,8% em 2023 (9.064 km², agosto de 2022 a julho de 2023) e chegou a 5.796 km² em 2025, terceira menor taxa da série iniciada em 1988 e terceiro ano consecutivo de redução.",
+    "data_inicio": "2023",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Desmatamento na Amazônia tem queda de 21,8% e no Pantanal, de 9,2%",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-05/desmatamento-na-amazonia-tem-queda-de-218-e-no-pantanal-de-92",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-05-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "O balanço consolidou a taxa anual de desmatamento em 9.064 quilômetros quadrados (km²) na Amazônia Legal"
+      },
+      {
+        "titulo": "Amazônia e Cerrado registram queda de 11% no desmatamento",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2025-10/amazonia-e-cerrado-registram-queda-de-11-no-desmatamento",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-10-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na Amazônia, os dados mostram que foram desmatados 5.796 km². Esta é a terceira menor taxa da série histórica, que começou a ser medida em 1988, e o terceiro ano consecutivo de redução."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-fundo-amazonia-reativado-2023",
+    "governo": "lula_3",
+    "area": "ambiente",
+    "tipo": "ato",
+    "titulo": "Decreto 11.368/2023 restabeleceu a governança do Fundo Amazônia",
+    "resumo": "No primeiro dia do governo, o Decreto 11.368, de 1º de janeiro de 2023, alterou o Decreto 6.527/2008 para dispor sobre a governança do Fundo Amazônia, cujos comitês haviam sido extintos em 2019.",
+    "data_inicio": "2023-01-01",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 11.368, de 1º de janeiro de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11368.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-01-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Altera o Decreto nº 6.527, de 1º de agosto de 2008, para dispor sobre a governança do Fundo Amazônia."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-cop30-belem-2025",
+    "governo": "lula_3",
+    "area": "politica_externa",
+    "tipo": "evento",
+    "titulo": "Brasil sediou a COP30 em Belém em novembro de 2025",
+    "resumo": "O Brasil sediou em Belém, em novembro de 2025, a 30ª Conferência da ONU sobre Mudança do Clima (COP30). O principal acordo aprovado foi o texto do \"mutirão\", junto com outros 17 acordos; o número de NDCs entregues passou de 94 para 122 durante o evento.",
+    "critica": "O texto final não incluiu o \"mapa do caminho\" para a eliminação gradual dos combustíveis fósseis proposto pelo Brasil e apoiado por mais de 80 países, segundo a ONU News e a Agência Brasil.",
+    "data_inicio": "2025-11-10",
+    "data_fim": "2025-11-22",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "COP30 alcança consenso sobre aceleração da ação climática, apesar de divisões",
+        "veiculo": "ONU News",
+        "url": "https://news.un.org/pt/story/2025/11/1851607",
+        "tipo": "primaria",
+        "data_publicacao": "2025-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "O principal acordo aprovado na conferência é o texto do “mutirão”, que reuniu quatro temas de negociação considerados sensíveis"
+      },
+      {
+        "titulo": "COP30 alcança consenso sobre aceleração da ação climática, apesar de divisões",
+        "veiculo": "ONU News",
+        "url": "https://news.un.org/pt/story/2025/11/1851607",
+        "tipo": "primaria",
+        "data_publicacao": "2025-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "mais de 80 países declaram apoio à proposta do Brasil de criar um “mapa do caminho” para esta transição. O tema apareceu em uma versão anterior do texto do “mutirão”, mas saiu no penúltimo dia."
+      },
+      {
+        "titulo": "COP30 encerra com metas de 122 países definidas e nova sede oficializada",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/nacional/brasil/cop30-encerra-com-metas-de-122-paises-definidas-e-nova-sede-oficializada/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "o evento começou com 94 NDCs entregues e foi concluído com 122 NDCs"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-nova-industria-brasil-2024",
+    "governo": "lula_3",
+    "area": "economia",
+    "tipo": "politica",
+    "titulo": "Nova Indústria Brasil previu R$ 300 bilhões para política industrial",
+    "resumo": "Em 22 de janeiro de 2024, o governo lançou a Nova Indústria Brasil, plano de estímulo à indústria com R$ 300 bilhões em financiamentos de BNDES, Finep e Embrapii, segundo a Agência Estado.",
+    "critica": "Segundo a Agência Estado, economistas criticaram o formato do plano e apontaram a volta da política de estímulo à industrialização; o anúncio acentuou o receio com o quadro fiscal.",
+    "data_inicio": "2024-01-22",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Plano de R$ 300 bi para a indústria acentua receio com quadro fiscal",
+        "veiculo": "A Gazeta (Agência Estado)",
+        "url": "https://www.agazeta.com.br/economia/plano-de-r-300-bi-para-a-industria-acentua-receio-com-quadro-fiscal-0124",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-01-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Plano de R$ 300 bi para a indústria acentua receio com quadro fiscal Economistas são críticos ao formato do plano e apontam para volta da política de estímulo à industrialização"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-marco-temporal-veto-derrubado-2023",
+    "governo": "lula_3",
+    "area": "agro",
+    "tipo": "lei",
+    "titulo": "Congresso derrubou veto de Lula ao marco temporal indígena",
+    "resumo": "Lula vetou trechos da Lei 14.701, de 20 de outubro de 2023, sobre demarcação de terras indígenas, incluindo o marco temporal. Em dezembro de 2023, o Congresso derrubou o veto: 321 a 137 na Câmara e 53 a 19 no Senado.",
+    "critica": "Segundo o Poder360, a derrubada foi articulada pela bancada do agronegócio; o STF havia considerado a tese inconstitucional em setembro de 2023.",
+    "data_inicio": "2023-10-20",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.701, de 20 de outubro de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14701.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-10-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 14.701, DE 20 DE OUTUBRO DE 2023 Mensagem de veto (Promulgação partes vetadas) Regulamento Regulamenta o art. 231 da Constituição Federal, para dispor sobre o reconhecimento, a demarcação, o uso e a gestão de terras indígenas"
+      },
+      {
+        "titulo": "Agro prevalece e Congresso derruba veto de Lula ao marco temporal",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/congresso/agro-prevalece-e-congresso-derruba-veto-de-lula-ao-marco-temporal/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na Câmara, o veto foi derrubado por 321 votos a 137 e uma abstenção. No Senado, foi rejeitado por 53 votos a 19."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-plano-brasil-soberano-2025",
+    "governo": "lula_3",
+    "area": "politica_externa",
+    "tipo": "ato",
+    "titulo": "MP 1.309/2025 criou o Plano Brasil Soberano contra tarifas dos EUA",
+    "resumo": "Em resposta ao aumento de tarifas dos Estados Unidos sobre produtos brasileiros em 2025, a Medida Provisória 1.309, de 13 de agosto de 2025, instituiu o Plano Brasil Soberano e o Comitê de Acompanhamento das Relações Comerciais com os EUA, com medidas de crédito e apoio a exportadores.",
+    "data_inicio": "2025-08-13",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Medida Provisória nº 1.309, de 13 de agosto de 2025",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1309.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2025-08-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui, no âmbito do Poder Executivo federal, o Plano Brasil Soberano e o Comitê de Acompanhamento das Relações Comerciais com os Estados Unidos da América"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-fraude-inss-operacao-sem-desconto-2025",
+    "governo": "lula_3",
+    "area": "previdencia",
+    "tipo": "crise",
+    "titulo": "Operação Sem Desconto revelou descontos indevidos em aposentadorias do INSS",
+    "resumo": "Em abril de 2025, a PF e a CGU deflagraram operação contra descontos associativos não autorizados em benefícios do INSS. Segundo a CGU, os prejuízos chegam a R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III. O presidente do INSS foi demitido.",
+    "critica": "Em depoimento à CPMI, uma diretora da CGU afirmou que o ex-presidente do INSS Alessandro Stefanutto resistiu a seguir recomendações para suspender os descontos automáticos.",
+    "data_inicio": "2025-04-23",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Descontos do INSS: confira as entidades que mais lucraram com esquema, segundo a CGU",
+        "veiculo": "Band",
+        "url": "https://www.band.com.br/noticias/descontos-do-inss-confira-as-entidades-que-mais-lucraram-com-esquema-segundo-a-cgu-202504241445",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "As entidades e servidores foram alvo de uma operação da Polícia Federal e da CGU , acusadas de causarem prejuízos de até R$ 6,3 bilhões entre 2019 e 2024."
+      },
+      {
+        "titulo": "CPMI: ex-presidente do INSS não acatou recomendações da CGU, diz depoente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2025/09/04/cpmi-ex-presidente-do-inss-nao-acatou-recomendacoes-da-cgu-diz-depoente/view",
+        "tipo": "primaria",
+        "data_publicacao": "2025-09-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ex-presidente do INSS, Alessandro Stefanutto, resistiu em seguir recomendações da Controladoria-Geral da União (CGU) para suspender descontos associativos automáticos nas aposentadorias."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-intervencao-df-8-janeiro-2023",
+    "governo": "lula_3",
+    "area": "instituicoes",
+    "tipo": "ato",
+    "titulo": "Decreto 11.377/2023 decretou intervenção federal no DF após o 8 de Janeiro",
+    "resumo": "Em 8 de janeiro de 2023, após a invasão das sedes dos Três Poderes em Brasília, o presidente editou o Decreto 11.377, que decretou intervenção federal na segurança pública do Distrito Federal para pôr termo ao grave comprometimento da ordem pública.",
+    "data_inicio": "2023-01-08",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 11.377, de 8 de janeiro de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11377.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-01-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Decreta intervenção federal no Distrito Federal com o objetivo de pôr termo ao grave comprometimento da ordem pública, nos termos em que especifica."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-decreto-armas-2023",
+    "governo": "lula_3",
+    "area": "seguranca",
+    "tipo": "ato",
+    "titulo": "Decreto 11.615/2023 restringiu acesso a armas e registros de CACs",
+    "resumo": "Após suspender novos registros no primeiro dia de governo, o governo editou o Decreto 11.615, de 21 de julho de 2023, com novas regras para aquisição, registro, posse, porte e comercialização de armas e para atividades de caçadores, atiradores e colecionadores (CACs).",
+    "resultado": "Segundo o 19º Anuário Brasileiro de Segurança Pública, os certificados de registro concedidos a CACs caíram 79,4% de 2022 a 2024: foram 272 em 2023 e 67.859 em 2024 (Poder360).",
+    "data_inicio": "2023-07-21",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 11.615, de 21 de julho de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11615.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-07-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para estabelecer regras e procedimentos relativos à aquisição, ao registro, à posse, ao porte, ao cadastro e à comercialização nacional de armas de fogo, munições e acessórios"
+      },
+      {
+        "titulo": "Concessões para CACs caem 79,4% desde fim do governo Bolsonaro",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/brasil/concessoes-para-cacs-caem-79-desde-fim-do-governo-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "O número de CRs (Certificados de Registro) para CACs —caçadores, atiradores e colecionadores— caiu 79,4% de 2022 a 2024 , segundo o 19º Anuário Brasileiro de Segurança Pública"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-igualdade-salarial-2023",
+    "governo": "lula_3",
+    "area": "trabalho",
+    "tipo": "lei",
+    "titulo": "Lei 14.611/2023 tratou da igualdade salarial entre mulheres e homens",
+    "resumo": "A Lei 14.611, de 3 de julho de 2023, dispôs sobre a igualdade salarial e de critérios remuneratórios entre mulheres e homens e alterou a CLT.",
+    "data_inicio": "2023-07-03",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.611, de 3 de julho de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14611.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-07-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre a igualdade salarial e de critérios remuneratórios entre mulheres e homens; e altera a Consolidação das Leis do Trabalho"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-reforma-ensino-medio-2024",
+    "governo": "lula_3",
+    "area": "educacao",
+    "tipo": "lei",
+    "titulo": "Lei 14.945/2024 redefiniu as diretrizes do ensino médio",
+    "resumo": "A Lei 14.945, de 31 de julho de 2024, alterou a Lei de Diretrizes e Bases da Educação para definir novas diretrizes para o ensino médio, revendo a reforma aprovada em 2017.",
+    "data_inicio": "2024-07-31",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.945, de 31 de julho de 2024",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14945.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2024-07-31",
+        "data_acesso": "2026-10-07",
+        "trecho": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), a fim de definir diretrizes para o ensino médio"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-programa-mover-2024",
+    "governo": "lula_3",
+    "area": "economia",
+    "tipo": "lei",
+    "titulo": "Lei 14.902/2024 instituiu o Programa Mover para o setor automotivo",
+    "resumo": "A Lei 14.902, de 27 de junho de 2024, instituiu o Programa Mobilidade Verde e Inovação (Mover), com requisitos para comercialização de veículos novos e incentivos a pesquisa e desenvolvimento no setor automotivo.",
+    "data_inicio": "2024-06-27",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.902, de 27 de junho de 2024",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14902.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2024-06-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "Esta Lei institui o Programa Mobilidade Verde e Inovação (Programa Mover), com as seguintes medidas: I - requisitos obrigatórios para a comercialização de veículos novos produzidos no País e para a importação de veículos novos"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-tributacao-fundos-offshores-2023",
+    "governo": "lula_3",
+    "area": "tributacao",
+    "tipo": "lei",
+    "titulo": "Lei 14.754/2023 passou a tributar fundos exclusivos e offshores",
+    "resumo": "A Lei 14.754, de 12 de dezembro de 2023, dispôs sobre a tributação de aplicações em fundos de investimento no país, incluindo fundos exclusivos, e da renda de pessoas físicas residentes no Brasil em aplicações no exterior (offshores).",
+    "data_inicio": "2023-12-12",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.754, de 12 de dezembro de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14754.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-12-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre a tributação de aplicações em fundos de investimento no País e da renda auferida por pessoas físicas residentes no País em aplicações financeira"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-retorno-celac-2023",
+    "governo": "lula_3",
+    "area": "politica_externa",
+    "tipo": "ato",
+    "titulo": "Brasil voltou a integrar a Celac em janeiro de 2023",
+    "resumo": "Em janeiro de 2023, o governo anunciou o retorno do Brasil à Comunidade de Estados Latino-Americanos e Caribenhos (Celac), de cuja participação o país se afastara em 2020. Segundo o Itamaraty, o regresso seria pleno e imediato a todas as instâncias.",
+    "data_inicio": "2023-01-05",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Brasil volta a integrar a Celac; entenda o que é o bloco regional",
+        "veiculo": "Notícias Agrícolas",
+        "url": "https://www.noticiasagricolas.com.br/noticias/agronegocio/337950-brasil-volta-a-integrar-a-celac-entenda-o-que-e-o-bloco-regional.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "o regresso brasileiro à Celac ocorrerá “de forma plena e imediata, a todas as instâncias do mecanismo [de concertação regional], tanto as de caráter político como as de natureza técnica”."
+      },
+      {
+        "titulo": "Brasil volta a integrar a Celac",
+        "veiculo": "IstoÉ (AFP)",
+        "url": "https://istoe.com.br/brasil-volta-a-integrar-a-celac",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-01-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "O recém-empossado governo de Luiz Inácio Lula da Silva anunciou, nesta quinta-feira (5), o retorno do Brasil à Comunidade dos Estados Latino-Americanos e Caribenhos (Celac), da qual o país se afastou há três anos por ordem do então presidente Jair Bolsonaro."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  }
+]

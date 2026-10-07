@@ -1,0 +1,146 @@
+{
+  "id": "risco_pais",
+  "nome": "Risco-país (EMBI+ Brasil) — média do ano",
+  "grupo": "A",
+  "unidade": "pontos-base",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": false,
+  "casas_decimais": 0,
+  "fonte": {
+    "orgao": "JP Morgan (via Ipeadata)",
+    "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='JPM366_EMBI366')",
+    "serie_id": "Ipeadata JPM366_EMBI366 (série encerrada em 2024)",
+    "url_humana": "http://www.ipeadata.gov.br/api/odata4/Metadados('JPM366_EMBI366')",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "1994",
+      "valor": 948.716
+    },
+    {
+      "periodo": "1995",
+      "valor": 1117.576
+    },
+    {
+      "periodo": "1996",
+      "valor": 690.2948
+    },
+    {
+      "periodo": "1997",
+      "valor": 445.02
+    },
+    {
+      "periodo": "1998",
+      "valor": 800.432
+    },
+    {
+      "periodo": "1999",
+      "valor": 1034.2869
+    },
+    {
+      "periodo": "2000",
+      "valor": 727.3359
+    },
+    {
+      "periodo": "2001",
+      "valor": 889.7413
+    },
+    {
+      "periodo": "2002",
+      "valor": 1364.3977
+    },
+    {
+      "periodo": "2003",
+      "valor": 834.8876
+    },
+    {
+      "periodo": "2004",
+      "valor": 540.2923
+    },
+    {
+      "periodo": "2005",
+      "valor": 398.0346
+    },
+    {
+      "periodo": "2006",
+      "valor": 235.4286
+    },
+    {
+      "periodo": "2007",
+      "valor": 180.6279
+    },
+    {
+      "periodo": "2008",
+      "valor": 299.9496
+    },
+    {
+      "periodo": "2009",
+      "valor": 305.7946
+    },
+    {
+      "periodo": "2010",
+      "valor": 203.4341
+    },
+    {
+      "periodo": "2011",
+      "valor": 193.7992
+    },
+    {
+      "periodo": "2012",
+      "valor": 183.9961
+    },
+    {
+      "periodo": "2013",
+      "valor": 204.7093
+    },
+    {
+      "periodo": "2014",
+      "valor": 230.7016
+    },
+    {
+      "periodo": "2015",
+      "valor": 345.9575
+    },
+    {
+      "periodo": "2016",
+      "valor": 381.6834
+    },
+    {
+      "periodo": "2017",
+      "valor": 268.1245
+    },
+    {
+      "periodo": "2018",
+      "valor": 272.2529
+    },
+    {
+      "periodo": "2019",
+      "valor": 241.4981
+    },
+    {
+      "periodo": "2020",
+      "valor": 320.749
+    },
+    {
+      "periodo": "2021",
+      "valor": 301.1158
+    },
+    {
+      "periodo": "2022",
+      "valor": 303.2213
+    },
+    {
+      "periodo": "2023",
+      "valor": 228.4291
+    },
+    {
+      "periodo": "2024",
+      "valor": 213.6621
+    }
+  ],
+  "quebras": [
+    "O Ipeadata marca a série como inativa desde 2024; anos seguintes não disponíveis nesta fonte."
+  ]
+}

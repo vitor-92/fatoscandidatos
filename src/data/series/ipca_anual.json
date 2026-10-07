@@ -1,0 +1,148 @@
+{
+  "id": "ipca_anual",
+  "nome": "Inflação (IPCA) no ano",
+  "grupo": "A",
+  "unidade": "% no ano (dez/dez)",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": false,
+  "casas_decimais": 1,
+  "fonte": {
+    "orgao": "IBGE — Sistema Nacional de Índices de Preços",
+    "url_api": "https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2266/p/all",
+    "serie_id": "SIDRA 1737, variável 2266 (número-índice dez/1993=100)",
+    "url_humana": "https://sidra.ibge.gov.br/tabela/1737",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "1994",
+      "valor": 916.46
+    },
+    {
+      "periodo": "1995",
+      "valor": 22.4082
+    },
+    {
+      "periodo": "1996",
+      "valor": 9.565
+    },
+    {
+      "periodo": "1997",
+      "valor": 5.2243
+    },
+    {
+      "periodo": "1998",
+      "valor": 1.655
+    },
+    {
+      "periodo": "1999",
+      "valor": 8.9398
+    },
+    {
+      "periodo": "2000",
+      "valor": 5.9746
+    },
+    {
+      "periodo": "2001",
+      "valor": 7.6734
+    },
+    {
+      "periodo": "2002",
+      "valor": 12.5303
+    },
+    {
+      "periodo": "2003",
+      "valor": 9.3005
+    },
+    {
+      "periodo": "2004",
+      "valor": 7.5995
+    },
+    {
+      "periodo": "2005",
+      "valor": 5.6892
+    },
+    {
+      "periodo": "2006",
+      "valor": 3.1415
+    },
+    {
+      "periodo": "2007",
+      "valor": 4.4577
+    },
+    {
+      "periodo": "2008",
+      "valor": 5.9027
+    },
+    {
+      "periodo": "2009",
+      "valor": 4.3117
+    },
+    {
+      "periodo": "2010",
+      "valor": 5.9087
+    },
+    {
+      "periodo": "2011",
+      "valor": 6.5034
+    },
+    {
+      "periodo": "2012",
+      "valor": 5.8386
+    },
+    {
+      "periodo": "2013",
+      "valor": 5.9107
+    },
+    {
+      "periodo": "2014",
+      "valor": 6.4075
+    },
+    {
+      "periodo": "2015",
+      "valor": 10.673
+    },
+    {
+      "periodo": "2016",
+      "valor": 6.288
+    },
+    {
+      "periodo": "2017",
+      "valor": 2.9474
+    },
+    {
+      "periodo": "2018",
+      "valor": 3.7456
+    },
+    {
+      "periodo": "2019",
+      "valor": 4.3062
+    },
+    {
+      "periodo": "2020",
+      "valor": 4.5175
+    },
+    {
+      "periodo": "2021",
+      "valor": 10.061
+    },
+    {
+      "periodo": "2022",
+      "valor": 5.7851
+    },
+    {
+      "periodo": "2023",
+      "valor": 4.6212
+    },
+    {
+      "periodo": "2024",
+      "valor": 4.8312
+    },
+    {
+      "periodo": "2025",
+      "valor": 4.2643
+    }
+  ],
+  "observacoes": "Variação dezembro/dezembro calculada a partir do número-índice. Ano corrente omitido até dezembro. Na tabela por mandato, a coluna \"acumulado\" multiplica os anos do mandato."
+}

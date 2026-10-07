@@ -1,0 +1,79 @@
+{
+  "id": "desocupacao_pme",
+  "nome": "Taxa de desemprego (PME, seis regiões metropolitanas)",
+  "grupo": "A",
+  "unidade": "% da população economicamente ativa",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": false,
+  "casas_decimais": 1,
+  "fonte": {
+    "orgao": "IBGE — Pesquisa Mensal de Emprego (via Ipeadata)",
+    "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='PAN12_TD12')",
+    "serie_id": "Ipeadata PAN12_TD12 (série encerrada)",
+    "url_humana": "http://www.ipeadata.gov.br/api/odata4/Metadados('PAN12_TD12')",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "2002",
+      "valor": 11.66
+    },
+    {
+      "periodo": "2003",
+      "valor": 12.3333
+    },
+    {
+      "periodo": "2004",
+      "valor": 11.4833
+    },
+    {
+      "periodo": "2005",
+      "valor": 9.8417
+    },
+    {
+      "periodo": "2006",
+      "valor": 9.9833
+    },
+    {
+      "periodo": "2007",
+      "valor": 9.3167
+    },
+    {
+      "periodo": "2008",
+      "valor": 7.9
+    },
+    {
+      "periodo": "2009",
+      "valor": 8.075
+    },
+    {
+      "periodo": "2010",
+      "valor": 6.725
+    },
+    {
+      "periodo": "2011",
+      "valor": 5.9333
+    },
+    {
+      "periodo": "2012",
+      "valor": 5.5
+    },
+    {
+      "periodo": "2013",
+      "valor": 5.4
+    },
+    {
+      "periodo": "2014",
+      "valor": 4.8167
+    },
+    {
+      "periodo": "2015",
+      "valor": 6.825
+    }
+  ],
+  "quebras": [
+    "A PME cobria só seis regiões metropolitanas e foi encerrada em 2016. Não é comparável diretamente com a PNAD Contínua."
+  ],
+  "observacoes": "Média anual das taxas mensais."
+}

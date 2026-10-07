@@ -9,14 +9,14 @@ Formato: `- [ ] ID — tarefa`; ao concluir: `- [x] ID — tarefa (AAAA-MM-DD HH
 - [x] F0.5 layout base, home provisória, 404, robots, sitemap (2026-10-07 05:05)
 
 ## Fase 1 — Pesquisa
-- [ ] T1 Lula trajetória (>= 40)
-- [ ] T2 Flávio trajetória (>= 40)
-- [ ] T3 Lula jurídico
-- [ ] T4 Flávio jurídico
+- [x] T1 Lula trajetória (>= 40) (2026-10-07 05:50; lacunas em research/T1-*.md)
+- [x] T2 Flávio trajetória (>= 40) (2026-10-07 05:52; lacunas em research/T2-*.md)
+- [x] T3 Lula jurídico (2026-10-07 05:49; lacunas em research/T3-*.md)
+- [x] T4 Flávio jurídico (2026-10-07 05:46; lacunas em research/T4-*.md)
 - [ ] T5 séries econômicas (>= 15)
 - [ ] T6 séries sociais, ambiente, segurança (>= 10)
-- [ ] T7 planos TSE + 20 posições por candidato
-- [ ] T8 governos: o que fizeram (>= 25 cada)
+- [x] T7 planos TSE + 20 posições por candidato (2026-10-07 05:55; lacunas em research/T7-*.md)
+- [x] T8 governos: o que fizeram (>= 25 cada) (2026-10-07 05:56; lacunas em research/T8-*.md)
 - [ ] T9 eleição 2026, imagens licenciadas, glossário
 
 ## Fase 2 — Verificação
@@ -28,10 +28,10 @@ Formato: `- [ ] ID — tarefa`; ao concluir: `- [x] ID — tarefa (AAAA-MM-DD HH
 - [ ] F2.6 check:links >= 95%
 
 ## Fase 3 — Dados
-- [ ] F3.1 schemas Zod
-- [ ] F3.2 fetch-series
+- [x] F3.1 schemas Zod (2026-10-07 05:10)
+- [x] F3.2 fetch-series (2026-10-07 05:35)
 - [ ] F3.3 validate, check-links, aggregates + testes
-- [ ] F3.4 mandatos + utilitários
+- [x] F3.4 mandatos + utilitários (2026-10-07 05:10)
 
 ## Fase 4 — Site
 - [ ] F4.1 design system

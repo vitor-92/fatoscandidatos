@@ -1,0 +1,111 @@
+{
+  "id": "bolsa_familia_beneficios",
+  "nome": "Bolsa Família (e Auxílio Brasil) — benefícios em dezembro",
+  "grupo": "B",
+  "unidade": "milhões de famílias",
+  "frequencia": "anual",
+  "agregacao_mandato": "ultimo",
+  "maior_melhor": null,
+  "casas_decimais": 1,
+  "fonte": {
+    "orgao": "Ministério do Desenvolvimento e Assistência Social (via Ipeadata)",
+    "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='FAM_PBF')",
+    "serie_id": "Ipeadata FAM_PBF",
+    "url_humana": "http://www.ipeadata.gov.br/api/odata4/Metadados('FAM_PBF')",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "2004",
+      "valor": 6.5718
+    },
+    {
+      "periodo": "2005",
+      "valor": 8.7004
+    },
+    {
+      "periodo": "2006",
+      "valor": 10.9658
+    },
+    {
+      "periodo": "2007",
+      "valor": 11.0431
+    },
+    {
+      "periodo": "2008",
+      "valor": 10.558
+    },
+    {
+      "periodo": "2009",
+      "valor": 12.3709
+    },
+    {
+      "periodo": "2010",
+      "valor": 12.7782
+    },
+    {
+      "periodo": "2011",
+      "valor": 13.3523
+    },
+    {
+      "periodo": "2012",
+      "valor": 13.9022
+    },
+    {
+      "periodo": "2013",
+      "valor": 14.0803
+    },
+    {
+      "periodo": "2014",
+      "valor": 14.0542
+    },
+    {
+      "periodo": "2015",
+      "valor": 13.9805
+    },
+    {
+      "periodo": "2016",
+      "valor": 13.5638
+    },
+    {
+      "periodo": "2017",
+      "valor": 13.9053
+    },
+    {
+      "periodo": "2018",
+      "valor": 14.1952
+    },
+    {
+      "periodo": "2019",
+      "valor": 13.2385
+    },
+    {
+      "periodo": "2020",
+      "valor": 14.274
+    },
+    {
+      "periodo": "2021",
+      "valor": 14.1849
+    },
+    {
+      "periodo": "2022",
+      "valor": 20.9752
+    },
+    {
+      "periodo": "2023",
+      "valor": 20.884
+    },
+    {
+      "periodo": "2024",
+      "valor": 20.4444
+    },
+    {
+      "periodo": "2025",
+      "valor": 18.6182
+    }
+  ],
+  "quebras": [
+    "Entre novembro de 2021 e fevereiro de 2023 o programa se chamou Auxílio Brasil (Lei 14.284/2021)."
+  ],
+  "observacoes": "Número de benefícios pagos em dezembro de cada ano. Mais famílias atendidas pode refletir ampliação do programa ou aumento da pobreza."
+}

@@ -1,0 +1,722 @@
+[
+  {
+    "tema_id": "economia-regra-fiscal",
+    "tema": "Economia e regra fiscal",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou contra o texto-base do novo arcabouço fiscal (PLP 93/2023) no Senado em 2023. O plano de governo propõe reformular as regras fiscais com foco na redução da dívida, superávits primários e corte de ao menos 10 ministérios.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PLP 93/2023 (regime fiscal sustentável / arcabouço fiscal, texto-base), Plenário do Senado, 21/06/2023; resultado: Aprovado, 57 a 17",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/157826/votacao/6714/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2023-06-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Não"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 71",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Apresentaremos uma reformulação nas atuais regras fiscais, com regras claras focadas na estabilização e na redução da dívida pública conforme determina a Constituição."
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 69",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Isso inclui o corte de no mínimo 10 ministérios, a redução de cargos comissionados e de despesas administrativas e o combate aos penduricalhos e supersalários que corroem o orçamento"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "impostos-ir",
+    "tema": "Impostos e isenção do IR",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou contra o substitutivo do PLP 68/2024, que regulamentou a reforma tributária do consumo, em 2024. O plano propõe rever a reforma tributária e os aumentos de impostos do atual governo, reduzir o IVA e impostos sobre energia e combustíveis. Não trata da isenção do IR.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PLP 68/2024 (regulamentação da reforma tributária — IBS, CBS e Imposto Seletivo, substitutivo), Plenário do Senado, 12/12/2024; resultado: Aprovado, 49 a 19",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/164914/votacao/6899/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2024-12-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Não"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 30",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Vamos promover a revisão e o redimensionamento da reforma tributária em curso e da majoração de impostos efetuada pelo atual governo, com o objetivo de reduzir efetivamente a carga sobre a produção e o consumo."
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 31",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Vamos reduzir impostos sobre energia elétrica e combustíveis"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "estatais-privatizacoes",
+    "tema": "Petrobras, estatais e privatizações",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou a favor da medida provisória de desestatização da Eletrobras em 2021. O plano propõe retomar o Programa Nacional de Desestatização \"com critério\", fortalecer a Lei das Estatais e blindar fundos de pensão de indicações políticas. Não menciona a Petrobras.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — MPV 1031/2021 (desestatização da Eletrobras), Plenário do Senado, 16/06/2021; resultado: Aprovado, 42 a 37",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/146740/votacao/6377/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2021-06-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PATRIOTA Sim"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 70",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "E vamos retomar o Programa Nacional de Desestatização com critério, avaliando caso a caso onde a presença do Estado deixou de fazer sentido."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "banco-central",
+    "tema": "Autonomia do Banco Central",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou a favor do substitutivo do PLP 19/2019, que deu autonomia formal ao Banco Central, em 2020. O plano não trata da autonomia do BC; associa a queda dos juros à redução da dívida pública.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PLP 19/2019 (autonomia do Banco Central — nomeação e demissão do presidente e diretores, substitutivo), Plenário do Senado, 03/11/2020; resultado: Aprovado, 56 a 12",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/135147/votacao/6248/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2020-11-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ S/Partido Sim"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 33",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ao estabilizar e reduzir a dívida pública, nosso governo vai criar as condições para que os juros básicos fiquem em linha com a média internacional e para que a inflação volte ao centro da meta."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "salario-minimo-programas-sociais",
+    "tema": "Salário mínimo e programas sociais",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou contra a PEC 32/2022 (PEC da Transição, que viabilizou o Bolsa Família de 2023) em 2022. O plano promete manter os programas sociais existentes, priorizar beneficiários em ações de emprego e proibir uso dos benefícios em apostas. Não trata de regra para o salário mínimo.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PEC 32/2022 (PEC da Transição / Programa Bolsa Família, 2º turno), Plenário do Senado, 07/12/2022; resultado: Aprovado, 64 a 13",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/155248/votacao/6665/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2022-12-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Não"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 42",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "vamos manter os programas sociais existentes, com aperfeiçoamento da gestão, correção de distorções e combate às fraudes."
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 33",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Vamos proibir o uso dos recursos dos programas sociais para apostas"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "trabalho-clt",
+    "tema": "Trabalho e CLT",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou a favor do substitutivo da MPV 1045/2021, que incluía mudanças trabalhistas e foi rejeitado pelo Senado. O plano defende reduzir o custo do trabalho \"sem retirar direitos\", o negociado sobre o legislado e contratos específicos para jovens e maiores de 50 anos.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — MPV 1045/2021 (Novo Programa Emergencial de Manutenção do Emprego e da Renda e medidas trabalhistas, substitutivo), Plenário do Senado, 01/09/2021; resultado: Rejeitado, 27 a 47",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/148214/votacao/6398/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2021-09-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PATRIOTA Sim"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 44",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por isso defendemos o negociado sobre o legislado, ou seja, permitir que trabalhador e empresa combinem diretamente as condições de trabalho que funcionam para os dois, dentro da lei, em vez de seguir uma regra única imposta a todos."
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 43",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Vamos reduzir gradualmente o custo do trabalho, sem retirar direitos, para que mais brasileiros tenham carteira assinada e a proteção que vem com ela."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "seguranca-armas",
+    "tema": "Segurança pública e armas",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou contra sustar o decreto de 2019 que ampliava acesso a armas e é autor de projeto para sustar o decreto de 2023 sobre armas. Votou a favor do marco de combate ao crime organizado (2025). O plano propõe tratar facções como narcoterroristas e maioridade penal aos 16 anos.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PDL 233/2019 (susta o Decreto 9.785/2019 sobre armas de fogo), Plenário do Senado, 18/06/2019; resultado: Aprovado, 47 a 28",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/136635/votacao/5971/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2019-06-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PSL Não"
+      },
+      {
+        "titulo": "PDL 193/2023 — autoria do senador Flávio Bolsonaro e outros: susta o Decreto 11.615/2023 (armas)",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158826",
+        "tipo": "primaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2023-07-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ementa: Susta os efeitos do Decreto nº 11.615, de 21 de julho de 2023, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003"
+      },
+      {
+        "titulo": "Mapa de Votação Nominal — PL 5582/2025 (marco legal do combate ao crime organizado, substitutivo), Plenário do Senado, 10/12/2025; resultado: Aprovado, 64 a 0",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/171725/votacao/7037/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2025-12-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Sim"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 13",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "PCC, CV, milícias e todas as outras facções serão declaradas como organizações narcoterroristas."
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 13",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "O novo governo do Brasil vai apoiar e sancionar a redução da maioridade penal de 18 para 16 anos."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "drogas",
+    "tema": "Drogas",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou a favor da PEC 45/2023, que inclui na Constituição a criminalização da posse e do porte de drogas. Em campanha, disse que indicará ao STF ministros \"contra as drogas\". O plano trata do tema pelo combate ao tráfico em portos, aeroportos e fronteiras.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PEC 45/2023 (criminalização da posse e do porte de entorpecentes, 2º turno), Plenário do Senado, 16/04/2024; resultado: Aprovado, 52 a 9",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/160011/votacao/6825/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2024-04-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Sim"
+      },
+      {
+        "titulo": "Flávio Bolsonaro diz que vai escolher ministros do STF 'contra aborto'",
+        "veiculo": "O Tempo",
+        "url": "https://www.otempo.com.br/eleicoes/2026/presidentes/2026/8/18/flavio-bolsonaro-diz-que-vai-escolher-ministros-do-stf-contra-aborto-e-contra-drogas",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-08-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "vou indicar quatro homens e mulheres que sejam contra o aborto, que sejam contra as drogas"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 15",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Nós vamos usar tropas especiais da Marinha e da Aeronáutica para ocupar e monitorar, de forma permanente, os portos e aeroportos brasileiros."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "aborto",
+    "tema": "Aborto",
+    "candidato": "flavio",
+    "posicao_resumo": "É coautor da PEC 49/2023, que amplia o direito à vida ao nascituro. Em campanha, disse que indicará ao STF ministros \"contra o aborto\". O plano lista entre seus valores o respeito \"à vida desde a concepção\".",
+    "evidencias": [
+      {
+        "titulo": "PEC 49/2023 — coautoria do senador Flávio Bolsonaro: direito à vida do nascituro",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/160163",
+        "tipo": "primaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2023-02-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ementa: Altera o caput do art. 5º da Constituição Federal para ampliar o alcance do direito à vida ao nascituro."
+      },
+      {
+        "titulo": "Flávio Bolsonaro diz que vai escolher ministros do STF 'contra aborto'",
+        "veiculo": "O Tempo",
+        "url": "https://www.otempo.com.br/eleicoes/2026/presidentes/2026/8/18/flavio-bolsonaro-diz-que-vai-escolher-ministros-do-stf-contra-aborto-e-contra-drogas",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-08-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "vou indicar quatro homens e mulheres que sejam contra o aborto, que sejam contra as drogas"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 9",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "o respeito à liberdade, à família, à vida desde a concepção, à propriedade privada, à democracia, à liberdade de expressão e à liberdade religiosa."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "meio-ambiente-amazonia",
+    "tema": "Meio ambiente e Amazônia",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou a favor do projeto da nova lei geral de licenciamento ambiental (PL 2159/2021) em 2025. O plano propõe zerar o desmatamento ilegal até 2029, licença concedida se o órgão não decidir no prazo e transparência de ONGs com recursos internacionais.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PL 2159/2021 (lei geral do licenciamento ambiental), Plenário do Senado, 21/05/2025; resultado: Aprovado, 54 a 13",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/148785/votacao/6935/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2025-05-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Sim"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 58",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Teremos a meta de zerar o desmatamento ilegal até 2029, retomando e levando até o fim o compromisso que já assumimos no Governo Bolsonaro perante o mundo"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 50",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Se não decidir nem se manifestar dentro desse prazo, a licença deve ser concedida, porque a demora do Estado não pode ser um castigo para quem fez a sua parte."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "agro-marco-temporal",
+    "tema": "Agronegócio e marco temporal",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou a favor da PEC 48/2023, que inclui na Constituição o marco temporal para demarcação de terras indígenas (2025). O plano promete segurança jurídica \"sem margem para relativizações do direito de propriedade\" e autonomia a indígenas e quilombolas para atividades produtivas em suas terras.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PEC 48/2023 (marco temporal de demarcação de terras indígenas, 2º turno), Plenário do Senado, 09/12/2025; resultado: Aprovado, 52 a 15",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/160148/votacao/7033/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2025-12-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Sim"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 54",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "E traremos segurança jurídica sólida, irreversível e sem margem para relativizações do direito de propriedade, porque ninguém planta e investe no que teme perder."
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 50",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Será conferida autonomia aos povos indígenas e quilombolas para decidir sobre atividades produtivas em suas terras"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "educacao",
+    "tema": "Educação",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou a favor do PLP 243/2023, que tratou das despesas do programa de permanência no ensino médio (Pé-de-Meia). O plano propõe método fônico, ampliação das escolas cívico-militares, educação \"livre de doutrinação\" e voucher onde faltar vaga na rede pública.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PLP 243/2023 (despesas de programa de incentivo à permanência de estudantes no ensino médio), Plenário do Senado, 29/11/2023; resultado: Aprovado, 61 a 0",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/161130/votacao/6783/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2023-11-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Sim"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 35",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Vamos ampliar as Escolas Cívico-Militares"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 36",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "onde faltar vaga na rede pública, a família receberá um voucher educacional para matricular o filho em outra escola"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "saude-sus",
+    "tema": "Saúde e SUS",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou a favor da PEC 11/2022, que criou o piso salarial da enfermagem. O plano propõe garantir condições para corrigir a tabela SUS, ampliar a Estratégia Saúde da Família, contratar exames na rede privada em horários ociosos e criar prontuário eletrônico único.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PEC 11/2022 (piso salarial nacional da enfermagem, 2º turno), Plenário do Senado, 02/06/2022; resultado: Aprovado, 72 a 0",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/152936/votacao/6607/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2022-06-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Sim"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 37",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Vamos garantir as condições para que seja possível a correção efetiva da tabela SUS."
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 37",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "vamos contratar serviços e exames na rede privada nos horários ociosos"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "politica-externa",
+    "tema": "Política externa (EUA, China, Venezuela, Israel e Oriente Médio, Mercosul)",
+    "candidato": "flavio",
+    "posicao_resumo": "Declarou que conduzirá política externa \"pragmática\" e que não vê problema em negociar com EUA, China, Israel e Oriente Médio. O plano propõe reverter o distanciamento com Argentina, EUA e Israel, retomar a adesão à OCDE e critica a recepção do governo a Nicolás Maduro.",
+    "evidencias": [
+      {
+        "titulo": "À CNN, Flávio diz \"não ter problema de conversar com EUA ou China\"",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/eleicoes/a-cnn-flavio-diz-nao-ter-problema-de-conversar-com-eua-ou-china/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-05-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Não tenho problema nenhum de sentar para conversar com os Estados Unidos ou com a China, sentar com Israel ou outros países do Oriente Médio, sempre pensando no que for melhor para o Brasil"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 62",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Nos últimos anos, as relações com países como Argentina, Estados Unidos e Israel foram levadas ao limite do rompimento. Vamos reverter esse quadro com profissionalismo e foco no interesse do Brasil."
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 63",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "O passo mais urgente é retomar o cronograma interrompido de adesão à OCDE"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "stf-instituicoes",
+    "tema": "STF e instituições",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou a favor da PEC 8/2021, que limita decisões monocráticas no STF (2023), e apresentou em 2025 representação por crime de responsabilidade contra o ministro Alexandre de Moraes. O plano propõe fim do foro criminal originário no STF e quarentena para ministros de Estado indicados à Corte.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PEC 8/2021 (decisões monocráticas e pedidos de vista nos tribunais, 2º turno), Plenário do Senado, 22/11/2023; resultado: Aprovado, 52 a 18",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/148030/votacao/6782/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2023-11-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Sim"
+      },
+      {
+        "titulo": "PET 14/2025 — representação de autoria do senador Flávio Bolsonaro e outros contra ministro do STF",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169787",
+        "tipo": "primaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2025-08-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ementa: Oferece representação contra o Ministro do STF, Alexandre de Moraes, com fundamento na Lei nº 1.079/1950 e no art. 52, II da CF."
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 65",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Limitação das decisões monocráticas do STF, privilegiando as decisões colegiadas e presumindo a constitucionalidade do processo legislativo"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "anistia-8-de-janeiro",
+    "tema": "Anistia a condenados pelo 8 de janeiro",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou a favor do PL da Dosimetria (PL 2162/2023), que reduz penas de condenados pelo 8 de janeiro, e é coautor da PEC 70/2023, de anistia. Declarou em 2026 que trabalhará pela anistia já na transição. O plano não trata do tema.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PL 2162/2023 (PL da Dosimetria — Lei de Execução Penal), Plenário do Senado, 17/12/2025; resultado: Aprovado, 48 a 25",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/172003/votacao/7041/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2025-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Sim"
+      },
+      {
+        "titulo": "PEC 70/2023 — coautoria do senador Flávio Bolsonaro: anistia aos envolvidos no 8 de janeiro",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161755",
+        "tipo": "primaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2023-12-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ementa: Altera o Ato das Disposições Constitucionais Transitórias para conceder anistia aos envolvidos nos atos de 8 de janeiro de 2023"
+      },
+      {
+        "titulo": "Flávio diz que buscará anistia para Bolsonaro ainda durante governo de transição",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/politica/flavio-diz-que-buscara-anistia-para-bolsonaro-ainda-durante-governo-de-transicao/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-08-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "Eu, como presidente da República, vou fazer, vou trabalhar pra que a anistia seja feita ainda na transição"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "reforma-politica-voto",
+    "tema": "Reforma política e voto",
+    "candidato": "flavio",
+    "posicao_resumo": "É autor da PEC 4/2026, que torna o presidente inelegível para o período subsequente (fim da reeleição). O plano propõe o fim da reeleição presidencial, uma reforma política prioritária e mais transparência nas emendas parlamentares.",
+    "evidencias": [
+      {
+        "titulo": "PEC 4/2026 — autoria do senador Flávio Bolsonaro e outros: fim da reeleição para presidente",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172830",
+        "tipo": "primaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-03-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ementa: Altera a Constituição Federal para determinar a inelegibilidade para o cargo de Presidente da República no período subsequente."
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 66",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "E propomos o fim da reeleição para o cargo de Presidente da República."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "lgbtqia-costumes",
+    "tema": "Direitos LGBTQIA+ e pautas de costumes",
+    "candidato": "flavio",
+    "posicao_resumo": "O plano propõe que a categoria feminina no esporte seja disputada apenas por atletas do sexo feminino e afirma que valores morais cabem aos pais, não à escola. Não foram encontrados votos nominais ou declarações específicas sobre direitos LGBTQIA+ nesta coleta.",
+    "evidencias": [
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 41",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Vamos assegurar que a categoria feminina, da base ao alto rendimento, seja disputada por atletas do sexo feminino"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 35",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Escola é lugar de aprender a pensar, não de aprender o que pensar, e quem decide sobre os valores que o filho recebe são os pais."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "redes-sociais-big-techs",
+    "tema": "Regulação de redes sociais e big techs",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou contra o PL 2630/2020 (\"PL das Fake News\") no Senado em 2020. O plano propõe um \"Tesouraço da Censura\" para extinguir estruturas estatais que rotulem ou punam manifestações e revogar atos do atual governo contra críticos.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PL 2630/2020 (Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet, substitutivo), Plenário do Senado, 30/06/2020; resultado: Aprovado, 44 a 32",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/141944/votacao/6147/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2020-06-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ S/Partido Não"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 66",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "E vamos revogar todos os atos que o atual governo produziu para silenciar seus críticos"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "previdencia",
+    "tema": "Previdência",
+    "candidato": "flavio",
+    "posicao_resumo": "Votou a favor da reforma da Previdência (PEC 6/2019) e contra o programa de enfrentamento à fila do INSS (PL 4426/2023). O plano propõe pacote antifraude, nova governança do consignado e digitalização do INSS.",
+    "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PEC 6/2019 (reforma da Previdência, 2º turno), Plenário do Senado, 22/10/2019; resultado: Aprovado, 60 a 19",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/137999/votacao/6046/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2019-10-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PSL Sim"
+      },
+      {
+        "titulo": "Mapa de Votação Nominal — PL 4426/2023 (Programa de Enfrentamento à Fila da Previdência Social), Plenário do Senado, 01/11/2023; resultado: Aprovado, 51 a 18",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/160545/votacao/6769/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2023-11-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Não"
+      },
+      {
+        "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 72",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Reeditaremos um pacote antifraude na Previdência, nos moldes do que fizemos em 2019"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  }
+]

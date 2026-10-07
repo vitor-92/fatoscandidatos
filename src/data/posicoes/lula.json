@@ -1,0 +1,690 @@
+[
+  {
+    "tema_id": "economia-regra-fiscal",
+    "tema": "Economia e regra fiscal",
+    "candidato": "lula",
+    "posicao_resumo": "Sancionou em 2023 a Lei Complementar 200, que criou o regime fiscal sustentável (arcabouço fiscal). O plano propõe manter o arcabouço, controlar o gasto primário e criar condições para redução sustentada dos juros.",
+    "evidencias": [
+      {
+        "titulo": "Lei Complementar nº 200, de 30 de agosto de 2023 (regime fiscal sustentável)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-08-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023 Institui regime fiscal sustentável para garantir a estabilidade macroeconômica do País"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 49",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "manteremos o novo arcabouço fiscal, que controlou o crescimento das despesas sem prejudicar as políticas sociais e permitiu uma redução significativa do déficit primário."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 49",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "vamos criar as condições para uma redução sustentada das taxas de juros, com inflação controlada e assegurando uma política fiscal responsável."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "impostos-ir",
+    "tema": "Impostos e isenção do IR",
+    "candidato": "lula",
+    "posicao_resumo": "Sancionou em 2025 a Lei 15.270, que reduziu o imposto de renda nas bases mensal e anual e criou tributação mínima para altas rendas. O plano registra a isenção para quem ganha até R$ 5.000 e propõe usar o Imposto Seletivo contra produtos nocivos à saúde.",
+    "evidencias": [
+      {
+        "titulo": "Lei nº 15.270, de 26 de novembro de 2025 (imposto de renda)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2025-11-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "para instituir a redução do imposto sobre a renda devido nas bases de cálculo mensal e anual e a tributação mínima para as pessoas físicas que auferem altas rendas"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 19",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Aprovamos a reforma tributária do consumo e isentamos de imposto de renda todos os que ganham até R$ 5.000, compromisso assumido na campanha de 2022"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 59",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ao regulamentar a reforma tributária, vamos, por meio do Imposto Seletivo, desestimular produtos nocivos à saúde."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "estatais-privatizacoes",
+    "tema": "Petrobras, estatais e privatizações",
+    "candidato": "lula",
+    "posicao_resumo": "Editou em 2023 decreto que excluiu Correios, EBC, Dataprev, Serpro e outras estatais do Programa Nacional de Desestatização. O plano propõe que a Petrobras amplie exploração e refino e retorne à distribuição de combustíveis, e mantém concessões de rodovias e ferrovias.",
+    "evidencias": [
+      {
+        "titulo": "Decreto nº 11.478, de 6 de abril de 2023 (exclusão de empresas do PND)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11478.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-04-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 2º Ficam excluídos do PND e revogadas as qualificações no PPI: I - da Empresa Brasileira de Correios e Telégrafos - ECT; II - da Empresa Brasil de Comunicação - EBC; III - da Empresa de Tecnologia e Informações da Previdência - Dataprev"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 67",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Petrobras deverá retornar ao segmento de distribuição de combustíveis, expandindo sua capacidade de refino e ampliando a atuação da Transpetro para logística de GNL."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 53",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Manteremos o ritmo nas concessões rodoviárias e intensificaremos as de ferrovias em duas frentes: leilão de novos projetos e repactuação dos contratos existentes."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "banco-central",
+    "tema": "Autonomia do Banco Central",
+    "candidato": "lula",
+    "posicao_resumo": "Declarou em 2023 que reavaliaria a autonomia do Banco Central conforme os resultados e, depois, que nunca foi favorável à independência do BC. O plano não trata da autonomia do BC; propõe condições para redução sustentada dos juros.",
+    "evidencias": [
+      {
+        "titulo": "Lula fala em rever autonomia do BC se economia não melhorar",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/governo/lula-fala-em-rever-autonomia-do-bc-se-economia-nao-melhorar/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2023-02-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "O que eu quero saber é o resultado. Um Banco Central autônomo vai ser melhor? Vai melhorar a economia? Ótimo. Mas se não melhorar, vamos ter que mudar"
+      },
+      {
+        "titulo": "Lula confia em Galípolo, critica autonomia do BC e vê espaço para queda dos juros",
+        "veiculo": "BM&C News",
+        "url": "https://bmcnews.com.br/politica/lula-confia-em-galipolo-critica-autonomia-do-bc-e-ve-espaco-para-queda-dos-juros/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-09-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "Nunca fui favorável à independência do Banco Central. Achava que o presidente podia indicar o presidente do BC e tirar a hora que quisesse"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 49",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "A taxa de juros é hoje o que a inflação foi no passado no Brasil: promove concentração de renda e desorganiza a nossa economia."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "salario-minimo-programas-sociais",
+    "tema": "Salário mínimo e programas sociais",
+    "candidato": "lula",
+    "posicao_resumo": "Sancionou em 2023 a lei da política de valorização do salário mínimo (inflação mais crescimento do PIB) e a lei que recriou o Bolsa Família. O plano promete continuar a valorização do salário mínimo e ampliar a proteção social.",
+    "evidencias": [
+      {
+        "titulo": "Lei nº 14.663, de 28 de agosto de 2023 (salário mínimo)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14663.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-08-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "Para fins de aumento real, será aplicado, a partir de 2024, o percentual equivalente à taxa de crescimento real do PIB do segundo ano anterior ao da fixação do valor do salário mínimo"
+      },
+      {
+        "titulo": "Lei nº 14.601, de 19 de junho de 2023 (Programa Bolsa Família)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14601.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-06-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa Bolsa Família"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 74",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "o novo mandato de Lula dará continuidade à política de valorização do salário mínimo como meio estratégico de distribuição de renda, combate à pobreza e promoção do desenvolvimento econômico e social."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "trabalho-clt",
+    "tema": "Trabalho e CLT",
+    "candidato": "lula",
+    "posicao_resumo": "Enviou ao Congresso em 2024 o PLP 12/2024, que regula o trabalho de motoristas de aplicativo com inclusão previdenciária. O plano defende o fim da escala 6x1 com jornada de 40 horas sem redução salarial e revisão de regras trabalhistas que considera precarizantes.",
+    "evidencias": [
+      {
+        "titulo": "PLP 12/2024 — proposição de autoria do Poder Executivo (Câmara dos Deputados)",
+        "veiculo": "Câmara dos Deputados",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PLP&numero=12&ano=2024",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2024-03-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre a relação de trabalho intermediado por empresas operadoras de aplicativos de transporte remunerado privado individual de passageiros em veículos automotores de quatro rodas e estabelece mecanismos de inclusão previdenciária"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 75",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Manteremos nossa ação junto ao Senado Federal para assegurar o fim da escala 6x1 e a redução da jornada de trabalho para 40 horas, sem redução salarial, nos termos aprovados na Câmara dos Deputados."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 75",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Vamos aprimorar a legislação trabalhista, alterando regras que induzem a precarização das condições de trabalho"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "seguranca-armas",
+    "tema": "Segurança pública e armas",
+    "candidato": "lula",
+    "posicao_resumo": "Editou em 2023 o Decreto 11.615, com novas regras para aquisição, posse e porte de armas, após revogar decretos do governo anterior. O plano propõe manter o controle de armas, criar o Ministério da Segurança Pública após a PEC da Segurança e fortalecer o combate ao crime organizado.",
+    "evidencias": [
+      {
+        "titulo": "Decreto nº 11.615, de 21 de julho de 2023 (armas de fogo)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11615.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-07-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para estabelecer regras e procedimentos relativos à aquisição, ao registro, à posse, ao porte, ao cadastro e à comercialização nacional de armas de fogo, munições e acessórios"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 28",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "manteremos uma política de controle de armas e munições, fundamental para reduzir a violência e fortalecer uma política democrática de segurança pública."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 30",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Uma vez aprovada a PEC da Segurança Pública proposta pelo Executivo, criaremos o Ministério da Segurança Pública"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "drogas",
+    "tema": "Drogas",
+    "candidato": "lula",
+    "posicao_resumo": "Após a decisão do STF sobre porte de maconha (2024), disse que o tema deveria ser decidido com base na ciência e que o Supremo \"não tem que se meter em tudo\". O plano menciona redução de danos na política de saúde mental para jovens.",
+    "evidencias": [
+      {
+        "titulo": "\"Supremo não tem que se meter em tudo\", diz Lula sobre decisão do STF sobre maconha",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/supremo-nao-tem-que-se-meter-em-tudo-diz-lula-sobre-decisao-do-stf-sobre-maconha/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2024-06-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "Eu acho que deveria ser da ciência"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 25",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Aprimorar a política de saúde mental para a juventude é um de nossos compromissos, com foco na Política Nacional de Atenção Psicossocial, na redução de danos e na desconstrução de preconceitos nas comunidades escolares e universitárias."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "aborto",
+    "tema": "Aborto",
+    "candidato": "lula",
+    "posicao_resumo": "Em 2024, chamou de \"insanidade\" o projeto que equipara aborto a homicídio e declarou ser contra o aborto, mas defendeu tratá-lo como questão de saúde pública. O plano fala em garantir \"direitos sexuais e reprodutivos\", sem mencionar aborto.",
+    "evidencias": [
+      {
+        "titulo": "Lula diz ser 'insanidade' projeto de lei que equipara aborto a homicídio",
+        "veiculo": "Diário do Nordeste",
+        "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/lula-diz-ser-insanidade-projeto-de-lei-que-equipara-aborto-a-homicidio-1.3523878",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2024-06-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Eu sou contra aborto, entretanto, como aborto é realidade, a gente precisa tratar aborto como questão de saúde pública"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 21",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "É preciso ampliar as políticas de proteção às mulheres, combater o machismo, o sexismo e o feminicídio, promover a autonomia econômica, assegurar igualdade de oportunidades e garantir os direitos sexuais e reprodutivos."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "meio-ambiente-amazonia",
+    "tema": "Meio ambiente e Amazônia",
+    "candidato": "lula",
+    "posicao_resumo": "Sancionou com vetos a Lei 15.190/2025 (licenciamento ambiental). O plano reafirma a meta de desmatamento líquido zero até 2030, a destinação de terras públicas a unidades de conservação e territórios tradicionais e o debate sobre transição para longe dos combustíveis fósseis.",
+    "evidencias": [
+      {
+        "titulo": "Lei nº 15.190, de 8 de agosto de 2025 (licenciamento ambiental), sancionada com vetos",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15190.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2025-08-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 15.190, DE 8 DE AGOSTO DE 2025 Mensagem de veto Vigência (Promulgação partes vetadas) Dispõe sobre o licenciamento ambiental"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 70",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "No próximo mandato, continuaremos trabalhando para alcançar o desmatamento líquido zero até 2030, meta que reafirmamos."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 70",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Vamos avançar na destinação das terras públicas para unidades de conservação, territórios indígenas e quilombolas ou assentamentos, e reforçar a regularização fundiária."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "agro-marco-temporal",
+    "tema": "Agronegócio e marco temporal",
+    "candidato": "lula",
+    "posicao_resumo": "Vetou em 2023 o artigo da Lei 14.701 que fixava o marco temporal para terras indígenas; o veto foi depois derrubado pelo Congresso. O plano promete demarcação e desintrusão de terras indígenas \"sempre que necessárias\" e ampliação do Plano Safra.",
+    "evidencias": [
+      {
+        "titulo": "Lei nº 14.701, de 20 de outubro de 2023 (terras indígenas), com art. 4º vetado e posteriormente promulgado",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14701.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-10-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Seção II Das Terras Indígenas Tradicionalmente Ocupadas Art. 4º (VETADO): I - (VETADO); II - (VETADO); III - (VETADO); IV - (VETADO)."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 20",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Persistiremos, garantindo proteção a seus territórios, com ações para demarcação e desintrusão de terras sempre que necessárias."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 61",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Continuaremos fortalecendo o crédito rural, ampliando os recursos do Plano Safra e assegurando juros compatíveis com a rentabilidade da atividade agropecuária."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "educacao",
+    "tema": "Educação",
+    "candidato": "lula",
+    "posicao_resumo": "Sancionou em 2024 a lei do Pé-de-Meia, poupança para estudantes do ensino médio público. O plano promete alfabetizar 80% das crianças na idade certa, priorizar a educação em tempo integral, manter o piso do magistério e expandir os institutos federais.",
+    "evidencias": [
+      {
+        "titulo": "Lei nº 14.818, de 16 de janeiro de 2024 (Pé-de-Meia)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14818.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2024-01-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui incentivo financeiro-educacional, na modalidade de poupança, aos estudantes matriculados no ensino médio público"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 31",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "O fomento à expansão da educação em tempo integral terá absoluta prioridade no novo mandato."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 33",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Piso Nacional do Magistério será mantido"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "saude-sus",
+    "tema": "Saúde e SUS",
+    "candidato": "lula",
+    "posicao_resumo": "Sancionou em 2023 a lei que reestruturou o Mais Médicos com estratégia de formação de especialistas. O plano propõe ampliar o Agora Tem Especialistas, criar fila única digital por risco clínico e incluir exames no Farmácia Popular.",
+    "evidencias": [
+      {
+        "titulo": "Lei nº 14.621, de 14 de julho de 2023 (Mais Médicos)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14621.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-07-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui a Estratégia Nacional de Formação de Especialistas para a Saúde no âmbito do Programa Mais Médicos"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 37",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "As ações do Agora Tem Especialistas serão ainda mais impulsionadas."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 38",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "com fila única digital e ordenada pelo risco clínico"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "politica-externa",
+    "tema": "Política externa (EUA, China, Venezuela, Israel e Oriente Médio, Mercosul)",
+    "candidato": "lula",
+    "posicao_resumo": "Sancionou em 2025 a Lei da Reciprocidade e editou a MP do Plano Brasil Soberano em resposta a tarifas dos EUA. O plano propõe aprofundar o Mercosul, manter política \"universalista\", aproximação com BRICS e Sul Global e reforma do Conselho de Segurança da ONU.",
+    "evidencias": [
+      {
+        "titulo": "Lei nº 15.122, de 11 de abril de 2025 (Lei da Reciprocidade)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15122.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2025-04-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Estabelece critérios para suspensão de concessões comerciais, de investimentos e de obrigações relativas a direitos de propriedade intelectual em resposta a medidas unilaterais adotadas por país ou bloco econômico"
+      },
+      {
+        "titulo": "Medida Provisória nº 1.309, de 13 de agosto de 2025 (Plano Brasil Soberano)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1309.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2025-08-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui, no âmbito do Poder Executivo federal, o Plano Brasil Soberano e o Comitê de Acompanhamento das Relações Comerciais com os Estados Unidos da América"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 80",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Manteremos uma política externa universalista e ampliaremos os esforços de cooperação e negociação com todas as regiões do mundo, diversificando nossas parcerias estratégicas."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 81",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "Aprofundaremos a aproximação geopolítica com o BRICS e com o Sul Global, bem como com o G20"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "stf-instituicoes",
+    "tema": "STF e instituições",
+    "candidato": "lula",
+    "posicao_resumo": "Em 2024, ao comentar decisão do STF sobre maconha, disse que a Corte \"não tem que se meter em tudo\". O plano propõe diálogo com o Judiciário \"respeitada a autonomia dos Poderes\" e continuidade de medidas de integridade e combate à corrupção.",
+    "evidencias": [
+      {
+        "titulo": "\"Supremo não tem que se meter em tudo\", diz Lula sobre decisão do STF sobre maconha",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/supremo-nao-tem-que-se-meter-em-tudo-diz-lula-sobre-decisao-do-stf-sobre-maconha/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2024-06-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Suprema Corte não tem que se meter em tudo"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 16",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "propomos a continuidade do diálogo permanente com os atores do judiciário, respeitada a autonomia dos Poderes, para estimular o aperfeiçoamento do sistema de Justiça."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "anistia-8-de-janeiro",
+    "tema": "Anistia a condenados pelo 8 de janeiro",
+    "candidato": "lula",
+    "posicao_resumo": "Vetou integralmente, em 8 de janeiro de 2026, o PL da Dosimetria, que reduzia penas de condenados pelo 8 de janeiro. O plano descreve o 8 de janeiro como \"tentativa golpista\" e não traz proposta sobre anistia.",
+    "evidencias": [
+      {
+        "titulo": "Lula veta PL da Dosimetria de forma integral",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-veta-pl-da-dosimetria/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-01-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente Luiz Inácio Lula da Silva (PT) vetou na manhã desta quinta-feira (8) o texto do PL (projeto de lei) da Dosimetria, que promovia a redução de penas dos condenados por participarem dos atos criminosos do 8 de Janeiro."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 8",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "O governo Lula III começou com a tentativa golpista de 8 de janeiro de 2023, mobilizações violentas contra a democracia e um Estado profundamente desmontado e fiscalmente desequilibrado."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "reforma-politica-voto",
+    "tema": "Reforma política e voto",
+    "candidato": "lula",
+    "posicao_resumo": "O plano defende reforma política e eleitoral para aproximar a representação da composição da sociedade e propõe debater com a sociedade o sistema de emendas parlamentares. Não foram encontrados atos de governo ou declarações recentes específicas nesta coleta.",
+    "evidencias": [
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 15",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "A reforma política e eleitoral é inadiável para superar a dissociação entre a representação política e a composição real da sociedade brasileira"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 16",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "É preciso que o tema das emendas parlamentares seja debatido com a sociedade."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "lgbtqia-costumes",
+    "tema": "Direitos LGBTQIA+ e pautas de costumes",
+    "candidato": "lula",
+    "posicao_resumo": "Instituiu em 2023, por decreto, o Conselho Nacional dos Direitos das Pessoas LGBTQIA+. O plano promete políticas que considerem identidade e orientação sexual e priorizar o combate à violência contra pessoas LGBTQIAP+.",
+    "evidencias": [
+      {
+        "titulo": "Decreto nº 11.471, de 6 de abril de 2023 (Conselho Nacional dos Direitos das Pessoas LGBTQIA+)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11471.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-04-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Conselho Nacional dos Direitos das Pessoas Lésbicas, Gays, Bissexuais, Travestis, Transexuais, Queers, Intersexos, Assexuais e Outras."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 29",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "As ações priorizarão o combate à exploração sexual de crianças e adolescentes, à violência contra mulheres e pessoas LGBTQIAP+, ao racismo"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "redes-sociais-big-techs",
+    "tema": "Regulação de redes sociais e big techs",
+    "candidato": "lula",
+    "posicao_resumo": "Sancionou em 2025 o Estatuto Digital da Criança e do Adolescente (Lei 15.211). O plano defende \"regulação democrática das redes sociais e das plataformas digitais\" contra desinformação e discurso de ódio, e transparência algorítmica.",
+    "evidencias": [
+      {
+        "titulo": "Lei nº 15.211, de 17 de setembro de 2025 (ECA Digital)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2025-09-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre a proteção de crianças e adolescentes em ambientes digitais (Estatuto Digital da Criança e do Adolescente)."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 16",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "É parte da reafirmação da democracia avançar ainda mais na regulação democrática das redes sociais e das plataformas digitais, de modo a impedir que elas difundam desinformação, acolham campanhas de ódio e outras formas de comunicação nocivas para a democracia."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "tema_id": "previdencia",
+    "tema": "Previdência",
+    "candidato": "lula",
+    "posicao_resumo": "Sancionou em 2023 a lei do Programa de Enfrentamento à Fila da Previdência Social. O plano propõe reestruturar o financiamento da Previdência com fontes diversificadas, contribuições mais flexíveis e cobertura para trabalhadores de plataformas; critica a reforma de 2019.",
+    "evidencias": [
+      {
+        "titulo": "Lei nº 14.724, de 14 de novembro de 2023 (Programa de Enfrentamento à Fila da Previdência Social)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14724.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-11-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "Institui o Programa de Enfrentamento à Fila da Previdência Social (PEFPS)"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 77",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "buscar reestruturar a base de financiamento da Previdência, buscando a diversidade das fontes de custeio."
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 77",
+        "veiculo": "TSE — proposta de governo registrada",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "O golpe contra a Presidenta Dilma e a reforma previdenciária do governo Bolsonaro promoveram uma desorganização que ainda estamos enfrentando."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  }
+]

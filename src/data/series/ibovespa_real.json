@@ -1,0 +1,152 @@
+{
+  "id": "ibovespa_real",
+  "nome": "Ibovespa no fim do ano, em valores reais",
+  "grupo": "A",
+  "unidade": "pontos, corrigidos pelo IPCA",
+  "frequencia": "anual",
+  "agregacao_mandato": "ultimo",
+  "maior_melhor": true,
+  "casas_decimais": 0,
+  "fonte": {
+    "orgao": "B3 (via Ipeadata) e IBGE (IPCA)",
+    "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='GM366_IBVSP366')",
+    "serie_id": "Ipeadata GM366_IBVSP366 deflacionado por SIDRA 1737",
+    "url_humana": "http://www.ipeadata.gov.br/api/odata4/Metadados('GM366_IBVSP366')",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "1994",
+      "valor": 32696.1409
+    },
+    {
+      "periodo": "1995",
+      "valor": 26373.9468
+    },
+    {
+      "periodo": "1996",
+      "valor": 39418.7195
+    },
+    {
+      "periodo": "1997",
+      "valor": 54261.5662
+    },
+    {
+      "periodo": "1998",
+      "valor": 35512.1604
+    },
+    {
+      "periodo": "1999",
+      "valor": 82129.2033
+    },
+    {
+      "periodo": "2000",
+      "valor": 69187.7233
+    },
+    {
+      "periodo": "2001",
+      "valor": 57178.1629
+    },
+    {
+      "periodo": "2002",
+      "valor": 42166.9178
+    },
+    {
+      "periodo": "2003",
+      "valor": 76130.6408
+    },
+    {
+      "periodo": "2004",
+      "valor": 83354.2148
+    },
+    {
+      "periodo": "2005",
+      "valor": 100724.6757
+    },
+    {
+      "periodo": "2006",
+      "valor": 129817.0427
+    },
+    {
+      "periodo": "2007",
+      "valor": 178522.8296
+    },
+    {
+      "periodo": "2008",
+      "valor": 99081.1123
+    },
+    {
+      "periodo": "2009",
+      "valor": 173498.7123
+    },
+    {
+      "periodo": "2010",
+      "valor": 165531.6688
+    },
+    {
+      "periodo": "2011",
+      "valor": 127276.939
+    },
+    {
+      "periodo": "2012",
+      "valor": 129150.8122
+    },
+    {
+      "periodo": "2013",
+      "valor": 103047.0745
+    },
+    {
+      "periodo": "2014",
+      "valor": 94021.6984
+    },
+    {
+      "periodo": "2015",
+      "valor": 73645.2261
+    },
+    {
+      "periodo": "2016",
+      "valor": 96263.6981
+    },
+    {
+      "periodo": "2017",
+      "valor": 118620.7227
+    },
+    {
+      "periodo": "2018",
+      "valor": 131525.7754
+    },
+    {
+      "periodo": "2019",
+      "valor": 166379.3776
+    },
+    {
+      "periodo": "2020",
+      "valor": 163775.8113
+    },
+    {
+      "periodo": "2021",
+      "valor": 130739.4127
+    },
+    {
+      "periodo": "2022",
+      "valor": 129731.2719
+    },
+    {
+      "periodo": "2023",
+      "valor": 151221.6356
+    },
+    {
+      "periodo": "2024",
+      "valor": 129307.486
+    },
+    {
+      "periodo": "2025",
+      "valor": 166129.4078
+    },
+    {
+      "periodo": "2026",
+      "valor": 206912
+    }
+  ],
+  "observacoes": "Fechamento do último pregão de cada ano, multiplicado pela razão entre o IPCA do último mês disponível e o IPCA de dezembro do ano."
+}

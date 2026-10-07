@@ -1,0 +1,79 @@
+{
+  "id": "rendimento_real",
+  "nome": "Rendimento médio real habitual de todos os trabalhos",
+  "grupo": "A",
+  "unidade": "R$ (valores reais do último trimestre, IBGE)",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": true,
+  "casas_decimais": 0,
+  "fonte": {
+    "orgao": "IBGE — PNAD Contínua",
+    "url_api": "https://apisidra.ibge.gov.br/values/t/5436/n1/all/v/5933/p/all/c2/6794",
+    "serie_id": "SIDRA 5436, variável 5933, total",
+    "url_humana": "https://sidra.ibge.gov.br/tabela/5436",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "2012",
+      "valor": 3179.75
+    },
+    {
+      "periodo": "2013",
+      "valor": 3273
+    },
+    {
+      "periodo": "2014",
+      "valor": 3339.25
+    },
+    {
+      "periodo": "2015",
+      "valor": 3296
+    },
+    {
+      "periodo": "2016",
+      "valor": 3228
+    },
+    {
+      "periodo": "2017",
+      "valor": 3280.75
+    },
+    {
+      "periodo": "2018",
+      "valor": 3328.25
+    },
+    {
+      "periodo": "2019",
+      "valor": 3339.75
+    },
+    {
+      "periodo": "2020",
+      "valor": 3391
+    },
+    {
+      "periodo": "2022",
+      "valor": 3232.6667
+    },
+    {
+      "periodo": "2023",
+      "valor": 3363.25
+    },
+    {
+      "periodo": "2024",
+      "valor": 3510.25
+    },
+    {
+      "periodo": "2025",
+      "valor": 3652.5
+    },
+    {
+      "periodo": "2026",
+      "valor": 3766.5
+    }
+  ],
+  "quebras": [
+    "Disponível a partir de 2012 (PNAD Contínua)."
+  ],
+  "observacoes": "Média anual dos trimestres; o IBGE deflaciona a série para o último trimestre divulgado."
+}

@@ -1,0 +1,138 @@
+{
+  "id": "extrema_pobreza",
+  "nome": "Extrema pobreza (abaixo de US$ 3,00 PPC por dia)",
+  "grupo": "B",
+  "unidade": "% da população",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": false,
+  "casas_decimais": 1,
+  "fonte": {
+    "orgao": "Ipea, a partir da PNAD/PNAD Contínua (IBGE)",
+    "url_api": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='PNADS_PERCPOBRE300')",
+    "serie_id": "Ipeadata PNADS_PERCPOBRE300",
+    "url_humana": "http://www.ipeadata.gov.br/api/odata4/Metadados('PNADS_PERCPOBRE300')",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "1995",
+      "valor": 25.0928
+    },
+    {
+      "periodo": "1996",
+      "valor": 25.8198
+    },
+    {
+      "periodo": "1997",
+      "valor": 25.796
+    },
+    {
+      "periodo": "1998",
+      "valor": 24.5552
+    },
+    {
+      "periodo": "1999",
+      "valor": 25.3852
+    },
+    {
+      "periodo": "2001",
+      "valor": 25.5212
+    },
+    {
+      "periodo": "2002",
+      "valor": 23.6798
+    },
+    {
+      "periodo": "2003",
+      "valor": 24.7203
+    },
+    {
+      "periodo": "2004",
+      "valor": 22.5235
+    },
+    {
+      "periodo": "2005",
+      "valor": 19.6268
+    },
+    {
+      "periodo": "2006",
+      "valor": 16.5658
+    },
+    {
+      "periodo": "2007",
+      "valor": 16.1785
+    },
+    {
+      "periodo": "2008",
+      "valor": 13.7274
+    },
+    {
+      "periodo": "2009",
+      "valor": 12.1838
+    },
+    {
+      "periodo": "2011",
+      "valor": 10.3132
+    },
+    {
+      "periodo": "2012",
+      "valor": 8.8424
+    },
+    {
+      "periodo": "2013",
+      "valor": 7.8623
+    },
+    {
+      "periodo": "2014",
+      "valor": 7.024
+    },
+    {
+      "periodo": "2015",
+      "valor": 7.6335
+    },
+    {
+      "periodo": "2016",
+      "valor": 8.935
+    },
+    {
+      "periodo": "2017",
+      "valor": 9.2001
+    },
+    {
+      "periodo": "2018",
+      "valor": 9.4115
+    },
+    {
+      "periodo": "2019",
+      "valor": 9.3728
+    },
+    {
+      "periodo": "2020",
+      "valor": 7.8984
+    },
+    {
+      "periodo": "2021",
+      "valor": 11.1691
+    },
+    {
+      "periodo": "2022",
+      "valor": 7.6479
+    },
+    {
+      "periodo": "2023",
+      "valor": 5.8219
+    },
+    {
+      "periodo": "2024",
+      "valor": 4.7679
+    },
+    {
+      "periodo": "2025",
+      "valor": 4.6252
+    }
+  ],
+  "quebras": [
+    "Linha internacional de pobreza extrema do Banco Mundial (PPC 2021). PNAD anual até 2015; PNAD Contínua desde 2012."
+  ]
+}

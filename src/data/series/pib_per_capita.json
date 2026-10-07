@@ -1,0 +1,148 @@
+{
+  "id": "pib_per_capita",
+  "nome": "PIB per capita (US$ constantes de 2015)",
+  "grupo": "A",
+  "unidade": "US$ de 2015",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": true,
+  "casas_decimais": 0,
+  "fonte": {
+    "orgao": "Banco Mundial — World Development Indicators",
+    "url_api": "https://api.worldbank.org/v2/country/BR/indicator/NY.GDP.PCAP.KD?format=json&per_page=200&date=1990:2026",
+    "serie_id": "NY.GDP.PCAP.KD",
+    "url_humana": "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=BR",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "1994",
+      "valor": 6427.169
+    },
+    {
+      "periodo": "1995",
+      "valor": 6596.3357
+    },
+    {
+      "periodo": "1996",
+      "valor": 6640.727
+    },
+    {
+      "periodo": "1997",
+      "valor": 6764.8584
+    },
+    {
+      "periodo": "1998",
+      "valor": 6687.4952
+    },
+    {
+      "periodo": "1999",
+      "valor": 6621.6368
+    },
+    {
+      "periodo": "2000",
+      "valor": 6817.7842
+    },
+    {
+      "periodo": "2001",
+      "valor": 6823.034
+    },
+    {
+      "periodo": "2002",
+      "valor": 6944.6234
+    },
+    {
+      "periodo": "2003",
+      "valor": 6941.4405
+    },
+    {
+      "periodo": "2004",
+      "valor": 7258.7819
+    },
+    {
+      "periodo": "2005",
+      "valor": 7409.5691
+    },
+    {
+      "periodo": "2006",
+      "valor": 7622.0401
+    },
+    {
+      "periodo": "2007",
+      "valor": 8003.2541
+    },
+    {
+      "periodo": "2008",
+      "valor": 8330.7646
+    },
+    {
+      "periodo": "2009",
+      "valor": 8246.0971
+    },
+    {
+      "periodo": "2010",
+      "valor": 8792.6344
+    },
+    {
+      "periodo": "2011",
+      "valor": 9067.9932
+    },
+    {
+      "periodo": "2012",
+      "valor": 9167.4992
+    },
+    {
+      "periodo": "2013",
+      "valor": 9366.7393
+    },
+    {
+      "periodo": "2014",
+      "valor": 9338.3428
+    },
+    {
+      "periodo": "2015",
+      "valor": 8936.1966
+    },
+    {
+      "periodo": "2016",
+      "valor": 8577.8438
+    },
+    {
+      "periodo": "2017",
+      "valor": 8628.2531
+    },
+    {
+      "periodo": "2018",
+      "valor": 8722.3363
+    },
+    {
+      "periodo": "2019",
+      "valor": 8771.4405
+    },
+    {
+      "periodo": "2020",
+      "valor": 8435.0114
+    },
+    {
+      "periodo": "2021",
+      "valor": 8799.2295
+    },
+    {
+      "periodo": "2022",
+      "valor": 9032.0848
+    },
+    {
+      "periodo": "2023",
+      "valor": 9288.027
+    },
+    {
+      "periodo": "2024",
+      "valor": 9566.7452
+    },
+    {
+      "periodo": "2025",
+      "valor": 9747.9956
+    }
+  ],
+  "observacoes": "Série anual do Banco Mundial em dólares constantes; elimina efeito de câmbio e inflação."
+}

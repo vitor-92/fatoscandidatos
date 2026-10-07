@@ -1,0 +1,402 @@
+{
+  "candidato": "lula",
+  "titulo_documento": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil: um país soberano, democrático, desenvolvido sustentável e criativo",
+  "url_pdf_tse": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+  "url_pagina_tse": "https://dadosabertos.tse.jus.br/dataset/candidatos-2026",
+  "arquivo_local": "research/raw/plano-lula-2026.pdf",
+  "paginas": 84,
+  "temas": [
+    {
+      "tema_id": "economia-regra-fiscal",
+      "tema": "Economia e regra fiscal",
+      "propostas": [
+        {
+          "texto": "manteremos o novo arcabouço fiscal, que controlou o crescimento das despesas sem prejudicar as políticas sociais e permitiu uma redução significativa do déficit primário.",
+          "pagina": 49
+        },
+        {
+          "texto": "O resultado fiscal virá, como fizemos até aqui, da retomada do crescimento econômico, do controle do aumento do gasto primário, investindo na melhoria da eficiência e da qualidade do gasto público, da promoção de justiça tributária e do combate aos privilégios e às distorções.",
+          "pagina": 49
+        },
+        {
+          "texto": "vamos criar as condições para uma redução sustentada das taxas de juros, com inflação controlada e assegurando uma política fiscal responsável.",
+          "pagina": 49
+        },
+        {
+          "texto": "Para isso, vamos elevar a taxa de investimento da economia.",
+          "pagina": 48
+        }
+      ]
+    },
+    {
+      "tema_id": "impostos-ir",
+      "tema": "Impostos e isenção do IR",
+      "propostas": [
+        {
+          "texto": "Aprovamos a reforma tributária do consumo e isentamos de imposto de renda todos os que ganham até R$ 5.000, compromisso assumido na campanha de 2022",
+          "pagina": 19
+        },
+        {
+          "texto": "assegurar tratamento tributário justo na implementação da reforma tributária",
+          "pagina": 57
+        },
+        {
+          "texto": "Ao regulamentar a reforma tributária, vamos, por meio do Imposto Seletivo, desestimular produtos nocivos à saúde.",
+          "pagina": 59
+        },
+        {
+          "texto": "O combate às desigualdades requer justiça tributária, fortalecimento do Estado de bem-estar social, valorização do salário-mínimo, inclusão produtiva, educação, saúde, programas eficientes de transferência de renda.",
+          "pagina": 18
+        }
+      ]
+    },
+    {
+      "tema_id": "estatais-privatizacoes",
+      "tema": "Petrobras, estatais e privatizações",
+      "propostas": [
+        {
+          "texto": "Entendemos que a Petrobras continuará ampliando investimentos em exploração onshore e offshore, para recuperar participação no controle de reservas nacionais",
+          "pagina": 67
+        },
+        {
+          "texto": "A Petrobras deverá retornar ao segmento de distribuição de combustíveis, expandindo sua capacidade de refino e ampliando a atuação da Transpetro para logística de GNL.",
+          "pagina": 67
+        },
+        {
+          "texto": "Continuaremos a atuar para mitigar a volatilidade dos preços internacionais, garantindo que os brasileiros não fiquem expostos a choques externos.",
+          "pagina": 66
+        },
+        {
+          "texto": "Manteremos o ritmo nas concessões rodoviárias e intensificaremos as de ferrovias em duas frentes: leilão de novos projetos e repactuação dos contratos existentes.",
+          "pagina": 53
+        }
+      ]
+    },
+    {
+      "tema_id": "salario-minimo-programas-sociais",
+      "tema": "Salário mínimo e programas sociais",
+      "propostas": [
+        {
+          "texto": "o novo mandato de Lula dará continuidade à política de valorização do salário mínimo como meio estratégico de distribuição de renda, combate à pobreza e promoção do desenvolvimento econômico e social.",
+          "pagina": 74
+        },
+        {
+          "texto": "Por isso, devemos manter, aperfeiçoar e ampliar as políticas de proteção social para quem mais necessita.",
+          "pagina": 18
+        },
+        {
+          "texto": "Aprimoraremos o Programa Pé-de-Meia, para continuar apoiando a juventude em seu processo educacional.",
+          "pagina": 24
+        },
+        {
+          "texto": "O MCMV será mantido e ampliado no próximo mandato, para todas as faixas de renda e preservando seu foco nas famílias de mais baixa renda.",
+          "pagina": 45
+        }
+      ]
+    },
+    {
+      "tema_id": "trabalho-clt",
+      "tema": "Trabalho e CLT",
+      "propostas": [
+        {
+          "texto": "Manteremos nossa ação junto ao Senado Federal para assegurar o fim da escala 6x1 e a redução da jornada de trabalho para 40 horas, sem redução salarial, nos termos aprovados na Câmara dos Deputados.",
+          "pagina": 75
+        },
+        {
+          "texto": "Vamos aprimorar a legislação trabalhista, alterando regras que induzem a precarização das condições de trabalho, os marcos regressivos contidos na legislação, as fraudes presentes em muitas terceirizações, e retomando assistência sindical nas homologações de rescisão do contrato de trabalho.",
+          "pagina": 75
+        },
+        {
+          "texto": "Vamos continuar combatendo a pejotização espúria, com fiscalização, regras que inibam migrações fraudulentas, equiparando responsabilidades administrativas e previdenciárias e fortalecendo a inspeção do trabalho.",
+          "pagina": 74
+        },
+        {
+          "texto": "Reafirmamos nosso compromisso com o fortalecimento da negociação coletiva e com a atualização do sistema sindical de representação coletiva de interesse.",
+          "pagina": 76
+        }
+      ]
+    },
+    {
+      "tema_id": "seguranca-armas",
+      "tema": "Segurança pública e armas",
+      "propostas": [
+        {
+          "texto": "manteremos uma política de controle de armas e munições, fundamental para reduzir a violência e fortalecer uma política democrática de segurança pública.",
+          "pagina": 28
+        },
+        {
+          "texto": "Uma vez aprovada a PEC da Segurança Pública proposta pelo Executivo, criaremos o Ministério da Segurança Pública",
+          "pagina": 30
+        },
+        {
+          "texto": "Fortaleceremos o Programa Brasil Contra o Crime Organizado, lançado em maio de 2026.",
+          "pagina": 27
+        },
+        {
+          "texto": "Fortaleceremos o sistema penitenciário federal, ampliando sua capacidade operacional e de isolamento de lideranças criminosas",
+          "pagina": 28
+        },
+        {
+          "texto": "Ampliaremos o programa de estímulos para uso de câmeras corporais, com padrões nacionais para utilização, gestão e preservação das imagens.",
+          "pagina": 30
+        }
+      ]
+    },
+    {
+      "tema_id": "drogas",
+      "tema": "Drogas",
+      "propostas": [
+        {
+          "texto": "Aprimorar a política de saúde mental para a juventude é um de nossos compromissos, com foco na Política Nacional de Atenção Psicossocial, na redução de danos e na desconstrução de preconceitos nas comunidades escolares e universitárias.",
+          "pagina": 25
+        },
+        {
+          "texto": "Manteremos a estratégia de asfixia financeira do crime organizado por meio de ações articuladas",
+          "pagina": 27
+        }
+      ]
+    },
+    {
+      "tema_id": "aborto",
+      "tema": "Aborto",
+      "propostas": [
+        {
+          "texto": "É preciso ampliar as políticas de proteção às mulheres, combater o machismo, o sexismo e o feminicídio, promover a autonomia econômica, assegurar igualdade de oportunidades e garantir os direitos sexuais e reprodutivos.",
+          "pagina": 21
+        }
+      ]
+    },
+    {
+      "tema_id": "meio-ambiente-amazonia",
+      "tema": "Meio ambiente e Amazônia",
+      "propostas": [
+        {
+          "texto": "No próximo mandato, continuaremos trabalhando para alcançar o desmatamento líquido zero até 2030, meta que reafirmamos.",
+          "pagina": 70
+        },
+        {
+          "texto": "Vamos avançar na destinação das terras públicas para unidades de conservação, territórios indígenas e quilombolas ou assentamentos, e reforçar a regularização fundiária.",
+          "pagina": 70
+        },
+        {
+          "texto": "Continuaremos acompanhando e participando do debate internacional sobre a construção de um mapa do caminho global para longe dos combustíveis fósseis",
+          "pagina": 71
+        },
+        {
+          "texto": "Vamos expandir monitoramento satelital e uso de inteligência artificial no combate a crimes ambientais.",
+          "pagina": 72
+        }
+      ]
+    },
+    {
+      "tema_id": "agro-marco-temporal",
+      "tema": "Agronegócio e marco temporal",
+      "propostas": [
+        {
+          "texto": "Persistiremos, garantindo proteção a seus territórios, com ações para demarcação e desintrusão de terras sempre que necessárias.",
+          "pagina": 20
+        },
+        {
+          "texto": "Continuaremos fortalecendo o crédito rural, ampliando os recursos do Plano Safra e assegurando juros compatíveis com a rentabilidade da atividade agropecuária.",
+          "pagina": 61
+        },
+        {
+          "texto": "Continuaremos a avançar na política de reforma agrária, assentando as famílias acampadas, estruturando os assentamentos e ampliando o acesso ao crédito fundiário.",
+          "pagina": 60
+        },
+        {
+          "texto": "A regularização fundiária, especialmente na região Norte, também é essencial para a segurança jurídica dos produtores rurais e incentivo aos investimentos.",
+          "pagina": 60
+        }
+      ]
+    },
+    {
+      "tema_id": "educacao",
+      "tema": "Educação",
+      "propostas": [
+        {
+          "texto": "Seguiremos com as ações e políticas já pactuadas com os estados e municípios brasileiros para chegarmos à meta de 80% das nossas crianças alfabetizadas na idade certa.",
+          "pagina": 31
+        },
+        {
+          "texto": "O fomento à expansão da educação em tempo integral terá absoluta prioridade no novo mandato.",
+          "pagina": 31
+        },
+        {
+          "texto": "Vamos dar continuidade e fortalecer o Pé-de-Meia.",
+          "pagina": 32
+        },
+        {
+          "texto": "O Piso Nacional do Magistério será mantido",
+          "pagina": 33
+        },
+        {
+          "texto": "No novo mandato, continuaremos a expansão da nossa rede de institutos federais",
+          "pagina": 33
+        }
+      ]
+    },
+    {
+      "tema_id": "saude-sus",
+      "tema": "Saúde e SUS",
+      "propostas": [
+        {
+          "texto": "Uma inovação do programa será incluir exames laboratoriais, de diagnóstico e de monitoramento de condições crônicas de saúde",
+          "pagina": 36
+        },
+        {
+          "texto": "As ações do Agora Tem Especialistas serão ainda mais impulsionadas.",
+          "pagina": 37
+        },
+        {
+          "texto": "Aprimoraremos ainda mais a regulação do acesso à atenção especializada, garantindo maior transparência das filas e utilizando inteligência artificial, com fila única digital e ordenada pelo risco clínico",
+          "pagina": 38
+        },
+        {
+          "texto": "Vamos acelerar os esforços na consolidação do prontuário único do cidadão",
+          "pagina": 35
+        }
+      ]
+    },
+    {
+      "tema_id": "politica-externa",
+      "tema": "Política externa",
+      "propostas": [
+        {
+          "texto": "Seguiremos aprofundando o Mercosul e os espaços de integração regional",
+          "pagina": 80
+        },
+        {
+          "texto": "Manteremos uma política externa universalista e ampliaremos os esforços de cooperação e negociação com todas as regiões do mundo, diversificando nossas parcerias estratégicas.",
+          "pagina": 80
+        },
+        {
+          "texto": "Aprofundaremos a aproximação geopolítica com o BRICS e com o Sul Global, bem como com o G20",
+          "pagina": 81
+        },
+        {
+          "texto": "Continuaremos engajados na reforma das Nações Unidas, especialmente do Conselho de Segurança",
+          "pagina": 81
+        },
+        {
+          "texto": "Faremos firme oposição a qualquer tentativa de subordinar o Brasil a interesses estrangeiros ou de reduzir nosso país a uma posição de dependência geopolítica.",
+          "pagina": 83
+        }
+      ]
+    },
+    {
+      "tema_id": "stf-instituicoes",
+      "tema": "STF e instituições",
+      "propostas": [
+        {
+          "texto": "propomos a continuidade do diálogo permanente com os atores do judiciário, respeitada a autonomia dos Poderes, para estimular o aperfeiçoamento do sistema de Justiça.",
+          "pagina": 16
+        },
+        {
+          "texto": "Vamos dar sequência às medidas de controle e integridade da administração pública e ao combate à corrupção.",
+          "pagina": 18
+        }
+      ]
+    },
+    {
+      "tema_id": "reforma-politica-voto",
+      "tema": "Reforma política e voto",
+      "propostas": [
+        {
+          "texto": "A reforma política e eleitoral é inadiável para superar a dissociação entre a representação política e a composição real da sociedade brasileira",
+          "pagina": 15
+        },
+        {
+          "texto": "É preciso que o tema das emendas parlamentares seja debatido com a sociedade.",
+          "pagina": 16
+        }
+      ]
+    },
+    {
+      "tema_id": "lgbtqia-costumes",
+      "tema": "Direitos LGBTQIA+ e pautas de costumes",
+      "propostas": [
+        {
+          "texto": "Continuaremos a planejar e construir políticas e ações levando em conta as dimensões de gênero, identidade, orientação sexual, étnico-raciais e classe social",
+          "pagina": 23
+        },
+        {
+          "texto": "As ações priorizarão o combate à exploração sexual de crianças e adolescentes, à violência contra mulheres e pessoas LGBTQIAP+, ao racismo",
+          "pagina": 29
+        }
+      ]
+    },
+    {
+      "tema_id": "redes-sociais-big-techs",
+      "tema": "Regulação de redes sociais e big techs",
+      "propostas": [
+        {
+          "texto": "É parte da reafirmação da democracia avançar ainda mais na regulação democrática das redes sociais e das plataformas digitais, de modo a impedir que elas difundam desinformação, acolham campanhas de ódio e outras formas de comunicação nocivas para a democracia.",
+          "pagina": 16
+        },
+        {
+          "texto": "Não recuaremos um passo sequer na proteção digital de crianças e adolescentes, com aprimoramento do ECA Digital",
+          "pagina": 24
+        },
+        {
+          "texto": "Vamos consolidar a transparência algorítmica e a rastreabilidade de conteúdo sintético",
+          "pagina": 55
+        },
+        {
+          "texto": "Propomos a criação de um Conselho Nacional pela Soberania Digital, com participação da sociedade.",
+          "pagina": 17
+        }
+      ]
+    },
+    {
+      "tema_id": "previdencia",
+      "tema": "Previdência",
+      "propostas": [
+        {
+          "texto": "buscar reestruturar a base de financiamento da Previdência, buscando a diversidade das fontes de custeio.",
+          "pagina": 77
+        },
+        {
+          "texto": "Queremos construir mecanismos contributivos mais flexíveis, capazes de acompanhar trajetórias ocupacionais descontínuas e múltiplas",
+          "pagina": 77
+        },
+        {
+          "texto": "Buscaremos inserir na regulação do trabalho mediado por plataforma o financiamento da previdência social",
+          "pagina": 77
+        }
+      ]
+    },
+    {
+      "tema_id": "infraestrutura-logistica",
+      "tema": "Infraestrutura e logística",
+      "propostas": [
+        {
+          "texto": "A nova edição do Novo PAC manterá a articulação dos investimentos públicos e privados em infraestrutura logística, dando sequência a obras públicas e concessões.",
+          "pagina": 53
+        }
+      ]
+    },
+    {
+      "tema_id": "energia",
+      "tema": "Energia",
+      "propostas": [
+        {
+          "texto": "Daremos continuidade aos leilões de transmissão e vamos abrir uma nova fronteira de investimentos em baterias",
+          "pagina": 65
+        }
+      ]
+    },
+    {
+      "tema_id": "habitacao-saneamento",
+      "tema": "Habitação e saneamento",
+      "propostas": [
+        {
+          "texto": "Continuaremos, no próximo mandato, a perseguir o objetivo de apoiar estados e municípios a universalizar acesso à água tratada e ao esgotamento sanitário",
+          "pagina": 46
+        }
+      ]
+    }
+  ],
+  "verificado_em": "2026-10-07",
+  "observacao": "Arquivo BR/2026BR280002542548_01.pdf dentro do ZIP oficial do TSE (SQ_CANDIDATO 280002542548, Luiz Inácio Lula da Silva, PT, nº 13; coligação Brasil Pronto pra Mais). Título lido no índice (p. 3). O DivulgaCandContas retornou HTTP 403 nesta coleta."
+}

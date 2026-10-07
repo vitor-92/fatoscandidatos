@@ -118,7 +118,7 @@ export const DEFINICAO_STATUS = {
 } as const;
 
 export const ROTULO_TIPO_VALOR = {
-  alegado: 'Valor alegado pela acusação',
+  alegado: 'Valor alegado pela acusação ou investigação',
   condenacao_vigente: 'Valor em condenação vigente',
   condenacao_anulada: 'Valor em condenação anulada',
   recuperado: 'Valor recuperado',

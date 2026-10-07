@@ -59,7 +59,7 @@ Formato: `- [ ] ID — tarefa`; ao concluir: `- [x] ID — tarefa (AAAA-MM-DD HH
 ## Fase 5 — QA
 - [x] F5.1 técnico + Lighthouse (2026-10-07 06:00) (check, lint, test, validate, build verdes; Lighthouse em docs/LIGHTHOUSE.md)
 - [x] F5.2 screenshots revisadas (2026-10-07 05:56) (todas as rotas 390/1440 claro/escuro; sem overflow horizontal; correções de eixo, tabelas e rótulos)
-- [ ] F5.3 revisão editorial (0 alta)
+- [x] F5.3 revisão editorial (0 alta) (2026-10-07 07:10; 1ª rodada 21 ALTA, corrigidos; 2ª rodada: 0 ALTA — research/F53-revisao-editorial-rodada2.md)
 - [x] F5.4 code-review, simplify, security-review (2026-10-07 06:15) (code-review medium 2×, correções aplicadas; simplify coberto pela revisão; security-review manual — skill exige origin/HEAD)
 
 ## Fase 6 — Deploy e relatório

@@ -70,7 +70,7 @@ const r1 = eleicao?.primeiro_turno;
           <dl class="mt-3 grid grid-cols-2 gap-2">
             {vals.map(({ g, l }) => (
               <div class:list={['rounded border-l-4 bg-surface-2 px-2 py-1.5', g === 'bolsonaro' ? 'border-flavio' : 'border-lula']}>
-                <dt class="text-xs text-ink-2">{rot[g]}{g === 'lula_3' && l ? ` (até ${l.anosComDado.at(-1)})` : ''}</dt>
+                <dt class="text-xs text-ink-2">{rot[g]}{g === 'lula_3' && l ? ` (até ${l.anosComDado.at(-1)}${l.anosComDado.at(-1) === 2026 ? ', parcial' : ''})` : ''}</dt>
                 <dd class="text-lg font-semibold">{l ? numero(l.principal, s.casas_decimais) : '—'}</dd>
               </div>
             ))}

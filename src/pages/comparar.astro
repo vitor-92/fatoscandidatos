@@ -4,7 +4,9 @@ import PageHeader from '@/components/PageHeader.astro';
 import ComparisonRow from '@/components/ComparisonRow.astro';
 import { posicoes, planos, governos, series, mandatos, dataAtualizacao } from '@/lib/data';
 import { analisar } from '@/lib/indicador';
-import { numero, ROTULO_TEMA, dataCurta } from '@/lib/format';
+import { numero, ROTULO_TEMA, dataCurta, refsFonte } from '@/lib/format';
+import type { Fonte } from '@/lib/schemas';
+const fonteUnica = (fs: Fonte[]) => !fs.some((f) => f.tipo === 'primaria') && new Set(fs.map((f) => f.veiculo)).size < 2;
 import { ROTULO_CURTO } from '@/lib/ordem-series';
 import type { Governo, Posicao } from '@/lib/schemas';
 
@@ -101,11 +103,11 @@ const areas = [...new Set(governos.map((g) => g.area))];
             <ComparisonRow titulo={ROTULO_TEMA[a] ?? a} id={`area-${a}`} esquerdaLabel="Governo Jair Bolsonaro (2019–2022)" direitaLabel="Governos Lula (2003–2010 e 2023–)">
               <ul slot="flavio" class="space-y-2">
                 {bols.length === 0 && <li class="text-ink-2">Nenhum item registrado nesta área.</li>}
-                {bols.map((g) => <li><details><summary class="cursor-pointer">{g.titulo}</summary><div class="mt-1 space-y-1 text-ink-1"><p>{g.resumo}</p>{g.resultado && <p><b>Resultado:</b> {g.resultado}</p>}{g.critica && <p><b>Críticas:</b> {g.critica}</p>}<p class="text-xs text-ink-2">Fontes: {g.fontes.map((f, i) => <>{i > 0 && ' · '}<a href={f.url} rel="noopener nofollow" target="_blank" title={f.titulo}>{f.veiculo}{f.data_publicacao ? `, ${dataCurta(f.data_publicacao)}` : ''}</a></>)}</p></div></details></li>)}
+                {bols.map((g) => <li><details><summary class="cursor-pointer">{g.titulo}</summary><div class="mt-1 space-y-1 text-ink-1"><p>{g.resumo}</p>{g.resultado && <p><b>Resultado:</b> {g.resultado}</p>}{g.critica && <p><b>Críticas:</b> {g.critica}</p>}{g.contestado && g.versoes_conflitantes && <p><b>Versões conflitantes:</b> {refsFonte(g.versoes_conflitantes)}</p>}{fonteUnica(g.fontes) && <p class="text-xs font-medium">Fonte única: informação publicada por um único veículo, sem fonte primária.</p>}<p class="text-xs text-ink-2">Fontes: {g.fontes.map((f, i) => <>{i > 0 && ' · '}<a href={f.url} rel="noopener nofollow" target="_blank" title={f.titulo}>{f.veiculo}{f.data_publicacao ? `, ${dataCurta(f.data_publicacao)}` : ''}</a></>)}</p></div></details></li>)}
               </ul>
               <ul slot="lula" class="space-y-2">
                 {lulas.length === 0 && <li class="text-ink-2">Nenhum item registrado nesta área.</li>}
-                {lulas.map((g) => <li><details><summary class="cursor-pointer"><span class="text-xs font-semibold text-ink-2">{g.governo === 'lula_1' ? 'Lula I' : g.governo === 'lula_2' ? 'Lula II' : 'Lula III'} · </span>{g.titulo}</summary><div class="mt-1 space-y-1 text-ink-1"><p>{g.resumo}</p>{g.resultado && <p><b>Resultado:</b> {g.resultado}</p>}{g.critica && <p><b>Críticas:</b> {g.critica}</p>}<p class="text-xs text-ink-2">Fontes: {g.fontes.map((f, i) => <>{i > 0 && ' · '}<a href={f.url} rel="noopener nofollow" target="_blank" title={f.titulo}>{f.veiculo}{f.data_publicacao ? `, ${dataCurta(f.data_publicacao)}` : ''}</a></>)}</p></div></details></li>)}
+                {lulas.map((g) => <li><details><summary class="cursor-pointer"><span class="text-xs font-semibold text-ink-2">{g.governo === 'lula_1' ? 'Lula I' : g.governo === 'lula_2' ? 'Lula II' : 'Lula III'} · </span>{g.titulo}</summary><div class="mt-1 space-y-1 text-ink-1"><p>{g.resumo}</p>{g.resultado && <p><b>Resultado:</b> {g.resultado}</p>}{g.critica && <p><b>Críticas:</b> {g.critica}</p>}{g.contestado && g.versoes_conflitantes && <p><b>Versões conflitantes:</b> {refsFonte(g.versoes_conflitantes)}</p>}{fonteUnica(g.fontes) && <p class="text-xs font-medium">Fonte única: informação publicada por um único veículo, sem fonte primária.</p>}<p class="text-xs text-ink-2">Fontes: {g.fontes.map((f, i) => <>{i > 0 && ' · '}<a href={f.url} rel="noopener nofollow" target="_blank" title={f.titulo}>{f.veiculo}{f.data_publicacao ? `, ${dataCurta(f.data_publicacao)}` : ''}</a></>)}</p></div></details></li>)}
               </ul>
             </ComparisonRow>
           );

@@ -125,7 +125,7 @@
       },
       {
         "titulo": "Julgamento histórico no TRF4",
-        "veiculo": "MPF (Linha do Tempo PRR4)",
+        "veiculo": "MPF",
         "url": "https://linhadotempo.mpf.mp.br/www/linha-do-tempo-prr4/julgamento-de-lula-no-trf4",
         "tipo": "primaria",
         "data_publicacao": "2018-01-24",
@@ -626,7 +626,7 @@
       }
     ],
     "status": "absolvido",
-    "status_motivo": "Absolvição por insuficiência de provas; a acusação se baseava em delações sem elementos de corroboração.",
+    "status_motivo": "Absolvição por insuficiência de provas, segundo a sentença do juiz Ricardo Leite (10ª Vara Federal em Brasília). O MPF havia pedido a absolvição em setembro de 2017.",
     "status_atualizado_em": "2022-03-15",
     "valores": [],
     "envolvidos_relevantes": [
@@ -636,7 +636,7 @@
       "Edson Ribeiro",
       "Diogo Ferreira"
     ],
-    "contestado": false,
+    "contestado": true,
     "fontes": [
       {
         "titulo": "Juiz absolve Lula e outros acusados em caso de obstrução de Justiça",
@@ -673,9 +673,28 @@
         "data_publicacao": "2016-07-29",
         "data_acesso": "2026-10-07",
         "trecho": "A Justiça Federal no Distrito Federal recebeu denúncia e transformou em réus o ex-presidente Luiz Inácio Lula da Silva, o ex-senador Delcídio do Amaral e mais cinco pessoas por tentativa de obstrução da Lava Jato."
+      },
+      {
+        "titulo": "Juiz absolve Lula e outros acusados em caso de obstrução de Justiça",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2018-07/justica-absolve-lula-e-outros-acusados-em-caso-de-obstrucao-de-justica",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-07-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "De acordo com a acusação, Lula teria feito esforços no sentido de impedir que o ex-diretor da Área Internacional da Petrobras Nestor Cerveró firmasse acordo de delação premiada com a força-tarefa da Operação Lava Jato."
+      },
+      {
+        "titulo": "Juiz absolve Lula e outros acusados em caso de obstrução de Justiça",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2018-07/justica-absolve-lula-e-outros-acusados-em-caso-de-obstrucao-de-justica",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-07-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Enquanto o juiz de Brasília, de forma imparcial, negou valor probatório à delação premiada de Delcídio do Amaral por ausência de elementos de corroboração"
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "versoes_conflitantes": "O MPF acusou Lula de tentar impedir a delação premiada de Nestor Cerveró [fonte 4]. A defesa, em nota do advogado Cristiano Zanin, afirmou que o juiz negou valor probatório à delação de Delcídio do Amaral \"por ausência de elementos de corroboração\" [fonte 5]. O próprio MPF pediu a absolvição em 2017 [fonte 0]."
   },
   {
     "id": "lula-quadrilhao-pt",
@@ -779,7 +798,7 @@
         "tipo": "alegado",
         "brl_nominal": 6000000,
         "ano_referencia": 2017,
-        "descricao": "Valor que, segundo a denúncia, montadoras prometeram a Lula e Gilberto Carvalho, destinado a campanhas do PT, em troca de benefícios ao setor.",
+        "descricao": "Segundo a denúncia do MPF, valor que montadoras prometeram a Lula e a Gilberto Carvalho em troca da edição da MP 471; segundo o Poder360, a vantagem seria destinada à campanha eleitoral do PT.",
         "fonte_idx": 0
       }
     ],
@@ -787,7 +806,7 @@
       "Gilberto Carvalho",
       "Mauro Marcondes"
     ],
-    "contestado": false,
+    "contestado": true,
     "fontes": [
       {
         "titulo": "Lula e Gilberto Carvalho se tornam réus por corrupção passiva",
@@ -824,9 +843,28 @@
         "data_publicacao": "2022-03-15",
         "data_acesso": "2026-10-07",
         "trecho": "Lula, no entanto, foi absolvido em só 3 dos 11 processos mais conhecidos: por suposta obstrução de Justiça envolvendo o silêncio de Nestor Cerveró, por organização criminosa no caso do “Quadrilhão do PT” e na operação Zelotes"
+      },
+      {
+        "titulo": "Por falta de provas, juiz absolve Lula na Operação Zelotes",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/por-falta-de-provas-juiz-absolve-lula-na-operacao-zelotes/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-06-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "A vantagem indevida seria destinada à campanha eleitoral do PT. A moeda de troca seria a edição da MP 471"
+      },
+      {
+        "titulo": "Lula e Gilberto Carvalho se tornam réus por corrupção passiva",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2017-09/justica-federal-denuncia-lula-e-gilberto-carvalho-por-corrupcao-passiva",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-09-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "o advogado Cristiano Zanin, representante de Lula, afirmou que o ex-presidente nunca solicitou, aceitou ou recebeu valores em contrapartida aos seus atos como presidente da República."
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "versoes_conflitantes": "O MPF afirmou que montadoras prometeram R$ 6 milhões a Lula e Gilberto Carvalho em troca de benefícios ao setor [fonte 0]. A defesa afirmou que Lula \"nunca solicitou, aceitou ou recebeu valores em contrapartida aos seus atos como presidente\" [fonte 5]. Nas alegações finais, o próprio MPF pediu a absolvição [fonte 1]."
   },
   {
     "id": "lula-zelotes-cacas-gripen",
@@ -865,7 +903,7 @@
         "tipo": "alegado",
         "brl_nominal": 2500000,
         "ano_referencia": 2016,
-        "descricao": "Valor que, segundo o MPF, Luís Cláudio Lula da Silva (filho) recebeu da empresa Marcondes & Mautoni; a defesa afirma que foi remuneração por trabalhos realizados.",
+        "descricao": "Segundo a denúncia do MPF, valor que Luís Cláudio Lula da Silva (filho) recebeu da empresa Marcondes & Mautoni como vantagem decorrente da promessa de interferência de Lula no governo; a defesa afirma que foi remuneração por trabalhos realizados.",
         "fonte_idx": 0
       }
     ],
@@ -875,7 +913,7 @@
       "Cristina Mautoni"
     ],
     "contestado": true,
-    "versoes_conflitantes": "O MPF afirmou que a promessa de interferência de Lula rendeu vantagens indevidas ao filho [fonte 0]. A defesa afirmou que nem Lula nem o filho participaram da compra dos caças e que Luís Cláudio foi remunerado por trabalhos efetivamente realizados [fonte 0].",
+    "versoes_conflitantes": "O MPF afirmou que a promessa de interferência de Lula rendeu vantagens indevidas ao filho [fonte 3]. A defesa afirmou que nem Lula nem o filho participaram da compra dos caças e que Luís Cláudio foi remunerado por trabalhos efetivamente realizados [fonte 0].",
     "fontes": [
       {
         "titulo": "MPF denuncia ex-presidente Lula e um de seus filhos na Operação Zelotes",
@@ -903,6 +941,15 @@
         "data_publicacao": "2023-02-22",
         "data_acesso": "2026-10-07",
         "trecho": "determinou o encerramento de três ações penais contra o presidente da República, Luiz Inácio Lula da Silva. Elas tratam da aquisição da sede e de doações ao Instituto Lula e de supostas irregularidades na aquisição de caças suecos Saab-Gripen"
+      },
+      {
+        "titulo": "MPF denuncia ex-presidente Lula e um de seus filhos na Operação Zelotes",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2016-12/mpf-denuncia-ex-presidente-lula-e-um-de-seus-filhos-na-operacao-zelotes",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-12-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "O MPF sustenta que a promessa de interferência no governo por parte do ex-presidente Lula (venda de fumaça) rendeu ao seu filho, Luiz Cláudio o recebimento de vantagens indevidas"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -919,7 +966,7 @@
       "tráfico de influência",
       "organização criminosa"
     ],
-    "resumo": "O MPF acusou Lula de atuar junto ao BNDES em favor de obras da Odebrecht em Angola e de receber vantagens por meio da empresa Exergia, de Taiguara Rodrigues dos Santos, e de palestras. Segundo a denúncia, a Odebrecht distribuiu valores que chegariam a R$ 30 milhões aos envolvidos (total do caso). Em 2019 Lula foi absolvido sumariamente da acusação de organização criminosa. Em 1º de setembro de 2020, o TRF1 trancou a ação contra ele por insuficiência probatória.",
+    "resumo": "O MPF acusou Lula de atuar junto ao BNDES em favor de obras da Odebrecht em Angola e de receber vantagens por meio da empresa Exergia, de Taiguara Rodrigues dos Santos, e de palestras. Segundo o MPF, a Odebrecht repassou aos envolvidos valores que, atualizados, passam de R$ 30 milhões; a fonte não informa a parcela atribuída a Lula. Em 2019, Lula foi absolvido sumariamente da acusação de organização criminosa. Em 1º de setembro de 2020, o TRF1 trancou a ação contra ele por insuficiência probatória.",
     "linha_do_tempo": [
       {
         "data": "2016-10-10",
@@ -974,6 +1021,15 @@
         "data_publicacao": "2020-09-01",
         "data_acesso": "2026-10-07",
         "trecho": "Por unanimidade, o juízo da 4ª Turma do Tribunal Regional Federal da 1ª Região decidiu trancar ação penal movida pelo Ministério Público Federal que acusava o ex-presidente Lula de atuar junto ao BNDES para favorecer a Odebrecht em empréstimos para obras em Angola."
+      },
+      {
+        "titulo": "Lula e Marcelo Odebrecht são denunciados por suspeitas em obras em Angola",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2016-10/ex-presidente-lula-e-denunciado-pelo-ministerio-publico-federal",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-10-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "repassou aos envolvidos, de forma dissimulada, valores que, atualizados, passam de R$ 30 milhões"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1169,7 +1225,7 @@
         "tipo": "alegado",
         "brl_nominal": 1131333.12,
         "ano_referencia": 2019,
-        "descricao": "Total que, segundo o MPF, Frei Chico (irmão de Lula) recebeu da Odebrecht em \"mesadas\" de 2003 a 2015, como parte de vantagens oferecidas a Lula.",
+        "descricao": "Segundo a denúncia do MPF, total que Frei Chico (irmão de Lula) recebeu da Odebrecht em \"mesadas\" de 2003 a 2015, como parte de um \"pacote\" de vantagens indevidas oferecidas a Lula.",
         "fonte_idx": 0
       }
     ],
@@ -1196,6 +1252,15 @@
         "data_publicacao": "2020-05-18",
         "data_acesso": "2026-10-07",
         "trecho": "O Tribunal Regional Federal da 3ª Região (TRF-3) rejeitou denúncia da Lava Jato apresentada contra o ex-presidente Lula e seu irmão, Frei Chico, no caso das “mesadas” da Odebrecht."
+      },
+      {
+        "titulo": "Justiça rejeita denúncia contra Lula e Frei Chico na Lava Jato",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/lava-jato/justica-rejeita-denuncia-contra-lula-e-frei-chico-na-lava-jato/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-09-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os pagamentos seriam parte de 1 “ pacote ” de vantagens indevidas oferecidas a Lula, em troca de benefícios obtidos pela construtora junto ao governo federal."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1229,7 +1294,7 @@
     "envolvidos_relevantes": [
       "Guilherme Boulos"
     ],
-    "contestado": false,
+    "contestado": true,
     "fontes": [
       {
         "titulo": "Juíza rejeita denúncia contra Lula em caso de invasão de tríplex",
@@ -1248,9 +1313,19 @@
         "data_publicacao": "2020-09-01",
         "data_acesso": "2026-10-07",
         "trecho": "4) Caso “Invasão do Tríplex”: 6ª Vara Criminal Federal de Santos – Inquérito n.º 50002161-75.2020.4.03.6104 – denúncia sumariamente rejeitada em relação ao ex-presidente Lula."
+      },
+      {
+        "titulo": "Juíza rejeita denúncia contra Lula em caso de invasão de tríplex",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2020-fev-03/juiza-rejeita-denuncia-lula-invasao-triplex2/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-02-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Desde o primeiro momento identificamos que a denúncia não reunia condições mínimas para ser recebida e processada e isso foi reconhecido na decisão proferida hoje pela Justiça Federal de Santos em relação ao ex-presidente”"
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "versoes_conflitantes": "O MPF acusou Lula de instigar a ocupação do triplex [fonte 0]. A defesa, pelo advogado Cristiano Zanin, afirmou que a denúncia \"não reunia condições mínimas para ser recebida e processada\" [fonte 2]."
   },
   {
     "id": "lula-palestras-inquerito",
@@ -1259,7 +1334,7 @@
     "nome": "Inquérito sobre palestras de Lula",
     "orgao": "Justiça Federal do Paraná (Inquérito 5054533-93.2015.4.04.7000)",
     "crimes_imputados": [],
-    "resumo": "Lula foi investigado na Justiça Federal do Paraná em inquérito sobre pagamentos por palestras. Segundo levantamento do Consultor Jurídico de junho de 2021, o inquérito foi arquivado por inexistência de ilicitude. Não foi localizada a decisão nem a data do arquivamento.",
+    "resumo": "Lula foi investigado na Justiça Federal do Paraná em inquérito sobre pagamentos por palestras. Segundo o Consultor Jurídico (junho de 2021), a investigação foi arquivada por inexistência de ilicitude. O status não foi confirmado em fonte primária: não foram localizadas a decisão de arquivamento, a data nem uma segunda fonte independente.",
     "linha_do_tempo": [
       {
         "data": "2021-06-21",
@@ -1268,7 +1343,7 @@
       }
     ],
     "status": "arquivado",
-    "status_motivo": "Inquérito arquivado por inexistência de ilicitude, segundo o Consultor Jurídico. Data da decisão não localizada.",
+    "status_motivo": "Status não confirmado em fonte primária. Segundo o Consultor Jurídico, o inquérito foi arquivado por inexistência de ilicitude; a data da decisão não foi localizada.",
     "status_atualizado_em": "2021-06-21",
     "valores": [],
     "envolvidos_relevantes": [],
@@ -1282,6 +1357,15 @@
         "data_publicacao": "2021-06-21",
         "data_acesso": "2026-10-07",
         "trecho": "Inquérito 5054533-93.2015.4.04.7000 – Palestras de Lula (inexistência de ilicitude)"
+      },
+      {
+        "titulo": "Restam contra Lula três ações em tramitação na Justiça Federal",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2021-jun-21/restam-lula-tres-acoes-tramitacao-justica-federal/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-06-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Também nas investigações conhecidas como \"caso Carta Capital\" e nas que perquiriam ilegalidades no dinheiro recebido pelo ex-presidente por dar palestras através do Instituto Lula."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1293,7 +1377,7 @@
     "nome": "Inquérito sobre repasse da Portugal Telecom ao PT (depoimento de Marcos Valério)",
     "orgao": "Procuradoria da República no DF / Polícia Federal / 10ª Vara Federal Criminal do DF",
     "crimes_imputados": [],
-    "resumo": "Em 2013 foi aberto inquérito com base em depoimento de Marcos Valério, condenado no mensalão, segundo o qual R$ 7 milhões (US$ 7 milhões, segundo o JB) da Portugal Telecom teriam pago dívidas de campanha do PT, em negociação com Lula e Antonio Palocci. Em setembro de 2015 o MPF pediu o arquivamento por não conseguir comprovar os repasses. A 10ª Vara Federal discordou e, em 2017, o MPF desarquivou o inquérito. Não foi localizada decisão posterior.",
+    "resumo": "Em 2013, a Procuradoria da República no DF e a PF abriram inquérito com base em depoimento de Marcos Valério, condenado no mensalão, segundo o qual recursos da Portugal Telecom teriam pago dívidas de campanha do PT, em negociação com Lula e Antonio Palocci. As fontes divergem sobre o valor citado: R$ 7 milhões, segundo a Agência Brasil, e US$ 7 milhões, segundo o Jornal do Brasil. Em setembro de 2015, o MPF pediu o arquivamento por não comprovar os repasses; a 10ª Vara Federal discordou, e em 2017 o MPF desarquivou o inquérito. Não foi localizada informação pública posterior a agosto de 2017 sobre o andamento.",
     "linha_do_tempo": [
       {
         "data": "2013",
@@ -1322,7 +1406,7 @@
       }
     ],
     "status": "investigado",
-    "status_motivo": "Último status localizado: inquérito desarquivado em 2017. Não foi encontrada fonte sobre arquivamento, denúncia ou outra decisão posterior; requer revisão.",
+    "status_motivo": "Último andamento localizado: desarquivamento do inquérito pela Câmara de Combate à Corrupção do MPF, noticiado em 10 de agosto de 2017. Não foi localizada informação pública posterior sobre arquivamento, denúncia ou outra decisão.",
     "status_atualizado_em": "2017-08-10",
     "valores": [],
     "envolvidos_relevantes": [
@@ -1331,7 +1415,7 @@
       "Miguel Horta (Portugal Telecom)"
     ],
     "contestado": true,
-    "versoes_conflitantes": "Marcos Valério afirmou que o repasse foi acertado no Palácio do Planalto na presença de Lula e Palocci [fonte 0]. Lula e Miguel Horta negaram os repasses em depoimento [fonte 0]. A Procuradoria afirmou em 2015 que as investigações não comprovaram os desembolsos [fonte 0].",
+    "versoes_conflitantes": "Marcos Valério afirmou que o repasse foi acertado no Palácio do Planalto na presença de Lula e Palocci [fonte 0]. Lula e Miguel Horta negaram os repasses em depoimento [fonte 0]. A Procuradoria afirmou em 2015 que as investigações não comprovaram os desembolsos [fonte 0]. O valor citado diverge entre as fontes: US$ 7 milhões no Jornal do Brasil [fonte 0] e R$ 7 milhões na Agência Brasil [fonte 2].",
     "fontes": [
       {
         "titulo": "MPF arquiva último inquérito sobre Lula no Mensalão",
@@ -1350,6 +1434,15 @@
         "data_publicacao": "2017-08-10",
         "data_acesso": "2026-10-07",
         "trecho": "A Câmara de Combate à Corrupção do Ministério Público Federal (MPF) decidiu desarquivar inquérito contra o ex-presidente Luiz Inácio Lula da Silva, relacionado ao mensalão, que tem como base depoimento dado no final de 2012 pelo publicitário Marcos Valério."
+      },
+      {
+        "titulo": "MPF desarquiva inquérito contra Lula ligado ao mensalão",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2017-08/mpf-desarquiva-inquerito-contra-lula-ligado-ao-mensalao",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-08-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em uma delas, afirmou que R$ 7 milhões da empresa Portugal Telecom haviam sido canalizados para pagar dívidas eleitorais do PT."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1405,7 +1498,7 @@
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Lula não foi denunciado na Ação Penal 470. Segundo o g1 (15/08/2012), a PGR informou que não o incluiu na denúncia por não ter encontrado evidência de envolvimento, e o STF negou pedidos da defesa de Roberto Jefferson para incluí-lo como réu (2008, 2010 e 2012). A investigação posterior baseada em depoimento de Marcos Valério está registrada como caso pessoal separado.",
     "status_atualizado_em": "2015-09-26",
-    "status_envolvidos": "José Dirceu: condenado_transito_em_julgado (7 anos e 11 meses por corrupção ativa; absolvido de quadrilha em 27/02/2014). José Genoino: condenado_transito_em_julgado (4 anos e 8 meses); pena extinta por indulto em 04/03/2015. Delúbio Soares: condenado_transito_em_julgado (6 anos e 8 meses). Marcos Valério: condenado_transito_em_julgado (40 anos, segundo a Agência Brasil em 2014).",
+    "status_envolvidos": "José Dirceu: condenado com trânsito em julgado a 7 anos e 11 meses por corrupção ativa; absolvido do crime de quadrilha em 27 de fevereiro de 2014. José Genoino: condenado com trânsito em julgado a 4 anos e 8 meses; pena extinta por indulto em 4 de março de 2015. Delúbio Soares: condenado com trânsito em julgado a 6 anos e 8 meses. Marcos Valério: condenado com trânsito em julgado a 40 anos, segundo a Agência Brasil (2014).",
     "valores": [],
     "envolvidos_relevantes": [
       "José Dirceu",
@@ -1514,7 +1607,7 @@
       "organização criminosa",
       "cartel"
     ],
-    "resumo": "A Lava Jato investigou desvios em contratos da Petrobras com empreiteiras. Em 2015 a Petrobras reconheceu perda de R$ 6,2 bilhões, calculada como 3% de contratos com 27 empresas do cartel entre 2004 e 2012. Acordos de leniência no Paraná devolveram mais de R$ 6 bilhões até 2021. Desde 2021, o STF anulou condenações de José Dirceu, Antonio Palocci e João Vaccari Neto, entre outras.",
+    "resumo": "A Lava Jato investigou desvios em contratos da Petrobras com empreiteiras. Em 2015, a Petrobras reconheceu no balanço de 2014 perda de R$ 6,2 bilhões com desvios (baixa contábil da empresa, não valor de denúncia), calculada como 3% de contratos com 27 empresas do cartel entre 2004 e 2012. Acordos de leniência no Paraná devolveram mais de R$ 6 bilhões até 2021. Desde 2021, o STF anulou condenações de José Dirceu, Antonio Palocci e João Vaccari Neto, entre outras.",
     "linha_do_tempo": [
       {
         "data": "2015-04-22",
@@ -1560,15 +1653,8 @@
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Registro de contexto do esquema e dos envolvidos. As ações em que Lula foi pessoalmente réu (triplex, sítio, Instituto Lula, doações e outras) estão em casos próprios.",
     "status_atualizado_em": "2025-08-15",
-    "status_envolvidos": "José Dirceu: condenacao_anulada em 28/10/2024 (suspeição de Moro); processos encerrados por prescrição no STJ em 17/12/2024. Antonio Palocci: condenacao_anulada (decisão de Toffoli mantida pela 2ª Turma em 15/08/2025); acordo de delação mantido. João Vaccari Neto: condenacao_anulada em 19/12/2023 no processo de 24 anos (incompetência; remetido à Justiça Eleitoral do DF).",
+    "status_envolvidos": "José Dirceu: a condenação foi anulada em 28 de outubro de 2024 (suspeição de Sergio Moro), e o STJ encerrou os processos por prescrição em 17 de dezembro de 2024. Antonio Palocci: a condenação foi anulada (decisão de Dias Toffoli mantida pela 2ª Turma do STF em 15 de agosto de 2025); o acordo de delação foi mantido. João Vaccari Neto: a condenação de 24 anos foi anulada em 19 de dezembro de 2023, por incompetência da 13ª Vara de Curitiba, e o caso foi remetido à Justiça Eleitoral do DF.",
     "valores": [
-      {
-        "tipo": "alegado",
-        "brl_nominal": 6200000000,
-        "ano_referencia": 2014,
-        "descricao": "Perda com desvios reconhecida pela Petrobras no balanço de 2014 (3% de contratos com 27 empresas do cartel entre 2004 e 2012, por metodologia baseada nas investigações do MPF). Valor total do esquema; não atribuído a nenhuma pessoa.",
-        "fonte_idx": 0
-      },
       {
         "tipo": "recuperado",
         "brl_nominal": 6067115175.27,
@@ -1676,7 +1762,7 @@
       "organização criminosa",
       "lavagem de capitais"
     ],
-    "resumo": "Em 23 de abril de 2025, PF e CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em aposentadorias e pensões. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III; nem todo o valor é ilegal, segundo a CGU. Os descontos anuais passaram de R$ 604 milhões (2019) para R$ 2,8 bilhões (2024).",
+    "resumo": "Em 23 de abril de 2025, PF e CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em aposentadorias e pensões. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III; segundo os investigadores, parte desse montante pode ter sido descontada ilegalmente, ou seja, nem todo o valor é irregular. Os descontos anuais passaram de R$ 604 milhões (2019) para R$ 2,8 bilhões (2024).",
     "linha_do_tempo": [
       {
         "data": "2023",
@@ -1712,16 +1798,8 @@
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Lula não figura como investigado nas fontes consultadas. As irregularidades começaram em 2019 (governo Bolsonaro) e prosseguiram no governo Lula III, segundo a investigação citada pela Agência Brasil.",
     "status_atualizado_em": "2026-09-18",
-    "status_envolvidos": "Entidades associativas, dirigentes e servidores do INSS: investigados (seis servidores afastados em 23/04/2025). Alessandro Stefanutto (ex-presidente do INSS): afastado do cargo em abril de 2025. Carlos Lupi: deixou o ministério em 02/05/2025 e declarou não ter sido citado nas investigações. Fábio Luís Lula da Silva: ver caso próprio (escopo família e entorno).",
-    "valores": [
-      {
-        "tipo": "bloqueado",
-        "brl_nominal": 1000000000,
-        "ano_referencia": 2025,
-        "descricao": "Ordens de sequestro de bens de \"mais de R$ 1 bilhão\" na deflagração da operação.",
-        "fonte_idx": 0
-      }
-    ],
+    "status_envolvidos": "Entidades associativas, dirigentes e servidores do INSS: investigados (seis servidores afastados em 23 de abril de 2025). Alessandro Stefanutto (ex-presidente do INSS): afastado do cargo em abril de 2025. Carlos Lupi: deixou o ministério em 2 de maio de 2025 e declarou não ter sido citado nas investigações. Fábio Luís Lula da Silva: ver caso próprio (escopo família e entorno).",
+    "valores": [],
     "envolvidos_relevantes": [
       "Antônio Carlos Camilo Antunes (\"Careca do INSS\")",
       "Alessandro Stefanutto",
@@ -1773,6 +1851,15 @@
         "data_publicacao": "2026-09-18",
         "data_acesso": "2026-10-07",
         "trecho": "enquanto mais de 4,1 milhões de devoluções, equivalentes a aproximadamente R$ 2,83 bilhões, tiveram confirmação de saque."
+      },
+      {
+        "titulo": "Desconto ilegal terá que ser restituído a aposentados, dizem ministros",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/desconto-ilegal-tera-que-ser-restituido-aposentados-dizem-ministros",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Parte deste montante pode ter sido deduzida ilegalmente dos benefícios pagos a aposentados e pensionistas por um grupo de ao menos 11 entidades que são alvo da operação deflagrada pela manhã."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1818,7 +1905,7 @@
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "O presidente Lula não é investigado nesses inquéritos; os investigados são o filho e pessoas próximas.",
     "status_atualizado_em": "2026-08-21",
-    "status_envolvidos": "Fábio Luís Lula da Silva: investigado (três inquéritos no STF, 2026). Marco Aurélio Santana Ribeiro (ex-chefe de gabinete de Lula, deixou o cargo em 21/07/2026): alvo do 3º inquérito. Relatório da CPMI do INSS que pedia o indiciamento de Lulinha foi rejeitado pela comissão em 2026.",
+    "status_envolvidos": "Fábio Luís Lula da Silva: investigado (três inquéritos no STF, 2026). Marco Aurélio Santana Ribeiro (ex-chefe de gabinete de Lula, deixou o cargo em 21 de julho de 2026): alvo do 3º inquérito. Relatório da CPMI do INSS que pedia o indiciamento de Lulinha foi rejeitado pela comissão em 2026.",
     "valores": [],
     "envolvidos_relevantes": [
       "Fábio Luís Lula da Silva",
@@ -1872,17 +1959,12 @@
         "data": "2025-04-08",
         "evento": "A PGR apresenta denúncia ao STF; Juscelino Filho pede demissão do Ministério das Comunicações.",
         "fonte_idx": 0
-      },
-      {
-        "data": "2025-04",
-        "evento": "Segundo a CNN, a denúncia deveria ser julgada pelo STF até junho de 2025.",
-        "fonte_idx": 2
       }
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Lula não é parte. Os fatos imputados são anteriores à nomeação de Juscelino Filho como ministro, do período em que era deputado federal.",
     "status_atualizado_em": "2025-04-08",
-    "status_envolvidos": "Juscelino Filho: denunciado em 08/04/2025 (fatos do mandato de deputado). Não foi localizada nesta pesquisa decisão do STF sobre o recebimento da denúncia.",
+    "status_envolvidos": "Juscelino Filho: foi denunciado em 8 de abril de 2025 (fatos do mandato de deputado). Até 7 de outubro de 2026, não foi localizada decisão do STF sobre o recebimento da denúncia.",
     "valores": [],
     "envolvidos_relevantes": [
       "Juscelino Filho",

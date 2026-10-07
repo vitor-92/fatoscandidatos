@@ -12,7 +12,7 @@
     "fontes": [
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -49,7 +49,7 @@
     "fontes": [
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -87,7 +87,7 @@
       },
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -154,7 +154,7 @@
     "fontes": [
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -162,7 +162,7 @@
       },
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -192,7 +192,7 @@
       },
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -215,7 +215,7 @@
     "fontes": [
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -245,7 +245,7 @@
     "fontes": [
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -283,7 +283,7 @@
     "fontes": [
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -321,7 +321,7 @@
     "fontes": [
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -354,7 +354,7 @@
     "tema": "instituicoes",
     "titulo": "Eleito deputado federal constituinte por São Paulo em 1986",
     "resumo": "Em 1986, Lula foi eleito deputado federal por São Paulo com 651.763 votos, a maior votação do país para o cargo naquele ano. Tomou posse em 1º de fevereiro de 1987, integrou a Assembleia Nacional Constituinte como titular da Comissão de Sistematização e foi líder do PT em 1987 e 1988.",
-    "data_inicio": "1987-02-01",
+    "data_inicio": "1986",
     "data_fim": "1991-01-31",
     "contestado": false,
     "fontes": [
@@ -407,7 +407,7 @@
       },
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -423,7 +423,7 @@
       },
       {
         "titulo": "Votação nominal por UF — Eleições 1989 (arquivo votacao_candidato_uf_1989)",
-        "veiculo": "TSE — Portal de Dados Abertos",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_uf/votacao_candidato_uf_1989.zip",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -440,10 +440,18 @@
     "categoria": "carreira",
     "tema": "instituicoes",
     "titulo": "Perdeu a eleição presidencial de 1994 para FHC no 1º turno",
-    "resumo": "Em 1994, Lula obteve 27% dos votos válidos e ficou em segundo lugar; Fernando Henrique Cardoso (PSDB) foi eleito no 1º turno com 54,3%, segundo levantamento da Folhapress.",
+    "resumo": "Em 3 de outubro de 1994, Lula (PT) obteve 27,04% dos votos válidos e ficou em segundo lugar; Fernando Henrique Cardoso (PSDB) foi eleito no 1º turno com 54,28%. Os percentuais foram calculados com o arquivo oficial de votação do TSE; a Folhapress publicou os mesmos resultados arredondados (27% e 54,3%).",
     "data_inicio": "1994-10-03",
     "contestado": false,
     "fontes": [
+      {
+        "titulo": "Votação por município e zona — Eleições 1994 (arquivo votacao_candidato_munzona_1994, presidente, 1º turno)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_1994.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"03/10/1994\";\"F\";\"MG\";\"BR\";\"BRASIL\";40711;\"ARANTINA\";-3;1;\"Presidente\";28010001311652;13;\"LUIZ INACIO LULA DA SILVA\""
+      },
       {
         "titulo": "Lula tem pior percentual de votos em 1º turno desde 1998",
         "veiculo": "Estado de Minas (Folhapress)",
@@ -455,7 +463,7 @@
       },
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -471,7 +479,8 @@
         "trecho": "Lula foi derrotado no 1º turno em 1994 e 1998. Fernando Henrique Cardoso (PSDB) venceu nas duas ocasiões."
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "detalhes": "Percentuais calculados pela soma das linhas de presidente (1º turno) do arquivo `votacao_candidato_munzona_1994_BR.csv` do TSE: 17.112.255 votos para Lula e 34.350.217 para FHC, de 63.285.633 votos nominais válidos."
   },
   {
     "id": "lula-eleicao-1998-derrota",
@@ -480,10 +489,18 @@
     "categoria": "carreira",
     "tema": "instituicoes",
     "titulo": "Perdeu a eleição presidencial de 1998 para FHC no 1º turno",
-    "resumo": "Em 1998, Lula obteve 31,71% dos votos válidos e ficou em segundo lugar; Fernando Henrique Cardoso (PSDB) foi reeleito no 1º turno com 53,06%, segundo levantamento da Folhapress.",
+    "resumo": "Em 4 de outubro de 1998, Lula (PT) obteve 21.475.211 votos (31,71% dos válidos) e ficou em segundo lugar; Fernando Henrique Cardoso (PSDB) foi reeleito no 1º turno com 35.936.382 votos (53,06%), segundo a soma do arquivo oficial de votação do TSE.",
     "data_inicio": "1998-10-04",
     "contestado": false,
     "fontes": [
+      {
+        "titulo": "Votação por município e zona — Eleições 1998 (arquivo votacao_candidato_munzona_1998, presidente, 1º turno)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_1998.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"04/10/1998\";\"F\";\"AC\";\"BR\";\"BRASIL\";\"01120\";\"ACRELANDIA\";8;1;\"Presidente\";280002801000131;13;\"LUIZ INÁCIO LULA DA SILVA\";\"LULA\""
+      },
       {
         "titulo": "Lula tem pior percentual de votos em 1º turno desde 1998",
         "veiculo": "Estado de Minas (Folhapress)",
@@ -503,7 +520,8 @@
         "trecho": "Lula foi derrotado no 1º turno em 1994 e 1998. Fernando Henrique Cardoso (PSDB) venceu nas duas ocasiões."
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "detalhes": "Totais calculados pela soma das linhas de presidente (1º turno) do arquivo `votacao_candidato_munzona_1998_BRASIL.csv` do TSE (67.722.303 votos nominais válidos). Os percentuais coincidem com os publicados pela Folhapress."
   },
   {
     "id": "lula-eleicao-2002-vitoria",
@@ -518,7 +536,7 @@
     "fontes": [
       {
         "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -560,7 +578,7 @@
         "titulo": "Lula é reeleito, mas quase 1/4 dos eleitores não vota",
         "veiculo": "Agência Câmara",
         "url": "https://www.camara.leg.br/noticias/91042-lula-e-reeleito-mas-quase-1-4-dos-eleitores-nao-vota/",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2006-10-29",
         "data_acesso": "2026-10-07",
         "trecho": "O presidente Luiz Inácio Lula da Silva, da coligação PT-PCdoB e PRB, foi eleito para um segundo mandato com mais de 58,1 milhões de votos (60,8% dos votos válidos) contra 37,4 milhões (39,2%) atribuídos ao ex-governador Geraldo Alckmin, da coligação PSDB-PFL."
@@ -632,7 +650,7 @@
         "titulo": "TSE conclui totalização de votos pouco depois da meia-noite",
         "veiculo": "Agência Brasil",
         "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2022-10/tse-conclui-totalizacao-de-votos-pouco-depois-da-meia-noite",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2022-10-31",
         "data_acesso": "2026-10-07",
         "trecho": "Com o fim da contagem, o ex-presidente Luiz Inácio Lula da Silva foi eleito pela terceira vez para a Palácio do Planalto. Ele recebeu 60.345.999 de votos (50,90% dos votos válidos). O presidente Jair Bolsonaro, que tentava a reeleição, recebeu 58.206.354 votos (49,10% dos vo"
@@ -665,7 +683,7 @@
     "categoria": "eleicao_2026",
     "tema": "instituicoes",
     "titulo": "Registrou candidatura à reeleição em 8 de agosto de 2026",
-    "resumo": "Lula registrou candidatura à Presidência pelo PT em 8 de agosto de 2026, com o número 13 e Geraldo Alckmin (PSB) como vice. Concorre pela coligação Brasil Pronto pra Mais (PSB, PDT, Federação Brasil da Esperança e Federação Psol-Rede). O registro consta como deferido e declarou R$ 4,8 milhões em bens.",
+    "resumo": "Lula registrou candidatura à Presidência pelo PT em 8 de agosto de 2026, com o número 13 e Geraldo Alckmin (PSB) como vice. Concorre pela coligação Brasil Pronto pra Mais (PSB, PDT, Federação Brasil da Esperança e Federação PSOL REDE). O registro consta como deferido e declarou R$ 4,8 milhões em bens.",
     "data_inicio": "2026-08-08",
     "contestado": false,
     "fontes": [
@@ -738,7 +756,7 @@
         "titulo": "Flávio e Lula vão disputar 2º turno para presidente da República",
         "veiculo": "Agência Brasil",
         "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/flavio-e-lula-vao-disputar-2o-turno-para-presidente-da-republica",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "Flávio terminou a apuração em primeiro lugar, com 47,03% dos votos válidos, o equivalente a 56.103.033 votos. Lula ficou em segundo, com 45,16%, ou 53.870.724 votos. Até às 23h21, 99,99% das urnas haviam sido totalizadas."
@@ -768,7 +786,7 @@
     "fontes": [
       {
         "titulo": "Lei nº 10.689, de 13 de junho de 2003",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.689.htm",
         "tipo": "primaria",
         "data_publicacao": "2003-06-13",
@@ -777,7 +795,7 @@
       },
       {
         "titulo": "Lei nº 10.836, de 9 de janeiro de 2004",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.836.htm",
         "tipo": "primaria",
         "data_publicacao": "2004-01-09",
@@ -800,7 +818,7 @@
     "fontes": [
       {
         "titulo": "Lei nº 10.836, de 9 de janeiro de 2004",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.836.htm",
         "tipo": "primaria",
         "data_publicacao": "2004-01-09",
@@ -818,7 +836,7 @@
       },
       {
         "titulo": "Medida Provisória nº 132, de 20 de outubro de 2003",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/mpv/antigas_2003/132.htm",
         "tipo": "primaria",
         "data_publicacao": "2003-10-20",
@@ -841,7 +859,7 @@
     "fontes": [
       {
         "titulo": "Lei nº 11.096, de 13 de janeiro de 2005",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11096.htm",
         "tipo": "primaria",
         "data_publicacao": "2005-01-13",
@@ -873,7 +891,7 @@
     "fontes": [
       {
         "titulo": "Decreto nº 6.096, de 24 de abril de 2007",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6096.htm",
         "tipo": "primaria",
         "data_publicacao": "2007-04-24",
@@ -905,7 +923,7 @@
     "fontes": [
       {
         "titulo": "Lei nº 11.892, de 29 de dezembro de 2008",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11892.htm",
         "tipo": "primaria",
         "data_publicacao": "2008-12-29",
@@ -936,7 +954,7 @@
     "fontes": [
       {
         "titulo": "Decreto nº 4.873, de 11 de novembro de 2003",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/decreto/2003/d4873.htm",
         "tipo": "primaria",
         "data_publicacao": "2003-11-11",
@@ -961,13 +979,13 @@
     "categoria": "realizacao",
     "tema": "infraestrutura",
     "titulo": "Decreto 6.025/2007 instituiu o Programa de Aceleração do Crescimento",
-    "resumo": "Em 22 de janeiro de 2007, Lula assinou o Decreto 6.025, que instituiu o PAC, com estímulo ao investimento privado e ampliação do investimento público em infraestrutura. Segundo a coordenadora do programa, Miriam Belchior (dez/2010), 82% das ações previstas para terminar em 2010 foram concluídas (R$ 444 bilhões); 18% (R$ 97,8 bilhões) ficaram para os anos seguintes.",
+    "resumo": "Em 22 de janeiro de 2007, Lula assinou o Decreto 6.025, que instituiu o PAC, com estímulo ao investimento privado e ampliação do investimento público em infraestrutura. Em balanço do próprio governo (dezembro de 2010), a coordenadora do programa, Miriam Belchior, informou que 82% das ações previstas para terminar em 2010 foram concluídas (R$ 444 bilhões) e que 18% (R$ 97,8 bilhões) ficaram para os anos seguintes.",
     "data_inicio": "2007-01-22",
     "contestado": false,
     "fontes": [
       {
         "titulo": "Decreto nº 6.025, de 22 de janeiro de 2007",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6025.htm",
         "tipo": "primaria",
         "data_publicacao": "2007-01-22",
@@ -993,13 +1011,13 @@
     "categoria": "realizacao",
     "tema": "infraestrutura",
     "titulo": "Lei 11.977/2009 criou o programa Minha Casa, Minha Vida",
-    "resumo": "Em 7 de julho de 2009, Lula sancionou a Lei 11.977, conversão da MP 459/2009, que criou o Minha Casa, Minha Vida, com subsídios para moradias de famílias de baixa renda. Segundo a Caixa (Agência Estado, fev/2011), o programa contratou 1 milhão de unidades de 2009 até o início de 2011, com R$ 51,31 bilhões em operações.",
+    "resumo": "Em 7 de julho de 2009, Lula sancionou a Lei 11.977, conversão da MP 459/2009, que criou o Minha Casa, Minha Vida, com subsídios para moradias de famílias de baixa renda. Segundo a Caixa (Agência Estado, fev/2011), o programa contratou 1 milhão de unidades de 2009 até fevereiro de 2011, com R$ 51,31 bilhões em operações.",
     "data_inicio": "2009-07-07",
     "contestado": false,
     "fontes": [
       {
         "titulo": "Lei nº 11.977, de 7 de julho de 2009",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11977.htm",
         "tipo": "primaria",
         "data_publicacao": "2009-07-07",
@@ -1031,7 +1049,7 @@
     "fontes": [
       {
         "titulo": "Lei nº 12.351, de 22 de dezembro de 2010",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12351.htm",
         "tipo": "primaria",
         "data_publicacao": "2010-12-22",
@@ -1040,7 +1058,7 @@
       },
       {
         "titulo": "Lei nº 12.351, de 22 de dezembro de 2010",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12351.htm",
         "tipo": "primaria",
         "data_publicacao": "2010-12-22",
@@ -1074,7 +1092,7 @@
         "titulo": "Brazil to anticipate IMF payment",
         "veiculo": "Agência Brasil",
         "url": "https://memoria.ebc.com.br/agenciabrasil//noticia/2005-12-13/brazil-anticipate-imf-payment",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2005-12-13",
         "data_acesso": "2026-10-07",
         "trecho": "Minister of Finance, Antonio Palocci, has announced that Brazil will anticipate the payment of an International Monetary Fund loan of US$15.5 billion, which will mean an economy of around US$900 million in interest payments."
@@ -1088,9 +1106,9 @@
     "escopo": "pessoal",
     "categoria": "realizacao",
     "tema": "economia",
-    "titulo": "Reservas internacionais passaram de US$ 37,8 bi a US$ 288,6 bi",
+    "titulo": "Reservas internacionais passaram de US$ 37,8 bi a US$ 288,6 bi (2002–2010)",
     "resumo": "As reservas internacionais do Brasil passaram de US$ 37,8 bilhões em dezembro de 2002 para US$ 288,6 bilhões em dezembro de 2010, segundo a série 3546 do Banco Central. O período coincidiu com alta dos preços internacionais de commodities: segundo estudo da ONU, os preços reais de energia e metais mais que dobraram de 2003 a 2008.",
-    "data_inicio": "2002-12",
+    "data_inicio": "2003-01",
     "data_fim": "2010-12",
     "contestado": false,
     "fontes": [
@@ -1135,7 +1153,7 @@
     "fontes": [
       {
         "titulo": "Lei nº 10.820, de 17 de dezembro de 2003",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.820.htm",
         "tipo": "primaria",
         "data_publicacao": "2003-12-17",
@@ -1144,7 +1162,7 @@
       },
       {
         "titulo": "Lei nº 10.820, de 17 de dezembro de 2003",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.820.htm",
         "tipo": "primaria",
         "data_publicacao": "2003-12-17",
@@ -1160,19 +1178,28 @@
     "escopo": "pessoal",
     "categoria": "realizacao",
     "tema": "social",
-    "titulo": "FAO apontou em 2014 a saída do Brasil do Mapa da Fome",
-    "resumo": "Relatório da FAO divulgado em 16 de setembro de 2014, no governo Dilma Rousseff, indicou que a população em subalimentação no Brasil caiu 82% de 2002 a 2013, período que inclui os dois mandatos de Lula, e ficou abaixo de 5%. O país voltou ao Mapa da Fome no triênio 2018–2020, segundo o Jornal do Brasil.",
-    "data_inicio": "2014-09-16",
+    "titulo": "Relatório da FAO de 2014 apontou subalimentação abaixo de 5% no Brasil",
+    "resumo": "O relatório SOFI 2014 da FAO, divulgado em setembro de 2014, no governo Dilma Rousseff, registrou que a proporção de subalimentados no Brasil caiu de 10,7% da população em 2000–2002 para menos de 5% em 2004–2006. Segundo a FAO, o avanço se acelerou quando o combate à fome passou ao centro da agenda política, com o Fome Zero, em 2003. O Brasil saiu do Mapa da Fome em 2014 e voltou a ele no triênio 2018–2020, segundo o Instituto Humanitas Unisinos e o Jornal do Brasil.",
+    "data_inicio": "2014-09",
     "contestado": false,
     "fontes": [
       {
-        "titulo": "Brasil sai do Mapa da Fome, segundo FAO/ONU",
-        "veiculo": "Prefeitura de São Paulo",
-        "url": "https://prefeitura.sp.gov.br/web/desenvolvimento/w/noticias/180790",
-        "tipo": "secundaria",
-        "data_publicacao": "2014-09-16",
+        "titulo": "The State of Food Insecurity in the World 2014",
+        "veiculo": "FAO (Organização das Nações Unidas para a Alimentação e a Agricultura)",
+        "url": "https://www.fao.org/3/i4030e/i4030e.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2014-09",
         "data_acesso": "2026-10-07",
-        "trecho": "De 2002 a 2013, caiu em 82% a população de brasileiros considerados em situação de subalimentação."
+        "trecho": "The proportion of undernourished people fell from 10.7 percent of the population in 2000–02 to less than 5 percent in 2004–06."
+      },
+      {
+        "titulo": "The State of Food Insecurity in the World 2014",
+        "veiculo": "FAO (Organização das Nações Unidas para a Alimentação e a Agricultura)",
+        "url": "https://www.fao.org/3/i4030e/i4030e.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2014-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Progress towards these internationally established targets was accelerated when ending hunger was put at the centre of Brazil's political agenda."
       },
       {
         "titulo": "Revista destaca risco do Brasil voltar ao Mapa da Fome",
@@ -1237,94 +1264,14 @@
     "verificado_em": "2026-10-07"
   },
   {
-    "id": "lula-prisao-2018",
+    "id": "lula-direitos-politicos-2021",
     "candidato": "lula",
     "escopo": "pessoal",
     "categoria": "carreira",
     "tema": "instituicoes",
-    "titulo": "Foi preso em 7 de abril de 2018 na Lava Jato",
-    "resumo": "Em 7 de abril de 2018, Lula se entregou à Polícia Federal em São Bernardo do Campo e foi levado à PF em Curitiba para cumprir pena de 12 anos e 1 mês no caso do triplex do Guarujá, confirmada em 2ª instância. A ordem foi do então juiz Sergio Moro. Fato processual; mérito na seção jurídica.",
-    "data_inicio": "2018-04-07",
-    "contestado": false,
-    "fontes": [
-      {
-        "titulo": "Prisão de Lula em Curitiba completa 5 anos; e Lava Jato agoniza",
-        "veiculo": "SBT News",
-        "url": "https://sbtnews.sbt.com.br/noticia/brasil/244387-prisao-de-lula-em-curitiba-completa-5-anos-e-lava-jato-agoniza",
-        "tipo": "secundaria",
-        "data_acesso": "2026-10-07",
-        "trecho": "na cela especial montada na sede da Superintendência da Polícia Federal, no Paraná, para cumprir a pena de 12 anos e 1 mês de detenção, em regime fechado."
-      },
-      {
-        "titulo": "Biografia do Presidente da República",
-        "veiculo": "Planalto (gov.br)",
-        "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
-        "tipo": "primaria",
-        "data_acesso": "2026-10-07",
-        "trecho": "entregou-se à Polícia Federal, após uma missa campal que reuniu uma multidão em frente ao Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo."
-      },
-      {
-        "titulo": "Lula: a história do sindicalista que virou presidente do Brasil",
-        "veiculo": "InfoMoney",
-        "url": "https://www.infomoney.com.br/?p=1751719",
-        "tipo": "secundaria",
-        "data_acesso": "2026-10-07",
-        "trecho": "Foi preso por ordem do então juiz federal Sergio Moro , que o havia condenado no caso envolvendo um apartamento tríplex no Guarujá (SP)."
-      }
-    ],
-    "verificado_em": "2026-10-07"
-  },
-  {
-    "id": "lula-soltura-2019",
-    "candidato": "lula",
-    "escopo": "pessoal",
-    "categoria": "carreira",
-    "tema": "instituicoes",
-    "titulo": "Deixou a prisão em 8 de novembro de 2019 após 580 dias",
-    "resumo": "Em 7 de novembro de 2019, o STF decidiu, nas ADCs 43, 44 e 54, que a pena só pode ser executada após o trânsito em julgado. Em 8 de novembro, o juiz federal Danilo Pereira Júnior determinou a soltura de Lula, que deixou a PF em Curitiba após 580 dias preso. Fato processual.",
-    "data_inicio": "2019-11-08",
-    "contestado": false,
-    "fontes": [
-      {
-        "titulo": "STF decide que cumprimento da pena deve começar após esgotamento de recursos",
-        "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=429359&ori=1",
-        "tipo": "primaria",
-        "data_publicacao": "2019-11-07",
-        "data_acesso": "2026-10-07",
-        "trecho": "Por maioria, o Plenário do Supremo Tribunal Federal (STF) decidiu que é constitucional a regra do Código de Processo Penal (CPP) que prevê o esgotamento de todas as possibilidades de recurso (trânsito em julgado da condenação) para o início do cumprimento da pena."
-      },
-      {
-        "titulo": "Lula deixa a prisão em Curitiba",
-        "veiculo": "Migalhas",
-        "url": "https://www.migalhas.com.br/quentes/314855/lula-deixa-a-prisao-em-curitiba",
-        "tipo": "secundaria",
-        "data_publicacao": "2019-11-08",
-        "data_acesso": "2026-10-07",
-        "trecho": "Pouco antes das 18h, o ex-presidente Lula deixou o prédio da Polícia Federal em Curitiba, onde estava preso há 580 dias. Lula sai após decisão do juiz Federal Danilo Pereira Júnior, da 12ª vara de Curitiba/PR"
-      },
-      {
-        "titulo": "Lula livre: ex-presidente deixa a prisão em Curitiba",
-        "veiculo": "Poder360",
-        "url": "https://www.poder360.com.br/justica/lula-livre-ex-presidente-deixa-a-prisao-em-curitiba/",
-        "tipo": "secundaria",
-        "data_publicacao": "2019-11-08",
-        "data_acesso": "2026-10-07",
-        "trecho": "Depois de 580 dias preso, o petista deixou o prédio da Superintendência da Polícia Federal em Curitiba (PR) às 17h43 desta 6ª feira (8.nov.2019)."
-      }
-    ],
-    "verificado_em": "2026-10-07"
-  },
-  {
-    "id": "lula-anulacao-condenacoes-2021",
-    "candidato": "lula",
-    "escopo": "pessoal",
-    "categoria": "carreira",
-    "tema": "instituicoes",
-    "titulo": "STF anulou as condenações de Lula na 13ª Vara de Curitiba",
-    "resumo": "Em 8 de março de 2021, o ministro Edson Fachin (HC 193726) anulou as decisões da 13ª Vara Federal de Curitiba nas ações contra Lula, por falta de relação direta com a Petrobras, e enviou os casos à Justiça Federal do DF. Em 15 de abril de 2021, o Plenário do STF confirmou a decisão por 8 votos a 3.",
+    "titulo": "Recuperou a elegibilidade com a anulação das condenações em 2021",
+    "resumo": "Em 8 de março de 2021, o ministro Edson Fachin, do STF, anulou as condenações da 13ª Vara Federal de Curitiba por incompetência do juízo: segundo ele, os fatos não tinham relação direta com os desvios na Petrobras. Com isso, deixaram de existir as condenações em 2ª instância que tornavam Lula inelegível pela Lei da Ficha Limpa, e ele recuperou os direitos políticos, o que permitiu a candidatura em 2022. Os detalhes dos processos estão na seção Justiça.",
     "data_inicio": "2021-03-08",
-    "data_fim": "2021-04-15",
     "contestado": false,
     "fontes": [
       {
@@ -1334,64 +1281,8 @@
         "tipo": "primaria",
         "data_publicacao": "2021-03-08",
         "data_acesso": "2026-10-07",
-        "trecho": "Como consequência, ficam anuladas as condenações proferidas. O ministro ordenou que os casos sejam reiniciados na Justiça Federal do Distrito Federal. A decisão foi tomada no âmbito do HC 193726."
+        "trecho": "Na avaliação de Fachin, as ações não poderiam ter corrido em Curitiba, porque os fatos apontados não têm relação direta com o esquema de desvios na Petrobras."
       },
-      {
-        "titulo": "STF confirma anulação de condenações do ex-presidente Lula na Lava Jato",
-        "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=464261&ori=1",
-        "tipo": "primaria",
-        "data_publicacao": "2021-04-15",
-        "data_acesso": "2026-10-07",
-        "trecho": "Por 8 votos a 3, Plenário rejeitou recurso da PGR contra decisão do ministro Edson Fachin que julgou incompetente o juízo da 13ª Vara Federal de Curitiba."
-      }
-    ],
-    "verificado_em": "2026-10-07"
-  },
-  {
-    "id": "lula-suspeicao-moro-2021",
-    "candidato": "lula",
-    "escopo": "pessoal",
-    "categoria": "carreira",
-    "tema": "instituicoes",
-    "titulo": "STF declarou a suspeição de Sergio Moro no caso do triplex",
-    "resumo": "Em 23 de março de 2021, a 2ª Turma do STF concedeu o HC 164493 e reconheceu, por maioria, a suspeição do ex-juiz Sergio Moro na ação do triplex do Guarujá, anulando suas decisões no caso. Em 23 de junho de 2021, o Plenário manteve o entendimento por 7 votos a 4.",
-    "data_inicio": "2021-03-23",
-    "data_fim": "2021-06-23",
-    "contestado": false,
-    "fontes": [
-      {
-        "titulo": "2ª Turma reconhece parcialidade de ex-juiz Sérgio Moro na condenação de Lula no caso Triplex",
-        "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=462854&ori=1",
-        "tipo": "primaria",
-        "data_publicacao": "2021-03-23",
-        "data_acesso": "2026-10-07",
-        "trecho": "A Segunda Turma do Supremo Tribunal Federal (STF), por maioria de votos, concedeu Habeas Corpus (HC 164493) para reconhecer a suspeição do ex-juiz Sérgio Moro na condução da ação penal que culminou na condenação do ex-presidente Luiz Inácio Lula da Silva"
-      },
-      {
-        "titulo": "STF confirma suspeição de Sergio Moro na ação do triplex do Guarujá",
-        "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468086&ori=1",
-        "tipo": "primaria",
-        "data_publicacao": "2021-06-23",
-        "data_acesso": "2026-10-07",
-        "trecho": "Por sete votos a quatro, o Plenário manteve entendimento da Segunda Turma de que o ex-juiz agiu com parcialidade na condução do processo."
-      }
-    ],
-    "verificado_em": "2026-10-07"
-  },
-  {
-    "id": "lula-direitos-politicos-2021",
-    "candidato": "lula",
-    "escopo": "pessoal",
-    "categoria": "carreira",
-    "tema": "instituicoes",
-    "titulo": "Recuperou a elegibilidade com a anulação das condenações em 2021",
-    "resumo": "Com a anulação das condenações da 13ª Vara Federal de Curitiba pelo STF em 2021, deixaram de existir as condenações em 2ª instância que o tornavam inelegível pela Lei da Ficha Limpa, e Lula recuperou os direitos políticos, o que permitiu a candidatura em 2022.",
-    "data_inicio": "2021-03-08",
-    "contestado": false,
-    "fontes": [
       {
         "titulo": "Aos 80 anos, Lula é candidato à Presidência pela 8ª vez",
         "veiculo": "Poder360",
@@ -1425,7 +1316,7 @@
     "fontes": [
       {
         "titulo": "Lei nº 14.601, de 19 de junho de 2023",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14601.htm",
         "tipo": "primaria",
         "data_publicacao": "2023-06-19",
@@ -1434,7 +1325,7 @@
       },
       {
         "titulo": "Lei nº 14.601, de 19 de junho de 2023",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14601.htm",
         "tipo": "primaria",
         "data_publicacao": "2023-06-19",
@@ -1466,7 +1357,7 @@
     "fontes": [
       {
         "titulo": "Lei nº 14.663, de 28 de agosto de 2023",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14663.htm",
         "tipo": "primaria",
         "data_publicacao": "2023-08-28",
@@ -1475,7 +1366,7 @@
       },
       {
         "titulo": "Lei nº 14.663, de 28 de agosto de 2023",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14663.htm",
         "tipo": "primaria",
         "data_publicacao": "2023-08-28",
@@ -1484,7 +1375,7 @@
       },
       {
         "titulo": "Lei nº 12.382, de 25 de fevereiro de 2011",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12382.htm",
         "tipo": "primaria",
         "data_publicacao": "2011-02-25",
@@ -1493,7 +1384,7 @@
       },
       {
         "titulo": "Lei nº 12.382, de 25 de fevereiro de 2011",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12382.htm",
         "tipo": "primaria",
         "data_publicacao": "2011-02-25",
@@ -1516,7 +1407,7 @@
     "fontes": [
       {
         "titulo": "Lei nº 14.620, de 13 de julho de 2023",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14620.htm",
         "tipo": "primaria",
         "data_publicacao": "2023-07-13",
@@ -1525,7 +1416,7 @@
       },
       {
         "titulo": "Lei nº 14.620, de 13 de julho de 2023",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14620.htm",
         "tipo": "primaria",
         "data_publicacao": "2023-07-13",
@@ -1534,7 +1425,7 @@
       },
       {
         "titulo": "Lei nº 14.118, de 12 de janeiro de 2021",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14118.htm",
         "tipo": "primaria",
         "data_publicacao": "2021-01-12",
@@ -1557,7 +1448,7 @@
     "fontes": [
       {
         "titulo": "Lei Complementar nº 200, de 30 de agosto de 2023",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
         "tipo": "primaria",
         "data_publicacao": "2023-08-30",
@@ -1566,7 +1457,7 @@
       },
       {
         "titulo": "Emenda Constitucional nº 126, de 21 de dezembro de 2022",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc126.htm",
         "tipo": "primaria",
         "data_publicacao": "2022-12-21",
@@ -1575,7 +1466,7 @@
       },
       {
         "titulo": "Emenda Constitucional nº 95, de 15 de dezembro de 2016",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm",
         "tipo": "primaria",
         "data_publicacao": "2016-12-15",
@@ -1599,7 +1490,7 @@
     "fontes": [
       {
         "titulo": "Emenda Constitucional nº 132, de 20 de dezembro de 2023",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm",
         "tipo": "primaria",
         "data_publicacao": "2023-12-20",
@@ -1608,7 +1499,7 @@
       },
       {
         "titulo": "Lei Complementar nº 214, de 16 de janeiro de 2025",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
         "tipo": "primaria",
         "data_publicacao": "2025-01-16",
@@ -1617,7 +1508,7 @@
       },
       {
         "titulo": "Lei Complementar nº 214, de 16 de janeiro de 2025",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
         "tipo": "primaria",
         "data_publicacao": "2025-01-16",
@@ -1633,15 +1524,15 @@
     "escopo": "pessoal",
     "categoria": "realizacao",
     "tema": "economia",
-    "titulo": "Desenrola Brasil renegociou dívidas de 15,5 milhões de pessoas",
-    "resumo": "O programa Desenrola Brasil, instituído pela Lei 14.690, de 3 de outubro de 2023, para renegociar dívidas de pessoas físicas inadimplentes, terminou em 20 de maio de 2024 com dívidas de 15,5 milhões de pessoas renegociadas, segundo o Poder360.",
+    "titulo": "Desenrola Brasil renegociou dívidas de 15,06 milhões de pessoas",
+    "resumo": "O programa Desenrola Brasil, instituído pela Lei 14.690, de 3 de outubro de 2023, renegociou dívidas de pessoas físicas inadimplentes. Segundo o Ministério da Fazenda, em dez meses o programa beneficiou 15,06 milhões de pessoas e renegociou R$ 53,07 bilhões em dívidas, informou a Agência Brasil em 21 de maio de 2024.",
     "data_inicio": "2023-10-03",
-    "data_fim": "2024-05-20",
+    "data_fim": "2024-05",
     "contestado": false,
     "fontes": [
       {
         "titulo": "Lei nº 14.690, de 3 de outubro de 2023",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14690.htm",
         "tipo": "primaria",
         "data_publicacao": "2023-10-03",
@@ -1649,13 +1540,13 @@
         "trecho": "LEI Nº 14.690, DE 3 DE OUTUBRO DE 2023 Vigência Institui o Programa Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes"
       },
       {
-        "titulo": "Desenrola Brasil renegociou dívidas de 15,5 milhões de brasileiros",
-        "veiculo": "Poder360",
-        "url": "https://www.poder360.com.br/economia/desenrola-brasil-renegociou-dividas-de-155-milhoes-de-brasileiros/",
+        "titulo": "Desenrola Brasil beneficiou 15 milhões de pessoas, informa Fazenda",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2024-05/desenrola-brasil-beneficiou-15-milhoes-de-pessoas-informa-fazenda",
         "tipo": "secundaria",
         "data_publicacao": "2024-05-21",
         "data_acesso": "2026-10-07",
-        "trecho": "O Desenrola Brasil terminou na 2ª feira (20.mai.2024) com a renegociação de dívidas de 15,5 milhões de pessoas ."
+        "trecho": "Em dez meses de renegociações, o Programa Desenrola Brasil beneficiou 15,06 milhões de pessoas e renegociou R$ 53,07 bilhões em dívidas, informou nesta terça-feira (21) o Ministério da Fazenda."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1667,13 +1558,13 @@
     "categoria": "realizacao",
     "tema": "educacao",
     "titulo": "Lei 14.818/2024 criou a poupança Pé-de-Meia para o ensino médio",
-    "resumo": "Em 16 de janeiro de 2024, Lula sancionou a Lei 14.818, que instituiu incentivo financeiro-educacional, na modalidade de poupança, para estudantes do ensino médio público (Pé-de-Meia). Segundo o Estado de Minas, o programa atendeu 4.071.517 estudantes em 2024 e 3.997.527 em 2025.",
+    "resumo": "Em 16 de janeiro de 2024, Lula sancionou a Lei 14.818, que instituiu incentivo financeiro-educacional, na modalidade de poupança, para estudantes do ensino médio público (Pé-de-Meia). Segundo estimativa do Ministério da Educação citada pela Agência Brasil em setembro de 2026, o programa alcançou 6 milhões de estudantes desde 2024.",
     "data_inicio": "2024-01-16",
     "contestado": false,
     "fontes": [
       {
         "titulo": "Lei nº 14.818, de 16 de janeiro de 2024",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14818.htm",
         "tipo": "primaria",
         "data_publicacao": "2024-01-16",
@@ -1681,13 +1572,13 @@
         "trecho": "LEI Nº 14.818, DE 16 DE JANEIRO DE 2024 Mensagem de veto Vigência Regulamento (Promulgação partes vetadas) Institui incentivo financeiro-educacional, na modalidade de poupança, aos estudantes matriculados no ensino mé"
       },
       {
-        "titulo": "Pé-de-Meia cresce R$ 14,5 bilhões em um ano, mas perdeu quase 74 mil participantes",
-        "veiculo": "Estado de Minas",
-        "url": "https://www.em.com.br/economia/2026/02/7357133-pe-de-meia-cresce-rs-145-bilhoes-em-um-ano-mas-perdeu-quase-74-mil-participantes.html",
+        "titulo": "Pé-de-Meia começa a pagar sexta parcela a estudantes nesta segunda",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-09/pe-de-meia-comeca-pagar-sexta-parcela-estudantes-nesta-segunda",
         "tipo": "secundaria",
-        "data_publicacao": "2026-02",
+        "data_publicacao": "2026-09-21",
         "data_acesso": "2026-10-07",
-        "trecho": "No segundo ano do programa, foram destinados R$ 116,6 bilhões a 3.997.527 estudantes, ante R$ 102,14 bilhões para 4.071.517 alunos em 2024."
+        "trecho": "O Ministério da Educação estima que, desde 2024, o programa alcançou 6 milhões de estudantes em todo o Brasil."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1705,7 +1596,7 @@
     "fontes": [
       {
         "titulo": "Decreto nº 11.632, de 11 de agosto de 2023",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11632.htm",
         "tipo": "primaria",
         "data_publicacao": "2023-08-11",
@@ -1714,7 +1605,7 @@
       },
       {
         "titulo": "Decreto nº 6.025, de 22 de janeiro de 2007",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6025.htm",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
@@ -1736,7 +1627,7 @@
     "fontes": [
       {
         "titulo": "Lei nº 15.270, de 26 de novembro de 2025",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
         "tipo": "primaria",
         "data_publicacao": "2025-11-26",
@@ -1745,7 +1636,7 @@
       },
       {
         "titulo": "Lei nº 15.270, de 26 de novembro de 2025",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
         "tipo": "primaria",
         "data_publicacao": "2025-11-26",
@@ -1771,7 +1662,7 @@
     "categoria": "realizacao",
     "tema": "politica_externa",
     "titulo": "Na presidência do G20, lançou a Aliança Global contra a Fome",
-    "resumo": "Em 18 de novembro de 2024, na abertura da cúpula de líderes do G20 no Rio de Janeiro, sob presidência brasileira, Lula lançou a Aliança Global contra a Fome e a Pobreza, com 147 membros fundadores, entre eles 81 países, a União Africana e a União Europeia.",
+    "resumo": "Em 18 de novembro de 2024, na abertura da cúpula de líderes do G20 no Rio de Janeiro, sob presidência brasileira, Lula lançou a Aliança Global contra a Fome e a Pobreza e disse que ela seria \"o nosso maior legado\". Segundo o InfoMoney, a aliança teve 147 membros fundadores, entre eles 81 países, a União Africana e a União Europeia. A Argentina aderiu no mesmo dia, e a Agência Brasil passou a registrar 82 países.",
     "data_inicio": "2024-11-18",
     "contestado": false,
     "fontes": [
@@ -1792,6 +1683,33 @@
         "data_publicacao": "2024-11-18",
         "data_acesso": "2026-10-07",
         "trecho": "Segundo o presidente da República, iniciativa brasileira já conta com a adesão de 81 países, 26 organizações internacionais, 9 instituições financeiras e 31 fundações filantrópicas e organizações não-governamentais"
+      },
+      {
+        "titulo": "No G20, Lula lança Aliança Global contra a Fome: “Será o nosso maior legado”",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=2673006",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "No G20, Lula lança Aliança Global contra a Fome: “Será o nosso maior legado”"
+      },
+      {
+        "titulo": "Argentina é único país do G20 que ainda não aderiu à Aliança contra a Fome",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2024-11/argentina-e-unico-pais-do-g20-que-ainda-nao-aderiu-alianca-contra-fome",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ainda nesta segunda-feira, a Argentina decidiu aderir à Aliança Global contra a Fome e a Pobreza."
+      },
+      {
+        "titulo": "Taxação dos super-ricos é aprovada em declaração de líderes do G20",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2024-11/taxacao-dos-super-ricos-e-aprovada-em-declaracao-de-lideres-do-g20",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "proposta brasileira que recebeu a adesão de 82 países e dezenas de outras instituições multilaterais e privadas"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1926,44 +1844,12 @@
     "verificado_em": "2026-10-07"
   },
   {
-    "id": "lula-posicao-gaza-genocidio-2024",
-    "candidato": "lula",
-    "escopo": "pessoal",
-    "categoria": "posicao",
-    "tema": "politica_externa",
-    "titulo": "Classificou como genocídio a ação de Israel contra palestinos",
-    "resumo": "Em 23 de fevereiro de 2024, cinco dias após comparar a ação de Israel em Gaza ao Holocausto, Lula reafirmou a posição e disse que o governo israelense não fazia guerra, mas genocídio, por matar mulheres e crianças.",
-    "data_inicio": "2024-02-23",
-    "contestado": false,
-    "fontes": [
-      {
-        "titulo": "Lula reforça fala contra Israel e diz que Estado faz genocídio contra palestinos",
-        "veiculo": "Diário do Nordeste",
-        "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/lula-reforca-fala-contra-israel-e-diz-que-estado-faz-genocidio-contra-palestinos-1.3482099",
-        "tipo": "secundaria",
-        "data_publicacao": "2024-02-23",
-        "data_acesso": "2026-10-07",
-        "trecho": "“O que o governo de Israel está fazendo contra o povo palestino não é guerra, é genocídio. Porque está matando mulheres e crianças ”, declarou."
-      },
-      {
-        "titulo": "Lula é destaque na mídia internacional ao comparar israelenses a Hitler",
-        "veiculo": "Poder360",
-        "url": "https://www.poder360.com.br/midia/lula-e-destaque-na-midia-internacional-ao-comparar-israelenses-a-hitler/",
-        "tipo": "secundaria",
-        "data_publicacao": "2024-02-19",
-        "data_acesso": "2026-10-07",
-        "trecho": "É preciso parar de ser pequeno quando a gente tem de ser grande. O que está acontecendo na Faixa de Gaza com o povo palestino, não existe em nenhum outro momento histórico."
-      }
-    ],
-    "verificado_em": "2026-10-07"
-  },
-  {
     "id": "lula-posicao-ir-arte-de-governar-2025",
     "candidato": "lula",
     "escopo": "pessoal",
     "categoria": "posicao",
     "tema": "tributacao",
-    "titulo": "Defendeu a isenção do IR como escolha de para quem governar",
+    "titulo": "Na sanção do IR, disse ser preciso \"saber para quem você precisa governar\"",
     "resumo": "Na cerimônia de sanção da isenção do Imposto de Renda até R$ 5 mil, em 26 de novembro de 2025, Lula agradeceu ao Congresso e disse que a arte de governar é saber para quem o governo precisa governar, citando a população pobre.",
     "data_inicio": "2025-11-26",
     "contestado": false,
@@ -1979,44 +1865,12 @@
       },
       {
         "titulo": "Lei nº 15.270, de 26 de novembro de 2025",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
         "tipo": "primaria",
         "data_publicacao": "2025-11-26",
         "data_acesso": "2026-10-07",
         "trecho": "LEI Nº 15.270, DE 26 DE NOVEMBRO DE 2025"
-      }
-    ],
-    "verificado_em": "2026-10-07"
-  },
-  {
-    "id": "lula-posicao-fome-g20-2024",
-    "candidato": "lula",
-    "escopo": "pessoal",
-    "categoria": "posicao",
-    "tema": "social",
-    "titulo": "Apresentou a Aliança Global contra a Fome como maior legado do G20",
-    "resumo": "Ao abrir a cúpula de líderes do G20 no Rio de Janeiro, em 18 de novembro de 2024, Lula lançou a Aliança Global contra a Fome e a Pobreza e afirmou que ela seria o maior legado da presidência brasileira do grupo.",
-    "data_inicio": "2024-11-18",
-    "contestado": false,
-    "fontes": [
-      {
-        "titulo": "No G20, Lula lança Aliança Global contra a Fome: “Será o nosso maior legado”",
-        "veiculo": "InfoMoney",
-        "url": "https://www.infomoney.com.br/?p=2673006",
-        "tipo": "secundaria",
-        "data_publicacao": "2024-11-18",
-        "data_acesso": "2026-10-07",
-        "trecho": "No G20, Lula lança Aliança Global contra a Fome: “Será o nosso maior legado”"
-      },
-      {
-        "titulo": "Lula anuncia oficialmente Aliança Global contra a Fome e Pobreza no G20: ‘Este será o nosso maior legado’",
-        "veiculo": "Jovem Pan",
-        "url": "https://jovempan.com.br/noticias/politica/lula-anuncia-oficialmente-alianca-global-contra-a-fome-e-pobreza-no-g20-este-sera-o-nosso-maior-legado.html",
-        "tipo": "secundaria",
-        "data_publicacao": "2024-11-18",
-        "data_acesso": "2026-10-07",
-        "trecho": "Lula anuncia oficialmente Aliança Global contra a Fome e Pobreza no G20: ‘Este será o nosso maior legado’"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2058,6 +1912,15 @@
         "data_publicacao": "2024-02-23",
         "data_acesso": "2026-10-07",
         "trecho": "O presidente ainda rebateu as críticas que recebeu após comparar as ações do governo israelense com o holocausto"
+      },
+      {
+        "titulo": "Lula reforça fala contra Israel e diz que Estado faz genocídio contra palestinos",
+        "veiculo": "Diário do Nordeste",
+        "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/lula-reforca-fala-contra-israel-e-diz-que-estado-faz-genocidio-contra-palestinos-1.3482099",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-02-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "“O que o governo de Israel está fazendo contra o povo palestino não é guerra, é genocídio. Porque está matando mulheres e crianças ”, declarou."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2191,7 +2054,7 @@
         "titulo": "Flávio e Lula vão disputar 2º turno para presidente da República",
         "veiculo": "Agência Brasil",
         "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/flavio-e-lula-vao-disputar-2o-turno-para-presidente-da-republica",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "Lula agradeceu os votos recebidos e reconheceu que esperava ganhar no primeiro turno. Disse que no segundo turno terá a possibilidade de mostrar à população quem é o melhor candidato."
@@ -2200,7 +2063,7 @@
         "titulo": "Flávio e Lula vão disputar 2º turno para presidente da República",
         "veiculo": "Agência Brasil",
         "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/flavio-e-lula-vao-disputar-2o-turno-para-presidente-da-republica",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "“Nós acabamos de ter uma lição da democracia no Brasil com a votação do povo brasileiro”, afirmou Lula, logo no início de sua fala."
@@ -2221,7 +2084,7 @@
     "fontes": [
       {
         "titulo": "Lei nº 12.202, de 14 de janeiro de 2010",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12202.htm",
         "tipo": "primaria",
         "data_publicacao": "2010-01-14",
@@ -2271,7 +2134,7 @@
     "categoria": "realizacao",
     "tema": "politica_externa",
     "titulo": "Acordo Mercosul–União Europeia foi assinado e entrou em vigor provisório",
-    "resumo": "O acordo comercial entre Mercosul e União Europeia, negociado por mais de 25 anos, segundo a AP, foi assinado em 17 de janeiro de 2026 e passou a ter aplicação provisória em 1º de maio de 2026. Lula assinou decreto validando o acordo no Brasil. O Parlamento Europeu enviou o texto para revisão do tribunal da UE.",
+    "resumo": "O acordo comercial entre Mercosul e União Europeia, negociado por mais de 25 anos, foi assinado em 17 de janeiro de 2026 e passou a ter aplicação provisória em 1º de maio de 2026. No Brasil, o Congresso Nacional concluiu a aprovação em março, e Lula assinou no fim de abril o decreto de promulgação, ato que incorpora o tratado ao ordenamento jurídico, segundo a Agência Brasil e a AP. O Parlamento Europeu enviou o texto para revisão do tribunal da UE.",
     "data_inicio": "2026-01-17",
     "contestado": false,
     "fontes": [
@@ -2310,6 +2173,24 @@
         "data_publicacao": "2026-05-01",
         "data_acesso": "2026-10-07",
         "trecho": "Lula said in a ceremony in the capital, Brasilia, to celebrate the milestone after more than 25 years of negotiations."
+      },
+      {
+        "titulo": "Acordo Mercosul-UE valerá provisoriamente em maio, confirma governo",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/acordo-mercosul-ue-valera-provisoriamente-em-maio-confirma-governo",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo a nota conjunta, o decreto de promulgação, ato final que incorpora o tratado ao ordenamento jurídico, está em fase avançada de tramitação."
+      },
+      {
+        "titulo": "Acordo Mercosul-UE valerá provisoriamente em maio, confirma governo",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/acordo-mercosul-ue-valera-provisoriamente-em-maio-confirma-governo",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na semana passada, o Congresso Nacional promulgou o acordo , mas faltam algumas formalidades."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2346,7 +2227,7 @@
     "id": "lula-posicao-eleicoes-interferencia-eua-2026",
     "tema": "politica_externa",
     "titulo": "Pediu que Trump não interfira na eleição brasileira de 2026",
-    "resumo": "Em 17 de junho de 2026, após a cúpula do G7 na França, Lula disse que Donald Trump pode continuar gostando da família Bolsonaro, mas não deve interferir na eleição brasileira, porque ela é assunto do Brasil, segundo a Al Jazeera, que publicou a fala em inglês (\"don't meddle in the Brazilian elections\").",
+    "resumo": "Em 17 de junho de 2026, após a cúpula do G7 na França, Lula disse que Donald Trump pode continuar gostando da família Bolsonaro, mas não deve interferir na eleição brasileira, porque ela é assunto do Brasil, segundo a Al Jazeera. A fala foi publicada em inglês (\"don't meddle in the Brazilian elections\"; em tradução livre, \"não se metam nas eleições brasileiras\").",
     "data_inicio": "2026-06-17",
     "fontes": [
       {
@@ -2414,8 +2295,8 @@
     "verificado_em": "2026-10-07",
     "id": "lula-posicao-veto-dosimetria-2026",
     "tema": "instituicoes",
-    "titulo": "Vetou o PL da Dosimetria, que reduzia penas do 8 de Janeiro",
-    "resumo": "Em 8 de janeiro de 2026, em cerimônia sobre os três anos dos ataques às sedes dos Três Poderes, Lula vetou integralmente o projeto que reduzia penas de condenados por atos golpistas, incluindo Jair Bolsonaro. O Congresso derrubou o veto, e a lei foi promulgada pelo presidente do Senado em 8 de maio de 2026.",
+    "titulo": "Vetou integralmente o PL da Dosimetria em janeiro de 2026",
+    "resumo": "Em 8 de janeiro de 2026, em cerimônia sobre os três anos dos ataques às sedes dos Três Poderes, Lula vetou integralmente o PL da Dosimetria, projeto que reduz penas de condenados pelos atos de 8 de janeiro de 2023 e por crimes contra o Estado Democrático de Direito julgados pelo STF, entre eles Jair Bolsonaro. O Congresso derrubou o veto, e a lei foi promulgada pelo presidente do Senado em 8 de maio de 2026.",
     "data_inicio": "2026-01-08",
     "fontes": [
       {
@@ -2521,33 +2402,33 @@
     "fontes": [
       {
         "titulo": "PEC 18/2025 (segurança pública) — dados da proposição na Câmara dos Deputados",
-        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "veiculo": "Câmara dos Deputados",
         "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PEC&numero=18&ano=2025",
         "tipo": "primaria",
         "data_publicacao": "2025-04-24",
         "data_acesso": "2026-10-07",
-        "trecho": "\"ementa\":\"Altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública.\",\"dataApresentacao\":\"2025-04-24T08:51\""
+        "trecho": "Altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública."
       },
       {
-        "titulo": "PEC 18/2025 — autores (Câmara dos Deputados, Dados Abertos)",
-        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "titulo": "PEC 18/2025 — autor: Poder Executivo (Câmara dos Deputados, Dados Abertos)",
+        "veiculo": "Câmara dos Deputados",
         "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500080/autores",
         "tipo": "primaria",
         "data_publicacao": "2025-04-24",
         "data_acesso": "2026-10-07",
-        "trecho": "\"nome\":\"Poder Executivo\",\"codTipo\":30000,\"tipo\":\"Órgão do Poder Executivo\""
+        "trecho": "Órgão do Poder Executivo"
       },
       {
         "titulo": "PEC 18/2025 — situação da proposição (API de Dados Abertos da Câmara)",
-        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "veiculo": "Câmara dos Deputados",
         "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500080",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
-        "trecho": "\"descricaoTramitacao\":\"Expedição de Documento\",\"codTipoTramitacao\":\"190\",\"descricaoSituacao\":\"Aguardando Apreciação pelo Senado Federal\",\"codSituacao\":926"
+        "trecho": "Aguardando Apreciação pelo Senado Federal"
       },
       {
         "titulo": "PEC 18/2025 — situação da proposição (API de Dados Abertos da Câmara)",
-        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "veiculo": "Câmara dos Deputados",
         "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500080",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",

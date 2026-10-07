@@ -7,7 +7,7 @@
     "evidencias": [
       {
         "titulo": "Lei Complementar nº 200, de 30 de agosto de 2023 (regime fiscal sustentável)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -17,7 +17,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 49",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -26,7 +26,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 49",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -44,7 +44,7 @@
     "evidencias": [
       {
         "titulo": "Lei nº 15.270, de 26 de novembro de 2025 (imposto de renda)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -54,7 +54,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 19",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -63,7 +63,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 59",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -81,7 +81,7 @@
     "evidencias": [
       {
         "titulo": "Decreto nº 11.478, de 6 de abril de 2023 (exclusão de empresas do PND)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11478.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -91,7 +91,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 67",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -100,7 +100,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 53",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -138,7 +138,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 49",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -156,7 +156,7 @@
     "evidencias": [
       {
         "titulo": "Lei nº 14.663, de 28 de agosto de 2023 (salário mínimo)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14663.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -166,7 +166,7 @@
       },
       {
         "titulo": "Lei nº 14.601, de 19 de junho de 2023 (Programa Bolsa Família)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14601.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -176,7 +176,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 74",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -204,7 +204,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 75",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -213,7 +213,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 75",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -221,13 +221,13 @@
         "trecho": "Vamos aprimorar a legislação trabalhista, alterando regras que induzem a precarização das condições de trabalho"
       },
       {
-        "titulo": "PLP 12/2024 — autores (API de Dados Abertos da Câmara)",
-        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "titulo": "PLP 12/2024 — autor: Poder Executivo (Câmara dos Deputados, Dados Abertos)",
+        "veiculo": "Câmara dos Deputados",
         "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419243/autores",
         "tipo": "primaria",
         "data_publicacao": "2024-03-05",
         "data_acesso": "2026-10-07",
-        "trecho": "\"nome\":\"Poder Executivo\",\"codTipo\":30000,\"tipo\":\"Órgão do Poder Executivo\"",
+        "trecho": "Órgão do Poder Executivo",
         "tipo_evidencia": "proposicao"
       }
     ],
@@ -241,7 +241,7 @@
     "evidencias": [
       {
         "titulo": "Decreto nº 11.615, de 21 de julho de 2023 (armas de fogo)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11615.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -251,7 +251,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 28",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -260,7 +260,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 30",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -269,22 +269,22 @@
       },
       {
         "titulo": "PEC 18/2025 (segurança pública) — dados da proposição na Câmara dos Deputados",
-        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "veiculo": "Câmara dos Deputados",
         "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PEC&numero=18&ano=2025",
         "tipo": "primaria",
         "data_publicacao": "2025-04-24",
         "data_acesso": "2026-10-07",
-        "trecho": "\"ementa\":\"Altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública.\",\"dataApresentacao\":\"2025-04-24T08:51\"",
+        "trecho": "Altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública.",
         "tipo_evidencia": "proposicao"
       },
       {
-        "titulo": "PEC 18/2025 — autores (Câmara dos Deputados, Dados Abertos)",
-        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "titulo": "PEC 18/2025 — autor: Poder Executivo (Câmara dos Deputados, Dados Abertos)",
+        "veiculo": "Câmara dos Deputados",
         "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500080/autores",
         "tipo": "primaria",
         "data_publicacao": "2025-04-24",
         "data_acesso": "2026-10-07",
-        "trecho": "\"nome\":\"Poder Executivo\",\"codTipo\":30000,\"tipo\":\"Órgão do Poder Executivo\"",
+        "trecho": "Órgão do Poder Executivo",
         "tipo_evidencia": "proposicao"
       }
     ],
@@ -308,7 +308,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 25",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -336,7 +336,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 21",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -354,7 +354,7 @@
     "evidencias": [
       {
         "titulo": "Lei nº 15.190, de 8 de agosto de 2025 (licenciamento ambiental), sancionada com vetos",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15190.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -364,7 +364,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 70",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -373,7 +373,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 70",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -391,7 +391,7 @@
     "evidencias": [
       {
         "titulo": "Lei nº 14.701, de 20 de outubro de 2023 (terras indígenas), com art. 4º vetado e posteriormente promulgado",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14701.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -401,7 +401,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 20",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -410,7 +410,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 61",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -428,7 +428,7 @@
     "evidencias": [
       {
         "titulo": "Lei nº 14.818, de 16 de janeiro de 2024 (Pé-de-Meia)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14818.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -438,7 +438,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 31",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -447,7 +447,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 33",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -465,7 +465,7 @@
     "evidencias": [
       {
         "titulo": "Lei nº 14.621, de 14 de julho de 2023 (Mais Médicos)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14621.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -475,7 +475,7 @@
       },
       {
         "titulo": "Lei nº 14.621, de 14 de julho de 2023 (Mais Médicos)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14621.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -485,7 +485,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 37",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -494,7 +494,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 38",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -512,7 +512,7 @@
     "evidencias": [
       {
         "titulo": "Lei nº 15.122, de 11 de abril de 2025 (Lei da Reciprocidade)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15122.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -522,7 +522,7 @@
       },
       {
         "titulo": "Medida Provisória nº 1.309, de 13 de agosto de 2025 (Plano Brasil Soberano)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1309.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -532,7 +532,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 80",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -541,7 +541,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 81",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -569,7 +569,7 @@
         "tipo_evidencia": "declaracao"
       },
       {
-        "titulo": "Brazil joins South Africa’s ‘genocide’ case against Israel at ICJ",
+        "titulo": "Brazil joins South Africa’s ‘genocide’ case against Israel at ICJ (tradução do trecho: “O Brasil aderiu formalmente à ação movida pela África do Sul na Corte Internacional de Justiça (CIJ) que acusa Israel de cometer ‘genocídio’ na Faixa de Gaza.”)",
         "veiculo": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2025/9/20/brazil-joins-south-africas-genocide-case-against-israel-at-icj",
         "tipo": "secundaria",
@@ -579,7 +579,7 @@
         "tipo_evidencia": "ato_de_governo"
       },
       {
-        "titulo": "‘Don’t meddle’: Lula calls on Trump to stay out of Brazil’s elections",
+        "titulo": "‘Don’t meddle’: Lula calls on Trump to stay out of Brazil’s elections (tradução do trecho: “Agora, não se metam nas eleições brasileiras, porque as eleições brasileiras são um problema brasileiro, assim como as eleições americanas são assunto deles, não meu. Tudo o que eu quero é o mesmo respeito pelo Brasil que eu tenho pelos Estados Unidos. É isso.”)",
         "veiculo": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/6/17/dont-meddle-lula-calls-on-trump-to-stay-out-of-brazils-elections",
         "tipo": "secundaria",
@@ -619,7 +619,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 16",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -633,7 +633,7 @@
     "tema_id": "anistia-8-de-janeiro",
     "tema": "Anistia a condenados pelo 8 de janeiro",
     "candidato": "lula",
-    "posicao_resumo": "Vetou integralmente, em 8 de janeiro de 2026, o PL da Dosimetria, que reduzia penas de condenados pelo 8 de janeiro; o Congresso derrubou o veto e a lei foi promulgada em maio de 2026. O plano descreve o 8 de janeiro como \"tentativa golpista\" e não trata de anistia.",
+    "posicao_resumo": "Vetou integralmente, em 8 de janeiro de 2026, o PL da Dosimetria, projeto que reduz penas de condenados pelos atos de 8 de janeiro de 2023 e por crimes contra o Estado Democrático de Direito julgados pelo STF; o Congresso derrubou o veto e a lei foi promulgada em maio de 2026. O plano descreve o 8 de janeiro como \"tentativa golpista\" e não trata de anistia.",
     "evidencias": [
       {
         "titulo": "Lula veta PL da Dosimetria de forma integral",
@@ -647,7 +647,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 8",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -684,26 +684,8 @@
     "posicao_resumo": "Sancionou em 2009 a Lei 12.034 (minirreforma eleitoral), que previa voto impresso a partir de 2014; em 6 de novembro de 2013, o STF declarou o dispositivo inconstitucional por unanimidade (ADI 4543). O plano de 2026 defende reforma política e eleitoral e propõe debater com a sociedade o sistema de emendas parlamentares.",
     "evidencias": [
       {
-        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 15",
-        "veiculo": "TSE — proposta de governo registrada",
-        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
-        "tipo": "primaria",
-        "tipo_evidencia": "plano_de_governo",
-        "data_acesso": "2026-10-07",
-        "trecho": "A reforma política e eleitoral é inadiável para superar a dissociação entre a representação política e a composição real da sociedade brasileira"
-      },
-      {
-        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 16",
-        "veiculo": "TSE — proposta de governo registrada",
-        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
-        "tipo": "primaria",
-        "tipo_evidencia": "plano_de_governo",
-        "data_acesso": "2026-10-07",
-        "trecho": "É preciso que o tema das emendas parlamentares seja debatido com a sociedade."
-      },
-      {
         "titulo": "Lei nº 12.034, de 29 de setembro de 2009",
-        "veiculo": "Planalto",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12034.htm",
         "tipo": "primaria",
         "data_publicacao": "2009-09-29",
@@ -720,6 +702,24 @@
         "data_acesso": "2026-10-07",
         "trecho": "O Tribunal, por unanimidade e nos termos do voto da Relatora, julgou procedente a ação direta para declarar a inconstitucionalidade do art. 5º da Lei nº 12.034, de 29 de setembro de 2009.",
         "tipo_evidencia": "decisao_judicial"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 15",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "A reforma política e eleitoral é inadiável para superar a dissociação entre a representação política e a composição real da sociedade brasileira"
+      },
+      {
+        "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 16",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
+        "tipo": "primaria",
+        "tipo_evidencia": "plano_de_governo",
+        "data_acesso": "2026-10-07",
+        "trecho": "É preciso que o tema das emendas parlamentares seja debatido com a sociedade."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -732,7 +732,7 @@
     "evidencias": [
       {
         "titulo": "Decreto nº 11.471, de 6 de abril de 2023 (Conselho Nacional dos Direitos das Pessoas LGBTQIA+)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11471.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -742,7 +742,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 29",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -760,7 +760,7 @@
     "evidencias": [
       {
         "titulo": "Lei nº 15.211, de 17 de setembro de 2025 (ECA Digital)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15211.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -770,7 +770,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 16",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -788,7 +788,7 @@
     "evidencias": [
       {
         "titulo": "Lei nº 14.724, de 14 de novembro de 2023 (Programa de Enfrentamento à Fila da Previdência Social)",
-        "veiculo": "Planalto (Presidência da República)",
+        "veiculo": "Presidência da República (Planalto)",
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14724.htm",
         "tipo": "primaria",
         "tipo_evidencia": "ato_de_governo",
@@ -798,7 +798,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 77",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",
@@ -807,7 +807,7 @@
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 77",
-        "veiculo": "TSE — proposta de governo registrada",
+        "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
         "tipo": "primaria",
         "tipo_evidencia": "plano_de_governo",

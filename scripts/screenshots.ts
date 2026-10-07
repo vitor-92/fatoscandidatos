@@ -81,7 +81,7 @@ async function main() {
   const cdp = new Cdp(ws);
   const { targetId } = await cdp.send<{ targetId: string }>('Target.createTarget', { url: 'about:blank' });
   const { sessionId } = await cdp.send<{ sessionId: string }>('Target.attachToTarget', { targetId, flatten: true });
-  const s = (m: string, p: Record<string, unknown> = {}) => cdp.send(m, p, sessionId);
+  const s = <T = Record<string, unknown>>(m: string, p: Record<string, unknown> = {}) => cdp.send<T>(m, p, sessionId);
   await s('Page.enable');
   await s('Runtime.enable');
 

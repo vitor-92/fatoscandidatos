@@ -2,12 +2,38 @@
 import express from 'express';
 import compression from 'compression';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(__dirname, 'dist');
 const PORT = Number(process.env.PORT) || 3000;
 const HOST = process.env.HOST || '0.0.0.0';
+
+/** Hashes SHA-256 de todos os <script> inline do site, para a CSP sem 'unsafe-inline'. */
+function hashesDeScriptsInline(dir) {
+  const hashes = new Set();
+  const visitar = (d) => {
+    for (const n of readdirSync(d)) {
+      const p = path.join(d, n);
+      if (statSync(p).isDirectory()) visitar(p);
+      else if (n.endsWith('.html')) {
+        const html = readFileSync(p, 'utf8');
+        for (const m of html.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)) {
+          if (m[1].trim()) hashes.add(`'sha256-${createHash('sha256').update(m[1], 'utf8').digest('base64')}'`);
+        }
+      }
+    }
+  };
+  try {
+    visitar(dir);
+  } catch {
+    /* dist ausente: CSP sem hashes */
+  }
+  return [...hashes];
+}
+const SCRIPT_HASHES = hashesDeScriptsInline(DIST);
 
 const app = express();
 app.disable('x-powered-by');
@@ -25,7 +51,7 @@ app.use((_req, res, next) => {
     'Content-Security-Policy',
     [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline'",
+      `script-src 'self' ${SCRIPT_HASHES.join(' ')}`,
       "style-src 'self' 'unsafe-inline'",
       "img-src 'self' data: https:",
       "font-src 'self'",

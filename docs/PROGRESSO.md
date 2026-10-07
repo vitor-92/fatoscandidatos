@@ -13,18 +13,18 @@ Formato: `- [ ] ID — tarefa`; ao concluir: `- [x] ID — tarefa (AAAA-MM-DD HH
 - [x] T2 Flávio trajetória (>= 40) (2026-10-07 05:52; lacunas em research/T2-*.md)
 - [x] T3 Lula jurídico (2026-10-07 05:49; lacunas em research/T3-*.md)
 - [x] T4 Flávio jurídico (2026-10-07 05:46; lacunas em research/T4-*.md)
-- [ ] T5 séries econômicas (>= 15)
-- [ ] T6 séries sociais, ambiente, segurança (>= 10)
+- [x] T5 séries econômicas (>= 15) (2026-10-07 05:35) (28 séries por API; notas em research/T5-series.md)
+- [x] T6 séries sociais, ambiente, segurança (>= 10) (2026-10-07 05:47) (13 séries; matrículas do ensino superior ficou de fora)
 - [x] T7 planos TSE + 20 posições por candidato (2026-10-07 05:55; lacunas em research/T7-*.md)
 - [x] T8 governos: o que fizeram (>= 25 cada) (2026-10-07 05:56; lacunas em research/T8-*.md)
-- [ ] T9 eleição 2026, imagens licenciadas, glossário
+- [x] T9 eleição 2026, imagens licenciadas, glossário (2026-10-07 05:52)
 
 ## Fase 2 — Verificação
-- [ ] F2.1 validate:data limpo
+- [x] F2.1 validate:data limpo (2026-10-07 05:58)
 - [ ] F2.2 re-verificação de 20%
 - [ ] F2.3 status jurídico confirmado em fonte de 2026
-- [ ] F2.4 auditoria de simetria
-- [ ] F2.5 somatórias + texto de metodologia
+- [x] F2.4 auditoria de simetria (2026-10-07 06:04) (tabela em docs/DECISOES.md)
+- [x] F2.5 somatórias + texto de metodologia (2026-10-07 05:30) (docs/AGREGADOS.md; página /justica)
 - [ ] F2.6 check:links >= 95%
 
 ## Fase 3 — Dados
@@ -54,7 +54,7 @@ Formato: `- [ ] ID — tarefa`; ao concluir: `- [x] ID — tarefa (AAAA-MM-DD HH
   - [x] /404 (2026-10-07 05:40)
 - [x] F4.4 gráficos (2026-10-07 05:40)
 - [x] F4.5 OG e SEO (2026-10-07 05:44)
-- [ ] F4.6 performance
+- [x] F4.6 performance (2026-10-07 06:04)
 
 ## Fase 5 — QA
 - [ ] F5.1 técnico + Lighthouse

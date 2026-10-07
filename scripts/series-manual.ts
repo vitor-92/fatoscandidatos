@@ -2,8 +2,13 @@
  * Séries anuais sem API simples (trilha T6): lê os arquivos brutos baixados em
  * research/raw/series/ e regenera src/data/series/<id>.json (formato SerieIndicador).
  * Não acessa a rede: os brutos foram baixados em 2026-10-07 (URLs exatas em cada spec
- * e em research/T6-series.md). Uso: npx tsx scripts/series-manual.ts [id1 id2 ...]
+ * e em research/T6-series.md e research/R3-series.md). Uso: npx tsx scripts/series-manual.ts [id1 id2 ...]
+ *
+ * Exceção: `npx tsx scripts/series-manual.ts --baixar matriculas_superior` acessa a rede (curl com
+ * HTTP Range) para regenerar research/raw/series/matriculas_superior_sinopses.json a partir dos zips
+ * das Sinopses Estatísticas do Inep (112–397 MB cada; só a planilha necessária é baixada).
  */
+import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { inflateRawSync } from 'node:zlib';
@@ -23,13 +28,14 @@ type Ponto = { periodo: string; valor: number | null };
 type Celula = string | number | null;
 type Linha = { _r: number } & Record<string, Celula>;
 
-function unzip(buf: Buffer): Map<string, Buffer> {
+/** Índice de um zip: nome → função que extrai (descomprime) só aquela entrada. */
+function unzip(buf: Buffer): Map<string, () => Buffer> {
   let eocd = buf.length - 22;
   while (eocd >= 0 && buf.readUInt32LE(eocd) !== 0x06054b50) eocd--;
   if (eocd < 0) throw new Error('zip inválido');
   const n = buf.readUInt16LE(eocd + 10);
   let p = buf.readUInt32LE(eocd + 16);
-  const out = new Map<string, Buffer>();
+  const out = new Map<string, () => Buffer>();
   for (let i = 0; i < n; i++) {
     const metodo = buf.readUInt16LE(p + 10);
     const csize = buf.readUInt32LE(p + 20);
@@ -38,10 +44,11 @@ function unzip(buf: Buffer): Map<string, Buffer> {
     const cl = buf.readUInt16LE(p + 32);
     const off = buf.readUInt32LE(p + 42);
     const nome = buf.subarray(p + 46, p + 46 + nl).toString('utf8');
-    const lnl = buf.readUInt16LE(off + 26);
-    const lel = buf.readUInt16LE(off + 28);
-    const dados = buf.subarray(off + 30 + lnl + lel, off + 30 + lnl + lel + csize);
-    out.set(nome, metodo === 0 ? dados : inflateRawSync(dados));
+    out.set(nome, () => {
+      const ini = off + 30 + buf.readUInt16LE(off + 26) + buf.readUInt16LE(off + 28);
+      const dados = buf.subarray(ini, ini + csize);
+      return metodo === 0 ? dados : inflateRawSync(dados);
+    });
     p += 46 + nl + el + cl;
   }
   return out;
@@ -50,22 +57,22 @@ function unzip(buf: Buffer): Map<string, Buffer> {
 const decXml = (s: string) =>
   s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&');
 
-function lerXlsx(arquivo: string, abas: string[]): Record<string, Linha[]> {
-  const z = unzip(readFileSync(arquivo));
+function lerXlsx(arquivo: string | Buffer, abas: string[]): Record<string, Linha[]> {
+  const z = unzip(typeof arquivo === 'string' ? readFileSync(arquivo) : arquivo);
   const ss: string[] = [];
-  const sst = z.get('xl/sharedStrings.xml')?.toString('utf8') ?? '';
+  const sst = z.get('xl/sharedStrings.xml')?.().toString('utf8') ?? '';
   for (const m of sst.matchAll(/<si>([\s\S]*?)<\/si>/g)) {
     ss.push(decXml([...m[1]!.matchAll(/<t[^>]*>([\s\S]*?)<\/t>/g)].map((x) => x[1]).join('')));
   }
-  const wb = z.get('xl/workbook.xml')!.toString('utf8');
-  const rels = z.get('xl/_rels/workbook.xml.rels')!.toString('utf8');
+  const wb = z.get('xl/workbook.xml')!().toString('utf8');
+  const rels = z.get('xl/_rels/workbook.xml.rels')!().toString('utf8');
   const res: Record<string, Linha[]> = {};
   for (const m of wb.matchAll(/<sheet [^>]*name="([^"]*)"[^>]*r:id="([^"]*)"/g)) {
     const nome = decXml(m[1]!);
     if (!abas.includes(nome)) continue;
     const alvo = new RegExp(`Id="${m[2]}"[^>]*Target="([^"]*)"|Target="([^"]*)"[^>]*Id="${m[2]}"`).exec(rels)!;
     const caminho = 'xl/' + (alvo[1] ?? alvo[2])!.replace(/^\/?xl\//, '');
-    const xml = z.get(caminho)!.toString('utf8');
+    const xml = z.get(caminho)!().toString('utf8');
     const linhas: Linha[] = [];
     for (const r of xml.matchAll(/<row [^>]*>([\s\S]*?)<\/row>/g)) {
       const linha = { _r: 0 } as Linha;
@@ -85,7 +92,7 @@ function lerXlsx(arquivo: string, abas: string[]): Record<string, Linha[]> {
     }
     res[nome] = linhas;
   }
-  for (const a of abas) if (!res[a]) throw new Error(`aba "${a}" não encontrada em ${arquivo}`);
+  for (const a of abas) if (!res[a]) throw new Error(`aba "${a}" não encontrada em ${typeof arquivo === 'string' ? arquivo : 'xlsx'}`);
   return res;
 }
 
@@ -176,7 +183,7 @@ const SPECS: Spec[] = [
     serie_id: 'PRODES Amazônia Legal — taxas anuais (rates2025.json, soma das 9 UFs)',
     url_humana: 'https://terrabrasilis.dpi.inpe.br/app/dashboard/deforestation/biomes/legal_amazon/rates',
     observacoes:
-      'Ano PRODES: o valor rotulado AAAA corresponde ao período de 1º de agosto de AAAA−1 a 31 de julho de AAAA (ex.: 2003 = ago/2002–jul/2003), portanto cerca de 5 meses de cada ano-PRODES caem no ano civil anterior. Taxa = soma das taxas por UF publicadas no arquivo do painel TerraBrasilis (última atualização do painel: 07/08/2026). O INPE divulga uma taxa estimada no fim de cada ano e a consolida no ano seguinte; o valor de 2025 é o constante no arquivo em 07/10/2026. A taxa de 2026 (ago/2025–jul/2026) ainda não havia sido publicada.',
+      'Ano PRODES: o valor rotulado AAAA corresponde ao período de 1º de agosto de AAAA−1 a 31 de julho de AAAA (ex.: 2003 = ago/2002–jul/2003), portanto cerca de 5 meses de cada ano-PRODES caem no ano civil anterior. Taxa = soma das taxas por UF publicadas no arquivo do painel TerraBrasilis (última atualização do painel: 07/08/2026). O INPE divulga uma taxa estimada no fim de cada ano e a consolida no ano seguinte; o valor de 2025 (5.731 km²) é a taxa consolidada, conforme nota do INPE de 18/08/2026 ("A taxa consolidada de desmatamento na Amazônia Legal em 2025 é de 5.731 km²"); a estimativa divulgada em outubro de 2025 era de 5.796 km². A taxa de 2026 (ago/2025–jul/2026) ainda não havia sido publicada.',
     ler: () => {
       const j = json('prodes_amazonia.json') as { periods: PeriodoProdes[] };
       return j.periods.map((p) => ({ periodo: String(p.endDate.year), valor: Math.round(somaPeriodo(p)) }));
@@ -462,9 +469,161 @@ const SPECS: Spec[] = [
       return anos.map((a, i) => ({ periodo: a, valor: vals[i]! }));
     },
   },
+  {
+    id: 'carga_tributaria_bruta',
+    nome: 'Carga tributária bruta do governo geral',
+    grupo: 'A',
+    unidade: '% do PIB',
+    agregacao_mandato: 'media',
+    maior_melhor: null,
+    casas: 1,
+    orgao: 'Secretaria do Tesouro Nacional — Estimativa da Carga Tributária Bruta do Governo Geral',
+    url_api: 'https://thot-arquivos.tesouro.gov.br/publicacao-anexo/28024',
+    serie_id:
+      'Boletim "Estimativa da Carga Tributária Bruta do Governo Geral" 2025 (publicado em 10/04/2026), anexo "Base CTB GG.xlsx", aba "Tabela 1", linha "Governo Geral" em % do PIB',
+    url_humana: 'https://www.tesourotransparente.gov.br/publicacoes/carga-tributaria-do-governo-geral/2025/114',
+    quebras: [
+      'A série do Tesouro começa em 2010. Cada boletim recalcula toda a série: na revisão de 2024 o FGTS e o Fundo PIS-Pasep saíram do governo geral e o Sistema S passou ao setor privado, o que reduziu os níveis em relação a boletins anteriores (ex.: 2023 = 32,44% do PIB no boletim de 2023 e 30,3% no de 2025). Usar só a série do boletim mais recente.',
+      'Não é a mesma série da Receita Federal (publicação "Carga Tributária no Brasil", responsável pelo dado oficial): a metodologia difere e a série da Receita fica cerca de 2 pontos do PIB acima em 2010–2017 (bloco "Comparativo RFB" da aba "Tabela 1" do mesmo anexo).',
+      'O valor de 2025 é preliminar (nota da Tabela 1 do boletim).',
+    ],
+    observacoes:
+      'Tributos arrecadados pelas três esferas de governo (central, estados e municípios) ÷ PIB do IBGE, segundo o Manual de Estatísticas de Finanças Públicas do FMI (GFSM 2014). Estimativa elaborada pelo Tesouro Nacional para a Prestação de Contas da Presidência da República; o próprio boletim registra que a Receita Federal é a responsável pelo dado oficial da carga tributária. Indicador neutro: carga maior ou menor não é, por si, melhor nem pior. A série do Banco Mundial (carga_tributaria) cobre só a receita tributária do governo central.',
+    ler: () => {
+      const t = lerXlsx(raw('carga_tributaria_bruta.xlsx'), ['Tabela 1'])['Tabela 1']!;
+      const cab = t.find((r) => r.A === 'Esfera de governo');
+      const gg = t.find((r) => r._r > (cab?._r ?? 0) && r.A === 'Governo Geral' && typeof r.B === 'number' && r.B < 1);
+      if (!cab || !gg) throw new Error('Tabela 1 com formato inesperado');
+      return Object.entries(cab)
+        .filter(([c, v]) => c !== '_r' && typeof v === 'number')
+        .map(([c, v]) => {
+          const x = num(gg[c]);
+          return { periodo: String(v), valor: x === null ? null : x * 100 };
+        });
+    },
+  },
+  {
+    id: 'matriculas_superior',
+    nome: 'Matrículas em cursos de graduação (ensino superior)',
+    grupo: 'B',
+    unidade: 'milhões de matrículas',
+    agregacao_mandato: 'media',
+    maior_melhor: true,
+    casas: 2,
+    orgao: 'Inep/MEC — Censo da Educação Superior',
+    url_api: 'https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2024.zip',
+    serie_id:
+      '2009–2024: Sinopses Estatísticas da Educação Superior, planilha "Sinopse_Educação_Superior_Municipio_AAAA.xlsx", tabela 5.3, linha "Total Brasil", coluna Total; 2001–2008: Resumo Técnico do Censo da Educação Superior 2010, Tabela 10 (p. 41 do PDF); 1995–2000: Sinopses 1995–2000 (tabelas 3.1, 4.1, 5.1 e 7.1). Proveniência por ano em research/raw/series/matriculas_superior_*.json',
+    url_humana: 'https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-superior',
+    quebras: [
+      '1995–1999: só cursos presenciais (o Censo ainda não registrava graduação a distância). A partir de 2000 o total soma presencial e a distância (a distância = 1.682 matrículas em 2000, 0,1% do total; 50,7% em 2024).',
+      'Data de referência: matrículas em 30/04 até 2000 e em 30/06 em 2001–2002 (sinopses). Em 2009 o Censo passou a coletar dados individualizados por aluno, "e não mais a partir de agregados estatísticos" (Resumo Técnico 2010, p. 20 do PDF).',
+      'Em 2008 há aumento atípico das matrículas na rede estadual, seguido de queda em 2009, que o Inep atribui a "um caso particular de descredenciamento de cursos a distância" (Resumo Técnico 2010, p. 41 do PDF).',
+    ],
+    observacoes:
+      'Matrículas em cursos de graduação (bacharelado, licenciatura, tecnológico e área básica de ingresso), redes pública e privada, presenciais e a distância; exclui cursos sequenciais e pós-graduação. Cada matrícula é um vínculo aluno-curso: um estudante em dois cursos conta duas vezes. Número absoluto, não ajustado pela população; parte relevante do crescimento após 2015 vem do ensino a distância privado. O Censo de 2024 (divulgado em 2025) era o mais recente disponível em 07/10/2026.',
+    ler: () => {
+      type Reg = { ano: number; valor: number };
+      const t = json('matriculas_superior_transcricoes.json') as { anos: Reg[] };
+      const s = json('matriculas_superior_sinopses.json') as { anos: Reg[] };
+      const out = new Map<number, number>();
+      for (const r of [...t.anos, ...s.anos]) {
+        if (out.has(r.ano)) throw new Error(`ano ${r.ano} duplicado nas fontes de matrículas`);
+        out.set(r.ano, r.valor);
+      }
+      return [...out].map(([a, v]) => ({ periodo: String(a), valor: v / 1e6 }));
+    },
+  },
 ];
 
+// ---------------------------------------------------------------------------
+// Download (rede) das Sinopses do Inep para matriculas_superior (--baixar).
+// ---------------------------------------------------------------------------
+const SINOPSE_ANOS = Array.from({ length: 2024 - 2009 + 1 }, (_, i) => 2009 + i);
+const sinopseUrl = (a: number) =>
+  `https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_${a}.zip`;
+
+function curl(args: string[]): Buffer {
+  for (let tentativa = 1; ; tentativa++) {
+    try {
+      return execFileSync('curl', ['-sSfL', '--retry', '3', '--retry-all-errors', '-A', 'Mozilla/5.0', ...args], {
+        maxBuffer: 1 << 30,
+        stdio: ['ignore', 'pipe', 'pipe'],
+      });
+    } catch (e) {
+      if (tentativa >= 5) throw new Error(`curl falhou 5 vezes: ${args.join(' ')} — ${String((e as { stderr?: Buffer }).stderr ?? e)}`, { cause: e });
+    }
+  }
+}
+const faixa = (url: string, a: number, b: number) => curl(['-r', `${a}-${b}`, url]);
+
+/** Extrai uma entrada de um zip remoto lendo só o diretório central e a própria entrada (HTTP Range). */
+function entradaRemota(url: string, re: RegExp): { nome: string; dados: Buffer } {
+  const cab = curl(['-I', url]).toString('latin1');
+  const tam = Number([...cab.matchAll(/content-length:\s*(\d+)/gi)].at(-1)?.[1]);
+  if (!tam) throw new Error(`sem content-length: ${url}`);
+  const cauda = faixa(url, Math.max(0, tam - 65557), tam - 1);
+  let e = cauda.length - 22;
+  while (e >= 0 && cauda.readUInt32LE(e) !== 0x06054b50) e--;
+  if (e < 0) throw new Error(`fim do diretório central não encontrado: ${url}`);
+  const n = cauda.readUInt16LE(e + 10);
+  const cdOff = cauda.readUInt32LE(e + 16);
+  const cd = faixa(url, cdOff, cdOff + cauda.readUInt32LE(e + 12) - 1);
+  for (let i = 0, p = 0; i < n; i++) {
+    const metodo = cd.readUInt16LE(p + 10);
+    const csize = cd.readUInt32LE(p + 20);
+    const nl = cd.readUInt16LE(p + 28);
+    const off = cd.readUInt32LE(p + 42);
+    const bytes = cd.subarray(p + 46, p + 46 + nl);
+    // nome em UTF-8 se o bit 11 estiver ligado; senão CP850 (só ç/ã ocorrem nesses arquivos)
+    const nome =
+      cd.readUInt16LE(p + 8) & 0x800
+        ? bytes.toString('utf8')
+        : [...bytes].map((b) => (b < 0x80 ? String.fromCharCode(b) : ({ 0x87: 'ç', 0xc6: 'ã' } as Record<number, string>)[b] ?? '?')).join('');
+    if (re.test(nome)) {
+      const lh = faixa(url, off, off + 29);
+      const ini = off + 30 + lh.readUInt16LE(26) + lh.readUInt16LE(28);
+      const comp = faixa(url, ini, ini + csize - 1);
+      return { nome, dados: metodo === 0 ? comp : inflateRawSync(comp) };
+    }
+    p += 46 + nl + cd.readUInt16LE(p + 30) + cd.readUInt16LE(p + 32);
+  }
+  throw new Error(`entrada ${re} não encontrada em ${url}`);
+}
+
+function baixarMatriculas() {
+  const anos = [];
+  for (const ano of SINOPSE_ANOS) {
+    const url = sinopseUrl(ano);
+    const { nome, dados } = entradaRemota(url, new RegExp(`Municipio_${ano}\\.xlsx$`));
+    const aba = lerXlsx(dados, ['5.3'])['5.3']!;
+    const titulo = aba.find(
+      (r) => typeof r.A === 'string' && r.A.startsWith('5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância'),
+    );
+    if (!titulo || !String(titulo.A).trim().endsWith(String(ano))) throw new Error(`${ano}: título da tabela 5.3 inesperado`);
+    const tot = aba.find((r) => typeof r.A === 'string' && r.A.trim() === 'Total Brasil');
+    const valor = num(tot?.E);
+    if (!tot || valor === null || valor < 1e6) throw new Error(`${ano}: linha "Total Brasil" sem valor na coluna E`);
+    anos.push({ ano, valor, url, entrada_zip: nome, aba: '5.3', celula: `E${tot._r}`, linha: 'Total Brasil', tabela: String(titulo.A).trim() });
+    console.log(`  ${ano}: ${valor} (${nome}, aba 5.3, E${tot._r})`);
+  }
+  const doc = {
+    descricao:
+      'Matrículas em cursos de graduação presenciais e a distância, Brasil, tabela 5.3 das Sinopses Estatísticas da Educação Superior (Inep). Gerado por `npx tsx scripts/series-manual.ts --baixar matriculas_superior`; os zips completos (112–397 MB) não são versionados.',
+    coletado_em: new Date().toISOString().slice(0, 10),
+    pagina_de_origem: 'https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-superior',
+    anos,
+  };
+  writeFileSync(raw('matriculas_superior_sinopses.json'), JSON.stringify(doc, null, 2) + '\n', 'utf8');
+}
+
 function main() {
+  if (process.argv.includes('--baixar')) {
+    const alvo = process.argv.slice(2).filter((a) => !a.startsWith('-'));
+    if (alvo.length !== 1 || alvo[0] !== 'matriculas_superior') throw new Error('--baixar só é suportado para matriculas_superior');
+    console.log('baixando sinopses do Inep (HTTP Range)…');
+    baixarMatriculas();
+  }
   const filtro = process.argv.slice(2).filter((a) => !a.startsWith('-'));
   let falhas = 0;
   for (const s of SPECS) {

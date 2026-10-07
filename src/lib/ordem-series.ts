@@ -2,7 +2,7 @@
 export const ORDEM_ECONOMIA = [
   'pib_crescimento', 'pib_per_capita', 'ipca_anual', 'selic', 'desocupacao_pnadc', 'desocupacao_pme',
   'rendimento_real', 'salario_minimo_real', 'caged_saldo', 'caged_antigo_saldo', 'divida_bruta',
-  'resultado_primario', 'carga_tributaria', 'cambio', 'reservas', 'balanca_comercial', 'idp', 'fbcf',
+  'resultado_primario', 'carga_tributaria', 'carga_tributaria_bruta', 'cambio', 'reservas', 'balanca_comercial', 'idp', 'fbcf',
   'producao_industrial', 'risco_pais', 'ibovespa_real',
 ];
 export const ORDEM_DESENVOLVIMENTO = [
@@ -22,7 +22,7 @@ export const ROTULO_CURTO: Record<string, string> = {
   pib_crescimento: 'PIB', pib_per_capita: 'PIB per capita', ipca_anual: 'Inflação', selic: 'Selic',
   desocupacao_pnadc: 'Desemprego (PNAD)', desocupacao_pme: 'Desemprego (PME)', rendimento_real: 'Rendimento real do trabalho',
   salario_minimo_real: 'Salário mínimo', caged_saldo: 'Emprego formal (Novo Caged)', caged_antigo_saldo: 'Emprego formal (Caged antigo)',
-  divida_bruta: 'Dívida bruta', resultado_primario: 'Resultado primário', carga_tributaria: 'Receita tributária',
+  divida_bruta: 'Dívida bruta', resultado_primario: 'Resultado primário', carga_tributaria: 'Receita tributária', carga_tributaria_bruta: 'Carga tributária bruta',
   cambio: 'Câmbio', reservas: 'Reservas', balanca_comercial: 'Balança comercial', idp: 'Investimento direto no país',
   fbcf: 'Investimento (FBCF)', producao_industrial: 'Indústria', risco_pais: 'Risco-país', ibovespa_real: 'Ibovespa',
   extrema_pobreza: 'Extrema pobreza', pobreza: 'Pobreza', gini: 'Desigualdade (Gini)', bolsa_familia_beneficios: 'Bolsa Família (famílias)',

@@ -140,5 +140,5 @@
       "valor": 5731
     }
   ],
-  "observacoes": "Ano PRODES: o valor rotulado AAAA corresponde ao período de 1º de agosto de AAAA−1 a 31 de julho de AAAA (ex.: 2003 = ago/2002–jul/2003), portanto cerca de 5 meses de cada ano-PRODES caem no ano civil anterior. Taxa = soma das taxas por UF publicadas no arquivo do painel TerraBrasilis (última atualização do painel: 07/08/2026). O INPE divulga uma taxa estimada no fim de cada ano e a consolida no ano seguinte; o valor de 2025 é o constante no arquivo em 07/10/2026. A taxa de 2026 (ago/2025–jul/2026) ainda não havia sido publicada."
+  "observacoes": "Ano PRODES: o valor rotulado AAAA corresponde ao período de 1º de agosto de AAAA−1 a 31 de julho de AAAA (ex.: 2003 = ago/2002–jul/2003), portanto cerca de 5 meses de cada ano-PRODES caem no ano civil anterior. Taxa = soma das taxas por UF publicadas no arquivo do painel TerraBrasilis (última atualização do painel: 07/08/2026). O INPE divulga uma taxa estimada no fim de cada ano e a consolida no ano seguinte; o valor de 2025 (5.731 km²) é a taxa consolidada, conforme nota do INPE de 18/08/2026 (\"A taxa consolidada de desmatamento na Amazônia Legal em 2025 é de 5.731 km²\"); a estimativa divulgada em outubro de 2025 era de 5.796 km². A taxa de 2026 (ago/2025–jul/2026) ainda não havia sido publicada."
 }

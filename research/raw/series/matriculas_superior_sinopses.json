@@ -1,0 +1,167 @@
+{
+  "descricao": "Matrículas em cursos de graduação presenciais e a distância, Brasil, tabela 5.3 das Sinopses Estatísticas da Educação Superior (Inep). Gerado por `npx tsx scripts/series-manual.ts --baixar matriculas_superior`; os zips completos (112–397 MB) não são versionados.",
+  "coletado_em": "2026-10-07",
+  "pagina_de_origem": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-superior",
+  "anos": [
+    {
+      "ano": 2009,
+      "valor": 5954021,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2009.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2009/Sinopse_Educação_Superior_Municipio_2009.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2009"
+    },
+    {
+      "ano": 2010,
+      "valor": 6379299,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2010.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2010/Sinopse_Educação_Superior_Municipio_2010.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2010"
+    },
+    {
+      "ano": 2011,
+      "valor": 6739689,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2011.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2011/Sinopse_Educação_Superior_Municipio_2011.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2011"
+    },
+    {
+      "ano": 2012,
+      "valor": 7037688,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2012.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2012/Sinopse_Educação_Superior_Municipio_2012.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2012"
+    },
+    {
+      "ano": 2013,
+      "valor": 7305977,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2013.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2013/Sinopse_Educação_Superior_Municipio_2013.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2013"
+    },
+    {
+      "ano": 2014,
+      "valor": 7828013,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2014.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2014/Sinopse_Educação_Superior_Municipio_2014.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2014"
+    },
+    {
+      "ano": 2015,
+      "valor": 8027297,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2015.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2015/Sinopse_Educação_Superior_Municipio_2015.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2015"
+    },
+    {
+      "ano": 2016,
+      "valor": 8048701,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2016.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2016/Sinopse_Educação_Superior_Municipio_2016.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2016"
+    },
+    {
+      "ano": 2017,
+      "valor": 8286663,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2017.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2017/Sinopse_Educação_Superior_Municipio_2017.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2017"
+    },
+    {
+      "ano": 2018,
+      "valor": 8450755,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2018.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2018/Sinopse_Educação_Superior_Municipio_2018.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2018"
+    },
+    {
+      "ano": 2019,
+      "valor": 8603824,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2019.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2019/Sinopse_Educação_Superior_Municipio_2019.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2019"
+    },
+    {
+      "ano": 2020,
+      "valor": 8680354,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2020.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2020/Sinopse_Educação_Superior_Municipio_2020.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2020"
+    },
+    {
+      "ano": 2021,
+      "valor": 8986554,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2021.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2021/Sinopse_Educação_Superior_Municipio_2021.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2021"
+    },
+    {
+      "ano": 2022,
+      "valor": 9443597,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2022.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2022/Sinopse_Educação_Superior_Municipio_2022.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2022"
+    },
+    {
+      "ano": 2023,
+      "valor": 9976782,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2023.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2023/Sinopse_Educação_Superior_Municipio_2023.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2023"
+    },
+    {
+      "ano": 2024,
+      "valor": 10226873,
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2024.zip",
+      "entrada_zip": "Sinopse_Educação_Superior_2024/Sinopse_Educação_Superior_Municipio_2024.xlsx",
+      "aba": "5.3",
+      "celula": "E12",
+      "linha": "Total Brasil",
+      "tabela": "5.3 - Número de Matrículas nos Cursos de Graduação - Presenciais e a Distância, por Organização Acadêmica, Grau Acadêmico do Curso  e Dependência Administrativa, segundo a Região Geográfica, a Unidade da Federação e o Município - 2024"
+    }
+  ]
+}

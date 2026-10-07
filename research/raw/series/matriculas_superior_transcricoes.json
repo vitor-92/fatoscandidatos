@@ -1,0 +1,139 @@
+{
+  "descricao": "Matrículas em cursos de graduação (Brasil), 1995–2008, lidas nesta sessão nos documentos oficiais do Inep abaixo (download em 2026-10-07). Cada valor tem URL, página/célula e trecho literal. 2009 em diante: ver matriculas_superior_sinopses.json (gerado por script).",
+  "coletado_em": "2026-10-07",
+  "pagina_de_origem": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-superior",
+  "conferencias": [
+    "2001: Sinopse 2001 (Sinopse_Superior_2001.xls) aba 5.1 Brasil presencial 3.030.754 + aba 7.1 Total a distância 5.359 = 3.036.113 (igual à Tabela 10 do Resumo Técnico 2010).",
+    "2002: Sinopse 2002 (Sinopse_2002_atualizada.xls) aba 5.1 Brasil presencial 3.479.913 + aba 7.1 Total a distância 40.714 = 3.520.627 (igual à Tabela 10).",
+    "2003–2010: Tabela Complementar B do Resumo Técnico 2012 (https://download.inep.gov.br/download/superior/censo/2012/resumo_tecnico_censo_educacao_superior_2012.pdf, páginas 103–107 do PDF) traz os mesmos totais.",
+    "2009–2010: Tabela 10 (5.954.021; 6.379.299) = tabela 5.3 das Sinopses 2009 e 2010."
+  ],
+  "anos": [
+    {
+      "ano": 1995,
+      "valor": 1759703,
+      "modalidade": "presencial (não havia graduação a distância no Censo)",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_1995.xls",
+      "local": "aba \"3.1-OK\", célula B9 (linha Brasil, coluna Total Geral)",
+      "tabela": "3.1 - Matrícula em 30/04 por Natureza e Dependência Administrativa, segundo a Unidade da Federação - 1995",
+      "trecho": "Brasil | 1759703 | 1127932 | 353235 | 201974 | 43370 | 529353 | 193814"
+    },
+    {
+      "ano": 1996,
+      "valor": 1868529,
+      "modalidade": "presencial (não havia graduação a distância no Censo)",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_1996.xls",
+      "local": "aba \"3.1-OK-Nova\", célula B9 (linha Brasil, coluna Total Geral)",
+      "tabela": "3.1 - Matrícula em 30/04 por Natureza e Dependência Administrativa, segundo a Unidade da Federação - 1996",
+      "trecho": "Brasil | 1868529 | 1209400 | 373880 | 204819 | 47432 | 583269 | 245029"
+    },
+    {
+      "ano": 1997,
+      "valor": 1945615,
+      "modalidade": "presencial (não havia graduação a distância no Censo)",
+      "url": "https://download.inep.gov.br/download/censo/1997/superior/miolo-Superior1-97.pdf",
+      "local": "página 49 do PDF, tabela 3.1, linha Brasil, coluna Total Geral",
+      "tabela": "3.1 - Matrícula em 30/04 por Natureza e Dependência Administrativa, segundo a Unidade da Federação - 1997",
+      "trecho": "Brasil 1.945.615 1.326.459 380.980 226.149 59.292 660.038 192.667"
+    },
+    {
+      "ano": 1998,
+      "valor": 2125958,
+      "modalidade": "presencial (não havia graduação a distância no Censo)",
+      "url": "https://download.inep.gov.br/download/censo/1998/superior/miolo-Superior1-98.pdf",
+      "local": "página 51 do PDF, tabela 3.1, linha Brasil, coluna Total Geral",
+      "tabela": "3.1 - Matrícula em 30/04 por Natureza e Dependência Administrativa, segundo a Unidade da Federação - 1998",
+      "trecho": "Brasil 2.125.958 1.467.888 392.873 239.908 67.758 767.349 216.137"
+    },
+    {
+      "ano": 1999,
+      "valor": 2369945,
+      "modalidade": "presencial (não havia graduação a distância no Censo)",
+      "url": "https://download.inep.gov.br/download/censo/1999/superior/miolo1_Sinopse_Superior99.pdf",
+      "local": "página 111 do PDF, tabela 4.1, linha Brasil, coluna Total Geral (Total = Capital 1.126.467 + Interior 1.243.478)",
+      "tabela": "4.1 - Matrículas em Cursos de Graduação, em 30/4, por Organização Acadêmica e Localização (Capital e Interior), segundo a Unidade da Federação e a Categoria Administrativa das IES - 1999",
+      "trecho": "2.369.945    1.126.467    1.243.478     1.619.734    809.835     809.899"
+    },
+    {
+      "ano": 2000,
+      "valor": 2695927,
+      "modalidade": "presencial (2.694.245) + a distância (1.682)",
+      "url": "https://download.inep.gov.br/download/censo/2000/Superior/sinopse_superior-2000.pdf",
+      "local": "página 237 do PDF, tabela 5.1, linha Brasil, coluna Total Geral (presencial = 2.694.245); página 361, tabela 7.1, linha Total, coluna Matrículas em 30/04/2000 (a distância = 1.682)",
+      "tabela": "5.1 - Matrículas em Cursos de Graduação Presenciais, em 30/04 [...] – 2000; 7.1 - [...] Matrículas em 30/04/2000, nos Cursos de Graduação a Distância, segundo as Instituições – Brasil",
+      "trecho": "2.694.245  1.250.523    1.443.722  1.806.989 [...] | Total: 6.430  8.002  5.287  1.682  460"
+    },
+    {
+      "ano": 2001,
+      "valor": 3036113,
+      "modalidade": "presencial + a distância",
+      "url": "https://download.inep.gov.br/download/superior/censo/2010/resumo_tecnico_censo_educacao_superior_2010.pdf",
+      "local": "página 41 do PDF (página 39 impressa), Tabela 10, linha 2001, coluna Total",
+      "tabela": "Tabela 10 – Evolução do Número de Matrículas por Categoria Administrativa – Brasil – 2001-2010 (Resumo Técnico do Censo da Educação Superior 2010, Inep)",
+      "trecho": "2001 3.036.113 944.584 31,1 504.797 16,6 360.537 11,9 79.250 2,6 2.091.529 68,9"
+    },
+    {
+      "ano": 2002,
+      "valor": 3520627,
+      "modalidade": "presencial + a distância",
+      "url": "https://download.inep.gov.br/download/superior/censo/2010/resumo_tecnico_censo_educacao_superior_2010.pdf",
+      "local": "página 41 do PDF (página 39 impressa), Tabela 10, linha 2002, coluna Total",
+      "tabela": "Tabela 10 – Evolução do Número de Matrículas por Categoria Administrativa – Brasil – 2001-2010 (Resumo Técnico do Censo da Educação Superior 2010, Inep)",
+      "trecho": "2002 3.520.627 1.085.977 30,8 543.598 15,4 437.927 12,4 104.452 3,0 2.434.650 69,2"
+    },
+    {
+      "ano": 2003,
+      "valor": 3936933,
+      "modalidade": "presencial + a distância",
+      "url": "https://download.inep.gov.br/download/superior/censo/2010/resumo_tecnico_censo_educacao_superior_2010.pdf",
+      "local": "página 41 do PDF (página 39 impressa), Tabela 10, linha 2003, coluna Total",
+      "tabela": "Tabela 10 – Evolução do Número de Matrículas por Categoria Administrativa – Brasil – 2001-2010 (Resumo Técnico do Censo da Educação Superior 2010, Inep)",
+      "trecho": "2003 3.936.933 1.176.174 29,9 583.633 14,8 465.978 11,8 126.563 3,2 2.760.759 70,1"
+    },
+    {
+      "ano": 2004,
+      "valor": 4223344,
+      "modalidade": "presencial + a distância",
+      "url": "https://download.inep.gov.br/download/superior/censo/2010/resumo_tecnico_censo_educacao_superior_2010.pdf",
+      "local": "página 41 do PDF (página 39 impressa), Tabela 10, linha 2004, coluna Total",
+      "tabela": "Tabela 10 – Evolução do Número de Matrículas por Categoria Administrativa – Brasil – 2001-2010 (Resumo Técnico do Censo da Educação Superior 2010, Inep)",
+      "trecho": "2004 4.223.344 1.214.317 28,8 592.705 14,0 489.529 11,6 132.083 3,1 3.009.027 71,2"
+    },
+    {
+      "ano": 2005,
+      "valor": 4567798,
+      "modalidade": "presencial + a distância",
+      "url": "https://download.inep.gov.br/download/superior/censo/2010/resumo_tecnico_censo_educacao_superior_2010.pdf",
+      "local": "página 41 do PDF (página 39 impressa), Tabela 10, linha 2005, coluna Total",
+      "tabela": "Tabela 10 – Evolução do Número de Matrículas por Categoria Administrativa – Brasil – 2001-2010 (Resumo Técnico do Censo da Educação Superior 2010, Inep)",
+      "trecho": "2005 4.567.798 1.246.704 27,3 595.327 13,0 514.726 11,3 136.651 3,0 3.321.094 72,7"
+    },
+    {
+      "ano": 2006,
+      "valor": 4883852,
+      "modalidade": "presencial + a distância",
+      "url": "https://download.inep.gov.br/download/superior/censo/2010/resumo_tecnico_censo_educacao_superior_2010.pdf",
+      "local": "página 41 do PDF (página 39 impressa), Tabela 10, linha 2006, coluna Total",
+      "tabela": "Tabela 10 – Evolução do Número de Matrículas por Categoria Administrativa – Brasil – 2001-2010 (Resumo Técnico do Censo da Educação Superior 2010, Inep)",
+      "trecho": "2006 4.883.852 1.251.365 25,6 607.180 12,4 502.826 10,3 141.359 2,9 3.632.487 74,4"
+    },
+    {
+      "ano": 2007,
+      "valor": 5250147,
+      "modalidade": "presencial + a distância",
+      "url": "https://download.inep.gov.br/download/superior/censo/2010/resumo_tecnico_censo_educacao_superior_2010.pdf",
+      "local": "página 41 do PDF (página 39 impressa), Tabela 10, linha 2007, coluna Total",
+      "tabela": "Tabela 10 – Evolução do Número de Matrículas por Categoria Administrativa – Brasil – 2001-2010 (Resumo Técnico do Censo da Educação Superior 2010, Inep)",
+      "trecho": "2007 5.250.147 1.335.177 25,4 641.094 12,2 550.089 10,5 143.994 2,7 3.914.970 74,6"
+    },
+    {
+      "ano": 2008,
+      "valor": 5808017,
+      "modalidade": "presencial + a distância",
+      "url": "https://download.inep.gov.br/download/superior/censo/2010/resumo_tecnico_censo_educacao_superior_2010.pdf",
+      "local": "página 41 do PDF (página 39 impressa), Tabela 10, linha 2008, coluna Total",
+      "tabela": "Tabela 10 – Evolução do Número de Matrículas por Categoria Administrativa – Brasil – 2001-2010 (Resumo Técnico do Censo da Educação Superior 2010, Inep)",
+      "trecho": "2008 5.808.017 1.552.953 26,7 698.319 12,0 710.175 12,2 144.459 2,5 4.255.064 73,3"
+    }
+  ]
+}

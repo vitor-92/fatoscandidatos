@@ -1,0 +1,89 @@
+{
+  "id": "carga_tributaria_bruta",
+  "nome": "Carga tributária bruta do governo geral",
+  "grupo": "A",
+  "unidade": "% do PIB",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": null,
+  "casas_decimais": 1,
+  "fonte": {
+    "orgao": "Secretaria do Tesouro Nacional — Estimativa da Carga Tributária Bruta do Governo Geral",
+    "url_api": "https://thot-arquivos.tesouro.gov.br/publicacao-anexo/28024",
+    "serie_id": "Boletim \"Estimativa da Carga Tributária Bruta do Governo Geral\" 2025 (publicado em 10/04/2026), anexo \"Base CTB GG.xlsx\", aba \"Tabela 1\", linha \"Governo Geral\" em % do PIB",
+    "url_humana": "https://www.tesourotransparente.gov.br/publicacoes/carga-tributaria-do-governo-geral/2025/114",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "2010",
+      "valor": 30.3178
+    },
+    {
+      "periodo": "2011",
+      "valor": 30.9986
+    },
+    {
+      "periodo": "2012",
+      "valor": 30.5958
+    },
+    {
+      "periodo": "2013",
+      "valor": 30.2952
+    },
+    {
+      "periodo": "2014",
+      "valor": 29.53
+    },
+    {
+      "periodo": "2015",
+      "valor": 29.6869
+    },
+    {
+      "periodo": "2016",
+      "valor": 29.7939
+    },
+    {
+      "periodo": "2017",
+      "valor": 29.9299
+    },
+    {
+      "periodo": "2018",
+      "valor": 30.4038
+    },
+    {
+      "periodo": "2019",
+      "valor": 30.3939
+    },
+    {
+      "periodo": "2020",
+      "valor": 29.1543
+    },
+    {
+      "periodo": "2021",
+      "valor": 30.8822
+    },
+    {
+      "periodo": "2022",
+      "valor": 31.2386
+    },
+    {
+      "periodo": "2023",
+      "valor": 30.2586
+    },
+    {
+      "periodo": "2024",
+      "valor": 32.2155
+    },
+    {
+      "periodo": "2025",
+      "valor": 32.3995
+    }
+  ],
+  "quebras": [
+    "A série do Tesouro começa em 2010. Cada boletim recalcula toda a série: na revisão de 2024 o FGTS e o Fundo PIS-Pasep saíram do governo geral e o Sistema S passou ao setor privado, o que reduziu os níveis em relação a boletins anteriores (ex.: 2023 = 32,44% do PIB no boletim de 2023 e 30,3% no de 2025). Usar só a série do boletim mais recente.",
+    "Não é a mesma série da Receita Federal (publicação \"Carga Tributária no Brasil\", responsável pelo dado oficial): a metodologia difere e a série da Receita fica cerca de 2 pontos do PIB acima em 2010–2017 (bloco \"Comparativo RFB\" da aba \"Tabela 1\" do mesmo anexo).",
+    "O valor de 2025 é preliminar (nota da Tabela 1 do boletim)."
+  ],
+  "observacoes": "Tributos arrecadados pelas três esferas de governo (central, estados e municípios) ÷ PIB do IBGE, segundo o Manual de Estatísticas de Finanças Públicas do FMI (GFSM 2014). Estimativa elaborada pelo Tesouro Nacional para a Prestação de Contas da Presidência da República; o próprio boletim registra que a Receita Federal é a responsável pelo dado oficial da carga tributária. Indicador neutro: carga maior ou menor não é, por si, melhor nem pior. A série do Banco Mundial (carga_tributaria) cobre só a receita tributária do governo central."
+}

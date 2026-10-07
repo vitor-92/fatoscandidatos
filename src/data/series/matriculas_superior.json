@@ -1,0 +1,145 @@
+{
+  "id": "matriculas_superior",
+  "nome": "Matrículas em cursos de graduação (ensino superior)",
+  "grupo": "B",
+  "unidade": "milhões de matrículas",
+  "frequencia": "anual",
+  "agregacao_mandato": "media",
+  "maior_melhor": true,
+  "casas_decimais": 2,
+  "fonte": {
+    "orgao": "Inep/MEC — Censo da Educação Superior",
+    "url_api": "https://download.inep.gov.br/informacoes_estatisticas/sinopses_estatisticas/sinopses_educacao_superior/sinopse_educacao_superior_2024.zip",
+    "serie_id": "2009–2024: Sinopses Estatísticas da Educação Superior, planilha \"Sinopse_Educação_Superior_Municipio_AAAA.xlsx\", tabela 5.3, linha \"Total Brasil\", coluna Total; 2001–2008: Resumo Técnico do Censo da Educação Superior 2010, Tabela 10 (p. 41 do PDF); 1995–2000: Sinopses 1995–2000 (tabelas 3.1, 4.1, 5.1 e 7.1). Proveniência por ano em research/raw/series/matriculas_superior_*.json",
+    "url_humana": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/sinopses-estatisticas/educacao-superior",
+    "coletado_em": "2026-10-07"
+  },
+  "dados": [
+    {
+      "periodo": "1995",
+      "valor": 1.7597
+    },
+    {
+      "periodo": "1996",
+      "valor": 1.8685
+    },
+    {
+      "periodo": "1997",
+      "valor": 1.9456
+    },
+    {
+      "periodo": "1998",
+      "valor": 2.126
+    },
+    {
+      "periodo": "1999",
+      "valor": 2.3699
+    },
+    {
+      "periodo": "2000",
+      "valor": 2.6959
+    },
+    {
+      "periodo": "2001",
+      "valor": 3.0361
+    },
+    {
+      "periodo": "2002",
+      "valor": 3.5206
+    },
+    {
+      "periodo": "2003",
+      "valor": 3.9369
+    },
+    {
+      "periodo": "2004",
+      "valor": 4.2233
+    },
+    {
+      "periodo": "2005",
+      "valor": 4.5678
+    },
+    {
+      "periodo": "2006",
+      "valor": 4.8839
+    },
+    {
+      "periodo": "2007",
+      "valor": 5.2501
+    },
+    {
+      "periodo": "2008",
+      "valor": 5.808
+    },
+    {
+      "periodo": "2009",
+      "valor": 5.954
+    },
+    {
+      "periodo": "2010",
+      "valor": 6.3793
+    },
+    {
+      "periodo": "2011",
+      "valor": 6.7397
+    },
+    {
+      "periodo": "2012",
+      "valor": 7.0377
+    },
+    {
+      "periodo": "2013",
+      "valor": 7.306
+    },
+    {
+      "periodo": "2014",
+      "valor": 7.828
+    },
+    {
+      "periodo": "2015",
+      "valor": 8.0273
+    },
+    {
+      "periodo": "2016",
+      "valor": 8.0487
+    },
+    {
+      "periodo": "2017",
+      "valor": 8.2867
+    },
+    {
+      "periodo": "2018",
+      "valor": 8.4508
+    },
+    {
+      "periodo": "2019",
+      "valor": 8.6038
+    },
+    {
+      "periodo": "2020",
+      "valor": 8.6804
+    },
+    {
+      "periodo": "2021",
+      "valor": 8.9866
+    },
+    {
+      "periodo": "2022",
+      "valor": 9.4436
+    },
+    {
+      "periodo": "2023",
+      "valor": 9.9768
+    },
+    {
+      "periodo": "2024",
+      "valor": 10.2269
+    }
+  ],
+  "quebras": [
+    "1995–1999: só cursos presenciais (o Censo ainda não registrava graduação a distância). A partir de 2000 o total soma presencial e a distância (a distância = 1.682 matrículas em 2000, 0,1% do total; 50,7% em 2024).",
+    "Data de referência: matrículas em 30/04 até 2000 e em 30/06 em 2001–2002 (sinopses). Em 2009 o Censo passou a coletar dados individualizados por aluno, \"e não mais a partir de agregados estatísticos\" (Resumo Técnico 2010, p. 20 do PDF).",
+    "Em 2008 há aumento atípico das matrículas na rede estadual, seguido de queda em 2009, que o Inep atribui a \"um caso particular de descredenciamento de cursos a distância\" (Resumo Técnico 2010, p. 41 do PDF)."
+  ],
+  "observacoes": "Matrículas em cursos de graduação (bacharelado, licenciatura, tecnológico e área básica de ingresso), redes pública e privada, presenciais e a distância; exclui cursos sequenciais e pós-graduação. Cada matrícula é um vínculo aluno-curso: um estudante em dois cursos conta duas vezes. Número absoluto, não ajustado pela população; parte relevante do crescimento após 2015 vem do ensino a distância privado. O Censo de 2024 (divulgado em 2025) era o mais recente disponível em 07/10/2026."
+}

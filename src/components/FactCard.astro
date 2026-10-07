@@ -7,12 +7,15 @@ interface Props { fato: Fato; headingLevel?: 'h3' | 'h4' }
 const { fato, headingLevel: H = 'h3' } = Astro.props;
 const idp = `fato-${fato.id}`;
 const data = intervaloExtenso(fato.data_inicio, fato.data_fim);
+// Limiar de evidência: ≥ 1 fonte primária ou ≥ 2 veículos secundários distintos. Abaixo disso, o card mostra o aviso.
+const fonteUnica = !fato.fontes.some((f) => f.tipo === 'primaria') && new Set(fato.fontes.map((f) => f.veiculo)).size < 2;
 ---
 <article class="card flex flex-col p-4" id={idp}>
   <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-2">
     <span class="font-semibold uppercase tracking-wide">{ROTULO_CATEGORIA[fato.categoria]}</span>
     {fato.tema && <span>· {ROTULO_TEMA[fato.tema] ?? fato.tema}</span>}
     {data && <span>· <time datetime={fato.data_inicio}>{data}</time></span>}
+    {fonteUnica && <span class="rounded bg-surface-2 px-1.5 py-0.5 font-medium text-ink-1" title="Informação publicada por um único veículo de referência; não há fonte primária nem segunda fonte independente.">Fonte única</span>}
   </p>
   <H class="mt-1.5 text-base font-semibold leading-snug">{fato.titulo}</H>
   <p class="mt-2 text-sm text-ink-1">{fato.resumo}<Cites n={fato.fontes.length} idPrefix={idp} /></p>

@@ -47,7 +47,7 @@
     },
     {
       "data": "2027-01-05",
-      "evento": "Início do mandato presidencial (posse), em 5 de janeiro, regra da EC 111/2021 aplicada a partir das eleições de 2026.",
+      "evento": "Início do mandato presidencial (posse), pela regra da EC 111/2021, aplicada a partir das eleições de 2026.",
       "fonte_idx": 14
     }
   ],
@@ -69,7 +69,7 @@
       "nome_completo": "Luiz Inácio Lula da Silva",
       "numero": 13,
       "partido": "PT",
-      "coligacao": "Brasil Pronto pra Mais (PSB, PDT, Federação Brasil da Esperança – PT/PCdoB/PV, Federação PSOL Rede)",
+      "coligacao": "Brasil Pronto pra Mais (PSB, PDT, Federação Brasil da Esperança – PT/PCdoB/PV, Federação PSOL REDE)",
       "vice": "Geraldo Alckmin",
       "vice_partido": "PSB",
       "fonte_idx": 2
@@ -94,13 +94,13 @@
       },
       {
         "nome_urna": "Escritor Augusto Cury",
-        "partido": "AVANTE",
+        "partido": "Avante",
         "votos": 3448569,
         "percentual_validos": 2.89
       },
       {
         "nome_urna": "Renan Santos",
-        "partido": "MISSÃO",
+        "partido": "Missão",
         "votos": 2675887,
         "percentual_validos": 2.24
       },
@@ -112,7 +112,7 @@
       },
       {
         "nome_urna": "Zema",
-        "partido": "NOVO",
+        "partido": "Novo",
         "votos": 326488,
         "percentual_validos": 0.27
       },
@@ -142,7 +142,7 @@
       },
       {
         "nome_urna": "Veterinário Wilson Grassi",
-        "partido": "DEMOCRATA",
+        "partido": "Democrata",
         "votos": 16881,
         "percentual_validos": 0.01
       },
@@ -162,7 +162,7 @@
   "fontes": [
     {
       "titulo": "Resultado oficial do 1º turno para Presidente, Brasil (arquivo br-c0001-e006257-u.json, totalização finalizada)",
-      "veiculo": "TSE (resultados.tse.jus.br)",
+      "veiculo": "TSE",
       "url": "https://resultados.tse.jus.br/oficial/ele2026/6257/dados/br/br-c0001-e006257-u.json",
       "tipo": "primaria",
       "data_publicacao": "2026-10-05",
@@ -171,7 +171,7 @@
     },
     {
       "titulo": "Resultado oficial do 1º turno para Presidente, Brasil (arquivo br-c0001-e006257-u.json, totalização finalizada): votos brancos e nulos",
-      "veiculo": "TSE (resultados.tse.jus.br)",
+      "veiculo": "TSE",
       "url": "https://resultados.tse.jus.br/oficial/ele2026/6257/dados/br/br-c0001-e006257-u.json",
       "tipo": "primaria",
       "data_publicacao": "2026-10-05",
@@ -180,7 +180,7 @@
     },
     {
       "titulo": "Candidatos 2026 (consulta_cand_2026_BR.csv): Luiz Inácio Lula da Silva, nº 13, agremiação",
-      "veiculo": "TSE (Portal de Dados Abertos)",
+      "veiculo": "TSE",
       "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
       "tipo": "primaria",
       "data_publicacao": "2026-10-05",
@@ -189,7 +189,7 @@
     },
     {
       "titulo": "Candidatos 2026 (consulta_cand_2026_BR.csv): Flávio Nantes Bolsonaro, nº 22, agremiação",
-      "veiculo": "TSE (Portal de Dados Abertos)",
+      "veiculo": "TSE",
       "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
       "tipo": "primaria",
       "data_publicacao": "2026-10-05",
@@ -198,7 +198,7 @@
     },
     {
       "titulo": "Candidatos 2026 (consulta_cand_2026_BR.csv): candidato a vice na chapa 13",
-      "veiculo": "TSE (Portal de Dados Abertos)",
+      "veiculo": "TSE",
       "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
       "tipo": "primaria",
       "data_publicacao": "2026-10-05",
@@ -207,7 +207,7 @@
     },
     {
       "titulo": "Candidatos 2026 (consulta_cand_2026_BR.csv): candidato a vice na chapa 22",
-      "veiculo": "TSE (Portal de Dados Abertos)",
+      "veiculo": "TSE",
       "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
       "tipo": "primaria",
       "data_publicacao": "2026-10-05",
@@ -216,7 +216,7 @@
     },
     {
       "titulo": "Candidatos 2026 (consulta_cand_2026_BR.csv): data da eleição geral federal",
-      "veiculo": "TSE (Portal de Dados Abertos)",
+      "veiculo": "TSE",
       "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
       "tipo": "primaria",
       "data_publicacao": "2026-10-05",
@@ -225,7 +225,7 @@
     },
     {
       "titulo": "Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), art. 8º",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm",
       "tipo": "primaria",
       "data_publicacao": "1997-09-30",
@@ -234,7 +234,7 @@
     },
     {
       "titulo": "Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), art. 11",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm",
       "tipo": "primaria",
       "data_publicacao": "1997-09-30",
@@ -243,7 +243,7 @@
     },
     {
       "titulo": "Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), art. 36",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm",
       "tipo": "primaria",
       "data_publicacao": "1997-09-30",
@@ -252,7 +252,7 @@
     },
     {
       "titulo": "Constituição da República Federativa do Brasil de 1988, art. 77 (redação dada pela Emenda Constitucional nº 16, de 1997)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -287,7 +287,7 @@
     },
     {
       "titulo": "Constituição Federal, art. 82 (redação dada pela Emenda Constitucional nº 111, de 2021)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -295,7 +295,7 @@
     },
     {
       "titulo": "Emenda Constitucional nº 111, de 28 de setembro de 2021, art. 5º",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc111.htm",
       "tipo": "primaria",
       "data_publicacao": "2021-09-28",

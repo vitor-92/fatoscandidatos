@@ -2,7 +2,7 @@
   "id": "rendimento_real",
   "nome": "Rendimento médio real habitual de todos os trabalhos",
   "grupo": "A",
-  "unidade": "R$ (valores reais do último trimestre, IBGE)",
+  "unidade": "R$ do 2º tri/2026 (valores reais, IBGE)",
   "frequencia": "anual",
   "agregacao_mandato": "media",
   "maior_melhor": true,
@@ -75,5 +75,5 @@
   "quebras": [
     "Disponível a partir de 2012 (PNAD Contínua)."
   ],
-  "observacoes": "Média anual dos trimestres; o IBGE deflaciona a série para o último trimestre divulgado."
+  "observacoes": "Média anual dos trimestres; o IBGE deflaciona a série para o último trimestre divulgado (2º trimestre de 2026 na coleta de 07/10/2026)."
 }

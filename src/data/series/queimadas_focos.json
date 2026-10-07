@@ -124,5 +124,5 @@
       "valor": 136393
     }
   ],
-  "observacoes": "Total anual de focos ativos detectados pelo satélite de referência do INPE (série usada nas estatísticas oficiais do Programa Queimadas). Soma dos 12 meses de todos os estados/biomas no arquivo brasil.json (snapshot 2026-10-06). 1998 excluído por estar incompleto (dados só a partir de junho/1998); 2026 excluído por ser ano em curso. Focos de calor não equivalem a área queimada: um incêndio pode gerar vários focos e queimadas pequenas ou sob nuvens podem não ser detectadas."
+  "observacoes": "Total anual de focos ativos detectados pelo satélite de referência do INPE (série usada nas estatísticas oficiais do Programa Queimadas). Soma dos 12 meses de todos os estados/biomas no arquivo de dados do Programa Queimadas baixado em 06/10/2026. 1998 excluído por estar incompleto (dados só a partir de junho/1998); 2026 excluído por ser ano em curso. Focos de calor não equivalem a área queimada: um incêndio pode gerar vários focos e queimadas pequenas ou sob nuvens podem não ser detectadas."
 }

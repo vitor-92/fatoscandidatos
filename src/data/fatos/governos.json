@@ -514,7 +514,7 @@
     "area": "instituicoes",
     "tipo": "crise",
     "titulo": "Crise do mensalão (2005) resultou em 25 condenações no STF",
-    "resumo": "Segundo a BBC, o STF julgou acusações de que, entre 2003 e 2005, políticos e autoridades desviaram recursos públicos para comprar apoio político ao governo Lula, esquema conhecido como mensalão (Ação Penal 470). O detalhamento jurídico fica na trilha de casos jurídicos.",
+    "resumo": "Segundo a BBC, o STF julgou acusações de que, entre 2003 e 2005, políticos e autoridades desviaram recursos públicos para comprar apoio político ao governo Lula, esquema conhecido como mensalão (Ação Penal 470). O caso jurídico é detalhado na página Justiça.",
     "resultado": "O STF concluiu o julgamento em 17 de dezembro de 2012, após 53 sessões, com a condenação de 25 réus, entre eles ex-dirigentes do PT, segundo Migalhas e BBC. As primeiras prisões ocorreram em novembro de 2013.",
     "data_inicio": "2005",
     "contestado": false,
@@ -664,7 +664,7 @@
     "tipo": "programa",
     "titulo": "Decreto 6.096/2007 instituiu o Reuni nas universidades federais",
     "resumo": "O Decreto 6.096, de 24 de abril de 2007, instituiu o Programa de Apoio a Planos de Reestruturação e Expansão das Universidades Federais (Reuni).",
-    "resultado": "Segundo o MEC, com dados do Censo da Educação Superior, a oferta de vagas nas universidades federais passou de 109,2 mil em 2003 para 187 mil em 2010, e as matrículas presenciais de graduação, de 527,7 mil em 2003 para 696,7 mil em 2009.",
+    "resultado": "Segundo o MEC, com dados do Censo da Educação Superior, a oferta de vagas nas universidades federais passou de 109,2 mil em 2003 para 187 mil em 2010, e as matrículas presenciais de graduação, de 527,7 mil em 2003 para 696,7 mil em 2009. O período começa antes do Reuni, criado em 2007.",
     "critica": "Em janeiro de 2013, a Gazeta do Povo informou que o Reuni terminou sem que as universidades federais do Paraná recebessem nem metade dos investimentos prometidos e sem cumprimento de metas como a taxa de conclusão de curso.",
     "data_inicio": "2007-04-24",
     "contestado": false,
@@ -915,7 +915,7 @@
     "tipo": "programa",
     "titulo": "Decreto 6.527/2008 criou o Fundo Amazônia no BNDES",
     "resumo": "O Decreto 6.527, de 1º de agosto de 2008, autorizou o BNDES a estabelecer e gerir o Fundo Amazônia, destinado a captar doações para ações de prevenção, monitoramento e combate ao desmatamento.",
-    "resultado": "Segundo a revista Pesquisa Fapesp, o desmatamento na Amazônia caiu de 27,7 mil km² em 2004 para cerca de 4,5 mil km² em 2012; o período abrange Lula I, Lula II e o início do governo Dilma.",
+    "resultado": "As fontes consultadas não medem o efeito do fundo sobre o desmatamento. A queda da taxa do Prodes/Inpe começou antes de sua criação: segundo a revista Pesquisa Fapesp, o desmatamento na Amazônia caiu de 27,7 mil km² em 2004 para cerca de 4,5 mil km² em 2012; no ciclo encerrado em julho de 2008, antes do decreto, a taxa já era de 12.911 km², segundo o painel TerraBrasilis do Inpe.",
     "data_inicio": "2008-08-01",
     "contestado": false,
     "fontes": [
@@ -936,6 +936,15 @@
         "data_publicacao": "2019-09-06",
         "data_acesso": "2026-10-07",
         "trecho": "Em 2004 foram desmatados 27,7 mil quilômetros quadrados (km²), número que caiu para cerca de 4,5 mil km² em 2012"
+      },
+      {
+        "titulo": "PRODES Amazônia Legal: taxas anuais de desmatamento por estado (ago/2007–jul/2008), arquivo rates2025.json",
+        "veiculo": "INPE — PRODES (TerraBrasilis)",
+        "url": "https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/deforestation/files/rates2025.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-08-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"endDate\":{\"year\":2008,\"month\":7,\"day\":31},\"features\":[{\"loi\":1,\"loiname\":18278,\"areas\":[{\"type\":1,\"area\":254}]},{\"loi\":1,\"loiname\":18279,\"areas\":[{\"type\":1,\"area\":604}]},{\"loi\":1,\"loiname\":18282,\"areas\":[{\"type\":1,\"area\":100}]},{\"loi\":1,\"loiname\":18288,\"areas\":[{\"type\":1,\"area\":1271}]},{\"loi\":1,\"loiname\":18285,\"areas\":[{\"type\":1,\"area\":3258}]},{\"loi\":1,\"loiname\":18281,\"areas\":[{\"type\":1,\"area\":5607}]},{\"loi\":1,\"loiname\":18277,\"areas\":[{\"type\":1,\"area\":1136}]},{\"loi\":1,\"loiname\":18280,\"areas\":[{\"type\":1,\"area\":574}]},{\"loi\":1,\"loiname\":18283,\"areas\":[{\"type\":1,\"area\":107}]}"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1619,12 +1628,12 @@
     "governo": "bolsonaro",
     "area": "saude",
     "tipo": "crise",
-    "titulo": "Pandemia de Covid-19: 691 mil mortes registradas até dezembro de 2022",
-    "resumo": "A pandemia de Covid-19 atingiu o Brasil a partir de 2020. A gestão federal da crise foi investigada pela CPI da Pandemia do Senado em 2021 (item próprio).",
-    "resultado": "Segundo dados do Ministério da Saúde divulgados pela Agência Brasil, o país havia registrado 691 mil mortes pela doença até 12 de dezembro de 2022. A série da OMS registra 690.677 mortes acumuladas no Brasil em 11 de dezembro de 2022.",
-    "critica": "Em abril de 2021, o colunista Octavio Guedes, do g1, publicou que o governo havia recusado onze ofertas formais de fornecimento de vacinas, contando apenas episódios com comprovação documental, já conhecidos dos senadores que comporiam a CPI.",
+    "titulo": "Resposta federal à pandemia de Covid-19 (2020–2022)",
+    "resumo": "A pandemia de Covid-19 atingiu o Brasil a partir de 2020; até 12 de dezembro de 2022, o país registrou 691 mil mortes pela doença, segundo o Ministério da Saúde. Além do Auxílio Emergencial e do programa de manutenção do emprego (itens próprios), o governo autorizou a adesão ao consórcio Covax Facility (MP 1.003/2020, convertida na Lei 14.121/2021) e sancionou leis com regras excepcionais para comprar vacinas (Lei 14.124/2021) e sobre responsabilidade civil por eventos adversos (Lei 14.125/2021). A CPI da Pandemia investigou a gestão federal da crise (item próprio).",
+    "resultado": "Até 12 de dezembro de 2022, haviam sido aplicadas 495,4 milhões de doses de vacinas contra a Covid-19: 181,1 milhões de primeiras doses, 163,6 milhões de segundas doses e 5 milhões de doses únicas, segundo o Ministério da Saúde, citado pela Agência Brasil. A série da OMS registra 690.677 mortes acumuladas no Brasil em 11 de dezembro de 2022.",
+    "critica": "Em depoimento à CPI da Pandemia em 13 de maio de 2021, o presidente da Pfizer na América Latina, Carlos Murillo, afirmou que o governo não aceitou nem rejeitou ofertas de vacinas feitas a partir de 14 de agosto de 2020; o primeiro contrato foi assinado em 19 de março de 2021, segundo a Agência Senado.",
     "data_inicio": "2020-02",
-    "contestado": false,
+    "contestado": true,
     "fontes": [
       {
         "titulo": "Brasil registra 66,2 mil casos de covid-19 e 261 mortes em 24 horas",
@@ -1636,6 +1645,15 @@
         "trecho": "Desde o início da pandemia, país registrou 691 mil mortes pela doença"
       },
       {
+        "titulo": "Brasil registra 66,2 mil casos de covid-19 e 261 mortes em 24 horas",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2022-12/brasil-registra-662-mil-casos-de-covid-19-e-261-mortes-em-24-horas",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-12-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Até esta segunda-feira, foram aplicadas 495,4 milhões de doses de vacinas contra a covid-19 no país. Destas, sendo 181,1 milhões eram primeira dose e 163,6 milhões, segunda. A dose única foi aplicada em 5 milhões de pessoas."
+      },
+      {
         "titulo": "WHO COVID-19 global data (WHO-COVID-19-global-data.csv)",
         "veiculo": "Organização Mundial da Saúde (OMS)",
         "url": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-data.csv",
@@ -1645,23 +1663,97 @@
         "trecho": "2022-12-11,BR,Brazil,AMRO,194170,35531716,603,690677"
       },
       {
-        "titulo": "CPI da Covid: Governo Bolsonaro recusou 11 vezes ofertas para compras de vacina",
-        "veiculo": "g1 (blog de Octavio Guedes)",
-        "url": "https://g1.globo.com/politica/blog/octavio-guedes/post/2021/04/27/cpi-da-covid-governo-bolsonaro-recusou-11-vezes-ofertas-para-compras-de-vacina.ghtml",
-        "tipo": "secundaria",
-        "data_publicacao": "2021-04-27",
+        "titulo": "Lei nº 14.121, de 1º de março de 2021",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14121.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-01",
         "data_acesso": "2026-10-07",
-        "trecho": "O governo brasileiro recusou onze ofertas formais de fornecimento de vacinas contra a Covid."
+        "trecho": "Autoriza o Poder Executivo federal a aderir ao Instrumento de Acesso Global de Vacinas Covid-19 (Covax Facility) e estabelece diretrizes para a imunização da população."
+      },
+      {
+        "titulo": "Lei nº 14.121, de 1º de março de 2021",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14121.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Conversão da Medida Provisória nº 1.003, de 2020"
+      },
+      {
+        "titulo": "Lei nº 14.124, de 10 de março de 2021",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14124.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre as medidas excepcionais relativas à aquisição de vacinas e de insumos e à contratação de bens e serviços de logística, de tecnologia da informação e comunicação, de comunicação social e publicitária e de treinamentos destinados à vacinação contra a covid-19"
+      },
+      {
+        "titulo": "Lei nº 14.125, de 10 de março de 2021",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14125.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre a responsabilidade civil relativa a eventos adversos pós-vacinação contra a Covid-19"
+      },
+      {
+        "titulo": "Representante da Pfizer confirma: governo não respondeu ofertas feitas em agosto de 2020",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2021/05/13/representante-da-pfizer-confirma-governo-nao-respondeu-ofertas-feitas-em-agosto-de-2020",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-05-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo Murillo, a primeira oferta oficial, feita ao Ministério da Saúde, ocorreu em 14 de agosto de 2020, com duas possibilidades: 30 milhões de doses ou 70 milhões de doses, ambas com a entrega de 500 mil doses ainda em 2020"
+      },
+      {
+        "titulo": "Representante da Pfizer confirma: governo não respondeu ofertas feitas em agosto de 2020",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2021/05/13/representante-da-pfizer-confirma-governo-nao-respondeu-ofertas-feitas-em-agosto-de-2020",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-05-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Passados os 15 dias, o governo brasileiro não rejeitou, tampouco aceitou a oferta"
+      },
+      {
+        "titulo": "Representante da Pfizer confirma: governo não respondeu ofertas feitas em agosto de 2020",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2021/05/13/representante-da-pfizer-confirma-governo-nao-respondeu-ofertas-feitas-em-agosto-de-2020",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-05-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Depois disso, novas ofertas teriam sido feitas, mas somente em 19 de março foi assinado contrato com a empresa"
+      },
+      {
+        "titulo": "Representante da Pfizer confirma: governo não respondeu ofertas feitas em agosto de 2020",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2021/05/13/representante-da-pfizer-confirma-governo-nao-respondeu-ofertas-feitas-em-agosto-de-2020",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-05-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os dois parlamentares alegaram que em dezembro não havia disposto legal para aceitação contratual com a empresa no Brasil, o que só teria ocorrido após a publicação em março de 2021 da Lei 14.125, de 2021"
+      },
+      {
+        "titulo": "Representante da Pfizer confirma: governo não respondeu ofertas feitas em agosto de 2020",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2021/05/13/representante-da-pfizer-confirma-governo-nao-respondeu-ofertas-feitas-em-agosto-de-2020",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-05-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Pfizer exigiu a todos os países as mesmas condições que ofereceu ao Brasil"
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "versoes_conflitantes": "Segundo a Agência Senado, os senadores Marcos Rogério (DEM-RO) e Ciro Nogueira (PP-PI) afirmaram na mesma sessão que não havia base legal para aceitar o contrato com a Pfizer antes da Lei 14.125/2021; Murillo respondeu que a empresa exigiu as mesmas condições de todos os países.",
+    "data_fim": "2022-12"
   },
   {
     "id": "bolsonaro-cpi-covid-2021",
     "governo": "bolsonaro",
     "area": "saude",
     "tipo": "evento",
-    "titulo": "CPI da Covid aprovou relatório pedindo indiciamento de Bolsonaro",
+    "titulo": "CPI da Pandemia aprovou relatório que pede indiciamento de Bolsonaro",
     "resumo": "Em 2021, a CPI da Pandemia do Senado investigou ações e omissões do governo federal no enfrentamento da Covid-19.",
     "resultado": "Em 26 de outubro de 2021, a CPI aprovou, por 7 votos a 4, relatório final que recomenda o indiciamento de 78 pessoas e duas empresas, entre elas o presidente Jair Bolsonaro.",
     "critica": "Segundo a Rádio Senado, senadores aliados ao governo argumentaram que a comissão perseguiu o presidente e se omitiu sobre casos de corrupção em estados e municípios; o líder do governo, Fernando Bezerra Coelho (MDB-PE), lembrou que a Justiça Federal já havia arquivado pedidos contra Bolsonaro pelos mesmos motivos apontados pela CPI.",
@@ -1685,31 +1777,49 @@
     "governo": "bolsonaro",
     "area": "ambiente",
     "tipo": "evento",
-    "titulo": "Desmatamento na Amazônia subiu de 2019 a 2021 (Prodes/Inpe)",
-    "resumo": "O desmatamento na Amazônia Legal, medido pelo Prodes/Inpe no ciclo de agosto a julho, cresceu nos três primeiros ciclos do governo (2019, 2020 e 2021). Pelo sistema de monitoramento do Imazon, 2022 teve o maior desmatamento desde 2008.",
-    "resultado": "Segundo estimativas do Prodes/Inpe divulgadas em novembro de cada ano: 9.762 km² em 2019 (alta de 29,54%), 11.088 km² em 2020 (alta de 9,5%) e 13.235 km² em 2021 (alta de 21,97%), maior valor desde 2006, segundo a BBC. Pelo Imazon (sistema diferente do Prodes), 2022 teve 10.573 km².",
+    "titulo": "Desmatamento na Amazônia subiu até 2021 e caiu em 2022 (Prodes)",
+    "resumo": "O desmatamento na Amazônia Legal, medido pelo Prodes/Inpe no ciclo de agosto a julho, cresceu nos três primeiros ciclos encerrados no governo (2019, 2020 e 2021) e caiu no ciclo de 2022.",
+    "resultado": "Segundo as taxas do Prodes/Inpe publicadas no painel TerraBrasilis (atualizado em 7 de agosto de 2026): 10.129 km² em 2019 (alta de 34,4% sobre 2018), 10.851 km² em 2020 (alta de 7,1%), 13.038 km² em 2021 (alta de 20,2%), maior valor desde 2006, e 11.594 km² em 2022 (queda de 11,1%).",
     "critica": "Em 2021, o Observatório do Clima afirmou que o governo foi à COP26 conhecendo os dados de desmatamento e os escondeu, segundo The Guardian. A BBC registrou que Bolsonaro acusou o Inpe, em 2019, de prejudicar a reputação do Brasil. A Agência Brasil registrou que ele \"costumava desacreditar dados sobre o desmatamento\".",
     "data_inicio": "2019",
     "data_fim": "2022",
     "contestado": false,
     "fontes": [
       {
-        "titulo": "Desmatamento da Amazônia sobe 9,5% e atinge 11 mil km2",
-        "veiculo": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2020-11/desmatamento-da-amazonia-sobe-95-e-atinge-11-mil-km2",
-        "tipo": "secundaria",
-        "data_publicacao": "2020-11-30",
+        "titulo": "PRODES Amazônia Legal: taxas anuais de desmatamento por estado (ago/2018–jul/2019), arquivo rates2025.json",
+        "veiculo": "INPE — PRODES (TerraBrasilis)",
+        "url": "https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/deforestation/files/rates2025.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-08-07",
         "data_acesso": "2026-10-07",
-        "trecho": "O desmatamento na Amazônia foi de 11.088 quilômetros quadrados (km2) entre agosto de 2019 e julho de 2020, divulgou hoje (30) o Instituto Nacional de Pesquisas Espaciais (Inpe)"
+        "trecho": "\"endDate\":{\"year\":2019,\"month\":7,\"day\":31},\"features\":[{\"loi\":1,\"loiname\":18278,\"areas\":[{\"type\":1,\"area\":682}]},{\"loi\":1,\"loiname\":18279,\"areas\":[{\"type\":1,\"area\":1434}]},{\"loi\":1,\"loiname\":18282,\"areas\":[{\"type\":1,\"area\":32}]},{\"loi\":1,\"loiname\":18288,\"areas\":[{\"type\":1,\"area\":237}]},{\"loi\":1,\"loiname\":18285,\"areas\":[{\"type\":1,\"area\":1702}]},{\"loi\":1,\"loiname\":18281,\"areas\":[{\"type\":1,\"area\":4172}]},{\"loi\":1,\"loiname\":18277,\"areas\":[{\"type\":1,\"area\":1257}]},{\"loi\":1,\"loiname\":18280,\"areas\":[{\"type\":1,\"area\":590}]},{\"loi\":1,\"loiname\":18283,\"areas\":[{\"type\":1,\"area\":23}]}"
       },
       {
-        "titulo": "Em 2022, Amazônia teve maior desmatamento em 15 anos, diz Imazon",
-        "veiculo": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2023-01/em-2022-amazonia-teve-maior-desmatamento-em-15-anos-diz-imazon",
-        "tipo": "secundaria",
-        "data_publicacao": "2023-01-18",
+        "titulo": "PRODES Amazônia Legal: taxas anuais de desmatamento por estado (ago/2019–jul/2020), arquivo rates2025.json",
+        "veiculo": "INPE — PRODES (TerraBrasilis)",
+        "url": "https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/deforestation/files/rates2025.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-08-07",
         "data_acesso": "2026-10-07",
-        "trecho": "O desmatamento na Amazônia bateu novo recorde em 2022, ano em que a cobertura vegetal da floresta perdeu 10.573 km²"
+        "trecho": "\"endDate\":{\"year\":2020,\"month\":7,\"day\":31},\"features\":[{\"loi\":1,\"loiname\":18278,\"areas\":[{\"type\":1,\"area\":706}]},{\"loi\":1,\"loiname\":18279,\"areas\":[{\"type\":1,\"area\":1512}]},{\"loi\":1,\"loiname\":18282,\"areas\":[{\"type\":1,\"area\":24}]},{\"loi\":1,\"loiname\":18288,\"areas\":[{\"type\":1,\"area\":336}]},{\"loi\":1,\"loiname\":18285,\"areas\":[{\"type\":1,\"area\":1779}]},{\"loi\":1,\"loiname\":18281,\"areas\":[{\"type\":1,\"area\":4899}]},{\"loi\":1,\"loiname\":18277,\"areas\":[{\"type\":1,\"area\":1273}]},{\"loi\":1,\"loiname\":18280,\"areas\":[{\"type\":1,\"area\":297}]},{\"loi\":1,\"loiname\":18283,\"areas\":[{\"type\":1,\"area\":25}]}"
+      },
+      {
+        "titulo": "PRODES Amazônia Legal: taxas anuais de desmatamento por estado (ago/2020–jul/2021), arquivo rates2025.json",
+        "veiculo": "INPE — PRODES (TerraBrasilis)",
+        "url": "https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/deforestation/files/rates2025.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-08-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"endDate\":{\"year\":2021,\"month\":7,\"day\":31},\"features\":[{\"loi\":1,\"loiname\":18278,\"areas\":[{\"type\":1,\"area\":889}]},{\"loi\":1,\"loiname\":18279,\"areas\":[{\"type\":1,\"area\":2306}]},{\"loi\":1,\"loiname\":18282,\"areas\":[{\"type\":1,\"area\":17}]},{\"loi\":1,\"loiname\":18288,\"areas\":[{\"type\":1,\"area\":350}]},{\"loi\":1,\"loiname\":18285,\"areas\":[{\"type\":1,\"area\":2213}]},{\"loi\":1,\"loiname\":18281,\"areas\":[{\"type\":1,\"area\":5238}]},{\"loi\":1,\"loiname\":18277,\"areas\":[{\"type\":1,\"area\":1673}]},{\"loi\":1,\"loiname\":18280,\"areas\":[{\"type\":1,\"area\":315}]},{\"loi\":1,\"loiname\":18283,\"areas\":[{\"type\":1,\"area\":37}]}"
+      },
+      {
+        "titulo": "PRODES Amazônia Legal: taxas anuais de desmatamento por estado (ago/2021–jul/2022), arquivo rates2025.json",
+        "veiculo": "INPE — PRODES (TerraBrasilis)",
+        "url": "https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/deforestation/files/rates2025.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-08-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"endDate\":{\"year\":2022,\"month\":7,\"day\":31},\"features\":[{\"loi\":1,\"loiname\":18278,\"areas\":[{\"type\":1,\"area\":840}]},{\"loi\":1,\"loiname\":18279,\"areas\":[{\"type\":1,\"area\":2594}]},{\"loi\":1,\"loiname\":18282,\"areas\":[{\"type\":1,\"area\":14}]},{\"loi\":1,\"loiname\":18288,\"areas\":[{\"type\":1,\"area\":271}]},{\"loi\":1,\"loiname\":18285,\"areas\":[{\"type\":1,\"area\":1927}]},{\"loi\":1,\"loiname\":18281,\"areas\":[{\"type\":1,\"area\":4162}]},{\"loi\":1,\"loiname\":18277,\"areas\":[{\"type\":1,\"area\":1480}]},{\"loi\":1,\"loiname\":18280,\"areas\":[{\"type\":1,\"area\":279}]},{\"loi\":1,\"loiname\":18283,\"areas\":[{\"type\":1,\"area\":27}]}"
       },
       {
         "titulo": "Em 2022, Amazônia teve maior desmatamento em 15 anos, diz Imazon",
@@ -1719,33 +1829,6 @@
         "data_publicacao": "2023-01-18",
         "data_acesso": "2026-10-07",
         "trecho": "O período coincide com o mandato do ex-presidente Jair Bolsonaro, que costumava desacreditar dados sobre o desmatamento."
-      },
-      {
-        "titulo": "Inpe estima em 9.762 km² desmatamento na Amazônia Legal em um ano",
-        "veiculo": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2019-11/inpe-estima-em-9762-km2-desmatamento-na-amazonia-em-12-meses",
-        "tipo": "secundaria",
-        "data_publicacao": "2019-11-18",
-        "data_acesso": "2026-10-07",
-        "trecho": "no período de agosto de 2018 a julho de 2019, o desmatamento da Amazônia Legal foi estimado em 9.762 quilômetros quadrados (km²). A área de vegetação nativa desmatada aumentou 29,54% em relação ao período anterior"
-      },
-      {
-        "titulo": "Inpe: desmatamento na Amazônia Legal tem aumento de 21,97% em 2021",
-        "veiculo": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2021-11/desmatamento-na-amazonia-legal-tem-aumento-de-2197-em-2021",
-        "tipo": "secundaria",
-        "data_publicacao": "2021-11-18",
-        "data_acesso": "2026-10-07",
-        "trecho": "a taxa de desmatamento na Amazônia Legal Brasileira (ALB) ficou em 13.235 quilômetros quadrados (km²) no período de 01 agosto de 2020 a 31 julho de 2021. O índice apurado pelo Projeto de Monitoramento do Desmatamento na Amazônia Legal por Satélite (Prodes) representa um aumento de 21,97%"
-      },
-      {
-        "titulo": "Brazil: Amazon sees worst deforestation levels in 15 years",
-        "veiculo": "BBC News",
-        "url": "https://www.bbc.com/news/world-latin-america-59341770",
-        "tipo": "secundaria",
-        "data_publicacao": "2021-11-19",
-        "data_acesso": "2026-10-07",
-        "trecho": "According to the latest data, some 13,235 sq km (5110 sq miles) was lost during the 2020-21 period, the highest amount since 2006."
       },
       {
         "titulo": "Brazil: Amazon sees worst deforestation levels in 15 years",
@@ -1773,7 +1856,7 @@
     "governo": "bolsonaro",
     "area": "social",
     "tipo": "lei",
-    "titulo": "EC 123/2022 criou estado de emergência e ampliou benefícios em ano eleitoral",
+    "titulo": "EC 123/2022 reconheceu estado de emergência e ampliou benefícios sociais",
     "resumo": "A Emenda Constitucional 123, de 14 de julho de 2022, reconheceu estado de emergência pela alta dos preços do petróleo e dos combustíveis. Segundo a Agência Senado, a proposta previa R$ 41,25 bilhões até o fim de 2022 para ampliar o Auxílio Brasil e o vale-gás, criar auxílios a caminhoneiros e taxistas, financiar a gratuidade do transporte coletivo para idosos, compensar estados que concedessem créditos tributários ao etanol e reforçar o Alimenta Brasil.",
     "critica": "Segundo a Agência Senado, o estado de emergência servia para que os pagamentos não violassem a legislação eleitoral, que proíbe criar benefícios a pessoas físicas em ano de eleição.",
     "data_inicio": "2022-07-14",
@@ -1954,7 +2037,7 @@
     "tipo": "lei",
     "titulo": "Lei 14.020/2020 permitiu redução de jornada e suspensão de contratos",
     "resumo": "A Lei 14.020, de 6 de julho de 2020 (conversão da MP 936/2020), instituiu o Programa Emergencial de Manutenção do Emprego e da Renda, com benefício pago pelo governo a trabalhadores com jornada reduzida ou contrato suspenso.",
-    "resultado": "Segundo o Ministério da Economia, até agosto de 2020 foram celebrados 16,3 milhões de acordos e 10 milhões de empregos foram preservados (Jovem Pan).",
+    "resultado": "Segundo o Ministério da Economia, até agosto de 2020 haviam sido celebrados 16,3 milhões de acordos; a pasta estimou em 10 milhões os empregos preservados (Jovem Pan).",
     "data_inicio": "2020-07-06",
     "contestado": false,
     "fontes": [
@@ -2153,7 +2236,7 @@
     "governo": "bolsonaro",
     "area": "infraestrutura",
     "tipo": "evento",
-    "titulo": "Leilão do 5G movimentou R$ 47 bilhões em novembro de 2021",
+    "titulo": "Leilão do 5G movimentou R$ 47,2 bilhões em novembro de 2021",
     "resumo": "Em novembro de 2021, a Anatel realizou o leilão de frequências para a quinta geração de telefonia móvel (5G).",
     "resultado": "Segundo a Agência Brasil, o leilão movimentou R$ 47,2 bilhões (valor corrigido; a Anatel informara inicialmente R$ 46,79 bilhões), e seis novas operadoras entrariam no mercado de telefonia móvel.",
     "data_inicio": "2021-11-05",
@@ -2878,7 +2961,7 @@
     "tipo": "evento",
     "titulo": "Desmatamento na Amazônia caiu três anos seguidos (Prodes 2023–2025)",
     "resumo": "O desmatamento na Amazônia Legal, medido pelo Prodes/Inpe no ciclo de agosto a julho, caiu nos três primeiros ciclos encerrados no governo (2023, 2024 e 2025). No Cerrado, a taxa de 2023 subiu.",
-    "resultado": "Segundo o Prodes/Inpe: 9.064 km² em 2023 (queda de 21,8%, taxa consolidada), 6.288 km² em 2024 (queda de 30,6%) e 5.796 km² em 2025, terceira menor taxa da série iniciada em 1988. Pelo sistema de alertas Deter, a área sob alerta entre agosto de 2025 e julho de 2026 foi de 2.874 km², queda de 36,87%.",
+    "resultado": "Segundo as taxas do Prodes/Inpe publicadas no painel TerraBrasilis (atualizado em 7 de agosto de 2026): 9.064 km² em 2023 (queda de 21,8%), 6.518 km² em 2024 (queda de 28,1%) e 5.731 km² em 2025 (queda de 12,1%), terceira menor taxa da série iniciada em 1988. Pelo sistema de alertas Deter, que não substitui a taxa do Prodes, a área sob alerta entre agosto de 2025 e julho de 2026 foi de 2.874 km², queda de 36,87%.",
     "critica": "No Cerrado, a taxa de desmatamento de 2023 foi consolidada em 11.011 km², alta de 3%, segundo dados do Inpe citados pela Agência Brasil.",
     "data_inicio": "2023",
     "contestado": false,
@@ -2893,15 +2976,6 @@
         "trecho": "O balanço consolidou a taxa anual de desmatamento em 9.064 quilômetros quadrados (km²) na Amazônia Legal"
       },
       {
-        "titulo": "Amazônia e Cerrado registram queda de 11% no desmatamento",
-        "veiculo": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2025-10/amazonia-e-cerrado-registram-queda-de-11-no-desmatamento",
-        "tipo": "secundaria",
-        "data_publicacao": "2025-10-30",
-        "data_acesso": "2026-10-07",
-        "trecho": "Na Amazônia, os dados mostram que foram desmatados 5.796 km². Esta é a terceira menor taxa da série histórica, que começou a ser medida em 1988, e o terceiro ano consecutivo de redução."
-      },
-      {
         "titulo": "Desmatamento na Amazônia tem queda de 21,8% e no Pantanal, de 9,2%",
         "veiculo": "Agência Brasil",
         "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-05/desmatamento-na-amazonia-tem-queda-de-218-e-no-pantanal-de-92",
@@ -2911,6 +2985,24 @@
         "trecho": "apontam queda de 21,8% no desmatamento na Amazônia Legal"
       },
       {
+        "titulo": "PRODES Amazônia Legal: taxas anuais de desmatamento por estado (ago/2023–jul/2024), arquivo rates2025.json",
+        "veiculo": "INPE — PRODES (TerraBrasilis)",
+        "url": "https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/deforestation/files/rates2025.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-08-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"endDate\":{\"year\":2024,\"month\":7,\"day\":31},\"features\":[{\"loi\":1,\"loiname\":18278,\"areas\":[{\"type\":1,\"area\":449}]},{\"loi\":1,\"loiname\":18279,\"areas\":[{\"type\":1,\"area\":1223}]},{\"loi\":1,\"loiname\":18282,\"areas\":[{\"type\":1,\"area\":27}]},{\"loi\":1,\"loiname\":18288,\"areas\":[{\"type\":1,\"area\":307}]},{\"loi\":1,\"loiname\":18285,\"areas\":[{\"type\":1,\"area\":1257}]},{\"loi\":1,\"loiname\":18281,\"areas\":[{\"type\":1,\"area\":2395}]},{\"loi\":1,\"loiname\":18277,\"areas\":[{\"type\":1,\"area\":360}]},{\"loi\":1,\"loiname\":18280,\"areas\":[{\"type\":1,\"area\":468}]},{\"loi\":1,\"loiname\":18283,\"areas\":[{\"type\":1,\"area\":32}]}"
+      },
+      {
+        "titulo": "PRODES Amazônia Legal: taxas anuais de desmatamento por estado (ago/2024–jul/2025), arquivo rates2025.json",
+        "veiculo": "INPE — PRODES (TerraBrasilis)",
+        "url": "https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/deforestation/files/rates2025.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-08-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"endDate\":{\"year\":2025,\"month\":7,\"day\":31},\"features\":[{\"loi\":1,\"loiname\":18278,\"areas\":[{\"type\":1,\"area\":324}]},{\"loi\":1,\"loiname\":18279,\"areas\":[{\"type\":1,\"area\":979}]},{\"loi\":1,\"loiname\":18282,\"areas\":[{\"type\":1,\"area\":17}]},{\"loi\":1,\"loiname\":18288,\"areas\":[{\"type\":1,\"area\":210}]},{\"loi\":1,\"loiname\":18285,\"areas\":[{\"type\":1,\"area\":1593}]},{\"loi\":1,\"loiname\":18281,\"areas\":[{\"type\":1,\"area\":2064}]},{\"loi\":1,\"loiname\":18277,\"areas\":[{\"type\":1,\"area\":229}]},{\"loi\":1,\"loiname\":18280,\"areas\":[{\"type\":1,\"area\":285}]},{\"loi\":1,\"loiname\":18283,\"areas\":[{\"type\":1,\"area\":30}]}"
+      },
+      {
         "titulo": "Desmatamento na Amazônia tem queda de 21,8% e no Pantanal, de 9,2%",
         "veiculo": "Agência Brasil",
         "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-05/desmatamento-na-amazonia-tem-queda-de-218-e-no-pantanal-de-92",
@@ -2918,15 +3010,6 @@
         "data_publicacao": "2024-05-08",
         "data_acesso": "2026-10-07",
         "trecho": "Os dados sobre o Cerrado foram divulgados em dezembro de 2023, quando a taxa de desmatamento foi consolidada em 11.011 km², e apontou um crescimento de 3% na destruição do bioma."
-      },
-      {
-        "titulo": "Desmatamento na Amazônia cai 30,6% com menor área desmatada desde 2013",
-        "veiculo": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2024-11/desmatamento-na-amazonia-cai-306-com-menor-area-desmatada-desde-2015",
-        "tipo": "secundaria",
-        "data_publicacao": "2024-11-06",
-        "data_acesso": "2026-10-07",
-        "trecho": "O desmatamento na Amazônia Legal, no período de agosto de 2023 a julho de 2024, alcançou 6.288 quilômetros quadrados (km²), valor que representa uma redução de 30,6% em relação ao ano anterior (2022/2023)"
       },
       {
         "titulo": "Desmatamento na Amazônia cai 36,87% no último ano",
@@ -3116,26 +3199,44 @@
     "area": "previdencia",
     "tipo": "crise",
     "titulo": "Operação Sem Desconto investigou descontos indevidos em aposentadorias do INSS",
-    "resumo": "Em 23 de abril de 2025, a PF e a CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em benefícios do INSS. Entidades e servidores investigados são acusados de causar prejuízos de até R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III. A operação levou ao afastamento do presidente do INSS, Alessandro Stefanutto, e de outros servidores.",
+    "resumo": "Em 23 de abril de 2025, a PF e a CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em benefícios do INSS. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III; a CGU ressalvou que nem todo o valor é necessariamente irregular. A operação levou ao afastamento do presidente do INSS, Alessandro Stefanutto, e de outros servidores.",
     "resultado": "Até 26 de dezembro de 2025, o governo havia ressarcido R$ 2,82 bilhões a vítimas dos descontos irregulares, em 4.137.951 solicitações de contestação, segundo balanço do INSS citado pela Agência Brasil.",
     "critica": "Em depoimento à CPMI do INSS em setembro de 2025, a diretora de Auditoria de Previdência da CGU, Eliane Viegas Mota, afirmou que o ex-presidente do INSS Alessandro Stefanutto resistiu a seguir recomendações da CGU para suspender os descontos associativos automáticos (Agência Senado).",
     "data_inicio": "2025-04-23",
     "contestado": false,
     "fontes": [
       {
-        "titulo": "Descontos do INSS: confira as entidades que mais lucraram com esquema, segundo a CGU",
-        "veiculo": "Band",
-        "url": "https://www.band.com.br/noticias/descontos-do-inss-confira-as-entidades-que-mais-lucraram-com-esquema-segundo-a-cgu-202504241445",
+        "titulo": "Operação da PF investiga descontos irregulares em benefícios do INSS",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/operacao-da-pf-investiga-descontos-irregulares-em-beneficios-do-inss",
         "tipo": "secundaria",
-        "data_publicacao": "2025-04-24",
+        "data_publicacao": "2025-04-23",
         "data_acesso": "2026-10-07",
-        "trecho": "As entidades e servidores foram alvo de uma operação da Polícia Federal e da CGU , acusadas de causarem prejuízos de até R$ 6,3 bilhões entre 2019 e 2024."
+        "trecho": "O cálculo é que entidades investigadas tenham descontado de aposentados e pensionistas cerca de R$ 6,3 bilhões entre 2019 e 2024"
+      },
+      {
+        "titulo": "Desconto ilegal terá que ser restituído a aposentados, dizem ministros",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/desconto-ilegal-tera-que-ser-restituido-aposentados-dizem-ministros",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Mas seria precipitado dizer que todo este montante é ilegal; que 100% dos aposentados [que pagam o desconto associativo] tiveram seus consentimentos fraudados”, completou o ministro da CGU"
+      },
+      {
+        "titulo": "Desconto ilegal terá que ser restituído a aposentados, dizem ministros",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/desconto-ilegal-tera-que-ser-restituido-aposentados-dizem-ministros",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "além do afastamento cautelar de seis servidores públicos, incluindo o então presidente do INSS, Alessandro Stefanutto"
       },
       {
         "titulo": "CPMI: ex-presidente do INSS não acatou recomendações da CGU, diz depoente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2025/09/04/cpmi-ex-presidente-do-inss-nao-acatou-recomendacoes-da-cgu-diz-depoente/view",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2025-09-04",
         "data_acesso": "2026-10-07",
         "trecho": "O ex-presidente do INSS, Alessandro Stefanutto, resistiu em seguir recomendações da Controladoria-Geral da União (CGU) para suspender descontos associativos automáticos nas aposentadorias."
@@ -3198,11 +3299,29 @@
     "area": "seguranca",
     "tipo": "ato",
     "titulo": "Decreto 11.615/2023 restringiu acesso a armas e registros de CACs",
-    "resumo": "Depois que o Decreto 11.366, de 1º de janeiro de 2023, suspendeu licenças para aquisição e transferência de armas e munições de uso restrito por CACs, segundo o Poder360, o governo editou o Decreto 11.615, de 21 de julho de 2023, com novas regras para aquisição, registro, posse, porte e comercialização de armas e para as atividades de caça, tiro desportivo e colecionamento (CACs).",
-    "resultado": "Segundo o 19º Anuário Brasileiro de Segurança Pública, os certificados de registro concedidos a CACs caíram 79,4% de 2022 a 2024: foram 272 em 2023 e 67.859 em 2024 (Poder360).",
+    "resumo": "O Decreto 11.366, de 1º de janeiro de 2023, suspendeu novos registros de colecionadores, atiradores e caçadores (CACs) e os registros para aquisição de armas de uso restrito por esse grupo. Em seguida, o Decreto 11.615, de 21 de julho de 2023, fixou novas regras para aquisição, registro, posse, porte e comercialização de armas e para as atividades de caça, tiro desportivo e colecionamento.",
+    "resultado": "Segundo o 19º Anuário Brasileiro de Segurança Pública, com dados do Exército, foram concedidos 329.493 certificados de registro (CR) de CACs em 2022, 272 em 2023, quando as atividades do segmento estavam em grande parte suspensas, e 67.859 em 2024, número 79,4% inferior ao de 2022.",
     "data_inicio": "2023-07-21",
     "contestado": false,
     "fontes": [
+      {
+        "titulo": "Decreto nº 11.366, de 1º de janeiro de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11366.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-01-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "I - suspende os registros para a aquisição e transferência de armas e de munições de uso restrito por caçadores, colecionadores, atiradores e particulares;"
+      },
+      {
+        "titulo": "Decreto nº 11.366, de 1º de janeiro de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11366.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-01-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "IV - suspende a concessão de novos registros de colecionadores, de atiradores e de caçadores;"
+      },
       {
         "titulo": "Decreto nº 11.615, de 21 de julho de 2023",
         "veiculo": "Presidência da República (Planalto)",
@@ -3213,13 +3332,22 @@
         "trecho": "Regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para estabelecer regras e procedimentos relativos à aquisição, ao registro, à posse, ao porte, ao cadastro e à comercialização nacional de armas de fogo, munições e acessórios"
       },
       {
-        "titulo": "Concessões para CACs caem 79,4% desde fim do governo Bolsonaro",
-        "veiculo": "Poder360",
-        "url": "https://www.poder360.com.br/brasil/concessoes-para-cacs-caem-79-desde-fim-do-governo-bolsonaro/",
-        "tipo": "secundaria",
+        "titulo": "19º Anuário Brasileiro de Segurança Pública (2025)",
+        "veiculo": "Fórum Brasileiro de Segurança Pública (FBSP)",
+        "url": "https://forumseguranca.org.br/wp-content/uploads/2025/07/anuario-2025.pdf",
+        "tipo": "primaria",
         "data_publicacao": "2025-07-24",
         "data_acesso": "2026-10-07",
-        "trecho": "O número de CRs (Certificados de Registro) para CACs —caçadores, atiradores e colecionadores— caiu 79,4% de 2022 a 2024 , segundo o 19º Anuário Brasileiro de Segurança Pública"
+        "trecho": "Em 2022 foram concedidos 329.493 Certificados de Registro (CR) para Colecionadores, Atiradores Desportivos e/ou Caçadores, os chamados CAC. Em 2023 foram 272 concessões de CR, período no qual as atividades do segmento foram em grande medida suspensas"
+      },
+      {
+        "titulo": "19º Anuário Brasileiro de Segurança Pública (2025)",
+        "veiculo": "Fórum Brasileiro de Segurança Pública (FBSP)",
+        "url": "https://forumseguranca.org.br/wp-content/uploads/2025/07/anuario-2025.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2025-07-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "e em 2024 foram 67.859, número 79,4% inferior ao de 2022."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -3369,7 +3497,7 @@
     "tipo": "evento",
     "titulo": "Brasil presidiu o G20 e sediou a cúpula de líderes no Rio",
     "resumo": "Sob presidência brasileira, a cúpula de líderes do G20 ocorreu em 18 e 19 de novembro de 2024, no Rio de Janeiro. A declaração final incluiu a tributação de super-ricos, sem alíquota específica, e o lançamento da Aliança Global contra a Fome e a Pobreza, proposta brasileira.",
-    "resultado": "Segundo a Agência Brasil, a Aliança Global contra a Fome e a Pobreza recebeu a adesão de 82 países e de dezenas de instituições multilaterais e privadas. A Argentina foi a última integrante do G20 a aderir, no dia da abertura da cúpula.",
+    "resultado": "A aliança foi lançada com 147 membros fundadores, entre eles 81 países, segundo o InfoMoney. A Argentina, última integrante do G20 a aderir, entrou no mesmo dia, e a Agência Brasil passou a registrar a adesão de 82 países e de dezenas de instituições multilaterais e privadas.",
     "data_inicio": "2024-11-18",
     "data_fim": "2024-11-19",
     "contestado": false,
@@ -3409,6 +3537,15 @@
         "data_publicacao": "2024-11-18",
         "data_acesso": "2026-10-07",
         "trecho": "Ainda nesta segunda-feira, a Argentina decidiu aderir à Aliança Global contra a Fome e a Pobreza."
+      },
+      {
+        "titulo": "No G20, Lula lança Aliança Global contra a Fome: “Será o nosso maior legado”",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/politica/no-g20-lula-lanca-alianca-global-contra-a-fome-sera-o-nosso-maior-legado/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "A aliança conta com 147 membros fundadores, dos quais 81 países, a União Africana, a União Europeia"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -3556,7 +3693,7 @@
     "area": "politica_externa",
     "tipo": "ato",
     "titulo": "Acordo Mercosul–União Europeia foi assinado e entrou em vigor provisório",
-    "resumo": "O acordo comercial Mercosul–UE foi aprovado pelo Conselho da UE em 9 de janeiro de 2026 e assinado em 17 de janeiro, em Assunção. O Congresso brasileiro promulgou o acordo em março, e a parte comercial passou a vigorar provisoriamente em 1º de maio de 2026. O Mercosul prevê zerar tarifas sobre 91% dos bens europeus em até 15 anos.",
+    "resumo": "O acordo comercial Mercosul–UE foi aprovado pelo Conselho da UE em 9 de janeiro de 2026 e assinado em 17 de janeiro, em Assunção. O Congresso Nacional aprovou o acordo provisório de comércio pelo Decreto Legislativo 14/2026, publicado em 17 de março, e a parte comercial passou a vigorar provisoriamente em 1º de maio de 2026. O Mercosul prevê zerar tarifas sobre 91% dos bens europeus em até 15 anos.",
     "critica": "Em janeiro de 2026, agricultores franceses bloquearam estradas de Paris em protesto contra o acordo (Agência Brasil). O Parlamento Europeu votou por enviar o acordo para revisão do Tribunal de Justiça da UE, o que adia a ratificação final; se o tribunal ou os eurodeputados rejeitarem o texto, a Comissão terá de recomeçar, segundo o Politico.",
     "data_inicio": "2026-01-17",
     "contestado": false,
@@ -3596,6 +3733,15 @@
         "data_publicacao": "2026-03-24",
         "data_acesso": "2026-10-07",
         "trecho": "Na semana passada, o Congresso Nacional promulgou o acordo , mas faltam algumas formalidades."
+      },
+      {
+        "titulo": "PDL 41/2026 — Acordo Provisório de Comércio Mercosul–União Europeia (ficha de tramitação)",
+        "veiculo": "Câmara dos Deputados",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604013",
+        "tipo": "primaria",
+        "data_publicacao": "2026-03-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "Transformado no Decreto Legislativo 14/2026. DOU 17/03/2026 PÁG 01 COL 01."
       },
       {
         "titulo": "EU-Mercosur trade deal takes provisional effect, boosting hopes and concerns for millions",

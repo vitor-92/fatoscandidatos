@@ -2,7 +2,7 @@
   "id": "bolsa_familia_valor_real",
   "nome": "Bolsa Família (e Auxílio Brasil) — valor total pago em dezembro, em valores reais",
   "grupo": "B",
-  "unidade": "R$ bilhões, corrigidos pelo IPCA",
+  "unidade": "R$ bilhões de ago/2026 (IPCA)",
   "frequencia": "anual",
   "agregacao_mandato": "ultimo",
   "maior_melhor": null,
@@ -103,5 +103,5 @@
   "quebras": [
     "Entre novembro de 2021 e fevereiro de 2023 o programa se chamou Auxílio Brasil."
   ],
-  "observacoes": "Valor total dos benefícios no mês de dezembro (R$ mil na fonte), corrigido pelo IPCA até o último mês disponível."
+  "observacoes": "Valor total dos benefícios no mês de dezembro (R$ mil na fonte), corrigido pelo IPCA até agosto de 2026, último mês disponível na coleta de 07/10/2026."
 }

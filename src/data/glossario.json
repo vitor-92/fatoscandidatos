@@ -5,7 +5,7 @@
     "definicao": "Conjunto de atos e diligências conduzidos pela polícia judiciária para apurar uma infração penal e sua autoria. Antecede a eventual ação penal, que tramita em juízo.",
     "fonte": {
       "titulo": "Glossário Legislativo: Inquérito policial",
-      "veiculo": "Senado Federal (Senado Notícias)",
+      "veiculo": "Senado Federal",
       "url": "https://www12.senado.leg.br/noticias/glossario-legislativo",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -18,7 +18,7 @@
     "definicao": "Peça com que o Ministério Público acusa formalmente alguém de um crime e pede a abertura de ação penal. Descreve os fatos, identifica o acusado e classifica o crime.",
     "fonte": {
       "titulo": "Glossário Legislativo: Denúncia",
-      "veiculo": "Senado Federal (Senado Notícias)",
+      "veiculo": "Senado Federal",
       "url": "https://www12.senado.leg.br/noticias/glossario-legislativo",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -31,7 +31,7 @@
     "definicao": "Pessoa que responde a uma ação penal. Torna-se ré quando o juiz recebe a denúncia ou queixa e manda citá-la para se defender.",
     "fonte": {
       "titulo": "Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
       "tipo": "primaria",
       "data_publicacao": "1941-10-03",
@@ -45,7 +45,7 @@
     "definicao": "Processo judicial em que se julga se o acusado cometeu o crime descrito na denúncia ou queixa. Tramita em juízo depois da fase de investigação.",
     "fonte": {
       "titulo": "Glossário Legislativo: Inquérito policial",
-      "veiculo": "Senado Federal (Senado Notícias)",
+      "veiculo": "Senado Federal",
       "url": "https://www12.senado.leg.br/noticias/glossario-legislativo",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -58,7 +58,7 @@
     "definicao": "Momento em que uma decisão judicial se torna definitiva, porque não cabem mais recursos ou o prazo para apresentá-los terminou.",
     "fonte": {
       "titulo": "Glossário Legislativo: Trânsito em julgado",
-      "veiculo": "Senado Federal (Senado Notícias)",
+      "veiculo": "Senado Federal",
       "url": "https://www12.senado.leg.br/noticias/glossario-legislativo",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -68,14 +68,14 @@
   {
     "id": "habeas-corpus",
     "termo": "Habeas corpus",
-    "definicao": "Garantia constitucional usada para proteger a liberdade de locomoção de uma pessoa contra prisão ou ameaça de prisão considerada ilegal ou abusiva.",
+    "definicao": "Garantia constitucional usada para proteger a liberdade de locomoção de uma pessoa contra prisão ou ameaça de prisão considerada ilegal ou abusiva. Pode ser pedido por qualquer pessoa ou concedido “de ofício”, isto é, por iniciativa do próprio juiz ou tribunal.",
     "fonte": {
       "titulo": "Glossário Legislativo: Habeas corpus",
-      "veiculo": "Senado Federal (Senado Notícias)",
+      "veiculo": "Senado Federal",
       "url": "https://www12.senado.leg.br/noticias/glossario-legislativo",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
-      "trecho": "Garantia constitucional em favor de pessoa física, consistente em ordem judicial assecuratória de sua liberdade de locomoção, quando essa for ameaçada ou atingida por ato ilegal ou abusivo de autoridade."
+      "trecho": "ordem judicial assecuratória de sua liberdade de locomoção, quando essa for ameaçada ou atingida por ato ilegal ou abusivo de autoridade. Tal ordem pode ser requerida em ação de mesmo nome, ajuizável por qualquer pessoa em favor do interessado (paciente), ou concedida de ofício pelo juiz"
     }
   },
   {
@@ -84,7 +84,7 @@
     "definicao": "Regra que define o tribunal competente para julgar certas autoridades por crimes comuns. O presidente da República e os membros do Congresso Nacional, por exemplo, são julgados pelo Supremo Tribunal Federal (STF).",
     "fonte": {
       "titulo": "Constituição da República Federativa do Brasil de 1988",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
       "tipo": "primaria",
       "data_publicacao": "1988-10-05",
@@ -98,7 +98,7 @@
     "definicao": "Critério que define qual juiz ou tribunal deve julgar um caso. No processo penal, considera, entre outros fatores, o lugar da infração, a natureza do crime e a prerrogativa de função do acusado.",
     "fonte": {
       "titulo": "Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
       "tipo": "primaria",
       "data_publicacao": "1941-10-03",
@@ -112,7 +112,7 @@
     "definicao": "Situação em que um juiz deve se afastar do caso, ou pode ser recusado pelas partes, por motivo que comprometa sua imparcialidade, como amizade íntima ou inimizade com uma das partes.",
     "fonte": {
       "titulo": "Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
       "tipo": "primaria",
       "data_publicacao": "1941-10-03",
@@ -126,7 +126,7 @@
     "definicao": "Invalidação de atos de um processo por vício previsto em lei, como incompetência ou suspeição do juiz. Atos anulados deixam de produzir efeitos e podem ter de ser refeitos.",
     "fonte": {
       "titulo": "Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
       "tipo": "primaria",
       "data_publicacao": "1941-10-03",
@@ -140,7 +140,7 @@
     "definicao": "Perda do poder do Estado de punir (ou de executar a pena) pelo decurso do prazo previsto em lei. Na esfera penal, extingue a punibilidade. Antes da condenação definitiva, o prazo é calculado pela pena máxima prevista para o crime; depois do trânsito em julgado, pela pena aplicada.",
     "fonte": {
       "titulo": "Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
       "tipo": "primaria",
       "data_publicacao": "1940-12-07",
@@ -151,10 +151,10 @@
   {
     "id": "arquivamento",
     "termo": "Arquivamento",
-    "definicao": "Encerramento de um inquérito ou investigação sem apresentação de denúncia, por exemplo por falta de provas. Pode ser revisto se surgirem novas provas, nos termos da lei.",
+    "definicao": "Encerramento de um inquérito ou investigação sem apresentação de denúncia, por exemplo por falta de provas. Pode ser revisto se surgirem novas provas, nos termos da lei. No site, o status “Arquivado” também reúne casos em que a denúncia foi rejeitada ou a ação penal foi trancada por decisão judicial; o texto de cada caso informa qual foi a decisão.",
     "fonte": {
       "titulo": "Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
       "tipo": "primaria",
       "data_publicacao": "1941-10-03",
@@ -163,12 +163,54 @@
     }
   },
   {
+    "id": "rejeicao-da-denuncia",
+    "termo": "Rejeição da denúncia",
+    "definicao": "Decisão do juiz ou tribunal que não aceita a denúncia do Ministério Público, o que impede a abertura da ação penal. Pelo Código de Processo Penal, ocorre, por exemplo, quando a denúncia é manifestamente inepta ou quando falta condição para o exercício da ação penal.",
+    "fonte": {
+      "titulo": "Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal)",
+      "veiculo": "Presidência da República (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+      "tipo": "primaria",
+      "data_publicacao": "1941-10-03",
+      "data_acesso": "2026-10-07",
+      "trecho": "Art. 395. A denúncia ou queixa será rejeitada quando: (Redação dada pela Lei nº 11.719, de 2008). I - for manifestamente inepta; (Incluído pela Lei nº 11.719, de 2008). II - faltar pressuposto processual ou condição para o exercício da ação penal;"
+    }
+  },
+  {
+    "id": "trancamento-da-acao-penal",
+    "termo": "Trancamento (de inquérito ou ação penal)",
+    "definicao": "Encerramento de um inquérito ou de uma ação penal por decisão judicial, antes do julgamento do mérito, em geral em habeas corpus. Ocorre quando o tribunal considera ilegal a continuidade do processo, por exemplo por falta de justa causa.",
+    "fonte": {
+      "titulo": "Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal)",
+      "veiculo": "Presidência da República (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
+      "tipo": "primaria",
+      "data_publicacao": "1941-10-03",
+      "data_acesso": "2026-10-07",
+      "trecho": "Art. 648. A coação considerar-se-á ilegal: I - quando não houver justa causa;"
+    }
+  },
+  {
+    "id": "reclamacao",
+    "termo": "Reclamação (Rcl)",
+    "definicao": "Ação apresentada diretamente ao Supremo Tribunal Federal (STF) ou ao Superior Tribunal de Justiça (STJ) para preservar a competência do tribunal ou garantir o cumprimento de suas decisões.",
+    "fonte": {
+      "titulo": "Constituição da República Federativa do Brasil de 1988, art. 102, I, l",
+      "veiculo": "Presidência da República (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "tipo": "primaria",
+      "data_publicacao": "1988-10-05",
+      "data_acesso": "2026-10-07",
+      "trecho": "l) a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões;"
+    }
+  },
+  {
     "id": "colaboracao-premiada",
     "termo": "Colaboração premiada",
     "definicao": "Acordo em que um investigado ou réu colabora com a investigação, fornecendo informações e provas, em troca de benefícios como redução de pena. Os relatos do colaborador precisam ser confirmados por outras provas.",
     "fonte": {
       "titulo": "Lei nº 12.850, de 2 de agosto de 2013",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
       "tipo": "primaria",
       "data_publicacao": "2013-08-02",
@@ -182,7 +224,7 @@
     "definicao": "Acordo firmado pelo poder público com uma empresa responsável por atos lesivos à administração que colabora com as investigações, em troca da redução de sanções.",
     "fonte": {
       "titulo": "Lei nº 12.846, de 1º de agosto de 2013",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm",
       "tipo": "primaria",
       "data_publicacao": "2013-08-01",
@@ -196,7 +238,7 @@
     "definicao": "Acordo proposto pelo Ministério Público a investigado que confessa crime sem violência ou grave ameaça e com pena mínima inferior a 4 anos. Cumpridas as condições, não há ação penal.",
     "fonte": {
       "titulo": "Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689.htm",
       "tipo": "primaria",
       "data_publicacao": "1941-10-03",
@@ -210,7 +252,7 @@
     "definicao": "Ato ilícito doloso de agente público que causa enriquecimento ilícito, dano ao erário ou viola princípios da administração pública. As sanções têm natureza civil, e não penal, e incluem perda da função pública e suspensão dos direitos políticos.",
     "fonte": {
       "titulo": "Glossário Legislativo: Improbidade administrativa",
-      "veiculo": "Senado Federal (Senado Notícias)",
+      "veiculo": "Senado Federal",
       "url": "https://www12.senado.leg.br/noticias/glossario-legislativo",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -223,7 +265,7 @@
     "definicao": "Crime de ocultar ou dissimular a origem, a propriedade ou a movimentação de bens e valores provenientes de infração penal.",
     "fonte": {
       "titulo": "Lei nº 9.613, de 3 de março de 1998",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9613.htm",
       "tipo": "primaria",
       "data_publicacao": "1998-03-03",
@@ -237,7 +279,7 @@
     "definicao": "Crime cometido por funcionário público que solicita, recebe ou aceita promessa de vantagem indevida em razão do cargo.",
     "fonte": {
       "titulo": "Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
       "tipo": "primaria",
       "data_publicacao": "1940-12-07",
@@ -251,7 +293,7 @@
     "definicao": "Crime de oferecer ou prometer vantagem indevida a funcionário público para que ele pratique, omita ou retarde ato de ofício.",
     "fonte": {
       "titulo": "Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
       "tipo": "primaria",
       "data_publicacao": "1940-12-07",
@@ -265,7 +307,7 @@
     "definicao": "Crime de funcionário público que se apropria de dinheiro, valor ou bem de que tem a posse em razão do cargo, ou que o desvia em proveito próprio ou de outra pessoa.",
     "fonte": {
       "titulo": "Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
       "tipo": "primaria",
       "data_publicacao": "1940-12-07",
@@ -279,7 +321,7 @@
     "definicao": "Associação de quatro ou mais pessoas, estruturada e com divisão de tarefas, para obter vantagem por meio de crimes com pena máxima superior a 4 anos ou de caráter transnacional.",
     "fonte": {
       "titulo": "Lei nº 12.850, de 2 de agosto de 2013",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
       "tipo": "primaria",
       "data_publicacao": "2013-08-02",
@@ -306,7 +348,7 @@
     "definicao": "Lei Complementar 135/2010, que ampliou os casos de inelegibilidade para proteger a probidade administrativa e a moralidade no exercício do mandato, incluindo condenações por órgão colegiado.",
     "fonte": {
       "titulo": "Lei Complementar nº 135, de 4 de junho de 2010",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp135.htm",
       "tipo": "primaria",
       "data_publicacao": "2010-06-04",
@@ -320,7 +362,7 @@
     "definicao": "Impedimento legal para disputar eleições. Os casos estão na Constituição e em lei complementar, que fixa também os prazos de duração.",
     "fonte": {
       "titulo": "Constituição da República Federativa do Brasil de 1988",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
       "tipo": "primaria",
       "data_publicacao": "1988-10-05",
@@ -334,7 +376,7 @@
     "definicao": "Valor de todos os bens e serviços finais produzidos no país em um período. É o principal indicador da atividade econômica.",
     "fonte": {
       "titulo": "Glossário Legislativo: PIB",
-      "veiculo": "Senado Federal (Senado Notícias)",
+      "veiculo": "Senado Federal",
       "url": "https://www12.senado.leg.br/noticias/glossario-legislativo",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -438,7 +480,7 @@
     "definicao": "Diferença entre receitas e despesas do governo sem contar os juros da dívida. Quando positivo, há superávit primário; quando negativo, déficit primário.",
     "fonte": {
       "titulo": "Glossário Legislativo: Superávit primário",
-      "veiculo": "Senado Federal (Senado Notícias)",
+      "veiculo": "Senado Federal",
       "url": "https://www12.senado.leg.br/noticias/glossario-legislativo",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -451,7 +493,7 @@
     "definicao": "Termo ligado à taxa de câmbio entre moedas. Segundo o glossário do Senado, a política cambial é o conjunto de medidas que definem o regime da taxa de câmbio de um país e regulamentam as relações financeiras entre nacionais e estrangeiros.",
     "fonte": {
       "titulo": "Glossário Legislativo: Política cambial",
-      "veiculo": "Senado Federal (Senado Notícias)",
+      "veiculo": "Senado Federal",
       "url": "https://www12.senado.leg.br/noticias/glossario-legislativo",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -477,7 +519,7 @@
     "definicao": "Diferença entre o valor das exportações e das importações de mercadorias. Há superávit quando as exportações superam as importações.",
     "fonte": {
       "titulo": "Glossário Legislativo: Balança comercial",
-      "veiculo": "Senado Federal (Senado Notícias)",
+      "veiculo": "Senado Federal",
       "url": "https://www12.senado.leg.br/noticias/glossario-legislativo",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -568,7 +610,7 @@
     "definicao": "Regime fiscal sustentável instituído pela Lei Complementar 200/2023, com fundamento no art. 6º da Emenda Constitucional 126/2022. Estabelece limites individualizados para as despesas primárias e metas anuais de resultado primário.",
     "fonte": {
       "titulo": "Lei Complementar nº 200, de 30 de agosto de 2023",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
       "tipo": "primaria",
       "data_publicacao": "2023-08-30",
@@ -582,7 +624,7 @@
     "definicao": "Novo Regime Fiscal criado pela Emenda Constitucional 95/2016, que fixou, por vinte exercícios, limites individualizados para as despesas primárias da União, corrigidos a cada ano pela variação do IPCA.",
     "fonte": {
       "titulo": "Emenda Constitucional nº 95, de 15 de dezembro de 2016",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm",
       "tipo": "primaria",
       "data_publicacao": "2016-12-15",
@@ -624,7 +666,7 @@
     "definicao": "Medida de concentração de renda que vai de 0 (igualdade total) a 1 (desigualdade máxima). Quanto maior, mais concentrada é a renda.",
     "fonte": {
       "titulo": "Glossário Legislativo: Gini",
-      "veiculo": "Senado Federal (Senado Notícias)",
+      "veiculo": "Senado Federal",
       "url": "https://www12.senado.leg.br/noticias/glossario-legislativo",
       "tipo": "primaria",
       "data_acesso": "2026-10-07",
@@ -715,7 +757,7 @@
     "definicao": "Nova votação entre os dois candidatos mais votados quando nenhum obtém maioria absoluta dos votos válidos (excluídos brancos e nulos) no 1º turno.",
     "fonte": {
       "titulo": "Constituição da República Federativa do Brasil de 1988",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
       "tipo": "primaria",
       "data_publicacao": "1988-10-05",
@@ -729,7 +771,7 @@
     "definicao": "União de partidos para disputar uma eleição majoritária (presidente, governador, senador, prefeito) com uma mesma candidatura. Pela redação atual da Lei das Eleições (dada pela Lei 14.211/2021), coligações só são permitidas em eleições majoritárias.",
     "fonte": {
       "titulo": "Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm",
       "tipo": "primaria",
       "data_publicacao": "1997-09-30",
@@ -743,7 +785,7 @@
     "definicao": "Reunião de dois ou mais partidos que atua como uma única agremiação, registrada no Tribunal Superior Eleitoral (TSE). Os partidos devem permanecer federados por no mínimo 4 anos.",
     "fonte": {
       "titulo": "Lei nº 14.208, de 28 de setembro de 2021",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14208.htm",
       "tipo": "primaria",
       "data_publicacao": "2021-09-28",
@@ -757,7 +799,7 @@
     "definicao": "Documento com as propostas do candidato, que deve ser entregue à Justiça Eleitoral no pedido de registro de candidatura a presidente, governador ou prefeito.",
     "fonte": {
       "titulo": "Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm",
       "tipo": "primaria",
       "data_publicacao": "1997-09-30",
@@ -771,7 +813,7 @@
     "definicao": "Pedido feito por partidos, federações ou coligações à Justiça Eleitoral para que um candidato possa disputar a eleição. O prazo termina às 19h de 15 de agosto do ano eleitoral.",
     "fonte": {
       "titulo": "Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições)",
-      "veiculo": "Planalto",
+      "veiculo": "Presidência da República (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm",
       "tipo": "primaria",
       "data_publicacao": "1997-09-30",

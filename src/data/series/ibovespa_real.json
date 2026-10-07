@@ -2,7 +2,7 @@
   "id": "ibovespa_real",
   "nome": "Ibovespa no fim do ano, em valores reais",
   "grupo": "A",
-  "unidade": "pontos, corrigidos pelo IPCA",
+  "unidade": "pontos, em valores de ago/2026 (IPCA)",
   "frequencia": "anual",
   "agregacao_mandato": "ultimo",
   "maior_melhor": true,
@@ -148,5 +148,5 @@
       "valor": 206912
     }
   ],
-  "observacoes": "Fechamento do último pregão de cada ano, multiplicado pela razão entre o IPCA do último mês disponível e o IPCA de dezembro do ano."
+  "observacoes": "Fechamento do último pregão de cada ano, multiplicado pela razão entre o IPCA de agosto de 2026 (último mês disponível na coleta de 07/10/2026) e o IPCA de dezembro do ano."
 }

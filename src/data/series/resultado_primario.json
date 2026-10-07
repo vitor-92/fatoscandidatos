@@ -6,7 +6,7 @@
   "frequencia": "anual",
   "agregacao_mandato": "media",
   "maior_melhor": true,
-  "casas_decimais": 2,
+  "casas_decimais": 1,
   "fonte": {
     "orgao": "Banco Central do Brasil — SGS",
     "url_api": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados?formato=json&dataInicial=01/01/1994&dataFinal=31/12/2026",

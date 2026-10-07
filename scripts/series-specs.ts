@@ -112,6 +112,8 @@ const wbHumana = (c: string) => `https://data.worldbank.org/indicator/${c}?locat
 const bcbHumana = (c: number) =>
   `https://www3.bcb.gov.br/sgspub/consultarvalores/consultarValoresSeries.do?method=consultarValores&optSelecionaSerie=${c}`;
 
+// As unidades e observações das séries em valores reais trazem o mês de referência da coleta de
+// 2026-10-07 (IPCA e salário mínimo real: ago/2026; rendimento: 2º tri/2026). Atualizar a cada recoleta.
 export const SPECS: Spec[] = [
   // ───────────── Grupo A — Economia ─────────────
   {
@@ -199,7 +201,7 @@ export const SPECS: Spec[] = [
     id: 'rendimento_real',
     nome: 'Rendimento médio real habitual de todos os trabalhos',
     grupo: 'A',
-    unidade: 'R$ (valores reais do último trimestre, IBGE)',
+    unidade: 'R$ do 2º tri/2026 (valores reais, IBGE)',
     orgao: 'IBGE — PNAD Contínua',
     serie_id: 'SIDRA 5436, variável 5933, total',
     url_humana: sidraHumana(5436),
@@ -208,13 +210,13 @@ export const SPECS: Spec[] = [
     maior_melhor: true,
     casas: 0,
     quebras: ['Disponível a partir de 2012 (PNAD Contínua).'],
-    observacoes: 'Média anual dos trimestres; o IBGE deflaciona a série para o último trimestre divulgado.',
+    observacoes: 'Média anual dos trimestres; o IBGE deflaciona a série para o último trimestre divulgado (2º trimestre de 2026 na coleta de 07/10/2026).',
   },
   {
     id: 'salario_minimo_real',
     nome: 'Salário mínimo real',
     grupo: 'A',
-    unidade: 'R$ do último mês da série (deflator Ipea)',
+    unidade: 'R$ de ago/2026 (deflator Ipea)',
     orgao: 'Ipea (Ipeadata)',
     serie_id: 'Ipeadata GAC12_SALMINRE12',
     url_humana: ipeaMeta('GAC12_SALMINRE12'),
@@ -222,7 +224,7 @@ export const SPECS: Spec[] = [
     transform: ([p]) => mediaAnual(p!),
     maior_melhor: true,
     casas: 0,
-    observacoes: 'Média anual do salário mínimo mensal deflacionado pelo Ipea.',
+    observacoes: 'Média anual do salário mínimo mensal deflacionado pelo Ipea, em reais de agosto de 2026, último mês da série na coleta de 07/10/2026.',
   },
   {
     id: 'divida_bruta',
@@ -250,7 +252,7 @@ export const SPECS: Spec[] = [
     srcs: [{ kind: 'bcb', code: 5793 }],
     transform: ([p]) => ultimoAnual(p!, -1),
     maior_melhor: true,
-    casas: 2,
+    casas: 1,
     observacoes: 'Sinal invertido em relação ao BCB: nas NFSP, valor positivo é déficit; aqui, positivo é superávit. Valor de dezembro (12 meses); no ano corrente, últimos 12 meses disponíveis.',
   },
   {
@@ -367,7 +369,7 @@ export const SPECS: Spec[] = [
     id: 'ibovespa_real',
     nome: 'Ibovespa no fim do ano, em valores reais',
     grupo: 'A',
-    unidade: 'pontos, corrigidos pelo IPCA',
+    unidade: 'pontos, em valores de ago/2026 (IPCA)',
     orgao: 'B3 (via Ipeadata) e IBGE (IPCA)',
     serie_id: 'Ipeadata GM366_IBVSP366 deflacionado por SIDRA 1737',
     url_humana: ipeaMeta('GM366_IBVSP366'),
@@ -379,7 +381,7 @@ export const SPECS: Spec[] = [
     agregacao_mandato: 'ultimo',
     maior_melhor: true,
     casas: 0,
-    observacoes: 'Fechamento do último pregão de cada ano, multiplicado pela razão entre o IPCA do último mês disponível e o IPCA de dezembro do ano.',
+    observacoes: 'Fechamento do último pregão de cada ano, multiplicado pela razão entre o IPCA de agosto de 2026 (último mês disponível na coleta de 07/10/2026) e o IPCA de dezembro do ano.',
   },
   {
     id: 'caged_saldo',
@@ -474,7 +476,7 @@ export const SPECS: Spec[] = [
     id: 'bolsa_familia_valor_real',
     nome: 'Bolsa Família (e Auxílio Brasil) — valor total pago em dezembro, em valores reais',
     grupo: 'B',
-    unidade: 'R$ bilhões, corrigidos pelo IPCA',
+    unidade: 'R$ bilhões de ago/2026 (IPCA)',
     orgao: 'Ministério do Desenvolvimento e Assistência Social (via Ipeadata) e IBGE (IPCA)',
     serie_id: 'Ipeadata VAL_PBF deflacionado por SIDRA 1737',
     url_humana: ipeaMeta('VAL_PBF'),
@@ -487,7 +489,7 @@ export const SPECS: Spec[] = [
     maior_melhor: null,
     casas: 2,
     quebras: ['Entre novembro de 2021 e fevereiro de 2023 o programa se chamou Auxílio Brasil.'],
-    observacoes: 'Valor total dos benefícios no mês de dezembro (R$ mil na fonte), corrigido pelo IPCA até o último mês disponível.',
+    observacoes: 'Valor total dos benefícios no mês de dezembro (R$ mil na fonte), corrigido pelo IPCA até agosto de 2026, último mês disponível na coleta de 07/10/2026.',
   },
   {
     id: 'mortalidade_infantil',

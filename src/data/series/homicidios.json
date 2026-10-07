@@ -140,5 +140,5 @@
     "Mudança de classificação de causas de morte de CID-9 para CID-10 em 1996.",
     "Os valores de 2016 em diante vêm publicados com uma casa decimal; os anteriores, com duas."
   ],
-  "observacoes": "Óbitos por homicídio registrados no SIM/Ministério da Saúde (critério: residência), por 100 mil habitantes, com população das tabelas 6407 e 6706 do IBGE, segundo os metadados; série do Atlas da Violência no Ipeadata, atualizada em 08/07/2026, cobrindo 1980–2024. O endpoint OData (ValoresSerie) não respondeu em 15 min; usou-se a visualização oficial do Ipeadata filtrada para o nível Brasil (HTML gravado em research/raw/series/homicidios.html). Atenção: o campo de comentário dos metadados do Ipeadata para esta série reproduz por engano códigos CID de suicídio (X60–X84); o nome e os valores correspondem à taxa de homicídios. Diferente da série de MVI do FBSP (registros policiais)."
+  "observacoes": "Óbitos por homicídio registrados no SIM/Ministério da Saúde (critério: residência), por 100 mil habitantes, com população das tabelas 6407 e 6706 do IBGE, segundo os metadados; série do Atlas da Violência no Ipeadata, atualizada em 08/07/2026, cobrindo 1980–2024. Valores obtidos na consulta pública do Ipeadata para o nível Brasil. Diferente da série de MVI do FBSP (registros policiais)."
 }

@@ -152,9 +152,10 @@ const IDEB_COMUM = {
   quebras: [
     'IDEB é bienal (anos ímpares, 2005–2025); anos pares não têm dado.',
     'Ideb 2021 afetado pela pandemia de Covid-19 (taxas de aprovação e participação no Saeb atípicas); o Inep recomenda cautela — ver nota informativa do Ideb 2021.',
+    'Defasagem: o Ideb de um ano reflete a trajetória escolar dos alunos em anos anteriores, não apenas as políticas do ano da prova.',
   ],
   observacoes:
-    'Valor observado, Brasil, rede Total (pública + privada), da planilha divulgacao_brasil_ideb_2025.xlsx (dentro do .zip). Os resultados de 2025 foram os mais recentes disponíveis em 2026-10-07. IDEB = nota padronizada do Saeb × indicador de rendimento (aprovação).',
+    'Valor observado, Brasil, rede total (pública e privada), da planilha de divulgação do Ideb 2025 publicada pelo Inep. Os resultados de 2025 eram os mais recentes disponíveis em 07/10/2026. IDEB = nota padronizada do Saeb × indicador de rendimento (aprovação).',
 };
 
 function fbspAnuario(arquivo: string, aba: string) {
@@ -175,7 +176,7 @@ const SPECS: Spec[] = [
     serie_id: 'PRODES Amazônia Legal — taxas anuais (rates2025.json, soma das 9 UFs)',
     url_humana: 'https://terrabrasilis.dpi.inpe.br/app/dashboard/deforestation/biomes/legal_amazon/rates',
     observacoes:
-      'Ano PRODES: o valor rotulado AAAA corresponde ao período de 1º de agosto de AAAA−1 a 31 de julho de AAAA (ex.: 2003 = ago/2002–jul/2003), portanto cerca de 5 meses de cada ano-PRODES caem no ano civil anterior. Taxa = soma das taxas por UF publicadas no arquivo do painel TerraBrasilis (última atualização do painel: 2026-08-07). O INPE divulga uma taxa estimada no fim de cada ano e a consolida no ano seguinte; o valor de 2025 é o constante no arquivo em 2026-10-07. A taxa de 2026 (ago/2025–jul/2026) ainda não havia sido publicada.',
+      'Ano PRODES: o valor rotulado AAAA corresponde ao período de 1º de agosto de AAAA−1 a 31 de julho de AAAA (ex.: 2003 = ago/2002–jul/2003), portanto cerca de 5 meses de cada ano-PRODES caem no ano civil anterior. Taxa = soma das taxas por UF publicadas no arquivo do painel TerraBrasilis (última atualização do painel: 07/08/2026). O INPE divulga uma taxa estimada no fim de cada ano e a consolida no ano seguinte; o valor de 2025 é o constante no arquivo em 07/10/2026. A taxa de 2026 (ago/2025–jul/2026) ainda não havia sido publicada.',
     ler: () => {
       const j = json('prodes_amazonia.json') as { periods: PeriodoProdes[] };
       return j.periods.map((p) => ({ periodo: String(p.endDate.year), valor: Math.round(somaPeriodo(p)) }));
@@ -225,7 +226,7 @@ const SPECS: Spec[] = [
     serie_id: 'BDQueimadas — estatísticas por país, Brasil, satélite de referência (historico_mensal somado por ano)',
     url_humana: 'https://data.inpe.br/queimadas/estatisticas/?tipo=paises&item=brasil',
     observacoes:
-      'Total anual de focos ativos detectados pelo satélite de referência do INPE (série usada nas estatísticas oficiais do Programa Queimadas). Soma dos 12 meses de todos os estados/biomas no arquivo brasil.json (snapshot 2026-10-06). 1998 excluído por estar incompleto (dados só a partir de junho/1998); 2026 excluído por ser ano em curso. Focos de calor não equivalem a área queimada: um incêndio pode gerar vários focos e queimadas pequenas ou sob nuvens podem não ser detectadas.',
+      'Total anual de focos ativos detectados pelo satélite de referência do INPE (série usada nas estatísticas oficiais do Programa Queimadas). Soma dos 12 meses de todos os estados/biomas no arquivo de dados do Programa Queimadas baixado em 06/10/2026. 1998 excluído por estar incompleto (dados só a partir de junho/1998); 2026 excluído por ser ano em curso. Focos de calor não equivalem a área queimada: um incêndio pode gerar vários focos e queimadas pequenas ou sob nuvens podem não ser detectadas.',
     ler: () => {
       const j = json('queimadas_focos.json') as {
         meta: { ano_corrente: number };
@@ -246,7 +247,7 @@ const SPECS: Spec[] = [
     id: 'emissoes_gee',
     nome: 'Emissões brutas de gases de efeito estufa do Brasil',
     grupo: 'C',
-    unidade: 'milhões de t CO2e (GWP-AR5)',
+    unidade: 'milhões de t CO₂e (GWP-AR5)',
     agregacao_mandato: 'media',
     maior_melhor: false,
     casas: 0,
@@ -259,7 +260,7 @@ const SPECS: Spec[] = [
       'Cada coleção do SEEG recalcula toda a série histórica; valores podem diferir de coleções anteriores (ex.: coleção 12).',
     ],
     observacoes:
-      'Emissões brutas = tipo de emissão "Emissão" (exclui remoções, emissões/remoções "NCI" e bunker), somadas nos setores Agropecuária, Energia, Mudança de Uso da Terra e Floresta, Processos Industriais e Resíduos. Consulta GraphQL (POST) gravada em research/raw/series/emissoes_gee.query.json; resposta em emissoes_gee.json. Coleção 13.0 cobre 1990–2024.',
+      'Emissões brutas = tipo de emissão "Emissão" (exclui remoções, emissões/remoções "NCI" e bunker), somadas nos setores Agropecuária, Energia, Mudança de Uso da Terra e Floresta, Processos Industriais e Resíduos. Coleção 13.0 cobre 1990–2024.',
     ler: () => {
       const j = json('emissoes_gee.json') as {
         data: { emissionsSummary: { data: { name: string; data: { year: number; value: number }[] }[] } };
@@ -307,7 +308,7 @@ const SPECS: Spec[] = [
       'Em 2016 o esquema da poliomielite passou a usar a vacina inativada (VIP) nas doses do 1º ano; o indicador continua sendo a cobertura da vacinação contra pólio em menores de 1 ano.',
     ],
     observacoes:
-      'Escolha da vacina: poliomielite em menores de 1 ano é o imunobiológico com série contínua desde 1994 no TabNet e meta nacional estável (95%); a tríplice viral só tem série coerente a partir de 2000 e a DTP foi substituída pela tetravalente/pentavalente (2002–2003 sem dado comparável). Cobertura = doses aplicadas ÷ população-alvo × 100; pode passar de 100% por erro de denominador (estimativas populacionais) ou vacinação de residentes de outras áreas. Consulta POST gravada em research/raw/series/cobertura_vacinal.post.txt; resposta HTML em cobertura_vacinal.html.',
+      'Escolha da vacina: poliomielite em menores de 1 ano é o imunobiológico com série contínua desde 1994 no TabNet e meta nacional estável (95%); a tríplice viral só tem série coerente a partir de 2000 e a DTP foi substituída pela tetravalente/pentavalente (2002–2003 sem dado comparável). Cobertura = doses aplicadas ÷ população-alvo × 100; pode passar de 100% por erro de denominador (estimativas populacionais) ou vacinação de residentes de outras áreas.',
     ler: () => {
       const h = readFileSync(raw('cobertura_vacinal.html'), 'latin1');
       return [...h.matchAll(/\["(\d{4})" ,\{v: ([0-9.]+)/g)].map((m) => ({ periodo: m[1]!, valor: Number(m[2]) }));
@@ -326,7 +327,7 @@ const SPECS: Spec[] = [
     serie_id: '20º Anuário (2026), planilha, aba "P03" (Painel 03 — Letalidade policial), série 2016–2025; 2014–2015 do 19º Anuário (2025), aba "P03", linha MDIP',
     url_humana: 'https://forumseguranca.org.br/publicacoes/anuario-brasileiro-de-seguranca-publica/',
     quebras: [
-      '2014–2015 vêm do 19º Anuário (2025, https://forumseguranca.org.br/wp-content/uploads/2025/09/anuario-2025.xlsx); 2016–2025 do 20º Anuário (2026). O FBSP revisa anos anteriores a cada edição (ex.: 2016 = 4.252 na edição 2025 e 4.240 na edição 2026; 2024 = 6.243 e 6.237).',
+      '2014–2015 vêm do 19º Anuário (2025); 2016–2025 do 20º Anuário (2026). O FBSP revisa anos anteriores a cada edição (ex.: 2016 = 4.252 na edição 2025 e 4.240 na edição 2026; 2024 = 6.243 e 6.237).',
     ],
     observacoes:
       'Inclui mortes por intervenção de policiais civis e militares, em serviço e fora de serviço (Tabela 08 do 20º Anuário detalha 2024–2025). 2013 não incluído: não consta nas planilhas das duas últimas edições.',
@@ -421,7 +422,7 @@ const SPECS: Spec[] = [
       'Cada Relatório de Desenvolvimento Humano recalcula toda a série com dados e métodos atualizados; os valores não são comparáveis com os publicados em relatórios anteriores.',
     ],
     observacoes:
-      'Série do Relatório de Desenvolvimento Humano 2025 (dados até 2023), a mais recente disponível em 2026-10-07. O IDH combina expectativa de vida, escolaridade (anos esperados e médios) e renda nacional bruta per capita (PPC).',
+      'Série do Relatório de Desenvolvimento Humano 2025 (dados até 2023), a mais recente disponível em 07/10/2026. O IDH combina expectativa de vida, escolaridade (anos esperados e médios) e renda nacional bruta per capita (PPC).',
     ler: () => {
       const linhas = readFileSync(raw('idh.csv'), 'latin1').split(/\r?\n/);
       const cab = linhas[0]!.split(',');
@@ -449,7 +450,7 @@ const SPECS: Spec[] = [
       'Os valores de 2016 em diante vêm publicados com uma casa decimal; os anteriores, com duas.',
     ],
     observacoes:
-      'Óbitos por homicídio registrados no SIM/Ministério da Saúde (critério: residência), por 100 mil habitantes, com população das tabelas 6407 e 6706 do IBGE, segundo os metadados; série do Atlas da Violência no Ipeadata, atualizada em 08/07/2026, cobrindo 1980–2024. O endpoint OData (ValoresSerie) não respondeu em 15 min; usou-se a visualização oficial do Ipeadata filtrada para o nível Brasil (HTML gravado em research/raw/series/homicidios.html). Atenção: o campo de comentário dos metadados do Ipeadata para esta série reproduz por engano códigos CID de suicídio (X60–X84); o nome e os valores correspondem à taxa de homicídios. Diferente da série de MVI do FBSP (registros policiais).',
+      'Óbitos por homicídio registrados no SIM/Ministério da Saúde (critério: residência), por 100 mil habitantes, com população das tabelas 6407 e 6706 do IBGE, segundo os metadados; série do Atlas da Violência no Ipeadata, atualizada em 08/07/2026, cobrindo 1980–2024. Valores obtidos na consulta pública do Ipeadata para o nível Brasil. Diferente da série de MVI do FBSP (registros policiais).',
     ler: () => {
       const h = readFileSync(raw('homicidios.html'), 'utf8');
       const txt = h.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');

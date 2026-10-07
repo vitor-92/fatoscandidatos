@@ -2,7 +2,7 @@
   "id": "emissoes_gee",
   "nome": "Emissões brutas de gases de efeito estufa do Brasil",
   "grupo": "C",
-  "unidade": "milhões de t CO2e (GWP-AR5)",
+  "unidade": "milhões de t CO₂e (GWP-AR5)",
   "frequencia": "anual",
   "agregacao_mandato": "media",
   "maior_melhor": false,
@@ -139,5 +139,5 @@
   "quebras": [
     "Cada coleção do SEEG recalcula toda a série histórica; valores podem diferir de coleções anteriores (ex.: coleção 12)."
   ],
-  "observacoes": "Emissões brutas = tipo de emissão \"Emissão\" (exclui remoções, emissões/remoções \"NCI\" e bunker), somadas nos setores Agropecuária, Energia, Mudança de Uso da Terra e Floresta, Processos Industriais e Resíduos. Consulta GraphQL (POST) gravada em research/raw/series/emissoes_gee.query.json; resposta em emissoes_gee.json. Coleção 13.0 cobre 1990–2024."
+  "observacoes": "Emissões brutas = tipo de emissão \"Emissão\" (exclui remoções, emissões/remoções \"NCI\" e bunker), somadas nos setores Agropecuária, Energia, Mudança de Uso da Terra e Floresta, Processos Industriais e Resíduos. Coleção 13.0 cobre 1990–2024."
 }

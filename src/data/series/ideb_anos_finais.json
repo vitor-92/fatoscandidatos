@@ -62,7 +62,8 @@
   ],
   "quebras": [
     "IDEB é bienal (anos ímpares, 2005–2025); anos pares não têm dado.",
-    "Ideb 2021 afetado pela pandemia de Covid-19 (taxas de aprovação e participação no Saeb atípicas); o Inep recomenda cautela — ver nota informativa do Ideb 2021."
+    "Ideb 2021 afetado pela pandemia de Covid-19 (taxas de aprovação e participação no Saeb atípicas); o Inep recomenda cautela — ver nota informativa do Ideb 2021.",
+    "Defasagem: o Ideb de um ano reflete a trajetória escolar dos alunos em anos anteriores, não apenas as políticas do ano da prova."
   ],
-  "observacoes": "Valor observado, Brasil, rede Total (pública + privada), da planilha divulgacao_brasil_ideb_2025.xlsx (dentro do .zip). Os resultados de 2025 foram os mais recentes disponíveis em 2026-10-07. IDEB = nota padronizada do Saeb × indicador de rendimento (aprovação)."
+  "observacoes": "Valor observado, Brasil, rede total (pública e privada), da planilha de divulgação do Ideb 2025 publicada pelo Inep. Os resultados de 2025 eram os mais recentes disponíveis em 07/10/2026. IDEB = nota padronizada do Saeb × indicador de rendimento (aprovação)."
 }

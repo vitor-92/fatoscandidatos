@@ -2,7 +2,7 @@
   "id": "salario_minimo_real",
   "nome": "Salário mínimo real",
   "grupo": "A",
-  "unidade": "R$ do último mês da série (deflator Ipea)",
+  "unidade": "R$ de ago/2026 (deflator Ipea)",
   "frequencia": "anual",
   "agregacao_mandato": "media",
   "maior_melhor": true,
@@ -148,5 +148,5 @@
       "valor": 1632.853
     }
   ],
-  "observacoes": "Média anual do salário mínimo mensal deflacionado pelo Ipea."
+  "observacoes": "Média anual do salário mínimo mensal deflacionado pelo Ipea, em reais de agosto de 2026, último mês da série na coleta de 07/10/2026."
 }

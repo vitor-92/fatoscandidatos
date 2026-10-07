@@ -1,6 +1,6 @@
 ---
 import { ORDEM_ESCOPOS, ORDEM_TIPOS, type Agregados } from '@/lib/agregados';
-import { ROTULO_ESCOPO, ROTULO_TIPO_VALOR, reais } from '@/lib/format';
+import { ROTULO_ESCOPO, ROTULO_TIPO_VALOR, reais, refsFonte } from '@/lib/format';
 interface Props { agregados: Agregados; anoRef: number | null; idPrefix: string }
 const { agregados, anoRef, idPrefix } = Astro.props;
 const escopos = ORDEM_ESCOPOS.filter((e) => ORDEM_TIPOS.some((t) => agregados[e][t]));
@@ -44,7 +44,7 @@ const descEscopo = {
           {ORDEM_TIPOS.filter((t) => agregados[e][t]).flatMap((t) =>
             agregados[e][t]!.parcelas.map((p) => (
               <li class="text-ink-1">
-                <span class="font-medium">{ROTULO_TIPO_VALOR[t]}</span> · <a href={`#caso-${p.caso_id}`}>{p.caso_nome}</a>: {reais(p.brl_nominal)} ({p.ano}). {p.descricao}{' '}
+                <span class="font-medium">{ROTULO_TIPO_VALOR[t]}</span> · <a href={`#caso-${p.caso_id}`}>{p.caso_nome}</a>: {reais(p.brl_nominal)} ({p.ano}). {refsFonte(p.descricao)}{' '}
                 <span class="text-ink-2">Fonte: <a href={p.fonte_url} rel="noopener nofollow" target="_blank">{p.fonte_veiculo}</a>.</span>
               </li>
             )),

@@ -19,19 +19,24 @@
         "fonte_idx": 8
       },
       {
+        "data": "2019-09-23",
+        "evento": "O MP-RJ abre outro inquérito, sobre suposta contratação de funcionários fantasmas no gabinete de Flávio na Alerj; segundo o MP-RJ, o objeto é diferente do da investigação da \"rachadinha\". A defesa afirmou que os nomeados eram qualificados para as funções. Não foi localizada informação pública sobre o desfecho desse procedimento.",
+        "fonte_idx": 14
+      },
+      {
         "data": "2019-10-01",
         "evento": "O ministro Gilmar Mendes (STF) julga procedente a Reclamação 36679 da defesa e suspende as investigações no Rio até o julgamento do RE 1055941 (compartilhamento de dados do Coaf).",
         "fonte_idx": 3
       },
       {
-        "data": "2020-06-18",
-        "evento": "Fabrício Queiroz é preso preventivamente em Atibaia (SP), em imóvel do advogado Frederick Wassef, na Operação Anjo do MP-RJ.",
-        "fonte_idx": 2
-      },
-      {
         "data": "2020-06",
         "evento": "A 3ª Câmara Criminal do TJ-RJ conclui que Flávio Bolsonaro tem foro no Órgão Especial por ser deputado estadual à época dos fatos.",
         "fonte_idx": 10
+      },
+      {
+        "data": "2020-06-18",
+        "evento": "Fabrício Queiroz é preso preventivamente em Atibaia (SP), em imóvel do advogado Frederick Wassef, na Operação Anjo do MP-RJ.",
+        "fonte_idx": 2
       },
       {
         "data": "2020-10-19",
@@ -223,6 +228,24 @@
         "data_publicacao": "2026-10-03",
         "data_acesso": "2026-10-07",
         "trecho": "A denúncia não chegou a ser julgada no mérito. Em 2022, o Tribunal de Justiça do Rio rejeitou a acusação após decisões do Superior Tribunal de Justiça e do STF anularem provas utilizadas pelo Ministério Público."
+      },
+      {
+        "titulo": "MP/RJ abre novo inquérito contra Flávio Bolsonaro sobre contratação de “funcionários fantasmas”",
+        "veiculo": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/315798/mp-rj-abre-novo-inquerito-contra-flavio-bolsonaro-sobre-contratacao-de--funcionarios-fantasmas",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-11-23",
+        "trecho": "O MP/RJ abriu novo inquérito contra o senador Flávio Bolsonaro para apurar a existência de “funcionários fantasmas” no gabinete do parlamentar quando era deputado estadual na Alerj - Assembleia Legislativa do Rio.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Novo inquérito contra Flávio Bolsonaro investiga “funcionários fantasmas” em gabinete",
+        "veiculo": "Gazeta do Povo (Estadão Conteúdo)",
+        "url": "https://www.gazetadopovo.com.br/republica/breves/nova-inquerito-contra-flavio-bolsonaro-investiga-funcionarios-fantasmas-em-gabinete/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-11-22",
+        "trecho": "Um novo inquérito foi aberto para apurar a existência de funcionários fantasmas no gabinete Flávio Bolsonaro (atualmente senador) enquanto ele ainda era deputado na Assembleia Legislativa do Rio (Alerj).",
+        "data_acesso": "2026-10-07"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -244,6 +267,11 @@
         "data": "2026-05",
         "evento": "O site The Intercept Brasil publica que Flávio Bolsonaro teria pedido a Vorcaro US$ 24 milhões (cerca de R$ 134 milhões, segundo a BBC News Brasil) para financiar a produção do filme.",
         "fonte_idx": 8
+      },
+      {
+        "data": "2026-06-22",
+        "evento": "É autuada a Pet 16.292, pedido do deputado Lindbergh Farias com Eduardo, Flávio e Jair Bolsonaro como requeridos; a petição é redistribuída por prevenção a André Mendonça e enviada à PGR em 30 de junho de 2026; os andamentos consultados em 7 de outubro de 2026 não registram decisão.",
+        "fonte_idx": 11
       },
       {
         "data": "2026-07-08",
@@ -400,6 +428,15 @@
         "data_publicacao": "2026-10-03",
         "data_acesso": "2026-10-07",
         "trecho": "Flávio Bolsonaro (PL) chega ao primeiro turno da eleição presidencial sob investigação no Supremo Tribunal Federal (STF) , conduzida pela Polícia Federal (PF), por suspeitas de lavagem de dinheiro, corrupção e evasão de divisas"
+      },
+      {
+        "titulo": "Pet 16292 – andamentos",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=7629247",
+        "tipo": "primaria",
+        "data_publicacao": "2026-08-25",
+        "trecho": "determino a redistribuição destes autos, por parâmetro de prevenção, ao Ministro André Mendonça. Brasília, 25 de junho de 2026.",
+        "data_acesso": "2026-10-07"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -572,8 +609,8 @@
       },
       {
         "data": "2023-05-23",
-        "evento": "O TRE-RJ concede habeas corpus e determina, por unanimidade, o arquivamento do inquérito, por excesso de prazo e constrangimento ilegal.",
-        "fonte_idx": 0
+        "evento": "O TRE-RJ concede habeas corpus e determina, por unanimidade, o arquivamento do inquérito (Inquérito Policial nº 0600122-62.2021.6.19.0204, da 204ª Zona Eleitoral), por excesso de prazo e constrangimento ilegal.",
+        "fonte_idx": 10
       }
     ],
     "status": "arquivado",
@@ -676,6 +713,15 @@
         "data_publicacao": "2023-05-23",
         "data_acesso": "2026-10-07",
         "trecho": "O inquérito eleitoral foi aberto em fevereiro de 2018 após denúncia-crime do advogado Eliezer Gomes da Silva com base em reportagem da Folha de S.Paulo de janeiro daquele ano."
+      },
+      {
+        "titulo": "TRE-RJ concede habeas corpus a Flávio Bolsonaro",
+        "veiculo": "TRE-RJ",
+        "url": "https://www.tre-rj.jus.br/comunicacao/noticias/2023/Maio/tre-rj-concede-habeas-corpus-a-flavio-bolsonaro",
+        "tipo": "primaria",
+        "data_publicacao": "2023-05-23",
+        "trecho": "Por unanimidade, a Corte Eleitoral fluminense determinou, na sessão plenária desta terça-feira (23), o arquivamento do Inquérito Policial (nº 0600122-62.2021.6.19.0204), em curso na 204ª Zona Eleitoral (Rio de Janeiro)",
+        "data_acesso": "2026-10-07"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1225,6 +1271,453 @@
         "data_publicacao": "2026-09-22",
         "data_acesso": "2026-10-07",
         "trecho": "A coligação pede a cassação dos registros de candidatura e a inelegibilidade dos investigados por oito anos, medidas que ainda dependem do julgamento da ação."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-pgr-representacao-desobediencia-acareacao-2020",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Representação à PGR por suposta desobediência (ausência em acareação no caso do vazamento da Operação Furna da Onça, 2020)",
+    "orgao": "MPF no Rio de Janeiro / Procuradoria-Geral da República",
+    "crimes_imputados": [
+      "desobediência (art. 330 do Código Penal), segundo a representação"
+    ],
+    "resumo": "Em setembro de 2020, o procurador Eduardo Benones, do MPF no Rio, enviou à Procuradoria-Geral da República representação que apontava indícios de crime de desobediência porque Flávio Bolsonaro não compareceu a uma acareação com o empresário Paulo Marinho, na investigação sobre o suposto vazamento da Operação Furna da Onça. A defesa alegou prerrogativa de senador para marcar data e local. Em 21 de outubro de 2020, a PGR arquivou a representação.",
+    "linha_do_tempo": [
+      {
+        "data": "2020-09-21",
+        "evento": "Flávio Bolsonaro, ouvido como testemunha na investigação, não comparece à acareação marcada com Paulo Marinho.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2020-09-22",
+        "evento": "O procurador Eduardo Benones (MPF-RJ) envia representação à PGR por suposto crime de desobediência.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2020-10-21",
+        "evento": "A PGR arquiva a representação; o procurador Aldo de Campos Costa, membro auxiliar do PGR, entendeu que o senador tem a prerrogativa de ajustar dia, hora e local para ser ouvido.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Arquivada pela Procuradoria-Geral da República em 21 de outubro de 2020: segundo a PGR, Flávio foi ouvido apenas como testemunha e, como senador, tem a prerrogativa de ajustar dia, hora e local do depoimento. Não houve inquérito.",
+    "status_atualizado_em": "2020-10-21",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Eduardo Benones (procurador do MPF-RJ, autor da representação)",
+      "Paulo Marinho (empresário)",
+      "Aldo de Campos Costa (membro auxiliar do PGR)"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "MPF vê indício de desobediência de Flávio Bolsonaro por não ter ido a acareação",
+        "veiculo": "CartaCapital (Estadão Conteúdo)",
+        "url": "https://www.cartacapital.com.br/politica/mpf-ve-indicio-de-desobediencia-de-flavio-bolsonaro-por-nao-ter-ido-a-acareacao/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-09-22",
+        "trecho": "O Ministério Público Federal no Rio apresentou nesta terça-feira 22 uma representação à Procuradoria-Geral da República em que aponta indícios de crime de desobediência por parte do senador Flávio Bolsonaro (Republicanos-RJ).",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "PGR arquiva representação contra Flávio Bolsonaro por faltar a acareação",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/pgr-arquiva-representacao-contra-flavio-bolsonaro-por-faltar-a-acareacao/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-10-21",
+        "trecho": "A Procuradoria-Geral da República (PGR) decidiu arquivar nesta quarta-feira (21) uma representação que acusava o senador Flávio Bolsonaro (Republicanos-RJ) pelo crime de desobediência por ter faltado a uma acareação com o empresário Paulo Marinho.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Aras arquiva representação contra Flávio Bolsonaro, que faltou em acareação com Paulo Marinho",
+        "veiculo": "Brasil 247",
+        "url": "https://www.brasil247.com/regionais/brasilia/aras-arquiva-representacao-contra-flavio-bolsonaro-que-faltou-em-acareacao-com-paulo-marinho",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-10-21",
+        "trecho": "Na ocasião, Flávio alegou que tinha viagem oficial ao Amazonas e pediu remarcação da data.",
+        "data_acesso": "2026-10-07"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-stf-noticias-crime-abin-receita-defesa",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Notícias-crime no STF sobre suposto uso da Abin, do GSI e da Receita Federal na defesa do caso \"rachadinha\" (Pets 9.240, 9.339 e 10.227)",
+    "orgao": "STF (relator Ricardo Lewandowski) / Procuradoria-Geral da República",
+    "crimes_imputados": [
+      "advocacia administrativa e tráfico de influência, segundo as notícias-crime"
+    ],
+    "resumo": "Entre 2020 e 2022, parlamentares do PT apresentaram ao STF três notícias-crime com Flávio Bolsonaro como requerido, sobre a reunião de agosto de 2020 entre a defesa do senador, Jair Bolsonaro, Augusto Heleno (GSI) e Alexandre Ramagem (Abin) e sobre o suposto uso da Receita Federal para obter dados úteis à defesa no caso \"rachadinha\". O relator, Ricardo Lewandowski, arquivou ou extinguiu as três petições e enviou os fatos à PGR. Flávio nega o uso da Abin em seu favor.",
+    "linha_do_tempo": [
+      {
+        "data": "2020-10-26",
+        "evento": "É autuada a Pet 9.240, notícia-crime da deputada Natália Bonavides (PT-RN) contra Jair Bolsonaro, Flávio Bolsonaro, Augusto Heleno e Alexandre Ramagem, sobre a reunião com a defesa do senador.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2020-11-10",
+        "evento": "Lewandowski envia a notícia-crime à PGR para manifestação.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2020-11-19",
+        "evento": "O procurador-geral Augusto Aras informa ao STF que abriu apuração preliminar (notícia de fato) sobre a reunião e pede a extinção da petição.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2020-12-15",
+        "evento": "É autuada a Pet 9.339, de senadores do PT, com Flávio Bolsonaro como requerido.",
+        "fonte_idx": 5
+      },
+      {
+        "data": "2021-03-08",
+        "evento": "Lewandowski extingue a Pet 9.339, porque os fatos já eram objeto de apuração preliminar na PGR.",
+        "fonte_idx": 5
+      },
+      {
+        "data": "2021-04-28",
+        "evento": "Lewandowski determina o arquivamento da Pet 9.240, já que a PGR pediria inquérito se surgissem indícios.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2022-02-25",
+        "evento": "Na Pet 10.227, do deputado Reginaldo Lopes (PT-MG), sobre o suposto uso da Receita Federal pela defesa, Lewandowski remete os autos à PGR e julga extinto o feito.",
+        "fonte_idx": 7
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "As três petições foram arquivadas ou extintas pelo relator (Pet 9.339 em 8 de março de 2021, Pet 9.240 em 28 de abril de 2021 e Pet 10.227 em 25 de fevereiro de 2022), com os fatos encaminhados à PGR. Não foi localizada informação pública sobre abertura de inquérito contra Flávio a partir delas.",
+    "status_atualizado_em": "2022-02-26",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Jair Bolsonaro (requerido na Pet 9.240)",
+      "Augusto Heleno (requerido na Pet 9.240)",
+      "Alexandre Ramagem (requerido na Pet 9.240)",
+      "Natália Bonavides (autora da Pet 9.240)",
+      "Reginaldo Lopes (autor da Pet 10.227)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "As notícias-crime atribuem ao governo e à Receita Federal ajuda à defesa de Flávio no caso \"rachadinha\" [fontes 1 e 8]. Flávio afirma ter sido \"vítima de criminosos\" que acessaram ilegalmente seus dados na Receita e nega o uso da Abin para auxiliá-lo [fonte 9].",
+    "fontes": [
+      {
+        "titulo": "Pet 9240 – partes",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaPartes.asp?incidente=6036618",
+        "tipo": "primaria",
+        "data_publicacao": "2020-10-26",
+        "trecho": "REQDO.(A/S) FLAVIO NANTES BOLSONARO",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Lewandowski envia à PGR notícia-crime contra envolvimento de Bolsonaro na defesa de seu filho",
+        "veiculo": "IstoÉ",
+        "url": "https://istoe.com.br/lewandowski-envia-a-pgr-noticia-crime-contra-envolvimento-de-bolsonaro-na-defesa-de-seu-filho/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-11-10",
+        "trecho": "A denúncia foi protocolada pela deputada Natália Bonavides (PT-RN) e cita os possíveis crimes de tráfico de influência, advocacia administrativa e improbidade administrativa.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "PGR diz ao STF que vai apurar reunião de Abin e GSI para defesa de Flávio Bolsonaro",
+        "veiculo": "IstoÉ (Estadão Conteúdo)",
+        "url": "https://istoe.com.br/aras-diz-que-iniciou-apuracao-da-reuniao-de-heleno-e-ramagem-com-defesa-de-flavio",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-11-19",
+        "trecho": "“Caso, eventualmente, surjam indícios razoáveis de possível(is) prática(s) delitiva(s) por parte dos noticiados, será requerida a instauração de inquérito nesse Supremo Tribunal Federal”, registrou o chefe do Ministério Público Federal.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Pet 9240 – andamentos",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=6036618",
+        "tipo": "primaria",
+        "data_publicacao": "2021-04-29",
+        "trecho": "determino o arquivamento destes autos, diante do atingimento de seu propósito informativo. Prejudicados os pedidos cautelares formulados.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Pet 9339 – partes",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaPartes.asp?incidente=6073134",
+        "tipo": "primaria",
+        "data_publicacao": "2020-12-15",
+        "trecho": "REQDO.(A/S) FLÁVIO NANTES BOLSONARO",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Pet 9339 – andamentos",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=6073134",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-09",
+        "trecho": "verifico que os fatos noticiados já são objeto de apuração preliminar pelo Parquet (“Notícia de Fato NF-PGR1.00.000.020723/2020-21”), de sorte que, por corolário, o presente requerimento cumpriu sua finalidade",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Pet 10227 – partes",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaPartes.asp?incidente=6353904",
+        "tipo": "primaria",
+        "data_publicacao": "2022-02-25",
+        "trecho": "REQTE.(S) REGINALDO LAZARO DE OLIVEIRA LOPES ADV.(A/S) ALBERTO MOREIRA RODRIGUES (12652/DF, 137275/RJ) REQDO.(A/S) FLAVIO NANTES BOLSONARO",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "STF encaminha à PGR notícia-crime contra senador Flávio Bolsonaro",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2022-fev-26/stf-encaminha-pgr-noticia-crime-senador-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-02-26",
+        "trecho": "O ministro Ricardo Lewandowski, do Supremo Tribunal Federal, encaminhou à Procuradoria-Geral da República notícia-crime contra o senador Flávio Bolsonaro (PL-RJ) por suposto uso da máquina pública para coletar dados e informações que poderiam favorecer sua defesa no caso das “rachadinhas”.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "PGR vai apurar se Abin orientou defesa de Flávio Bolsonaro",
+        "veiculo": "CartaCapital (Estadão Conteúdo)",
+        "url": "https://www.cartacapital.com.br/politica/pgr-vai-apurar-se-abin-orientou-defesa-de-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-12-13",
+        "trecho": "A Procuradoria-Geral da República (PGR) vai apurar a informação de que a Agência Brasileira de Inteligência (Abin) encaminhou por escrito, à defesa do senador Flávio Bolsonaro (Republicanos-RJ), orientações para tentar inocentá-lo no caso das “rachadinhas”.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Flávio Bolsonaro se diz “vítima de criminosos” e nega uso da Abin para auxiliá-lo",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/flavio-bolsonaro-abin-receita/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-07-11",
+        "trecho": "\"Eu fui vítima de criminosos que acessaram ilegalmente meus dados sigilosos na Receita Federal, e eles conseguem transformar isso em uso da Abin para me auxiliar de alguma forma\", afirmou o senador",
+        "data_acesso": "2026-10-07"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-stf-pet10570-imoveis-dinheiro-vivo",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Petição no STF sobre compras de imóveis da família Bolsonaro em dinheiro vivo (Pet 10.570, 2022–2023)",
+    "orgao": "STF (relator André Mendonça)",
+    "crimes_imputados": [
+      "peculato, corrupção passiva, lavagem de dinheiro e organização criminosa, segundo a petição"
+    ],
+    "resumo": "Em setembro de 2022, o deputado Reginaldo Lopes (PT-MG) pediu ao STF a apuração de compras de imóveis por Jair, Flávio e Eduardo Bolsonaro, com base em reportagem do UOL segundo a qual ao menos 51 de 107 imóveis negociados pela família desde 1990 foram pagos total ou parcialmente em dinheiro vivo. Em 17 de novembro de 2023, o ministro André Mendonça negou seguimento ao pedido, por considerar que ele se baseava só em matéria jornalística, sem indícios mínimos.",
+    "linha_do_tempo": [
+      {
+        "data": "2022-09-02",
+        "evento": "É autuada a Pet 10.570, com Jair, Flávio e Eduardo Bolsonaro como requeridos.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2023-11-17",
+        "evento": "André Mendonça nega seguimento ao pedido por falta de justa causa; o processo transita em julgado em 5 de dezembro de 2023.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Negativa de seguimento em 17 de novembro de 2023: segundo o relator, o pedido se apoiava exclusivamente em reportagem, sem documento ou indício mínimo (falta de justa causa). Não houve inquérito.",
+    "status_atualizado_em": "2023-12-05",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Jair Bolsonaro (requerido)",
+      "Eduardo Bolsonaro (requerido)",
+      "Reginaldo Lopes (autor do pedido)"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Pet 10570 – partes",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaPartes.asp?incidente=6473926",
+        "tipo": "primaria",
+        "data_publicacao": "2022-09-02",
+        "trecho": "REQDO.(A/S) FLAVIO NANTES BOLSONARO",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Pet 10570 – andamentos",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=6473926",
+        "tipo": "primaria",
+        "data_publicacao": "2023-11-17",
+        "trecho": "Ante o exposto, nego seguimento ao pedido, com base no art. 21, § 1º, do Regimento Interno do Supremo Tribunal Federal.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Pet 10.570 – decisão do relator",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/downloadPeca.asp?id=15362946285&ext=.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2023-11-17",
+        "trecho": "Afirmações conjecturais que partem exclusivamente de matéria jornalística. Ausência de base empírica mínima.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Mendonça rejeita ação contra Bolsonaro por compra de imóveis em dinheiro vivo",
+        "veiculo": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/politica/2023/11/6658938-mendonca-rejeita-acao-contra-bolsonaro-por-compra-de-imoveis-em-dinheiro-vivo.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-11-21",
+        "trecho": "Na ação apresentada ao Supremo, Reginaldo Lopes citou no caso possíveis crimes de peculato, corrupção passiva, lavagem de dinheiro, organização criminosa e improbidade administrativa e pediu que a Procuradoria-Geral da República (PGR) fosse intimada a investigar os envolvidos.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "STF arquiva ação contra Bolsonaro sobre suposta compra de 51 imóveis",
+        "veiculo": "Diário do Poder",
+        "url": "https://diariodopoder.com.br/brasil-e-regioes/e01-brasil/stf-arquiva-acao-contra-bolsonaro-sobre-compra-de-51-imoveis",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-11-22",
+        "trecho": "Além do ex-presidente, os filhos do político, senador Flávio Bolsonaro (PL-RJ) e o deputado federal Eduardo Bolsonaro (PL-SP), também eram alvos na ação.",
+        "data_acesso": "2026-10-07"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-stf-queixa-crime-injuria-angra-pet13173",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Queixa-crime por injúria sobre publicação a respeito da eleição em Angra dos Reis (Pet 13.173, 2024–2025)",
+    "orgao": "STF (relator Luiz Fux)",
+    "crimes_imputados": [
+      "injúria (art. 140 c/c art. 141, § 2º, do Código Penal), segundo a queixa-crime"
+    ],
+    "resumo": "Fernando Antônio Ceciliano Jordão apresentou ao STF queixa-crime por injúria contra Flávio Bolsonaro por vídeo publicado no Instagram em 7 de outubro de 2024, após a eleição municipal de Angra dos Reis (RJ), em que o senador disse que \"a máquina da Prefeitura de Angra dos Reis fechou com o tráfico\". Flávio apresentou termo de retratação, aceito pelo querelante. Em 20 de maio de 2025, o ministro Luiz Fux declarou extinta a punibilidade e arquivou o caso.",
+    "linha_do_tempo": [
+      {
+        "data": "2024-10-30",
+        "evento": "A queixa-crime é autuada no STF como Pet 13.173.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2025-02-27",
+        "evento": "Fux determina nova tentativa de notificação pessoal do senador para responder à queixa-crime.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2025-05-13",
+        "evento": "Fux manda intimar o querelante para se manifestar sobre a retratação apresentada por Flávio.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2025-05-20",
+        "evento": "Fux declara extinta a punibilidade pela retratação, aceita pelo querelante, e determina o arquivamento.",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Extinção da punibilidade pela retratação do querelado, aceita pelo querelante (art. 107, VI, do Código Penal), com arquivamento determinado pelo ministro Luiz Fux em 20 de maio de 2025. Não houve julgamento de mérito.",
+    "status_atualizado_em": "2025-05-27",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Fernando Antônio Ceciliano Jordão (querelante)"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Pet 13.173 – decisão do relator",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/downloadPeca.asp?id=15376928281&ext=.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2025-05-20",
+        "trecho": "Ex positis, DECLARO a extinção da punibilidade do Querelado, nos termos do artigo 107, inciso VI, do Código Penal, c/c art. 3º, II, da Lei 8.038/90, e determino o arquivamento do presente feito.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Pet 13173 – andamentos",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=7085102",
+        "tipo": "primaria",
+        "data_publicacao": "2025-05-27",
+        "trecho": "intime-se a parte querelante, para que se manifeste sobre a retração apresentada pelo querelado.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Pet 13173 – partes",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaPartes.asp?incidente=7085102",
+        "tipo": "primaria",
+        "data_publicacao": "2024-10-30",
+        "trecho": "REQTE.(S) FERNANDO ANTONIO CECILIANO JORDAO",
+        "data_acesso": "2026-10-07"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-aije-2026-interferencia-estrangeira",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Ação de investigação judicial eleitoral sobre suposta interferência estrangeira na campanha (TSE, 2026)",
+    "orgao": "TSE (Corregedoria-Geral da Justiça Eleitoral)",
+    "crimes_imputados": [
+      "abuso de poder político e econômico e uso indevido dos meios de comunicação (ilícitos eleitorais)"
+    ],
+    "resumo": "Em 23 de setembro de 2026, a coligação de Lula ajuizou no TSE ação de investigação judicial eleitoral (Aije 0602222-72.2026.6.00.0000) contra Flávio Bolsonaro, o candidato a vice, Alfredo Gaspar, e Eduardo Bolsonaro. A ação atribui a eles articulação com autoridades dos Estados Unidos e ataques às urnas, e pede investigação de suposto apoio financeiro estrangeiro. Pede cassação e inelegibilidade. Flávio nega interferência eleitoral. Não há julgamento.",
+    "linha_do_tempo": [
+      {
+        "data": "2026-09-23",
+        "evento": "A coligação Brasil Pronto pra Mais protocola a ação no TSE.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-09-24",
+        "evento": "A petição, de 117 páginas, é distribuída ao corregedor-geral substituto, Ricardo Villas Bôas Cueva.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "investigado",
+    "status_motivo": "Ação de investigação judicial eleitoral protocolada em 23 de setembro de 2026 e distribuída ao corregedor-geral substituto; sem julgamento até a data da fonte mais recente.",
+    "status_atualizado_em": "2026-09-24",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Alfredo Gaspar de Mendonça Neto (candidato a vice)",
+      "Eduardo Bolsonaro",
+      "Coligação Brasil Pronto pra Mais (autora)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "A coligação de Lula afirma haver uma estrutura de intervenção externa articulada com autoridades dos EUA em favor da candidatura [fontes 0 e 2]. Flávio e o Departamento de Estado norte-americano negam interferência eleitoral [fonte 3].",
+    "fontes": [
+      {
+        "titulo": "Lula aciona TSE contra Flávio por suposta intervenção estrangeira",
+        "veiculo": "Band",
+        "url": "https://www.band.com.br/politica/eleicoes/lula-aciona-tse-contra-flavio-por-suposta-intervencao-estrangeira-na-eleicao",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-23",
+        "trecho": "A petição acusa os três de abuso de poder político, abuso de poder econômico e uso indevido dos meios de comunicação social no âmbito do processo eleitoral de 2026.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Lula aciona TSE por possível financiamento dos EUA a Flávio Bolsonaro",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/122529/lula-aciona-tse-por-possivel-financiamento-dos-eua-a-flavio-bolsonaro",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-24",
+        "trecho": "A petição, de 117 páginas, foi distribuída ao corregedor-geral substituto da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Lula imputa a Flávio abusos que renderam condenações paradigmáticas no TSE",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2026-set-24/lula-imputa-a-flavio-abusos-que-renderam-condenacoes-paradigmaticas-no-tse/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-24",
+        "trecho": "A ação pede a cassação dos registros ou diplomas de Flávio Bolsonaro e Alfredo Gaspar (candidato a vice-presidente) e a declaração de inelegibilidade de Flávio e Eduardo por oito anos.",
+        "data_acesso": "2026-10-07"
+      },
+      {
+        "titulo": "Interesse dos EUA nas eleições domina disputa entre Lula e Flávio",
+        "veiculo": "Poder360",
+        "url": "https://poder360.com.br/poder-eleicoes-2026/interesse-dos-eua-nas-eleicoes-domina-disputa-entre-lula-e-flavio",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "trecho": "O senador e o Departamento de Estado norte-americano negam interferência eleitoral.",
+        "data_acesso": "2026-10-07"
       }
     ],
     "verificado_em": "2026-10-07"

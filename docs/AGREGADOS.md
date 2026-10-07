@@ -30,7 +30,7 @@ Regras: tipos de valor nunca são somados entre si; escopos nunca são misturado
 
 | Tipo | Nominal | Corrigido (R$ de dez/2025) | Parcelas |
 |---|---|---|---|
-| Valor alegado pela acusação ou investigação | R$ 32,1 milhões | R$ 48,3 milhões | 9 |
+| Valor alegado pela acusação ou investigação | R$ 41,6 milhões | R$ 77,7 milhões | 10 |
 | Valor em condenação anulada | R$ 2,4 milhões | R$ 3,3 milhões | 1 |
 
 - Valor alegado pela acusação ou investigação · Triplex do Guarujá · R$ 3,7 milhões (2016) · Valor que, segundo a acusação, foi destinado a Lula na aquisição e reforma do triplex, incluindo o armazenamento do acervo presidencial. · fonte: Agência Brasil https://agenciabrasil.ebc.com.br/politica/noticia/2018-01/entenda-o-caso-triplex-em-que-lula-foi-condenado
@@ -42,6 +42,7 @@ Regras: tipos de valor nunca são somados entre si; escopos nunca são misturado
 - Valor alegado pela acusação ou investigação · Operação Zelotes: compra dos caças Gripen · R$ 2,5 milhões (2016) · Segundo a denúncia do MPF, valor que Luís Cláudio Lula da Silva (filho) recebeu da empresa Marcondes & Mautoni como vantagem decorrente da promessa de interferência de Lula no governo; a defesa afirma que foi remuneração por trabalhos realizados. · fonte: Agência Brasil https://agenciabrasil.ebc.com.br/politica/noticia/2016-12/mpf-denuncia-ex-presidente-lula-e-um-de-seus-filhos-na-operacao-zelotes
 - Valor alegado pela acusação ou investigação · Guiné Equatorial e grupo ARG (doação ao Instituto Lula) · R$ 1 milhão (2018) · Valor que, segundo o MPF, Lula recebeu dissimulado como doação do grupo ARG ao Instituto Lula (set/2011 a jun/2012). · fonte: Poder360 https://www.poder360.com.br/justica/lula-vira-reu-por-lavagem-de-dinheiro-em-negocio-na-guine-equatorial/
 - Valor alegado pela acusação ou investigação · "Mesadas" da Odebrecht a Frei Chico · R$ 1,1 milhão (2019) · Segundo a denúncia do MPF, total que Frei Chico (irmão de Lula) recebeu da Odebrecht em "mesadas" de 2003 a 2015, como parte de um "pacote" de vantagens indevidas oferecidas a Lula. · fonte: Poder360 https://www.poder360.com.br/lava-jato/justica-rejeita-denuncia-contra-lula-e-frei-chico-na-lava-jato/
+- Valor alegado pela acusação ou investigação · Ação de improbidade sobre cartas do INSS a aposentados (2004) · R$ 9,5 milhões (2004) · Segundo a ação de improbidade do MPF-DF, valor gasto pelo governo federal com o envio das cartas em 2004, cujo ressarcimento foi pedido a Lula e Amir Lando. · fonte: Correio Braziliense https://www.correiobraziliense.com.br/app/noticia/politica/2011/02/22/interna_politica,239217/lula-e-amir-lando-sao-denunciados-por-improbidade-administrativa-pelo-mpf.shtml
 - Valor em condenação anulada · Triplex do Guarujá · R$ 2,4 milhões (2019) · Valor de reparação de danos fixado pelo STJ (reduzido de R$ 16 milhões); condenação depois anulada pelo STF. · fonte: Agência Brasil https://agenciabrasil.ebc.com.br/justica/noticia/2019-04/maioria-do-stj-decide-reduzir-pena-do-ex-presidente-lula
 
 ### Escopo: Governo

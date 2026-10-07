@@ -23,3 +23,7 @@ Formato: `- [área] descrição · tentativa · data`
 - [revisão humana] Juscelino Filho: situação parada em 08/04/2025 (recebimento da denúncia não confirmado).
 - [revisão humana] AP 2782 (Eduardo Bolsonaro): sem versão da defesa e sem confirmação de trânsito em julgado.
 - [verificador] noticias.stf.jus.br exige JavaScript (desafio AWS WAF) e alguns sites bloqueiam o fetch do Node; scripts/verify-trechos.ts marca essas fontes como inacessíveis (os revisores conferiram com Chrome headless e curl).
+
+## Rodada 3 (2026-10-07, busca na web restabelecida)
+- Fechadas: casos pessoais do Flávio (3 → 14) e do Lula (15 → 29) com o mesmo critério; fatos com fonte única (15 → 0); atuação de Flávio na Alerj; data do indeferimento de 2018 (TSE); diplomação (18/12/2026); Luz para Todos; críticas de Lula I; matrículas no ensino superior; carga tributária bruta; PRODES 2025 consolidado.
+- Abertas: número do inquérito derivado da CPI da Pandemia; Portugal Telecom após 2017; Juscelino Filho; joias; lista completa das 51 leis de Flávio na Alerj; cobertura vacinal após 2022; carga tributária bruta antes de 2010. Detalhes em research/R3-*.md.

@@ -28,7 +28,7 @@ const idp = `caso-${caso.id}`;
       <ul class="mt-1 space-y-1 text-sm">
         {caso.valores.map((v) => (
           <li>
-            <span class="font-medium tabular-nums">{reais(v.brl_nominal)}</span> ({ROTULO_TIPO_VALOR[v.tipo].toLowerCase()}, valores de {v.ano_referencia}): {v.descricao}
+            <span class="font-medium tabular-nums">{reais(v.brl_nominal)}</span> ({ROTULO_TIPO_VALOR[v.tipo].toLowerCase()}, valores de {v.ano_referencia}): {refsFonte(v.descricao)}
             <Cites n={0} idPrefix={idp} indices={[v.fonte_idx]} />
           </li>
         ))}

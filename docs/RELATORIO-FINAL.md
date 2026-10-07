@@ -25,27 +25,25 @@ Site estático (Astro 7 + ilhas React) que compara Flávio Bolsonaro (PL) e Lula
 
 ### Números
 
+Atualizado após a rodada 3 de pesquisa (busca na web restabelecida).
+
 | Item | Flávio Bolsonaro | Lula |
 |---|---|---|
-| Fatos verificados | 84 | 67 |
-| Casos na Justiça — pessoais | 3 | 15 |
-| Casos na Justiça — contexto (governo, partido, família) | 12 | 5 |
-| Pautas com posição documentada (de 20) | 20 (61 evidências) | 20 (67 evidências) |
+| Fatos verificados | 95 | 67 |
+| Casos na Justiça — pessoais | 14 | 29 |
+| Casos na Justiça — contexto (governo, partido, família) | 12 | 7 |
+| Pautas com posição documentada (de 20) | 20 (73 evidências) | 20 (83 evidências) |
 | Plano de governo: temas / trechos | 21 / 70 | 21 / 66 |
-| Fontes distintas (fatos, casos, posições) | 184 | 196 |
+| Fontes distintas (fatos, casos, posições) | 278 | 280 |
+| Fatos com selo "Fonte única" | 0 | 0 |
 
-Outros: 99 itens sobre o que cada governo fez (Lula I 18, Lula II 21, Bolsonaro 29, Lula III 31) · 41 séries de indicadores, cada uma com gráfico e tabela · 61 termos no glossário · 9 choques anotados · cerca de 630 URLs distintas.
+Outros: 99 itens sobre o que cada governo fez (Lula I 18, Lula II 21, Bolsonaro 29, Lula III 31) · 43 séries de indicadores com gráfico e tabela · 63 termos no glossário · 9 choques anotados.
 
-Situação dos casos pessoais (data da fonte mais recente):
-- **Flávio:**
-  - "rachadinha" na Alerj: arquivado (06/03/2026);
-  - "Dark Horse"/Banco Master (Inq 5070): investigado (02/10/2026);
-  - inquérito originado na CPI da Pandemia: investigado (06/08/2026).
-- **Lula:**
-  - triplex e sítio: prescritos;
-  - 9 casos arquivados (denúncias rejeitadas ou ações trancadas, com o motivo em cada caso);
-  - 3 absolvições;
-  - Portugal Telecom: "investigado", com última informação pública de agosto de 2017 (ver revisão humana).
+Situação dos casos pessoais (fonte mais recente em cada card):
+- **Flávio (14):** 7 investigado (Inq 5070 "Dark Horse"/Banco Master; inquérito originado na CPI da Pandemia; Inq 5045 por suposta calúnia contra Lula; AIJE de 2022 sobre desinformação; AIJEs de 2026 sobre o discurso em Barretos, a rede de publicações conjuntas e a suposta interferência estrangeira) · 6 arquivado (rachadinha; inquérito eleitoral sobre declaração de bens; notícias-crime sobre uso da Abin/GSI/Receita; imóveis em dinheiro vivo; queixa-crime por injúria; representação por desobediência) · 1 improcedente (ação popular do financiamento do BRB).
+- **Lula (29):** 17 arquivado · 4 prescrito (triplex, sítio, nomeação para a Casa Civil, Lei de Segurança Nacional de 1980) · 3 absolvido · 3 investigado (Portugal Telecom, sem informação pública depois de 2017; AIJEs de 2026 sobre o desfile de Carnaval e o uso da estrutura do governo) · 2 improcedente (AIJEs de 2022; dossiê de 2006).
+
+Critério de inclusão, igual para os dois: procedimento em que o candidato figurou formalmente como investigado, indiciado, denunciado ou réu, inclusive petições e notícias-crime autuadas e decididas (`research/CRITERIO-CASOS-PESSOAIS.md`). Pedidos sem autuação nem decisão ficam de fora e estão listados nas notas `research/R3-justica-*.md` e `research/R3b-justica-flavio-simetria.md`.
 
 ## 2. Verificação e qualidade
 
@@ -93,30 +91,20 @@ Situação dos casos pessoais (data da fonte mais recente):
 2. **Domínio:** depois de gerar o domínio no Railway, defina `SITE_URL` e atualize `public/robots.txt`, para que canonical, Open Graph e sitemap usem o endereço certo.
 
 **Situações jurídicas que podem mudar até o 2º turno**
-3. Flávio — inquérito originado na CPI da Pandemia: o número do inquérito derivado não foi identificado. O Inq 5014 (relator Flávio Dino) transitou em julgado em 20/07/2026. Se for o mesmo, o status "investigado" está desatualizado.
-4. Flávio — Inq 5070 ("Dark Horse"/Banco Master): ainda sem denúncia; está concluso ao relator desde 29/09/2026.
-5. Lula — Portugal Telecom/Marcos Valério: status "investigado" sem informação pública posterior a agosto de 2017. O caso está marcado como contestado; o valor diverge entre R$ 7 milhões e US$ 7 milhões.
-6. Lula — inquérito sobre palestras: o arquivamento não foi confirmado em fonte primária. A ressalva aparece em /justica, mas não na home.
-7. Contexto: Juscelino Filho (recebimento da denúncia), AP 2782 de Eduardo Bolsonaro (versão da defesa e trânsito em julgado), joias de Jair Bolsonaro (decisão sobre o arquivamento pendente na Pet 11.645) e Milton Ribeiro depois de 2022.
+3. Flávio: Inq 5070 (Banco Master) sem denúncia; inquérito originado na CPI da Pandemia (número do inquérito derivado não confirmado); Inq 5045; três AIJEs de 2026 e a de 2022 em andamento.
+4. Lula: AIJEs de 2026 (desfile de Carnaval; uso da estrutura do governo) em andamento; Portugal Telecom sem informação pública posterior a agosto de 2017 (marcado como contestado).
+5. Contexto: joias de Jair Bolsonaro (sem decisão sobre o arquivamento na Pet 11.645), Milton Ribeiro (investigado em 15/08/2025), Juscelino Filho (recebimento da denúncia não confirmado).
+
+**Decisões editoriais para revisar**
+6. Representação de 2020 à PGR por desobediência (Flávio): incluída como caso pessoal por ser procedimento do Ministério Público, embora sem autuação no STF.
+7. Petições sem decisão (Flávio: Pets 11.499, 14.817, 16.292, 16.727; Lula: queixa de 2024 e notícia-crime do Carnaval) ficaram de fora pelo critério; entram quando houver decisão.
+8. Casos de família: Flávio tem 6 (Jair, Eduardo, Carlos); Lula tem 3 (Fábio Luís em 2019 e 2026; três filhos por sonegação). Um caso privado de Luís Cláudio não foi incluído.
+9. Pets 4572 e 3434 (Lula) e a ADI 3510 como crítica a Lula I têm fonte aberta e ficaram de fora; podem entrar se você preferir.
 
 **Fontes e conteúdo**
-8. **15 fatos com o selo "Fonte única"** (6 de Flávio, 9 de Lula), quase todos declarações noticiadas por um só veículo:
-   - Flávio: convenção do PL, incidente do Missão, fim da reeleição/STF, Paulo Guedes, carta de Rubio, "preço" da candidatura (só Al Jazeera).
-   - Lula: convenção, reação ao 1º turno, Venezuela, interferência dos EUA, Gaza, China, drogas/STF, aborto, autonomia do BC.
-   - Vale buscar uma segunda fonte para cada um.
-9. **Assimetria em família e entorno:** Flávio tem 6 casos (Jair, Eduardo, Carlos) e Lula tem 1 (inquéritos de 2026 sobre Fábio Luís). Verificar outros casos de familiares de Lula, como a Operação Mapa da Mina (2019).
-10. **INSS:** a ressalva de que nem todo desconto foi irregular aparece atribuída à CGU em /comparar e aos "investigadores" em /justica. As duas fontes existem; convém harmonizar.
-11. **MTST (ocupação do triplex):** as três fontes são do Consultor Jurídico, e a data do badge (01/09/2020) não é a da decisão (03/02/2020).
-12. **Rejeição da candidatura de Lula em 2018 pelo TSE:** está sem data, porque o tse.jus.br bloqueou acesso automatizado.
-13. **Séries:**
-    - faltam matrículas no ensino superior;
-    - cobertura vacinal vai só até 2022;
-    - a carga tributária usa o governo central (Banco Mundial);
-    - o EMBI+ vai só até 2024;
-    - o PRODES 2025 pode ser a taxa estimada, e não a consolidada.
-14. Outras lacunas estão em `docs/LACUNAS.md`; o resíduo MÉDIA da 2ª rodada está em `research/F53-revisao-editorial-rodada2.md`.
-
-**Limitação desta execução:** a cota de buscas na web da sessão esgotou durante a pesquisa. As rodadas de lacunas e de revisão usaram navegação direta, APIs oficiais e referências. Com cota nova, os itens 3 a 13 podem ser fechados mais rápido.
+10. Nenhum fato está mais abaixo do limiar de evidência. Algumas declarações continuam sem fonte primária (vídeo ou transcrição oficial), com dois veículos independentes.
+11. Séries: cobertura vacinal só até 2022 (depois só há painel sem download e com outra base de cálculo); carga tributária bruta do Tesouro começa em 2010; matrículas no ensino superior vão até 2024 (Censo 2025 ainda não publicado); EMBI+ até 2024.
+12. Outras lacunas em `docs/LACUNAS.md` e nas notas `research/R3-*.md`.
 
 ## 4. Publicar no Railway (5 passos)
 
@@ -130,7 +118,7 @@ Alternativa por CLI: `railway login`, `railway init`, `railway up`, `railway dom
 
 ## 5. Manter atualizado até 25 de outubro de 2026
 
-- **Diariamente**, conferir os casos em andamento: Inq 5070 e o inquérito da CPI (Flávio), e o Portugal Telecom (Lula). Atualize `status`, `status_atualizado_em` e `linha_do_tempo` em `src/data/juridico/*.json`.
+- **Diariamente**, conferir os casos em andamento: Inq 5070, inquérito da CPI, Inq 5045 e AIJEs (Flávio); AIJEs de 2026 e Portugal Telecom (Lula). Atualize `status`, `status_atualizado_em` e `linha_do_tempo` em `src/data/juridico/*.json`.
 - **A cada novo fato**, seguir o roteiro do README:
   1. abrir a fonte;
   2. copiar o trecho literal;

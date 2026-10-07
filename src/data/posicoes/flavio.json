@@ -3,7 +3,7 @@
     "tema_id": "economia-regra-fiscal",
     "tema": "Economia e regra fiscal",
     "candidato": "flavio",
-    "posicao_resumo": "Votou contra o texto-base do novo arcabouço fiscal (PLP 93/2023) no Senado em 2023. O plano de governo propõe reformular as regras fiscais com foco na redução da dívida, superávits primários e corte de ao menos 10 ministérios.",
+    "posicao_resumo": "Votou contra o texto-base do arcabouço fiscal (PLP 93/2023) em 2023 e disse, em 2025 e 2026, que daria continuidade à linha econômica de Paulo Guedes. O plano propõe reformular as regras fiscais com foco na redução da dívida, superávits primários e corte de ao menos 10 ministérios.",
     "evidencias": [
       {
         "titulo": "Mapa de Votação Nominal — PLP 93/2023 (regime fiscal sustentável / arcabouço fiscal, texto-base), Plenário do Senado, 21/06/2023; resultado: Aprovado, 57 a 17",
@@ -14,6 +14,26 @@
         "data_publicacao": "2023-06-21",
         "data_acesso": "2026-10-07",
         "trecho": "Flávio Bolsonaro RJ PL Não"
+      },
+      {
+        "titulo": "\"Darei continuidade ao que o Paulo Guedes começou\", diz Flávio Bolsonaro",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/darei-continuidade-ao-que-o-paulo-guedes-comecou-diz-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-03-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Eu não tenho essa preocupação porque todo mundo sabe que eu vou dar continuidade ao que o Paulo Guedes começou a fazer com o país\""
+      },
+      {
+        "titulo": "Flávio diz que eventual equipe econômica será ‘da mesma escola’ que Guedes",
+        "veiculo": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/flavio-diz-que-eventual-equipe-economica-sera-da-mesma-escola-que-guedes/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2025-12-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "O que tenho dito, enquanto não tenho pacote pronto para falar publicamente dos pilares do que pretendo fazer, mas sem dúvida é dar continuidade ao que o ministro Paulo Guedes vinha fazendo”, declarou em entrevista ao canal do YouTube da Revista Oeste."
       },
       {
         "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 71",
@@ -87,7 +107,7 @@
     "tema_id": "estatais-privatizacoes",
     "tema": "Petrobras, estatais e privatizações",
     "candidato": "flavio",
-    "posicao_resumo": "Votou a favor da medida provisória de desestatização da Eletrobras em 2021. O plano propõe retomar o Programa Nacional de Desestatização \"com critério\", fortalecer a Lei das Estatais e blindar fundos de pensão de indicações políticas. Não menciona a Petrobras.",
+    "posicao_resumo": "Votou a favor da medida provisória de desestatização da Eletrobras em 2021; como deputado estadual, votou contra o projeto que previa a privatização da Cedae (2017). O plano propõe retomar o Programa Nacional de Desestatização \"com critério\" e fortalecer a Lei das Estatais. Não menciona a Petrobras.",
     "evidencias": [
       {
         "titulo": "Mapa de Votação Nominal — MPV 1031/2021 (desestatização da Eletrobras), Plenário do Senado, 16/06/2021; resultado: Aprovado, 42 a 37",
@@ -98,6 +118,16 @@
         "data_publicacao": "2021-06-16",
         "data_acesso": "2026-10-07",
         "trecho": "Flávio Bolsonaro RJ PATRIOTA Sim"
+      },
+      {
+        "titulo": "Saiba como votou cada deputado sobre a privatização da Cedae e veja opiniões",
+        "veiculo": "g1",
+        "url": "https://g1.globo.com/rio-de-janeiro/noticia/saiba-como-votou-cada-deputado-sobre-a-privatizacao-da-alerj-e-veja-opinioes.ghtml",
+        "tipo": "secundaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2017-02-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "CONTRA: Bebeto (PDT) Bruno Dauaire (PR) Carlos Minc (sem partido) Carlos Osório (PSDB) Cidinha Campos (PDT) Doutor Julianelli (Rede) Eliomar Coelho (PSOL) Enfermeira Rejane (PC do B) Flávio Bolsonaro (PSC)"
       },
       {
         "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 70",
@@ -180,7 +210,7 @@
     "tema_id": "trabalho-clt",
     "tema": "Trabalho e CLT",
     "candidato": "flavio",
-    "posicao_resumo": "Votou a favor do substitutivo da MPV 1045/2021, que incluía mudanças trabalhistas e foi rejeitado pelo Senado. O plano defende reduzir o custo do trabalho \"sem retirar direitos\", o negociado sobre o legislado e contratos específicos para jovens e maiores de 50 anos.",
+    "posicao_resumo": "Votou a favor do substitutivo da MPV 1045/2021, com mudanças trabalhistas, rejeitado pelo Senado. Em 2026, sobre o fim da escala 6x1, defendeu que o trabalhador escolha a própria carga horária, sem dizer como votaria. O plano defende reduzir o custo do trabalho e o negociado sobre o legislado.",
     "evidencias": [
       {
         "titulo": "Mapa de Votação Nominal — MPV 1045/2021 (Novo Programa Emergencial de Manutenção do Emprego e da Renda e medidas trabalhistas, substitutivo), Plenário do Senado, 01/09/2021; resultado: Rejeitado, 27 a 47",
@@ -191,6 +221,26 @@
         "data_publicacao": "2021-09-01",
         "data_acesso": "2026-10-07",
         "trecho": "Flávio Bolsonaro RJ PATRIOTA Sim"
+      },
+      {
+        "titulo": "Na Record, Flávio Bolsonaro fala em nomear ministros 'contra o aborto' ao STF, diz que Bolsonaro será conselheiro e não se compromete sobre escala 6 x 1",
+        "veiculo": "Terra",
+        "url": "https://www.terra.com.br/noticias/eleicoes/na-record-flavio-bolsonaro-fala-em-nomear-ministros-contra-o-aborto-ao-stf-diz-que-bolsonaro-sera-conselheiro-e-nao-se-compromete-sobre-escala-6-x-1,14bf918208013265a391045da14b4839w71x7g0b.html",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-08-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ele não se colocou diretamente contrário à proposta, tema de apelo ao eleitorado brasileiro, mas afirmou que irá \"defender a liberdade do trabalhador escolher qual será a sua escala de trabalho\"."
+      },
+      {
+        "titulo": "Flávio acusa Lula de oportunismo com fim da escala 6x1 e defende proposta flexível",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/flavio-acusa-lula-oportunismo-fim-escala-6x1-defende-proposta-flexivel/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-10-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Meu posicionamento é o que já é público, é que eu tenho uma proposta infinitamente melhor do que essa proposta que está na mesa, que é dar liberdade para o trabalhador escolher sua própria carga horária”"
       },
       {
         "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 44",
@@ -335,6 +385,16 @@
         "trecho": "vou indicar quatro homens e mulheres que sejam contra o aborto, que sejam contra as drogas"
       },
       {
+        "titulo": "Na Record, Flávio Bolsonaro fala em nomear ministros 'contra o aborto' ao STF, diz que Bolsonaro será conselheiro e não se compromete sobre escala 6 x 1",
+        "veiculo": "Terra",
+        "url": "https://www.terra.com.br/noticias/eleicoes/na-record-flavio-bolsonaro-fala-em-nomear-ministros-contra-o-aborto-ao-stf-diz-que-bolsonaro-sera-conselheiro-e-nao-se-compromete-sobre-escala-6-x-1,14bf918208013265a391045da14b4839w71x7g0b.html",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-08-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "O candidato diz que irá indicar \"homens e mulheres comprometidos contra o aborto\" e que \"não usem a caneta contra ninguém\"."
+      },
+      {
         "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 9",
         "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
@@ -424,7 +484,7 @@
     "tema_id": "educacao",
     "tema": "Educação",
     "candidato": "flavio",
-    "posicao_resumo": "Votou a favor do PLP 243/2023, que tratou das despesas do programa de permanência no ensino médio (Pé-de-Meia). O plano propõe método fônico, ampliação das escolas cívico-militares, educação \"livre de doutrinação\" e voucher onde faltar vaga na rede pública.",
+    "posicao_resumo": "Votou a favor do PLP 243/2023, sobre despesas do programa Pé-de-Meia. Como deputado estadual, apresentou o projeto \"Escola sem Partido\" na Alerj (2014). O plano propõe método fônico, ampliação das escolas cívico-militares, educação \"livre de doutrinação\" e voucher onde faltar vaga na rede pública.",
     "evidencias": [
       {
         "titulo": "Mapa de Votação Nominal — PLP 243/2023 (despesas de programa de incentivo à permanência de estudantes no ensino médio), Plenário do Senado, 29/11/2023; resultado: Aprovado, 61 a 0",
@@ -435,6 +495,16 @@
         "data_publicacao": "2023-11-29",
         "data_acesso": "2026-10-07",
         "trecho": "Flávio Bolsonaro RJ PL Sim"
+      },
+      {
+        "titulo": "Projeto de Lei nº 2974/2014 — Programa Escola sem Partido",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/scpro1115.nsf/e4bb858a5b3d42e383256cee006ab66a/45741a7e2ccdc50a83257c980062a2c2?OpenDocument",
+        "tipo": "primaria",
+        "tipo_evidencia": "proposicao",
+        "data_publicacao": "2014-05-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "PROJETO DE LEI Nº 2974/2014 EMENTA: CRIA, NO ÂMBITO DO SISTEMA DE ENSINO DO ESTADO DO RIO DE JANEIRO, O “PROGRAMA ESCOLA SEM PARTIDO”. Autor(es): Deputado FLAVIO BOLSONARO"
       },
       {
         "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 35",
@@ -498,7 +568,7 @@
     "tema_id": "politica-externa",
     "tema": "Política externa (EUA, China, Venezuela, Israel e Oriente Médio, Mercosul)",
     "candidato": "flavio",
-    "posicao_resumo": "Declarou que conduzirá política externa \"pragmática\" e que não vê problema em negociar com EUA, China, Israel e Oriente Médio. O plano propõe reverter o distanciamento com Argentina, EUA e Israel, retomar a adesão à OCDE e critica a recepção do governo a Nicolás Maduro.",
+    "posicao_resumo": "Declarou que conduzirá política externa \"pragmática\", sem problema em negociar com EUA, China e Israel. Em junho de 2026, pediu por carta ao secretário de Estado dos EUA, Marco Rubio, que o Brasil fosse poupado de novas tarifas. O plano propõe reaproximação com Argentina, EUA e Israel.",
     "evidencias": [
       {
         "titulo": "À CNN, Flávio diz \"não ter problema de conversar com EUA ou China\"",
@@ -509,6 +579,16 @@
         "data_publicacao": "2026-05-08",
         "data_acesso": "2026-10-07",
         "trecho": "Não tenho problema nenhum de sentar para conversar com os Estados Unidos ou com a China, sentar com Israel ou outros países do Oriente Médio, sempre pensando no que for melhor para o Brasil"
+      },
+      {
+        "titulo": "Leia a carta de Flávio a Rubio pedindo que EUA poupem Brasil de tarifas",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-congresso/leia-a-carta-de-flavio-a-rubio-pedindo-que-eua-poupem-brasil-de-tarifas/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-06-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "O senador Flávio Bolsonaro (PL-RJ) enviou nesta 3ª feira (2.jun.2026) uma carta ao secretário de Estado dos Estados Unidos, Marco Rubio. No documento, o pré-candidato à Presidência solicita que o governo norte-americano exclua o Brasil da nova rodada de taxas comerciais."
       },
       {
         "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 62",
@@ -535,7 +615,7 @@
     "tema_id": "stf-instituicoes",
     "tema": "STF e instituições",
     "candidato": "flavio",
-    "posicao_resumo": "Votou a favor da PEC 8/2021, que limita decisões monocráticas no STF (2023), e apresentou em 2025 representação por crime de responsabilidade contra o ministro Alexandre de Moraes. O plano propõe fim do foro criminal originário no STF e quarentena para ministros de Estado indicados à Corte.",
+    "posicao_resumo": "Votou a favor da PEC 8/2021, que limita decisões monocráticas no STF, e apresentou em 2025 representação contra Alexandre de Moraes. Em 2026, destacou que poderá indicar quatro ministros ao STF e disse que usará maioria no Congresso para \"mudar a Constituição\". O plano propõe fim do foro no STF.",
     "evidencias": [
       {
         "titulo": "Mapa de Votação Nominal — PEC 8/2021 (decisões monocráticas e pedidos de vista nos tribunais, 2º turno), Plenário do Senado, 22/11/2023; resultado: Aprovado, 52 a 18",
@@ -556,6 +636,26 @@
         "data_publicacao": "2025-08-11",
         "data_acesso": "2026-10-07",
         "trecho": "Ementa: Oferece representação contra o Ministro do STF, Alexandre de Moraes, com fundamento na Lei nº 1.079/1950 e no art. 52, II da CF."
+      },
+      {
+        "titulo": "Mudança, STF e reeleição: os recados de Flávio Bolsonaro após o primeiro turno",
+        "veiculo": "PlatôBR",
+        "url": "https://platobr.com.br/mudanca-stf-e-reeleicao-os-recados-de-flavio-bolsonaro-apos-o-primeiro-turno",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro lembrou ao microfone que, se eleito, poderá indicar ao menos quatro ministros para o STF (Supremo Tribunal Federal), que, segundo ele, não tentarão “interferir nas eleições"
+      },
+      {
+        "titulo": "Flávio Bolsonaro quer mudar Constituição com maioria no Congresso",
+        "veiculo": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/flavio-bolsonaro-quer-mudar-constituicao-com-maioria-no-congresso/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-10-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio não detalhou quais trechos da Constituição pretende modificar. “Temos maioria no Senado e na Câmara para a gente mudar a Constituição, para a gente redemocratizar o país”"
       },
       {
         "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 65",
@@ -612,7 +712,7 @@
     "tema_id": "reforma-politica-voto",
     "tema": "Reforma política e voto",
     "candidato": "flavio",
-    "posicao_resumo": "É autor da PEC 4/2026, que torna o presidente inelegível para o período subsequente (fim da reeleição). O plano propõe o fim da reeleição presidencial, uma reforma política prioritária e mais transparência nas emendas parlamentares.",
+    "posicao_resumo": "É autor da PEC 4/2026, que torna o presidente inelegível para o período subsequente (fim da reeleição), e reafirmou após o 1º turno que pretende cumprir um só mandato. O plano propõe o fim da reeleição presidencial, uma reforma política prioritária e mais transparência nas emendas parlamentares.",
     "evidencias": [
       {
         "titulo": "PEC 4/2026 — autoria do senador Flávio Bolsonaro e outros: fim da reeleição para presidente",
@@ -623,6 +723,16 @@
         "data_publicacao": "2026-03-02",
         "data_acesso": "2026-10-07",
         "trecho": "Ementa: Altera a Constituição Federal para determinar a inelegibilidade para o cargo de Presidente da República no período subsequente."
+      },
+      {
+        "titulo": "Mudança, STF e reeleição: os recados de Flávio Bolsonaro após o primeiro turno",
+        "veiculo": "PlatôBR",
+        "url": "https://platobr.com.br/mudanca-stf-e-reeleicao-os-recados-de-flavio-bolsonaro-apos-o-primeiro-turno",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "O candidato também reafirmou ser contrário à reeleição e disse que pretende cumprir apenas um mandato."
       },
       {
         "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 66",
@@ -640,7 +750,7 @@
     "tema_id": "lgbtqia-costumes",
     "tema": "Direitos LGBTQIA+ e pautas de costumes",
     "candidato": "flavio",
-    "posicao_resumo": "Votou Sim no projeto de proteção à população LGBT+ encarcerada (PLP 150/2021, 2024), do qual foi relator ad hoc na CSP, e Não à urgência do projeto sobre jogos e apostas (2025). O plano reserva a categoria feminina no esporte a atletas mulheres e atribui aos pais os valores.",
+    "posicao_resumo": "Votou Sim na proteção à população LGBT+ encarcerada (PLP 150/2021), da qual foi relator ad hoc na CSP, e na inclusão da misoginia na Lei do Racismo (PL 896/2023, 2026); votou Não à urgência do projeto sobre jogos (2025). O plano reserva a categoria feminina no esporte a atletas mulheres.",
     "evidencias": [
       {
         "titulo": "Mapa de Votação Nominal — PLP 150/2021 (mecanismos de proteção à população LGBT+ encarcerada), Plenário do Senado, 22/05/2024; resultado: Aprovado, 62 a 2",
@@ -671,6 +781,16 @@
         "data_publicacao": "2025-12-17",
         "data_acesso": "2026-10-07",
         "trecho": "Flávio Bolsonaro RJ PL Não"
+      },
+      {
+        "titulo": "Votações nominais — PL 896/2023 (inclusão da misoginia na Lei 7.716/1989) — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=156025",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2026-03-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
       },
       {
         "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 41",

@@ -935,7 +935,7 @@
     "categoria": "eleicao_2026",
     "tema": "instituicoes",
     "titulo": "Convenção do PL oficializou a candidatura em 25 de julho de 2026",
-    "resumo": "O PL oficializou a candidatura de Flávio Bolsonaro à Presidência em convenção nacional em São Paulo, em 25 de julho de 2026, com discurso do presidente argentino Javier Milei.",
+    "resumo": "O PL oficializou a candidatura de Flávio Bolsonaro à Presidência em convenção nacional no Pacaembu, em São Paulo, em 25 de julho de 2026. O presidente argentino Javier Milei participou do evento.",
     "data_inicio": "2026-07-25",
     "contestado": false,
     "fontes": [
@@ -947,6 +947,33 @@
         "data_publicacao": "2026-07-25",
         "data_acesso": "2026-10-07",
         "trecho": "O Partido Liberal (PL) formalizou, na tarde deste sábado (25), em São Paulo, a candidatura de Flávio Bolsonaro à Presidência da República."
+      },
+      {
+        "titulo": "PL oficializa candidatura de Flávio Bolsonaro à Presidência",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/eleicoes/pl-oficializa-candidatura-de-flavio-bolsonaro-a-presidencia/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "O PL (Partido Liberal) oficializou neste sábado (25) a candidatura do senador Flávio Bolsonaro (PL-RJ) à Presidência da República nas eleições de 2026."
+      },
+      {
+        "titulo": "PL oficializa candidatura de Flávio Bolsonaro à Presidência",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/eleicoes/pl-oficializa-candidatura-de-flavio-bolsonaro-a-presidencia/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "A convenção também contou com a presença do presidente da Argentina, Javier Milei, que participou do evento após ser homenageado pelo governador Tarcísio de Freitas (Republicanos) com a Ordem do Ipiranga"
+      },
+      {
+        "titulo": "Flávio Bolsonaro é confirmado candidato à Presidência em convenção do PL",
+        "veiculo": "O Tempo",
+        "url": "https://www.otempo.com.br/eleicoes/2026/presidentes/2026/7/25/flavio-bolsonaro-e-confirmado-candidato-a-presidencia-em-convencao-do-pl",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Partido Liberal (PL) confirmou o senador Flávio Bolsonaro (RJ) como candidato à Presidência da República durante convenção partidária neste sábado (25/7), no Pacaembu, em São Paulo"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1043,7 +1070,7 @@
     "categoria": "eleicao_2026",
     "tema": "instituicoes",
     "titulo": "Vínculo indevido ao partido Missão atrasou registro da candidatura",
-    "resumo": "Entre 12 e 13 de agosto de 2026, Flávio Bolsonaro apareceu filiado ao partido Missão por cerca de dez horas, o que o desfiliou automaticamente do PL. Segundo a Gazeta do Povo, o TSE atribuiu o caso a sabotagem feita por alguém com as credenciais do Missão; Flávio falou em \"armação do sistema\". O registro foi feito após decisão do presidente do TSE.",
+    "resumo": "Entre 12 e 13 de agosto de 2026, Flávio Bolsonaro apareceu no sistema do TSE filiado ao Missão, o que o desfiliou do PL e travou o registro da candidatura. O TSE disse que o sistema não foi hackeado e que a mudança partiu de credenciais do Missão; Flávio falou em \"armação do sistema\". O TSE restabeleceu a filiação.",
     "data_inicio": "2026-08-12",
     "data_fim": "2026-08-13",
     "contestado": false,
@@ -1065,6 +1092,33 @@
         "data_publicacao": "2026-08-13",
         "data_acesso": "2026-10-07",
         "trecho": "Flávio atribuiu o episódio a uma \"armação do sistema\". Por sua vez, o TSE declarou que o ato teria sido uma sabotagem realizada por alguém com as credenciais do partido MIssão."
+      },
+      {
+        "titulo": "Mudança de filiação no TSE trava registro da candidatura de Flávio Bolsonaro",
+        "veiculo": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/politica/2026/08/7479347-mudanca-de-filiacao-no-tse-trava-registro-da-candidatura-de-flavio.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os registros oficiais consultados pela reportagem mostram que a desfiliação de Flávio do PL, com posterior vínculo ao Missão, foi registrada na quarta-feira (12/8)."
+      },
+      {
+        "titulo": "TSE suspende sistema de filiação após mudança de partido de Flávio",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/eleicoes/tse-suspende-sistema-de-filiacao-apos-mudanca-de-partido-de-flavio/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "O TSE informou que o sistema da Justiça Eleitoral não foi hackeado e que a mudança de partido de Flávio havia sido feita a partir de credenciais do Missão."
+      },
+      {
+        "titulo": "TSE suspende sistema de filiação após mudança de partido de Flávio",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/eleicoes/tse-suspende-sistema-de-filiacao-apos-mudanca-de-partido-de-flavio/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Após o caso, o ministro Nunes Marques atendeu a um pedido de urgência da campanha do PL e determinou o reestabelecimento imediato da filiação do senador e a exclusão do vínculo com o Missão"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1955,7 +2009,7 @@
     "categoria": "posicao",
     "tema": "instituicoes",
     "titulo": "Após 1º turno, defendeu fim da reeleição e novas indicações ao STF",
-    "resumo": "Em entrevista após o 1º turno, em 4 de outubro de 2026, Flávio Bolsonaro disse ser \"o único candidato que assumiu o compromisso pelo fim da reeleição\" e que seu governo indicaria \"pelo menos quatro ministros\" ao STF, segundo a Agência Brasil.",
+    "resumo": "Em declarações após o 1º turno, em 4 de outubro de 2026, Flávio Bolsonaro disse ser \"o único candidato que assumiu o compromisso pelo fim da reeleição\", que pretende cumprir um só mandato e que seu governo indicaria \"pelo menos quatro ministros\" ao STF, segundo a Agência Brasil e o PlatôBR.",
     "data_inicio": "2026-10-04",
     "contestado": false,
     "fontes": [
@@ -1976,6 +2030,24 @@
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "Um governo que vai indicar pelo menos quatro ministros para o Supremo Tribunal Federal, que não vão tentar interferir em eleições"
+      },
+      {
+        "titulo": "Mudança, STF e reeleição: os recados de Flávio Bolsonaro após o primeiro turno",
+        "veiculo": "PlatôBR",
+        "url": "https://platobr.com.br/mudanca-stf-e-reeleicao-os-recados-de-flavio-bolsonaro-apos-o-primeiro-turno",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "O candidato também reafirmou ser contrário à reeleição e disse que pretende cumprir apenas um mandato."
+      },
+      {
+        "titulo": "Mudança, STF e reeleição: os recados de Flávio Bolsonaro após o primeiro turno",
+        "veiculo": "PlatôBR",
+        "url": "https://platobr.com.br/mudanca-stf-e-reeleicao-os-recados-de-flavio-bolsonaro-apos-o-primeiro-turno",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro lembrou ao microfone que, se eleito, poderá indicar ao menos quatro ministros para o STF (Supremo Tribunal Federal), que, segundo ele, não tentarão “interferir nas eleições"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2017,10 +2089,28 @@
     "categoria": "posicao",
     "tema": "economia",
     "titulo": "Disse que daria continuidade à política econômica de Paulo Guedes",
-    "resumo": "Em 24 de março de 2026, o pré-candidato Flávio Bolsonaro afirmou à imprensa que, se eleito, daria continuidade ao trabalho de Paulo Guedes, ministro da Economia no governo de Jair Bolsonaro, sem antecipar nomes da equipe, segundo a CNN Brasil.",
-    "data_inicio": "2026-03-24",
+    "resumo": "Em 16 de dezembro de 2025, 6 de janeiro e 24 de março de 2026, o pré-candidato Flávio Bolsonaro disse que, se eleito, daria continuidade à linha econômica de Paulo Guedes, ministro da Economia no governo de Jair Bolsonaro, sem antecipar nomes da equipe, segundo Jovem Pan, Estadão Conteúdo e CNN Brasil.",
+    "data_inicio": "2025-12-16",
     "contestado": false,
     "fontes": [
+      {
+        "titulo": "Flávio diz que eventual equipe econômica será ‘da mesma escola’ que Guedes",
+        "veiculo": "Jovem Pan",
+        "url": "https://jovempan.com.br/politica/flavio-diz-que-eventual-equipe-economica-sera-da-mesma-escola-que-guedes/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "O que tenho dito, enquanto não tenho pacote pronto para falar publicamente dos pilares do que pretendo fazer, mas sem dúvida é dar continuidade ao que o ministro Paulo Guedes vinha fazendo”, declarou em entrevista ao canal do YouTube da Revista Oeste."
+      },
+      {
+        "titulo": "Vou fazer de tudo para montar equipe econômica com autonomia, disse Flávio Bolsonaro",
+        "veiculo": "IstoÉ Dinheiro (Estadão Conteúdo)",
+        "url": "https://istoedinheiro.com.br/vou-fazer-de-tudo-para-montar-equipe-economica-com-autonomia-disse-flavio-bolsonaro",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "afirmou nesta terça-feira, 6, que a equipe econômica que montará, caso eleito, terá autonomia, com continuidade da linha seguida por Paulo Guedes, ministro da Economia durante o governo de Jair Bolsonaro (PL)."
+      },
       {
         "titulo": "\"Darei continuidade ao que o Paulo Guedes começou\", diz Flávio Bolsonaro",
         "veiculo": "CNN Brasil",
@@ -2031,7 +2121,8 @@
         "trecho": "todo mundo sabe que eu vou dar continuidade ao que o Paulo Guedes começou a fazer com o país"
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "data_fim": "2026-03-24"
   },
   {
     "id": "flavio-declaracao-isencao-ir-2025-11",
@@ -2222,11 +2313,29 @@
     "escopo": "pessoal",
     "categoria": "posicao",
     "tema": "politica_externa",
-    "titulo": "Atribuiu a Lula nova ameaça de tarifa dos EUA (2026)",
-    "resumo": "Em 3 de junho de 2026, após o escritório comercial dos EUA propor tarifa de 25% sobre importações do Brasil, Flávio Bolsonaro disse ter enviado carta ao secretário de Estado Marco Rubio pedindo que a medida não fosse adotada e atribuiu a tarifa ao comportamento de Lula, segundo a CNN Brasil.",
-    "data_inicio": "2026-06-03",
+    "titulo": "Em carta a Marco Rubio, pediu que EUA não taxassem o Brasil",
+    "resumo": "Em 2 de junho de 2026, após o escritório comercial dos EUA recomendar tarifas de 25% sobre parte das importações brasileiras, Flávio Bolsonaro pediu em carta ao secretário de Estado Marco Rubio a exclusão do Brasil. No dia 3, atribuiu a tarifa a Lula, segundo a CNN Brasil. Rubio manteve a posição, segundo o Poder360.",
+    "data_inicio": "2026-06-02",
     "contestado": false,
     "fontes": [
+      {
+        "titulo": "Leia a carta de Flávio a Rubio pedindo que EUA poupem Brasil de tarifas",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-congresso/leia-a-carta-de-flavio-a-rubio-pedindo-que-eua-poupem-brasil-de-tarifas/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "O senador Flávio Bolsonaro (PL-RJ) enviou nesta 3ª feira (2.jun.2026) uma carta ao secretário de Estado dos Estados Unidos, Marco Rubio. No documento, o pré-candidato à Presidência solicita que o governo norte-americano exclua o Brasil da nova rodada de taxas comerciais."
+      },
+      {
+        "titulo": "Flávio Bolsonaro envia carta a Marco Rubio para tentar barrar tarifaço contra o Brasil",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-envia-carta-a-marco-rubio-para-tentar-barrar-tarifaco-contra-o-brasil/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "O pré-candidato do PL à Presidência da República, senador Flávio Bolsonaro , encaminhou nesta terça-feira (2) uma carta ao Secretário de Estado dos EUA, Marco Rubio, solicitando que o governo americano não aplique as novas tarifas de importação contra produtos brasileiros."
+      },
       {
         "titulo": "Flávio diz esperar que governo Trump atenda pedido contra tarifaço",
         "veiculo": "CNN Brasil",
@@ -2235,9 +2344,19 @@
         "data_publicacao": "2026-06-03",
         "data_acesso": "2026-10-07",
         "trecho": "Essa taxa, essa tarifa, é do Lula. É por causa do seu comportamento de agressão aos Estados Unidos que as empresas brasileiras podem acabar sendo penalizadas."
+      },
+      {
+        "titulo": "Marco Rubio mantém tarifas e ignora apelo de Flávio Bolsonaro",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-internacional/marco-rubio-mantem-tarifas-e-ignora-apelo-de-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "O secretário de Estado dos Estados Unidos, Marco Rubio, respondeu na 3ª feira (23.jun.2026) à carta enviada pelo senador e pré-candidato à Presidência da República Flávio Bolsonaro (PL-RJ) e rejeitou os principais pedidos do congressista"
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "data_fim": "2026-06-23"
   },
   {
     "id": "flavio-autor-pec-32-2019-maioridade-penal",
@@ -2454,11 +2573,19 @@
     "categoria": "controversia",
     "tema": "instituicoes",
     "titulo": "Disse ter \"um preço\" para desistir da candidatura; depois, que \"não há preço\"",
-    "resumo": "Em 7 de dezembro de 2025, dois dias após anunciar a pré-candidatura, Flávio Bolsonaro disse que poderia não ir até o fim e que tinha \"um preço\" para isso. Após críticas, entre elas do presidente do PT, Edinho Silva, afirmou que o preço seria \"Bolsonaro livre e nas urnas\", ou seja, que \"não há preço\", segundo a Al Jazeera.",
-    "detalhes": "A data de 7 de dezembro de 2025 decorre de a reportagem, publicada em 10 de dezembro, situar a fala \"on Sunday\" (no domingo).",
+    "resumo": "Em 7 de dezembro de 2025, dois dias após anunciar a pré-candidatura, Flávio Bolsonaro disse que poderia não ir até o fim e que tinha \"um preço\" para isso, segundo o SBT News. Após críticas, inclusive do PT, disse que o preço seria \"Bolsonaro livre e nas urnas\", ou seja, \"não há preço\", segundo a Al Jazeera.",
     "data_inicio": "2025-12-07",
     "contestado": false,
     "fontes": [
+      {
+        "titulo": "Flávio Bolsonaro diz que tem 'preço' para não levar candidatura à Presidência adiante",
+        "veiculo": "SBT News",
+        "url": "https://sbtnews.sbt.com.br/noticia/politica/flavio-bolsonaro-diz-que-tem-preco-para-nao-levar-candidatura-a-presidencia-adiante",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Tem uma possibilidade de eu não ir até o fim e eu tenho um preço para isso, que eu vou negociar. Eu tenho um preço\", disse."
+      },
       {
         "titulo": "Flavio Bolsonaro retracts suggestion of a ‘price’ to end 2026 election bid",
         "veiculo": "Al Jazeera",
@@ -2854,6 +2981,470 @@
         "data_publicacao": "2025-12-17",
         "data_acesso": "2026-10-07",
         "trecho": "\"descricaoVotacao\":\"Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-alerj-presidencias-comissoes",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Presidiu comissões da Alerj, entre elas Segurança Pública e Defesa Civil",
+    "resumo": "Segundo o perfil da Alerj, Flávio Bolsonaro presidiu, na legislatura 2003–2007, as comissões de Segurança Pública e Assuntos de Polícia e de Legislação Constitucional Complementar e Códigos e, na de 2007–2011, a de Defesa Civil, que voltou a presidir em 2014. Segundo a Folha de S.Paulo, 51 das 208 propostas que apresentou na Assembleia viraram lei.",
+    "detalhes": "O perfil da Alerj também o registra como vice-presidente da Comissão de Segurança Pública (2007–2011), membro efetivo da Comissão de Direitos Humanos e presidente da Comissão Especial de Planejamento Familiar. A ata de audiência pública de 8 de dezembro de 2014 o registra como presidente da Comissão de Defesa Civil.",
+    "data_inicio": "2003",
+    "data_fim": "2019",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio Bolsonaro — Deputados / Ficha completa",
+        "veiculo": "Alerj",
+        "url": "https://www.alerj.rj.gov.br/Deputados/PerfilDeputado/275?Legislatura=18",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Deputado Estadual Legislatura 2003 / 2007 Presidente da Comissão Permanente de Segurança Pública e Assuntos de Polícia Presidente da Comissão Permanente de Legislação Constitucional Complementar e Códigos"
+      },
+      {
+        "titulo": "Flávio Bolsonaro — Deputados / Ficha completa",
+        "veiculo": "Alerj",
+        "url": "https://www.alerj.rj.gov.br/Deputados/PerfilDeputado/275?Legislatura=18",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Deputado Estadual Legislatura 2007 / 2011 Presidente da Comissão Permanente de Defesa Civil Vice-Presidente da Comissão Permanente de Segurança Pública e Assuntos de Polícia Membro Efetivo da Comissão de Direitos Humanos e Cidadania Presidente da Comissão Especial de Planejamento Familiar"
+      },
+      {
+        "titulo": "Ata de audiência pública da Comissão de Defesa Civil (8 de dezembro de 2014)",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/compcom.nsf/e36c0566701326d503256810007413ca/03b6f82a0a5f5b5983257db10062ae7e?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2014-12-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Comissão de Defesa Civil Audiência Pública Realizada em 08 de dezembro de 2014 O SR. PRESIDENTE (Flávio Bolsonaro) – Uma boa tarde a todos."
+      },
+      {
+        "titulo": "Flávio Bolsonaro mirou segurança, mas não teve projetos próprios transformados em lei",
+        "veiculo": "Acessa.com (Folhapress)",
+        "url": "https://www.acessa.com/politica/2026/05/327883-flavio-bolsonaro-mirou-seguranca-mas-nao-teve-projetos-proprios-transformados-em-lei.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Quase um quarto (51 de 208) de suas propostas legislativas apresentadas no estado viraram lei."
+      },
+      {
+        "titulo": "Flávio Bolsonaro mirou segurança, mas não teve projetos próprios transformados em lei",
+        "veiculo": "Acessa.com (Folhapress)",
+        "url": "https://www.acessa.com/politica/2026/05/327883-flavio-bolsonaro-mirou-seguranca-mas-nao-teve-projetos-proprios-transformados-em-lei.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ele ganhou notoriedade em seu primeiro ano de mandato ao presidir o colegiado que comandou as investigações contra o ex-deputado Chiquinho da Mangueira, suspeito de envolvimento com traficantes."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-alerj-lei-4359-2004-matricula-filhos-policiais",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "educacao",
+    "titulo": "Lei estadual 4.359/2004 garantiu matrícula a filhos de policiais mortos",
+    "resumo": "Lei de autoria de Flávio Bolsonaro, sancionada em 21 de junho de 2004 pela governadora Rosinha Garotinho, assegura aos filhos de policiais e bombeiros militares, policiais civis e agentes penitenciários mortos em serviço matrícula, em qualquer série, na rede pública estadual de ensino fundamental e médio. A Alerj registra a lei como em vigor.",
+    "data_inicio": "2004-06-21",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 4359/2004 — Lei Ordinária",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/eb0e991c4c9f685f03256b2a0061e64a/5aacd46ba577c4f983256ebb006214b9?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2004-06-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 1º - Aos filhos de policiais e bombeiros militares, policiais civis e agentes de segurança penitenciária, mortos em serviço é assegurada, em qualquer série, matrícula nos estabelecimentos da rede pública estadual, nos níveis fundamental e médio."
+      },
+      {
+        "titulo": "Lei nº 4359/2004 — Ficha técnica",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/eb0e991c4c9f685f03256b2a0061e64a/5aacd46ba577c4f983256ebb006214b9?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2004-06-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ficha Técnica Projeto de Lei nº 1216/2004 Mensagem nº Autoria FLÁVIO BOLSONARO"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-alerj-lei-4916-2006-esterilizacao-gratuita",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "saude",
+    "titulo": "Lei estadual 4.916/2006 prevê laqueadura e vasectomia gratuitas",
+    "resumo": "Lei de autoria de Flávio Bolsonaro, sancionada em 8 de dezembro de 2006, torna gratuita a esterilização cirúrgica voluntária (laqueadura ou vasectomia) nos estabelecimentos de saúde vinculados ao estado do Rio, com requisitos como capacidade civil plena, indicação médica e manifestação expressa de vontade. A Alerj registra a lei como em vigor.",
+    "data_inicio": "2006-12-08",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 4916/2006 — Lei Ordinária",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/eb0e991c4c9f685f03256b2a0061e64a/e364ec91f38f5bd383257242006868a6?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2006-12-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 1º - A esterilização cirúrgica voluntária será gratuita nos estabelecimentos de saúde vinculados ao Estado, e feita por laqueadura de trompas, vasectomia ou outro método cientificamente aceito"
+      },
+      {
+        "titulo": "Lei nº 4916/2006 — Ficha técnica",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/eb0e991c4c9f685f03256b2a0061e64a/e364ec91f38f5bd383257242006868a6?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2006-12-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ficha Técnica Projeto de Lei nº 1700/2004 Mensagem nº Autoria FLÁVIO BOLSONARO"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-alerj-lei-4941-2006-isencao-cnh-policiais",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "seguranca",
+    "titulo": "Lei 4.941/2006 isentou policiais de taxas da CNH; TJ-RJ a derrubou",
+    "resumo": "Lei de autoria de Flávio Bolsonaro, promulgada pelo presidente da Alerj em 20 de dezembro de 2006, isentava policiais e bombeiros militares, policiais civis e inspetores penitenciários de taxas estaduais de renovação da carteira de habilitação. Em 26 de novembro de 2007, o Tribunal de Justiça do Rio declarou a lei inconstitucional, por unanimidade, segundo o registro da Alerj.",
+    "data_inicio": "2006-12-20",
+    "data_fim": "2007-11-26",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 4941/2006 — Lei Ordinária",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/eb0e991c4c9f685f03256b2a0061e64a/fe9739e3928e2f858325724b0070a717?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2006-12-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 1º - Ficam os policiais e bombeiros militares, os policiais civis, inspetores de segurança e administração penitenciária isentos do pagamento de quaisquer taxas estaduais relativas à renovação da Carteira Nacional de Habilitação."
+      },
+      {
+        "titulo": "Lei nº 4941/2006 — Ficha técnica",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/eb0e991c4c9f685f03256b2a0061e64a/fe9739e3928e2f858325724b0070a717?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2006-12-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Projeto de Lei nº 3132/2006 Mensagem nº Autoria FLÁVIO BOLSONARO Data de publicação 12/21/2006 Data Publ. partes vetadas Situação Declarado Inconstitucional"
+      },
+      {
+        "titulo": "Lei nº 4941/2006 — Representação por inconstitucionalidade",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/eb0e991c4c9f685f03256b2a0061e64a/fe9739e3928e2f858325724b0070a717?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2007-11-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "REPRESENTAÇÃO POR INCONSTITUCIONALIDADE 15/2007 DECISÃO: \" POR UNANIMIDADE DE VOTOS, JULGOU-SE PROCEDENTE A REPRESENTAÇÃO, DECLARANDO-SE A INCONSTITUCIONALIDADE DA LEI ESTADUAL 4941/06, DO RIO DE JANEIRO, NOS TERMOS DO VOTO DO E. DES. RELATOR. RIO, 26/11/07.\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-alerj-lei-7454-2016-jornada-servidor-pcd",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "trabalho",
+    "titulo": "Lei 7.454/2016 autoriza jornada menor a servidor responsável por pessoa com deficiência",
+    "resumo": "Lei de Flávio Bolsonaro e Bernardo Rossi, promulgada pelo presidente da Alerj em 18 de outubro de 2016, autoriza o Executivo a reduzir para 20 horas semanais a jornada de servidores estaduais legalmente responsáveis por pessoa com deficiência que requeira atenção permanente. Segundo a Alerj, está em vigor e foi alvo de representação de inconstitucionalidade (2020).",
+    "data_inicio": "2016-10-18",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 7454/2016 — Lei Ordinária",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/bbfbb39bce93e9fc83258051005b964c?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2016-10-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 1º - Fica o Poder Executivo autorizado a reduzir para vinte horas semanais a jornada de trabalho dos servidores públicos ou militares do Estado do Rio de Janeiro, que sejam legalmente responsáveis por pessoa com deficiência que requeira atenção permanente."
+      },
+      {
+        "titulo": "Lei nº 7454/2016 — Ficha técnica",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/bbfbb39bce93e9fc83258051005b964c?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2016-10-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "Projeto de Lei nº 26/2015 Mensagem nº Autoria FLAVIO BOLSONARO, BERNARDO ROSSI"
+      },
+      {
+        "titulo": "Lei nº 7454/2016 — Lei Ordinária",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/contlei.nsf/c8aa0900025feef6032564ec0060dfff/bbfbb39bce93e9fc83258051005b964c?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2016-10-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "Norma submetida a ação de inconstitucionalidade - RI 0052217-20.2020.8.19.0000"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-alerj-pl-2974-2014-escola-sem-partido",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "educacao",
+    "titulo": "Apresentou na Alerj o projeto \"Escola sem Partido\" (PL 2.974/2014)",
+    "resumo": "Em maio de 2014, Flávio Bolsonaro apresentou na Alerj o PL 2.974/2014, que cria o \"Programa Escola sem Partido\" e veda \"a prática da doutrinação política e ideológica em sala de aula\". A CCJ deu parecer pela constitucionalidade, com emendas; a Comissão de Educação, contrário. O projeto foi arquivado sem votação em plenário registrada.",
+    "data_inicio": "2014-05-13",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Projeto de Lei nº 2974/2014 — Programa Escola sem Partido",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/scpro1115.nsf/e4bb858a5b3d42e383256cee006ab66a/45741a7e2ccdc50a83257c980062a2c2?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2014-05-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "PROJETO DE LEI Nº 2974/2014 EMENTA: CRIA, NO ÂMBITO DO SISTEMA DE ENSINO DO ESTADO DO RIO DE JANEIRO, O “PROGRAMA ESCOLA SEM PARTIDO”. Autor(es): Deputado FLAVIO BOLSONARO"
+      },
+      {
+        "titulo": "Projeto de Lei nº 2974/2014 — texto",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/scpro1115.nsf/e4bb858a5b3d42e383256cee006ab66a/45741a7e2ccdc50a83257c980062a2c2?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2014-05-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 2º. É vedada a prática da doutrinação política e ideológica em sala de aula"
+      },
+      {
+        "titulo": "Projeto de Lei nº 2974/2014 — tramitação",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/scpro1115.nsf/e4bb858a5b3d42e383256cee006ab66a/45741a7e2ccdc50a83257c980062a2c2?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2014-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "Relator: DOMINGOS BRAZÃO => Proposição 20140302974 => Parecer: PELA CONSTITUCIONALIDADE - COM EMENDAS"
+      },
+      {
+        "titulo": "Projeto de Lei nº 2974/2014 — tramitação",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/scpro1115.nsf/e4bb858a5b3d42e383256cee006ab66a/45741a7e2ccdc50a83257c980062a2c2?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2017-06-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "Relator: TIO CARLOS => Proposição 20140302974 => Parecer: Contrário"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-alerj-voto-privatizacao-cedae-2017",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "economia",
+    "titulo": "Votou contra a privatização da Cedae na Alerj (2017)",
+    "resumo": "Em 20 de fevereiro de 2017, o então deputado estadual Flávio Bolsonaro (PSC) votou contra o projeto de lei 2.345/2017, que autorizou o uso das ações da Cedae para viabilizar empréstimo de R$ 3,5 bilhões da União e previa a privatização da companhia. O projeto foi aprovado por 41 votos a 28, segundo o g1 e o Jornal do Brasil.",
+    "data_inicio": "2017-02-20",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Saiba como votou cada deputado sobre a privatização da Cedae e veja opiniões",
+        "veiculo": "g1",
+        "url": "https://g1.globo.com/rio-de-janeiro/noticia/saiba-como-votou-cada-deputado-sobre-a-privatizacao-da-alerj-e-veja-opinioes.ghtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-02-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "O projeto de lei que prevê a privatização da Cedae foi aprovado pelo plenário da Assembleia Legislativa do Rio (Alerj) nesta segunda-feira (20). Foram 41 votos a favor e 28 contrários à proposta."
+      },
+      {
+        "titulo": "Saiba como votou cada deputado sobre a privatização da Cedae e veja opiniões",
+        "veiculo": "g1",
+        "url": "https://g1.globo.com/rio-de-janeiro/noticia/saiba-como-votou-cada-deputado-sobre-a-privatizacao-da-alerj-e-veja-opinioes.ghtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-02-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "CONTRA: Bebeto (PDT) Bruno Dauaire (PR) Carlos Minc (sem partido) Carlos Osório (PSDB) Cidinha Campos (PDT) Doutor Julianelli (Rede) Eliomar Coelho (PSOL) Enfermeira Rejane (PC do B) Flávio Bolsonaro (PSC)"
+      },
+      {
+        "titulo": "Venda da Cedae: veja como votaram os deputados na Alerj",
+        "veiculo": "Jornal do Brasil",
+        "url": "https://www.jb.com.br/rio/noticias/2017/02/20/amp/venda-da-cedae-veja-como-votaram-os-deputados-na-alerj.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-02-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "O projeto de lei 2.345/17, que autoriza o uso das ações da Companhia Estadual de Águas e Esgotos (Cedae) para viabilizar um empréstimo de R$ 3,5 bilhões da União, foi aprovada em votação na Assembleia Legislativa do Rio de Janeiro (Alerj). Foram 41 votos a favor e 28 contra."
+      },
+      {
+        "titulo": "Venda da Cedae: veja como votaram os deputados na Alerj",
+        "veiculo": "Jornal do Brasil",
+        "url": "https://www.jb.com.br/rio/noticias/2017/02/20/amp/venda-da-cedae-veja-como-votaram-os-deputados-na-alerj.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-02-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Contra Bebeto (PDT) Bruno Dauaire (PR) Carlos Minc (sem partido) Carlos Osório (PSDB) Cidinha Campos (PDT) Doutor Julianelli (Rede) Eliomar Coelho (PSOL) Enfermeira Rejane (PC do B) Flávio Bolsonaro (PSC)"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-alerj-discurso-milicias-2007",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "controversia",
+    "tema": "seguranca",
+    "titulo": "Defendeu milícias em discurso na Alerj em 2007",
+    "resumo": "Em discurso na Alerj em fevereiro de 2007, Flávio Bolsonaro disse que não se pode \"estigmatizar as milícias\", que descreveu como policiais que buscam \"expurgar do seio da comunidade o que há de pior\". O Terra relatou em março que ele votou contra a CPI das Milícias; o grupo Tortura Nunca Mais criticou sua indicação à Comissão de Direitos Humanos.",
+    "detalhes": "A Alerj exibe a data da sessão no formato mês/dia (\"02/07/2007\"); o discurso cita a posse de deputados da nova legislatura, iniciada em fevereiro de 2007.",
+    "data_inicio": "2007-02-07",
+    "data_fim": "2007-03-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Discurso — Flávio Bolsonaro (sessão ordinária de 7 de fevereiro de 2007)",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/taqalerj2006.nsf/8b99ca38e07826db032565300046fdf1/c72af8829540eadd83257b6b00625299?OpenDocument&ExpandSection=1",
+        "tipo": "primaria",
+        "data_publicacao": "2007-02-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "Sr. Presidente, venho falar sobre as milícias, assunto tão noticiado pela imprensa. Como bem disse o Sr. Deputado Paulo Ramos, não se pode, simplesmente, estigmatizar as milícias, em especial os policiais envolvidos nesse novo tipo de policiamento, entre aspas."
+      },
+      {
+        "titulo": "Discurso — Flávio Bolsonaro (sessão ordinária de 7 de fevereiro de 2007)",
+        "veiculo": "Alerj",
+        "url": "http://alerjln1.alerj.rj.gov.br/taqalerj2006.nsf/8b99ca38e07826db032565300046fdf1/c72af8829540eadd83257b6b00625299?OpenDocument&ExpandSection=1",
+        "tipo": "primaria",
+        "data_publicacao": "2007-02-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "A milícia nada mais é do que um conjunto de policiais, militares ou não, regidos por uma certa hierarquia e disciplina, buscando, sem dúvida, expurgar do seio da comunidade o que há de pior: os criminosos."
+      },
+      {
+        "titulo": "Deputado quer legalizar milícias no Rio",
+        "veiculo": "Terra",
+        "url": "https://www.terra.com.br/noticias/brasil/politica/deputado-quer-legalizar-milicias-no-rio,f2fe24d51491139f856ce9e94d4a88bc1m7unakr.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2007-03-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "Bolsonaro já votou contra a instalação da CPI das milícias e, inclusive, planeja apresentar um projeto regulamentando a atividades das \"polícias mineiras\"."
+      },
+      {
+        "titulo": "Deputado quer legalizar milícias no Rio",
+        "veiculo": "Terra",
+        "url": "https://www.terra.com.br/noticias/brasil/politica/deputado-quer-legalizar-milicias-no-rio,f2fe24d51491139f856ce9e94d4a88bc1m7unakr.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2007-03-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "A indicação de Bolsonaro para a Comissão de Direitos Humanos provocou arrepios em entidades ligadas ao setor como o grupo Tortura Nunca Mais."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pl-896-2023-misoginia",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "costumes",
+    "titulo": "Votou Sim no projeto que inclui a misoginia na Lei do Racismo",
+    "resumo": "Em 24 de março de 2026, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do substitutivo ao PL 896/2023, da senadora Ana Paula Lobato, que inclui na Lei 7.716/1989 os crimes praticados em razão de misoginia. A lista nominal registra 67 votos Sim e nenhum Não; o texto foi remetido à Câmara.",
+    "detalhes": "Votação: \"Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.\" (código da sessão de votação 7050).",
+    "data_inicio": "2026-03-24",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PL 896/2023 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=156025",
+        "tipo": "primaria",
+        "data_publicacao": "2026-03-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "PL 896/2023 — Dados Abertos do Senado (processo)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo?codigoMateria=156025",
+        "tipo": "primaria",
+        "data_publicacao": "2026-03-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"apelido\":\"PL da misoginia\",\"autoria\":\"Senadora Ana Paula Lobato (PSB/MA)\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-declaracao-escala-6x1-2026-10",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "trabalho",
+    "titulo": "Chamou de \"oportunista\" debate do fim da escala 6x1 e propôs alternativa",
+    "resumo": "Em 6 de outubro de 2026, quando o Senado começou a discutir a PEC que reduz a jornada semanal de 44 para 40 horas, Flávio Bolsonaro chamou o debate de \"oportunista\" e defendeu que o trabalhador escolha a própria carga horária, com remuneração pelas horas trabalhadas. Não disse como votaria, segundo a Gazeta do Povo e o ND Mais.",
+    "data_inicio": "2026-10-06",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio acusa Lula de oportunismo com fim da escala 6x1 e defende proposta flexível",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/flavio-acusa-lula-oportunismo-fim-escala-6x1-defende-proposta-flexivel/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Meu posicionamento é o que já é público, é que eu tenho uma proposta infinitamente melhor do que essa proposta que está na mesa, que é dar liberdade para o trabalhador escolher sua própria carga horária”"
+      },
+      {
+        "titulo": "Flávio acusa Lula de oportunismo com fim da escala 6x1 e defende proposta flexível",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/flavio-acusa-lula-oportunismo-fim-escala-6x1-defende-proposta-flexivel/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro evitou declarar se votará contra ou a favor da PEC, mas defendeu uma proposta alternativa"
+      },
+      {
+        "titulo": "Lula defende fim da escala 6×1 e Flávio propõe autonomia para trabalhador decidir jornada",
+        "veiculo": "ND Mais",
+        "url": "https://ndmais.com.br/politica/lula-flavio-6x1-votacao-senado-pronunciamento/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "defendeu como alternativa a possibilidade de o trabalhador ter maior liberdade para definir sua carga horária. Pela proposta defendida pelo candidato, a remuneração seria vinculada à quantidade de horas trabalhadas."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-declaracao-maioria-mudar-constituicao-2026-10",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Disse que usará maioria no Congresso para \"mudar a Constituição\"",
+    "resumo": "Em 6 de outubro de 2026, em ato em Goiânia com Ronaldo Caiado, Flávio Bolsonaro disse que pretende usar as maiorias de direita eleitas para o Senado e a Câmara para \"mudar a Constituição\" e \"redemocratizar\" o país, sem detalhar quais mudanças, segundo o Jornal de Brasília e o Brasil de Fato.",
+    "data_inicio": "2026-10-06",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio Bolsonaro quer mudar Constituição com maioria no Congresso",
+        "veiculo": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/flavio-bolsonaro-quer-mudar-constituicao-com-maioria-no-congresso/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio não detalhou quais trechos da Constituição pretende modificar. “Temos maioria no Senado e na Câmara para a gente mudar a Constituição, para a gente redemocratizar o país”"
+      },
+      {
+        "titulo": "Flávio Bolsonaro diz que vai usar maiorias no Senado e na Câmara para ‘mudar a Constituição’",
+        "veiculo": "Brasil de Fato",
+        "url": "https://www.brasildefato.com.br/2026/10/06/flavio-bolsonaro-diz-que-vai-usar-maiorias-no-senado-e-na-camara-para-mudar-a-constituicao/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com maioria no Senado para fazer o presidente do Senado, com maioria na Câmara para fazer o presidente da Câmara, pra gente mudar a Constituição, pra gente redemocratizar esse país, para as instituições voltarem a respeitar a Constituição”"
       }
     ],
     "verificado_em": "2026-10-07"

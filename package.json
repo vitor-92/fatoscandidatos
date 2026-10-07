@@ -1,0 +1,61 @@
+{
+  "name": "fatoscandidatos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Site comparativo, factual e com fontes sobre os candidatos do 2º turno da eleição presidencial de 2026.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "start": "node server.mjs",
+    "check": "astro check && tsc --noEmit -p tsconfig.json",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "fetch:series": "tsx scripts/fetch-series.ts",
+    "validate:data": "tsx scripts/validate-data.ts",
+    "check:links": "tsx scripts/check-links.ts",
+    "check:routes": "tsx scripts/check-routes.ts",
+    "aggregates": "tsx scripts/compute-aggregates.ts",
+    "screenshots": "tsx scripts/screenshots.ts",
+    "lighthouse": "tsx scripts/lighthouse.ts"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.0.1",
+    "@astrojs/sitemap": "^3.7.4",
+    "@fontsource-variable/inter": "^5.3.0",
+    "astro": "^7.3.6",
+    "compression": "^1.8.2",
+    "express": "^5.2.1",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "recharts": "^3.10.1",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/compression": "^1.8.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.4",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "cross-env": "^10.1.0",
+    "eslint": "^10.12.0",
+    "eslint-plugin-astro": "^3.2.1",
+    "globals": "^17.13.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0",
+    "typescript-eslint": "^8.71.1",
+    "vitest": "^5.0.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

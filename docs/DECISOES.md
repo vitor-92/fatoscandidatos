@@ -11,3 +11,4 @@ Formato: `AAAA-MM-DD · decisão · motivo`
 - 2026-10-07 · Skills do projeto escritos direto, sem o fluxo interativo do write-a-skill · fluxo exige perguntas ao usuário (proibido pela regra 8); formato seguido: frontmatter name/description "Use when", ≤ 100 linhas, detalhes em references/.
 - 2026-10-07 · Fatos de "o que cada governo fez" (T8) em `src/data/fatos/governos.json` com campo `governo` (lula_1, lula_2, lula_3, bolsonaro) em vez de `candidato` · governo Jair Bolsonaro não é fato pessoal do Flávio; schema próprio evita atribuição errada.
 - 2026-10-07 · Servidor de produção Express + compression com healthcheck `/healthz` · Railway exige processo escutando PORT; Astro SSG gera só estáticos.
+- 2026-10-07 · railway.json com builder DOCKERFILE · schema oficial marca RAILPACK como experimental; Dockerfile multi-stage dá build reprodutível com Node 22.

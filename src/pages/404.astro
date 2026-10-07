@@ -1,0 +1,16 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { NAV, FOOTER_NAV } from '@/lib/site';
+---
+<BaseLayout title="Página não encontrada" description="A página procurada não existe no Fatos Candidatos.">
+  <section class="container-site py-16">
+    <p class="eyebrow">Erro 404</p>
+    <h1 class="mt-2 text-3xl font-bold">Página não encontrada</h1>
+    <p class="prose-site mt-4 text-ink-2">O endereço pode ter mudado ou não existir. Escolha uma das seções abaixo.</p>
+    <ul class="mt-6 grid gap-2 sm:grid-cols-2 md:grid-cols-3">
+      {[{ href: '/', label: 'Início' }, ...NAV, ...FOOTER_NAV].map((i) => (
+        <li><a href={i.href} class="card block px-4 py-3 no-underline text-ink-1 hover:border-axis">{i.label}</a></li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>

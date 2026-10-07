@@ -29,17 +29,17 @@ Ver `checagem-fatos` e `redacao-editorial`. Toda afirmação com chamada de font
 - `/healthz` retorna 200 `ok`.
 
 ## `railway.json`
+Builder `DOCKERFILE` (RAILPACK aparece como experimental no schema oficial em 2026-10): build reprodutível com Node 22.
 ```json
 {
   "$schema": "https://railway.com/railway.schema.json",
-  "build": { "builder": "RAILPACK", "buildCommand": "npm ci && npm run build" },
-  "deploy": { "startCommand": "npm start", "healthcheckPath": "/healthz", "healthcheckTimeout": 60, "restartPolicyType": "ON_FAILURE", "restartPolicyMaxRetries": 5 }
+  "build": { "builder": "DOCKERFILE", "dockerfilePath": "Dockerfile" },
+  "deploy": { "startCommand": "node server.mjs", "healthcheckPath": "/healthz", "healthcheckTimeout": 60, "restartPolicyType": "ON_FAILURE", "restartPolicyMaxRetries": 5 }
 }
 ```
-Se o builder `RAILPACK` não for aceito, usar `NIXPACKS` ou `DOCKERFILE` (com `dockerfilePath`). Confirmar na documentação do Railway e registrar em `docs/DECISOES.md`.
 
-## `Dockerfile` (alternativa)
-Multi-stage `node:22-alpine`: estágio `build` (`npm ci`, `npm run build`), estágio `runtime` (`npm ci --omit=dev`, copiar `dist/` e `server.mjs`), `ENV NODE_ENV=production`, `EXPOSE 3000`, `CMD ["node","server.mjs"]`, usuário não-root. `.dockerignore` com node_modules, dist, research/raw, qa.
+## `Dockerfile`
+Multi-stage `node:22-alpine`: estágio `build` (`npm ci`, `npm run build`), estágio `runtime` (`npm ci --omit=dev`, copiar `dist/` e `server.mjs`), `ENV NODE_ENV=production`, `EXPOSE 3000`, `CMD ["node","server.mjs"]`, usuário `node`. `.dockerignore` com node_modules, dist, research/raw, qa. Variável `SITE_URL` pode ser passada como build arg/variável do serviço para canonical/OG.
 
 ## README de deploy
 Duas vias: (1) Railway → New Project → Deploy from GitHub repo → selecionar repo → Railway lê `railway.json` → Settings → Networking → Generate Domain. (2) CLI: `railway login`, `railway init`, `railway up`, `railway domain`. Nenhuma variável obrigatória (Railway injeta `PORT`). Opcional: `SITE_URL` para canonical/OG absolutos (usado no build).

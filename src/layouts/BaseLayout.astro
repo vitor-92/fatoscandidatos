@@ -1,0 +1,137 @@
+---
+import '@/styles/global.css';
+import SkipLink from '@/components/SkipLink.astro';
+import ThemeToggle from '@/components/ThemeToggle.astro';
+import { SITE, NAV, FOOTER_NAV } from '@/lib/site';
+
+interface Crumb { href?: string; label: string }
+interface Props {
+  title: string;
+  description?: string;
+  crumbs?: Crumb[];
+  ogImage?: string;
+  updatedAt?: string;
+}
+
+const { title, description = SITE.descricao, crumbs = [], ogImage = '/og/default.png', updatedAt } = Astro.props;
+const fullTitle = Astro.url.pathname === '/' ? `${SITE.nome} · Flávio Bolsonaro e Lula lado a lado` : `${title} · ${SITE.nome}`;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const ogUrl = new URL(ogImage, Astro.site).href;
+const current = Astro.url.pathname.replace(/\/$/, '') || '/';
+const fmtData = (iso: string) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta name="theme-color" content="#f9f9f7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.nome} />
+    <meta property="og:locale" content={SITE.locale} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${SITE.nome}: comparação factual entre Flávio Bolsonaro e Lula`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogUrl} />
+    <script is:inline>
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('theme'); } catch (e) { /* sem armazenamento */ }
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
+    <slot name="head" />
+  </head>
+  <body class="flex min-h-screen flex-col">
+    <SkipLink />
+    <header class="border-b border-line bg-surface-1">
+      <div class="container-site flex items-center justify-between gap-4 py-3">
+        <a href="/" class="flex items-center gap-2 font-semibold text-ink-1 no-underline" aria-label={`${SITE.nome}, página inicial`}>
+          <span class="flex gap-1" aria-hidden="true"><span class="dot-flavio"></span><span class="dot-lula"></span></span>
+          <span>{SITE.nome}</span>
+        </a>
+        <div class="flex items-center gap-2">
+          <details class="nav-menu relative lg:hidden">
+            <summary class="inline-flex h-10 cursor-pointer list-none items-center rounded-md border border-line px-3 text-sm font-medium text-ink-1">Menu</summary>
+            <nav aria-label="Principal (móvel)" class="absolute right-0 z-40 mt-2 w-64 rounded-lg border border-line bg-surface-1 p-2 shadow-lg">
+              <ul>
+                {NAV.map((item) => (
+                  <li>
+                    <a href={item.href} class="block rounded px-3 py-2.5 text-ink-1 no-underline hover:bg-surface-2" aria-current={current === item.href ? 'page' : undefined}>{item.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </details>
+          <ThemeToggle />
+        </div>
+      </div>
+      <nav aria-label="Principal" class="hidden border-t border-line lg:block">
+        <ul class="container-site flex flex-wrap gap-x-1 py-1 text-sm">
+          {NAV.map((item) => (
+            <li>
+              <a
+                href={item.href}
+                class:list={[
+                  'inline-block rounded px-2.5 py-2 no-underline',
+                  current === item.href ? 'font-semibold text-ink-1 underline decoration-2 underline-offset-8' : 'text-ink-2 hover:text-ink-1',
+                ]}
+                aria-current={current === item.href ? 'page' : undefined}>{item.label}</a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </header>
+
+    {crumbs.length > 0 && (
+      <nav aria-label="Trilha de navegação" class="container-site pt-4 text-sm text-ink-2">
+        <ol class="flex flex-wrap gap-1">
+          <li><a href="/">Início</a></li>
+          {crumbs.map((c) => (
+            <li class="before:mr-1 before:content-['/']">{c.href ? <a href={c.href}>{c.label}</a> : <span aria-current="page">{c.label}</span>}</li>
+          ))}
+        </ol>
+      </nav>
+    )}
+
+    <main id="conteudo" class="flex-1" tabindex="-1">
+      <slot />
+    </main>
+
+    <footer class="mt-16 border-t border-line bg-surface-1 text-sm text-ink-2">
+      <div class="container-site grid gap-6 py-8 md:grid-cols-[2fr_1fr]">
+        <div class="space-y-2">
+          <p class="font-semibold text-ink-1">{SITE.nome}</p>
+          <p>Projeto independente, sem vínculo com partidos, candidatos ou campanhas. Não é propaganda eleitoral. Toda informação traz a fonte de onde foi retirada.</p>
+          {updatedAt && <p>Dados atualizados em {fmtData(updatedAt)}.</p>}
+          <p>Textos e dados: <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br" rel="license noopener">CC BY 4.0</a>. Código: MIT. <a href={SITE.repositorio} rel="noopener">Repositório</a>.</p>
+        </div>
+        <nav aria-label="Rodapé">
+          <ul class="space-y-1">
+            {FOOTER_NAV.map((item) => (<li><a href={item.href}>{item.label}</a></li>))}
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
+<style>
+  .nav-menu summary::-webkit-details-marker { display: none; }
+</style>

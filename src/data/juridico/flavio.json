@@ -3,7 +3,7 @@
     "id": "flavio-rachadinha-alerj",
     "candidato": "flavio",
     "escopo": "pessoal",
-    "nome": "\"Rachadinha\" no gabinete da Alerj (caso Queiroz)",
+    "nome": "Caso \"rachadinha\" no gabinete da Alerj",
     "orgao": "MP-RJ / 27ª Vara Criminal do Rio / Órgão Especial do TJ-RJ / STJ / STF",
     "crimes_imputados": [
       "peculato",
@@ -11,7 +11,7 @@
       "apropriação indébita",
       "organização criminosa"
     ],
-    "resumo": "O MP-RJ denunciou Flávio Bolsonaro em 2020 sob acusação de liderar um esquema de devolução de salários de assessores em seu gabinete de deputado estadual na Alerj entre 2007 e 2018. O STJ e o STF anularam quebras de sigilo e relatórios do Coaf. A pedido do próprio MP-RJ, o Órgão Especial do TJ-RJ rejeitou a denúncia em 16 de maio de 2022 por falta de justa causa. Recursos para reabrir o caso foram negados.",
+    "resumo": "O Ministério Público do Rio de Janeiro (MP-RJ) denunciou Flávio Bolsonaro em 2020 sob acusação de liderar um esquema de devolução de salários de assessores em seu gabinete de deputado estadual na Assembleia Legislativa do Rio de Janeiro (Alerj) entre 2007 e 2018. O STJ e o STF anularam quebras de sigilo e relatórios do Conselho de Controle de Atividades Financeiras (Coaf). A pedido do próprio MP-RJ, o Órgão Especial do TJ-RJ rejeitou a denúncia em 16 de maio de 2022 por falta de justa causa. Recursos para reabrir o caso foram negados.",
     "linha_do_tempo": [
       {
         "data": "2018",
@@ -75,14 +75,14 @@
       }
     ],
     "status": "arquivado",
-    "status_motivo": "Denúncia rejeitada por falta de justa causa pelo Órgão Especial do TJ-RJ em 16/05/2022, a pedido do MP-RJ, após o STJ e o STF anularem as quebras de sigilo e os relatórios do Coaf que a embasavam. Recursos do MP-RJ negados pelo STF em 26/02/2025. Na esfera cível, o procedimento contra Flávio foi arquivado pelo Conselho Superior do MP-RJ por prescrição.",
+    "status_motivo": "Denúncia rejeitada por falta de justa causa pelo Órgão Especial do TJ-RJ em 16 de maio de 2022, a pedido do MP-RJ, após o STJ e o STF anularem as quebras de sigilo e os relatórios do Coaf que a embasavam. Recursos do MP-RJ negados pelo STF em 26 de fevereiro de 2025. Na esfera cível, o procedimento contra Flávio foi arquivado pelo Conselho Superior do MP-RJ por prescrição.",
     "status_atualizado_em": "2026-03-06",
     "valores": [
       {
         "tipo": "alegado",
         "brl_nominal": 6100000,
         "ano_referencia": 2020,
-        "descricao": "Valor que, segundo a denúncia do MP-RJ, corresponde aos salários de 12 ex-assessores apontados como funcionários fantasmas; o MP pediu que Flávio Bolsonaro, Fabrício Queiroz e Coronel Braga devolvessem R$ 6,1 milhões. A denúncia foi rejeitada.",
+        "descricao": "Segundo a denúncia do MP-RJ, valor total desviado da Alerj pelo esquema que, segundo a acusação, Flávio Bolsonaro liderou; corresponde aos salários de 12 ex-assessores apontados como funcionários fantasmas [fonte 1]. O MP pediu que Flávio Bolsonaro, Fabrício Queiroz e Coronel Braga devolvessem R$ 6,1 milhões [fonte 11]. A denúncia foi rejeitada em 2022.",
         "fonte_idx": 1
       }
     ],
@@ -91,7 +91,7 @@
       "Coronel Braga (citado pela IstoÉ entre os alvos do pedido de devolução)"
     ],
     "contestado": true,
-    "versoes_conflitantes": "O MP-RJ afirmou que Flávio Bolsonaro liderou organização criminosa que desviou R$ 6,1 milhões da Alerj, com lavagem por meio de dinheiro vivo, loja de chocolates e imóveis [fontes 0 e 1]. A defesa afirmou em 2020 que não havia prova de crime e chamou a acusação de \"crônica macabra\" [fonte 0]; em 2022 disse que o caso estava encerrado [fonte 7]; em 2026 a assessoria afirmou que as investigações são \"prova irrefutável\" de sua honestidade [fonte 9].",
+    "versoes_conflitantes": "Segundo a denúncia, Flávio Bolsonaro liderou organização criminosa que desviou R$ 6,1 milhões da Alerj, com lavagem por meio de dinheiro vivo, loja de chocolates e imóveis [fontes 0, 1 e 12]. A defesa afirmou em 2020 que não havia prova de crime e chamou a acusação de \"crônica macabra\" [fonte 0]; em 2022 disse que o caso estava encerrado [fonte 7]; em 2026 a assessoria afirmou que as investigações são \"prova irrefutável\" de sua honestidade [fonte 9].",
     "fontes": [
       {
         "titulo": "MP denuncia Flávio Bolsonaro por esquema de “rachadinha” na Alerj",
@@ -200,6 +200,15 @@
         "data_publicacao": "2020-11-17",
         "data_acesso": "2026-10-07",
         "trecho": "O Ministério Público ainda pede que o senador, Queiroz e Coronel Braga devolvam R$ 6, 1 milhões pelos supostos crimes de peculato."
+      },
+      {
+        "titulo": "MP-RJ detalha denúncia contra Flávio Bolsonaro por “rachadinha”",
+        "veiculo": "IstoÉ",
+        "url": "https://istoe.com.br/mp-rj-detalha-denuncia-contra-flavio-bolsonaro-por-rachadinha/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-11-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "No documento de 50 páginas, a Promotoria acusa Flávio Bolsonaro de liderar uma organização criminosa que teria desviado R$ 6 milhões da Assembleia Legislativa do Rio de Janeiro"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -219,8 +228,8 @@
     "linha_do_tempo": [
       {
         "data": "2026-05",
-        "evento": "O site The Intercept Brasil publica que Flávio Bolsonaro teria pedido a Vorcaro US$ 24 milhões (cerca de R$ 134 milhões) para financiar a produção do filme.",
-        "fonte_idx": 0
+        "evento": "O site The Intercept Brasil publica que Flávio Bolsonaro teria pedido a Vorcaro US$ 24 milhões (cerca de R$ 134 milhões, segundo a BBC News Brasil) para financiar a produção do filme.",
+        "fonte_idx": 8
       },
       {
         "data": "2026-07-08",
@@ -249,6 +258,11 @@
       },
       {
         "data": "2026-09-12",
+        "evento": "A TV Brasil informa que, segundo relatórios da PF com sigilo derrubado por André Mendonça, Flávio pediu R$ 131 milhões a Vorcaro para a produção do filme.",
+        "fonte_idx": 9
+      },
+      {
+        "data": "2026-09-12",
         "evento": "Documentos mostram que a defesa de Flávio tentou quatro vezes, entre 3 e 29 de julho, transferir para Mendonça a investigação conexa sobre emendas parlamentares ligadas à produtora do filme, relatada por Flávio Dino.",
         "fonte_idx": 2
       },
@@ -259,7 +273,7 @@
       }
     ],
     "status": "investigado",
-    "status_motivo": "Inquérito 5070 em curso no STF, sob sigilo, sem denúncia; última movimentação pública em 29/09/2026 (andamentos consultados em 07/10/2026).",
+    "status_motivo": "Inquérito 5070 em curso no STF, sob sigilo, sem denúncia; última movimentação pública em 29 de setembro de 2026 (andamentos consultados em 7 de outubro de 2026).",
     "status_atualizado_em": "2026-10-02",
     "valores": [],
     "envolvidos_relevantes": [
@@ -340,6 +354,24 @@
         "data_publicacao": "2026-07-08",
         "data_acesso": "2026-10-07",
         "trecho": "08/07/2026 Protocolado Petição Inicial (nº 88354) recebida em 08/07/2026"
+      },
+      {
+        "titulo": "Flávio Bolsonaro é investigado por lavagem de dinheiro, evasão de divisas e corrupção no caso 'Dark Horse'; Mendonça mantém inquérito sob sigilo",
+        "veiculo": "BBC News Brasil (via Terra)",
+        "url": "https://www.terra.com.br/noticias/brasil/flavio-bolsonaro-e-investigado-pelo-stf-no-caso-dark-horse-mendonca-mantem-inquerito-sob-sigilo,d7b2f99f70d7dd5213db9db6bf3bb0a5hj46z5zs.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em maio, o site The Intercept Brasil revelou que Flávio teria pedido a Vorcaro US$ 24 milhões, o equivalente a R$ 134 milhões, para financiar a produção do filme."
+      },
+      {
+        "titulo": "Flávio Bolsonaro pediu R$ 131 milhões a Vorcaro para filme, diz PF",
+        "veiculo": "TV Brasil (EBC)",
+        "url": "https://tvbrasil.ebc.com.br/reporter-brasil/2026/09/flavio-bolsonaro-pediu-r-131-milhoes-vorcaro-para-filme-diz-pf",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "De acordo com a PF, Flávio pediu R$ 131 milhões de reais a Vorcaro para a produção do filme."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -348,12 +380,12 @@
     "id": "flavio-inquerito-cpi-covid",
     "candidato": "flavio",
     "escopo": "pessoal",
-    "nome": "Inquérito no STF a partir do relatório da CPI da Covid (Pet 10.064)",
+    "nome": "Inquérito no STF aberto em 2025 a partir do relatório da CPI da Pandemia",
     "orgao": "STF (relator Flávio Dino) / Polícia Federal",
     "crimes_imputados": [
       "incitação ao crime"
     ],
-    "resumo": "O relatório final da CPI da Covid (2021) pediu o indiciamento de Flávio Bolsonaro, de seu pai e de outras dezenas de pessoas. A petição sobre suposta incitação ao crime chegou ao STF em novembro de 2021 e não havia resultado em inquérito até 17 de setembro de 2025, quando o ministro Flávio Dino, a pedido da PF, determinou a abertura de inquérito contra Jair Bolsonaro, seus três filhos mais velhos e outros 20 investigados. Em agosto de 2026 o inquérito seguia em andamento, sob sigilo.",
+    "resumo": "O relatório final da CPI da Pandemia (Covid-19), de 2021, pediu o indiciamento de Flávio Bolsonaro, de seu pai e de outras dezenas de pessoas. A petição sobre suposta incitação ao crime chegou ao STF em novembro de 2021 e não havia resultado em inquérito até 17 de setembro de 2025, quando o ministro Flávio Dino, a pedido da PF, determinou a abertura de inquérito contra Jair Bolsonaro, seus três filhos mais velhos e outros 20 investigados. Em agosto de 2026 o inquérito seguia em andamento, sob sigilo.",
     "linha_do_tempo": [
       {
         "data": "2021-10",
@@ -453,7 +485,7 @@
       "dano qualificado",
       "deterioração de patrimônio tombado"
     ],
-    "resumo": "Jair Bolsonaro, pai de Flávio, foi denunciado pela PGR em fevereiro de 2025, tornou-se réu em 26 de março de 2025 e foi condenado pela 1ª Turma do STF em 11 de setembro de 2025 a 27 anos e 3 meses de prisão, como líder de organização criminosa que tentou um golpe de Estado após a eleição de 2022. A condenação transitou em julgado em 25 de novembro de 2025. Flávio Bolsonaro não é parte do processo.",
+    "resumo": "Jair Bolsonaro, pai de Flávio, foi denunciado pela PGR em fevereiro de 2025, tornou-se réu em 26 de março de 2025 e foi condenado pela 1ª Turma do STF em 11 de setembro de 2025 a 27 anos e 3 meses de prisão; segundo a decisão, ele liderou organização criminosa que tentou um golpe de Estado após a eleição de 2022. A condenação transitou em julgado em 25 de novembro de 2025. Flávio Bolsonaro não é parte do processo.",
     "linha_do_tempo": [
       {
         "data": "2025-02",
@@ -498,7 +530,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi investigado nem denunciado neste processo.",
-    "status_envolvidos": "Jair Bolsonaro: condenado_transito_em_julgado em 2025-11-25 (27 anos e 3 meses); em prisão domiciliar segundo fonte de 2026-09-11; revisão criminal (RVC 6021) pendente.",
+    "status_envolvidos": "Jair Bolsonaro: condenado com trânsito em julgado em 25 de novembro de 2025 (27 anos e 3 meses de prisão); em prisão domiciliar, segundo fonte de 11 de setembro de 2026; revisão criminal (RVC 6021) pendente.",
     "status_atualizado_em": "2026-09-11",
     "valores": [
       {
@@ -616,7 +648,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi investigado neste inquérito.",
-    "status_envolvidos": "Jair Bolsonaro: investigado (indiciado pela PF em 2024-07; PGR pediu arquivamento em 2026-03-05; até 2026-09-28 os andamentos públicos da Pet 11.645 no STF não registram decisão sobre o arquivamento).",
+    "status_envolvidos": "Jair Bolsonaro: investigado (indiciado pela PF em julho de 2024; a PGR pediu o arquivamento em 5 de março de 2026; até 28 de setembro de 2026, os andamentos públicos da Pet 11.645 no STF não registram decisão sobre o pedido).",
     "status_atualizado_em": "2026-09-28",
     "valores": [
       {
@@ -696,17 +728,17 @@
     "id": "flavio-familia-jair-cartao-vacina",
     "candidato": "flavio",
     "escopo": "familia_entorno",
-    "nome": "Jair Bolsonaro: dados falsos no cartão de vacinação",
+    "nome": "Jair Bolsonaro: inquérito sobre dados do cartão de vacinação",
     "orgao": "Polícia Federal / PGR / STF (relator Alexandre de Moraes)",
     "crimes_imputados": [
       "inserção de dados falsos em sistema de informação",
       "associação criminosa"
     ],
-    "resumo": "A Polícia Federal concluiu em 2024 que Jair Bolsonaro cometeu associação criminosa e inserção de dados falsos de vacinação contra a covid-19 no sistema do Ministério da Saúde. A pedido da PGR, que considerou a acusação apoiada apenas na delação de Mauro Cid, o ministro Alexandre de Moraes arquivou o inquérito em relação a Bolsonaro em 28 de março de 2025. Flávio Bolsonaro não é parte.",
+    "resumo": "Segundo a Polícia Federal, que concluiu a investigação em 2024, Jair Bolsonaro cometeu associação criminosa e inserção de dados falsos de vacinação contra a covid-19 no sistema do Ministério da Saúde. A pedido da PGR, que considerou a acusação apoiada apenas na delação de Mauro Cid, o ministro Alexandre de Moraes arquivou o inquérito em relação a Bolsonaro em 28 de março de 2025. Flávio Bolsonaro não é parte.",
     "linha_do_tempo": [
       {
         "data": "2024-03",
-        "evento": "A PF conclui que o ex-presidente cometeu os crimes de associação criminosa e inserção de dados falsos.",
+        "evento": "Segundo a conclusão da PF, o ex-presidente cometeu os crimes de associação criminosa e inserção de dados falsos.",
         "fonte_idx": 1
       },
       {
@@ -722,7 +754,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi investigado neste inquérito.",
-    "status_envolvidos": "Jair Bolsonaro: arquivado em 2025-03-28 (a pedido da PGR, por insuficiência de provas autônomas além da delação).",
+    "status_envolvidos": "Jair Bolsonaro: inquérito arquivado em 28 de março de 2025, a pedido da PGR, por insuficiência de provas autônomas além da delação.",
     "status_atualizado_em": "2025-03-28",
     "valores": [],
     "envolvidos_relevantes": [
@@ -784,7 +816,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi parte nas ações eleitorais.",
-    "status_envolvidos": "Jair Bolsonaro: inelegível até 2030 por decisões do TSE de 2023-06-30 e 2023-10-31 (recurso extraordinário negado em 2024-05-24). Walter Braga Netto: inelegível pela decisão de 2023-10-31.",
+    "status_envolvidos": "Jair Bolsonaro: inelegível até 2030 por decisões do TSE de 30 de junho e 31 de outubro de 2023 (recurso extraordinário negado em 24 de maio de 2024). Walter Braga Netto: inelegível pela decisão de 31 de outubro de 2023.",
     "status_atualizado_em": "2024-05-26",
     "valores": [
       {
@@ -835,7 +867,7 @@
     "id": "flavio-familia-eduardo-coacao-ap2782",
     "candidato": "flavio",
     "escopo": "familia_entorno",
-    "nome": "Eduardo Bolsonaro: coação no curso do processo da trama golpista (AP 2782)",
+    "nome": "Eduardo Bolsonaro: coação no curso da ação penal da tentativa de golpe de Estado (AP 2782)",
     "orgao": "PGR / STF (1ª Turma, relator Alexandre de Moraes)",
     "crimes_imputados": [
       "coação no curso do processo"
@@ -860,7 +892,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi denunciado nesta ação penal.",
-    "status_envolvidos": "Eduardo Bolsonaro: condenado pela 1ª Turma do STF em 2026-06-16 (4 anos e 2 meses, semiaberto); embargos rejeitados em 2026-09-18; trânsito em julgado não confirmado nas fontes.",
+    "status_envolvidos": "Eduardo Bolsonaro: condenado pela 1ª Turma do STF em 16 de junho de 2026 (4 anos e 2 meses, regime semiaberto); embargos rejeitados em 18 de setembro de 2026; trânsito em julgado não confirmado nas fontes.",
     "status_atualizado_em": "2026-09-19",
     "valores": [],
     "envolvidos_relevantes": [
@@ -894,7 +926,7 @@
     "id": "flavio-familia-carlos-rachadinha-camara-rio",
     "candidato": "flavio",
     "escopo": "familia_entorno",
-    "nome": "Carlos Bolsonaro: suposta \"rachadinha\" na Câmara Municipal do Rio",
+    "nome": "Carlos Bolsonaro: caso \"rachadinha\" na Câmara Municipal do Rio",
     "orgao": "MP-RJ / Procuradoria-Geral de Justiça",
     "crimes_imputados": [
       "apropriação indébita (segundo a investigação do MP-RJ)"
@@ -954,14 +986,14 @@
     "id": "flavio-governo-abin-paralela",
     "candidato": "flavio",
     "escopo": "governo",
-    "nome": "\"Abin paralela\": monitoramento ilegal no governo Bolsonaro",
+    "nome": "Abin: investigação sobre monitoramento de autoridades no governo Bolsonaro (\"Abin paralela\")",
     "orgao": "Polícia Federal / PGR / STF (relator Alexandre de Moraes)",
     "crimes_imputados": [
       "organização criminosa",
       "tentativa de abolição violenta do Estado Democrático de Direito",
       "crimes contra a administração pública"
     ],
-    "resumo": "A Polícia Federal concluiu em junho de 2025 que a Abin foi usada no governo Bolsonaro para monitorar autoridades, jornalistas e adversários, e indiciou 36 pessoas, entre elas Carlos Bolsonaro e Alexandre Ramagem. Entre os alvos monitorados estava um auditor da Receita ligado ao relatório que embasou a investigação da \"rachadinha\" de Flávio Bolsonaro. Flávio não foi indiciado. Em junho de 2026 a PGR pediu o envio dos fatos remanescentes à 1ª instância.",
+    "resumo": "Segundo o relatório final da Polícia Federal, de junho de 2025, a Agência Brasileira de Inteligência (Abin) foi usada no governo Bolsonaro para monitorar autoridades, jornalistas e adversários. A PF indiciou 36 pessoas, entre elas Carlos Bolsonaro e Alexandre Ramagem. Entre os alvos monitorados estava um auditor da Receita ligado ao relatório que embasou a investigação da \"rachadinha\" de Flávio Bolsonaro. Flávio não foi indiciado. Em junho de 2026 a PGR pediu o envio dos fatos remanescentes à 1ª instância.",
     "linha_do_tempo": [
       {
         "data": "2024-07-11",
@@ -986,7 +1018,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi indiciado nem denunciado neste caso.",
-    "status_envolvidos": "Carlos Bolsonaro: investigado (indiciado pela PF em 2025-06-18; sem denúncia até 2026-06-19). Alexandre Ramagem: condenado na AP 2668 por fatos ligados à trama golpista. Pedido da PGR de remessa à 1ª instância pendente em 2026-06-19.",
+    "status_envolvidos": "Carlos Bolsonaro: investigado (indiciado pela PF em 18 de junho de 2025; sem denúncia até 19 de junho de 2026). Alexandre Ramagem: condenado na ação penal da tentativa de golpe de Estado (AP 2668). Pedido da PGR de remessa à 1ª instância pendente em 19 de junho de 2026.",
     "status_atualizado_em": "2026-06-19",
     "valores": [],
     "envolvidos_relevantes": [
@@ -1073,7 +1105,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não é investigado neste caso.",
-    "status_envolvidos": "Milton Ribeiro: investigado (situação processual posterior a julho de 2022 não localizada nesta pesquisa).",
+    "status_envolvidos": "Milton Ribeiro: investigado. Não foi localizada informação pública sobre a situação processual posterior a 5 de julho de 2022.",
     "status_atualizado_em": "2022-07-05",
     "valores": [],
     "envolvidos_relevantes": [
@@ -1142,13 +1174,13 @@
       },
       {
         "data": "2026-05-29",
-        "evento": "Após decisões sob segredo de justiça do relator Flávio Dino (2024 e 2026), os andamentos públicos do Inq 4875 registram nova baixa ao arquivo do STF.",
+        "evento": "Em 29 de maio de 2026, o andamento público do Inq 4875 registra nova remessa ao arquivo do STF; decisões de 2024 e 2026 do relator, Flávio Dino, estão sob sigilo.",
         "fonte_idx": 1
       }
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi investigado neste inquérito.",
-    "status_envolvidos": "Jair Bolsonaro: arquivado em 2022-04-22 (a pedido da PGR, por ausência de justa causa).",
+    "status_envolvidos": "Jair Bolsonaro: inquérito arquivado em 22 de abril de 2022, a pedido da PGR, por ausência de justa causa.",
     "status_atualizado_em": "2026-05-29",
     "valores": [],
     "envolvidos_relevantes": [
@@ -1191,7 +1223,7 @@
     "id": "flavio-governo-salles-contrabando-madeira",
     "candidato": "flavio",
     "escopo": "governo",
-    "nome": "Ricardo Salles: facilitação de exportação ilegal de madeira (Operação Akuanduba)",
+    "nome": "Ricardo Salles: ação penal sobre exportação de madeira (Operação Akuanduba)",
     "orgao": "Polícia Federal / PGR / STF (relator Alexandre de Moraes)",
     "crimes_imputados": [
       "corrupção passiva",
@@ -1220,7 +1252,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não é parte nesta ação penal.",
-    "status_envolvidos": "Ricardo Salles: réu no STF desde 2025-09-04; ação penal em instrução (fonte de 2025-12-08).",
+    "status_envolvidos": "Ricardo Salles: réu no STF desde 4 de setembro de 2025; ação penal em fase de instrução, segundo fonte de 8 de dezembro de 2025.",
     "status_atualizado_em": "2025-12-08",
     "valores": [],
     "envolvidos_relevantes": [
@@ -1228,7 +1260,7 @@
       "Eduardo Bim (ex-presidente do Ibama)"
     ],
     "contestado": true,
-    "versoes_conflitantes": "A PF e o MPF apontam organização criminosa no Ministério do Meio Ambiente para facilitar a exportação ilegal de madeira [fonte 2]. Salles afirmou que \"não há nada de novo\" e que o processo já tramitava na 1ª instância [fonte 0].",
+    "versoes_conflitantes": "Segundo a PF e o MPF, houve organização criminosa no Ministério do Meio Ambiente para facilitar a exportação ilegal de madeira [fonte 2]. Salles afirmou que \"não há nada de novo\" e que o processo já tramitava na 1ª instância [fonte 0].",
     "fontes": [
       {
         "titulo": "Ricardo Salles vira réu no STF por ação envolvendo contrabando florestal",
@@ -1291,7 +1323,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Ação de controle de constitucionalidade sem partes acusadas; Flávio Bolsonaro não é parte.",
-    "status_envolvidos": "Sem réus: decisão do Plenário do STF de 2022-12-19 declarou a prática inconstitucional.",
+    "status_envolvidos": "Sem réus: o Plenário do STF declarou a prática inconstitucional em 19 de dezembro de 2022.",
     "status_atualizado_em": "2022-12-19",
     "valores": [],
     "envolvidos_relevantes": [
@@ -1326,7 +1358,7 @@
       "organização criminosa",
       "lavagem de capitais"
     ],
-    "resumo": "A Operação Sem Desconto, de PF e CGU (23 de abril de 2025), apura descontos associativos não autorizados em aposentadorias e pensões entre 2019 e 2024. Segundo a investigação, as irregularidades começaram em 2019, no governo Jair Bolsonaro. A CGU informou descontos associativos totais de R$ 604 milhões (2019), R$ 510 milhões (2020), R$ 536 milhões (2021) e R$ 706 milhões (2022); nem todo valor é irregular. Flávio Bolsonaro não é parte.",
+    "resumo": "A Operação Sem Desconto, de PF e CGU (23 de abril de 2025), apura descontos associativos não autorizados em aposentadorias e pensões. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024; segundo os investigadores, só parte desse valor pode ter sido descontada ilegalmente. Segundo a investigação, as irregularidades começaram em 2019, no governo Jair Bolsonaro. A CGU informou descontos associativos totais de R$ 604 milhões (2019), R$ 510 milhões (2020), R$ 536 milhões (2021) e R$ 706 milhões (2022). Flávio Bolsonaro não é parte.",
     "linha_do_tempo": [
       {
         "data": "2019",
@@ -1351,7 +1383,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não figura como investigado nas fontes consultadas.",
-    "status_envolvidos": "Entidades associativas, dirigentes e servidores do INSS: investigados (Operação Sem Desconto, deflagrada em 2025-04-23; seis servidores afastados).",
+    "status_envolvidos": "Entidades associativas, dirigentes e servidores do INSS: investigados na Operação Sem Desconto, deflagrada em 23 de abril de 2025; seis servidores foram afastados.",
     "status_atualizado_em": "2025-09-04",
     "valores": [],
     "envolvidos_relevantes": [
@@ -1390,10 +1422,28 @@
         "titulo": "CPMI: ex-presidente do INSS não acatou recomendações da CGU, diz depoente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2025/09/04/cpmi-ex-presidente-do-inss-nao-acatou-recomendacoes-da-cgu-diz-depoente/view",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2025-09-04",
         "data_acesso": "2026-10-07",
         "trecho": "No entanto, um aumento mais acentuado foi observado a partir de 2021, passando de R$ 564 milhões para R$ 784 em 2022 e, então, para R$ 1,64 bilhão em 2023, dobrando o total no ano seguinte."
+      },
+      {
+        "titulo": "Operação da PF investiga descontos irregulares em benefícios do INSS",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/operacao-da-pf-investiga-descontos-irregulares-em-beneficios-do-inss",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "ordens de sequestro de bens no valor de mais de R$ 1 bilhão e seis mandados de prisão temporária"
+      },
+      {
+        "titulo": "Desconto ilegal terá que ser restituído a aposentados, dizem ministros",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/desconto-ilegal-tera-que-ser-restituido-aposentados-dizem-ministros",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Parte deste montante pode ter sido deduzida ilegalmente dos benefícios pagos a aposentados e pensionistas"
       }
     ],
     "verificado_em": "2026-10-07"

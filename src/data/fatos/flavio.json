@@ -29,7 +29,7 @@
         "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "Nascido em Resende (RJ) em 1981, Flávio formou-se em direito."
@@ -43,18 +43,36 @@
     "escopo": "pessoal",
     "categoria": "biografia",
     "tema": "educacao",
-    "titulo": "Formou-se em Direito",
-    "resumo": "Flávio Bolsonaro é formado em Direito, segundo perfil publicado pela Agência Senado em 4 de outubro de 2026. O cadastro de dados abertos do Senado não traz o histórico acadêmico preenchido.",
+    "titulo": "Formou-se em Direito, segundo a Agência Senado",
+    "resumo": "Flávio Bolsonaro é formado em Direito, segundo perfil publicado pela Agência Senado em 4 de outubro de 2026. No registro da candidatura de 2026, declarou ao TSE ensino superior completo. O cadastro de dados abertos do Senado não traz o histórico acadêmico preenchido.",
     "contestado": false,
     "fontes": [
       {
         "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "Nascido em Resende (RJ) em 1981, Flávio formou-se em direito."
+      },
+      {
+        "titulo": "Candidatos 2026 — arquivo consulta_cand_2026 (Dados Abertos do TSE, gerado em 05/10/2026)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "280002551544;22;\"FLAVIO NANTES BOLSONARO\";\"FLAVIO BOLSONARO\""
+      },
+      {
+        "titulo": "Candidatos 2026 — arquivo consulta_cand_2026 (Dados Abertos do TSE, gerado em 05/10/2026)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "8;\"SUPERIOR COMPLETO\";3;\"CASADO(A)\";\"01\";\"BRANCA\";276;\"SENADOR\""
       }
     ],
     "verificado_em": "2026-10-07"
@@ -190,11 +208,11 @@
     "categoria": "biografia",
     "tema": "instituicoes",
     "titulo": "Filiado ao Republicanos de março de 2020 a maio de 2021",
-    "resumo": "Após deixar o PSL, Flávio Bolsonaro filiou-se ao Republicanos em março de 2020 e anunciou a desfiliação em 26 de maio de 2021, segundo o Poder360. O cadastro do Senado registra o período de 20/11/2019 a 30/05/2021 como \"Sem Partido\".",
+    "resumo": "Após deixar o PSL, Flávio Bolsonaro filiou-se ao Republicanos em março de 2020 e anunciou a desfiliação em 26 de maio de 2021, segundo o Poder360. O cadastro do Senado registra o período de 20 de novembro de 2019 a 30 de maio de 2021 como \"Sem Partido\".",
     "data_inicio": "2020-03",
     "data_fim": "2021-05-26",
     "contestado": true,
-    "versoes_conflitantes": "O Poder360 informa filiação ao Republicanos de março de 2020 a maio de 2021 [fonte 0]; o cadastro de filiações do Senado registra \"Sem Partido\" de 20/11/2019 a 30/05/2021 [fonte 1]. A divergência é de registro, não de fato alegado por partes.",
+    "versoes_conflitantes": "O Poder360 informa filiação ao Republicanos de março de 2020 a maio de 2021 [fonte 0]; o cadastro de filiações do Senado registra \"Sem Partido\" de 20 de novembro de 2019 a 30 de maio de 2021 [fonte 1]. As fontes divergem quanto ao registro da filiação; não há contestação entre partes.",
     "fontes": [
       {
         "titulo": "Flávio Bolsonaro anuncia filiação ao Patriota",
@@ -276,8 +294,8 @@
     "escopo": "pessoal",
     "categoria": "carreira",
     "titulo": "Eleito deputado estadual no Rio de Janeiro em 2002",
-    "resumo": "Em 6 de outubro de 2002, aos 21 anos, Flávio Bolsonaro foi eleito deputado estadual pelo PPB com 31.293 votos nominais, segundo a soma por zona eleitoral dos dados do TSE. Assumiu na Alerj em 2003.",
-    "detalhes": "Total calculado nesta pesquisa somando as 259 linhas (município/zona) do candidato no arquivo oficial do TSE. Uma reportagem consultada citava 22.860 votos; prevaleceu o dado do TSE (ver notas da trilha).",
+    "resumo": "Em 6 de outubro de 2002, aos 21 anos, Flávio Bolsonaro foi eleito deputado estadual pelo PPB com 31.293 votos nominais, segundo a soma por zona eleitoral dos dados do TSE. Assumiu o mandato na Assembleia Legislativa do Rio de Janeiro (Alerj) em 2003.",
+    "detalhes": "Total calculado pelo site somando as 259 linhas (município/zona) do candidato no arquivo oficial do TSE. Uma reportagem consultada citava 22.860 votos; prevaleceu o dado do TSE.",
     "data_inicio": "2002-10-06",
     "contestado": false,
     "fontes": [
@@ -301,7 +319,7 @@
         "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "Iniciou a carreira pública como deputado estadual em 2003"
@@ -316,7 +334,7 @@
     "categoria": "carreira",
     "titulo": "Reeleito deputado estadual em 2006",
     "resumo": "Em 1º de outubro de 2006, Flávio Bolsonaro foi reeleito deputado estadual pelo PP com 43.099 votos nominais, 36º mais votado entre 1.377 candidatos, segundo a soma dos dados do TSE.",
-    "detalhes": "Total e posição calculados nesta pesquisa a partir do arquivo oficial do TSE (soma por município/zona).",
+    "detalhes": "Total e posição calculados pelo site a partir do arquivo oficial do TSE (soma por município/zona).",
     "data_inicio": "2006-10-01",
     "contestado": false,
     "fontes": [
@@ -338,7 +356,7 @@
     "categoria": "carreira",
     "titulo": "Reeleito deputado estadual em 2010",
     "resumo": "Em 3 de outubro de 2010, Flávio Bolsonaro foi reeleito deputado estadual pelo PP com 58.322 votos nominais, 22º mais votado entre 1.514 candidatos, segundo a soma dos dados do TSE.",
-    "detalhes": "Total e posição calculados nesta pesquisa a partir do arquivo oficial do TSE (soma por município/zona).",
+    "detalhes": "Total e posição calculados pelo site a partir do arquivo oficial do TSE (soma por município/zona).",
     "data_inicio": "2010-10-03",
     "contestado": false,
     "fontes": [
@@ -360,7 +378,7 @@
     "categoria": "carreira",
     "titulo": "Reeleito em 2014 como terceiro deputado estadual mais votado",
     "resumo": "Em 5 de outubro de 2014, Flávio Bolsonaro foi reeleito deputado estadual pelo PP com 160.359 votos nominais, o terceiro mais votado do Rio de Janeiro, atrás de Marcelo Freixo e Wagner Montes, segundo a soma dos dados do TSE.",
-    "detalhes": "Total e posição calculados nesta pesquisa a partir do arquivo oficial do TSE (soma por município/zona). Cumpriu quatro mandatos consecutivos na Alerj (2003–2019).",
+    "detalhes": "Total e posição calculados pelo site a partir do arquivo oficial do TSE (soma por município/zona). Cumpriu quatro mandatos consecutivos na Alerj (2003–2019).",
     "data_inicio": "2014-10-05",
     "contestado": false,
     "fontes": [
@@ -376,7 +394,7 @@
         "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "Saiu da Assembleia Legislativa em 2019 para o Senado."
@@ -391,7 +409,7 @@
     "categoria": "carreira",
     "titulo": "Quarto colocado na eleição para prefeito do Rio em 2016",
     "resumo": "Em 2 de outubro de 2016, Flávio Bolsonaro (PSC) obteve 424.307 votos (13,99% dos votos nominais) para prefeito do Rio de Janeiro e ficou em quarto lugar, sem ir ao segundo turno, segundo a soma dos dados do TSE.",
-    "detalhes": "Classificação no 1º turno: Marcelo Crivella (842.201), Marcelo Freixo (553.424), Pedro Paulo (488.775), Flávio Bolsonaro (424.307). Cálculo desta pesquisa sobre o arquivo do TSE.",
+    "detalhes": "Classificação no 1º turno: Marcelo Crivella (842.201), Marcelo Freixo (553.424), Pedro Paulo (488.775), Flávio Bolsonaro (424.307). Cálculo do site sobre o arquivo do TSE.",
     "data_inicio": "2016-10-02",
     "contestado": false,
     "fontes": [
@@ -413,7 +431,7 @@
     "categoria": "carreira",
     "titulo": "Eleito senador pelo Rio de Janeiro em 2018, em primeiro lugar",
     "resumo": "Em 7 de outubro de 2018, Flávio Bolsonaro (PSL) foi eleito senador pelo Rio de Janeiro com 4.380.418 votos (31,36% dos votos nominais), o mais votado entre 15 candidatos, segundo a soma dos dados do TSE.",
-    "detalhes": "Segundo eleito: Arolde de Oliveira (2.382.265). Cálculo desta pesquisa sobre o arquivo do TSE (soma por município/zona).",
+    "detalhes": "Segundo eleito: Arolde de Oliveira (2.382.265). Cálculo do site sobre o arquivo do TSE (soma por município/zona).",
     "data_inicio": "2018-10-07",
     "contestado": false,
     "fontes": [
@@ -598,7 +616,7 @@
         "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "Atualmente é senador pelo estado do Rio de Janeiro, com mandato de 2019 a 2026, e preside a Comissão de Segurança Pública (CSP)."
@@ -612,8 +630,8 @@
     "escopo": "pessoal",
     "categoria": "carreira",
     "tema": "instituicoes",
-    "titulo": "Titular da CCJ, CAE e CSP em diferentes períodos",
-    "resumo": "Flávio Bolsonaro foi titular da Comissão de Assuntos Econômicos (2019; 2021–2023) e da Comissão de Constituição e Justiça (2023–2025), e é titular da CSP, da CDR e da CTFC na composição iniciada em fevereiro de 2025, segundo o Senado.",
+    "titulo": "Titular de comissões do Senado como CAE, CCJ e CSP",
+    "resumo": "Flávio Bolsonaro foi titular da Comissão de Assuntos Econômicos (CAE) em 2019 e de 2021 a 2023 e da Comissão de Constituição, Justiça e Cidadania (CCJ) de 2023 a 2025. Desde fevereiro de 2025, é titular da Comissão de Segurança Pública (CSP), da Comissão de Desenvolvimento Regional e Turismo (CDR) e da Comissão de Transparência, Governança, Fiscalização e Controle e Defesa do Consumidor (CTFC), segundo o Senado.",
     "contestado": false,
     "fontes": [
       {
@@ -681,7 +699,7 @@
         "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "Flávio foi o relator do texto que resultou na Lei 14.843, de 2024, que restringe a saída temporária de presos"
@@ -712,7 +730,7 @@
         "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "e do que modernizou a legislação nacional do turismo — Lei 14.978, de 2024."
@@ -884,7 +902,7 @@
     "escopo": "pessoal",
     "categoria": "eleicao_2026",
     "tema": "instituicoes",
-    "titulo": "Anunciou em 5/12/2025 que foi escolhido por Jair Bolsonaro",
+    "titulo": "Anunciou em 5 de dezembro de 2025 que foi escolhido por Jair Bolsonaro",
     "resumo": "Em 5 de dezembro de 2025, Flávio Bolsonaro confirmou nas redes sociais que o pai, o ex-presidente Jair Bolsonaro, o escolheu para ser o candidato do PL à Presidência em 2026. A CNN Brasil registrou resistências na direita e entre aliados de Michelle Bolsonaro.",
     "data_inicio": "2025-12-05",
     "contestado": false,
@@ -902,7 +920,7 @@
         "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "A escolha de Flávio como candidato do Partido Liberal (PL) partiu de seu pai, o ex-presidente Jair Bolsonaro"
@@ -916,7 +934,7 @@
     "escopo": "pessoal",
     "categoria": "eleicao_2026",
     "tema": "instituicoes",
-    "titulo": "Convenção do PL oficializou a candidatura em 25/7/2026",
+    "titulo": "Convenção do PL oficializou a candidatura em 25 de julho de 2026",
     "resumo": "O PL oficializou a candidatura de Flávio Bolsonaro à Presidência em convenção nacional em São Paulo, em 25 de julho de 2026, com discurso do presidente argentino Javier Milei.",
     "data_inicio": "2026-07-25",
     "contestado": false,
@@ -940,8 +958,8 @@
     "categoria": "eleicao_2026",
     "tema": "instituicoes",
     "titulo": "Registro no TSE: chapa só do PL, número 22, vice Alfredo Gaspar",
-    "resumo": "A candidatura de Flávio Bolsonaro foi protocolada no TSE em 13 de agosto de 2026, em chapa formada apenas pelo PL, com o deputado federal Alfredo Gaspar (PL-AL) como vice e o número 22 na urna.",
-    "detalhes": "O arquivo oficial de resultados do TSE registra o número 22, a agremiação \"PARTIDO LIBERAL\" (sem coligação) e o vice Alfredo Gaspar de Mendonça Neto (PL). A data do protocolo (13/8/2026) vem da Gazeta do Povo. A página de divulgação de candidaturas do TSE recusou acesso automatizado (HTTP 403).",
+    "resumo": "A candidatura de Flávio Bolsonaro foi protocolada no TSE em 13 de agosto de 2026, em chapa formada apenas pelo PL, com o deputado federal Alfredo Gaspar (PL-AL) como vice e o número 22 na urna. O registro consta como deferido e declarou R$ 8,2 milhões em bens.",
+    "detalhes": "O arquivo oficial de resultados do TSE registra o número 22, a agremiação \"PARTIDO LIBERAL\" (sem coligação) e o vice Alfredo Gaspar de Mendonça Neto (PL). A data do protocolo vem da Gazeta do Povo. A situação \"Deferido\" consta na ficha do candidato do Nexo Jornal; no arquivo de candidatos dos dados abertos do TSE (gerado em 5 de outubro de 2026), o campo de situação da candidatura não está preenchido. Os bens somam R$ 8.186.555,83 nos nove itens do arquivo de bens do TSE; o maior é uma casa no Lago Sul, em Brasília (R$ 6.226.043,80).",
     "data_inicio": "2026-08-13",
     "contestado": false,
     "fontes": [
@@ -967,7 +985,7 @@
         "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "O vice-presidente na chapa de Flávio é Alfredo Gaspar (PL), ex-promotor de justiça de Alagoas, que se tornou deputado federal pela primeira vez em 2023."
@@ -989,6 +1007,31 @@
         "data_publicacao": "2026-10-05",
         "data_acesso": "2026-10-07",
         "trecho": "{ \"tp\" : \"v\", \"sqcand\" : \"280002551543\", \"nm\" : \"ALFREDO GASPAR DE MENDONÇA NETO\", \"nmu\" : \"ALFREDO GASPAR\", \"sgp\" : \"PL\" }"
+      },
+      {
+        "titulo": "Flavio Bolsonaro (PL) — candidato a presidente do Brasil em 2026",
+        "veiculo": "Nexo Jornal",
+        "url": "https://candidatos.nexojornal.com.br/2026/brasil/flavio-bolsonaro-280002551544/",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Número na urna 22 Partido PL Partido Liberal Situação do registro Deferido Vice Vice Alfredo Gaspar PL"
+      },
+      {
+        "titulo": "Flavio Bolsonaro (PL) — candidato a presidente do Brasil em 2026",
+        "veiculo": "Nexo Jornal",
+        "url": "https://candidatos.nexojornal.com.br/2026/brasil/flavio-bolsonaro-280002551544/",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Total dos 9 bens declarados R$ 8.186.555,83"
+      },
+      {
+        "titulo": "Bens de candidatos 2026 — arquivo bem_candidato_2026 (Dados Abertos do TSE, gerado em 05/10/2026)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2026.zip",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"BR\";\"BR\";\"BRASIL\";280002551544;1;12;\"Casa\";\"CASA, LAGO SUL, BRASÍLIA\";\"6226043,80\""
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1000,7 +1043,7 @@
     "categoria": "eleicao_2026",
     "tema": "instituicoes",
     "titulo": "Vínculo indevido ao partido Missão atrasou registro da candidatura",
-    "resumo": "Entre 12 e 13 de agosto de 2026, Flávio Bolsonaro apareceu filiado ao partido Missão por cerca de dez horas, o que o desfiliou automaticamente do PL. O TSE atribuiu o caso a sabotagem com credenciais do Missão; Flávio falou em \"armação do sistema\". O registro foi feito após decisão do presidente do TSE.",
+    "resumo": "Entre 12 e 13 de agosto de 2026, Flávio Bolsonaro apareceu filiado ao partido Missão por cerca de dez horas, o que o desfiliou automaticamente do PL. Segundo a Gazeta do Povo, o TSE atribuiu o caso a sabotagem feita por alguém com as credenciais do Missão; Flávio falou em \"armação do sistema\". O registro foi feito após decisão do presidente do TSE.",
     "data_inicio": "2026-08-12",
     "data_fim": "2026-08-13",
     "contestado": false,
@@ -1034,7 +1077,7 @@
     "tema": "instituicoes",
     "titulo": "Primeiro lugar no 1º turno de 2026, com 47,03% dos votos válidos",
     "resumo": "No 1º turno, em 4 de outubro de 2026, Flávio Bolsonaro (PL) obteve 56.104.503 votos (47,03% dos válidos) e ficou em primeiro lugar, com 100% das seções totalizadas pelo TSE. Lula (PT) teve 45,16%. Os dois disputam o 2º turno em 25 de outubro.",
-    "detalhes": "Totais oficiais do arquivo de divulgação do TSE (atualizado em 5/10/2026, 12h51): 499.248 seções totalizadas (100%); Flávio Bolsonaro 56.104.503 votos (47,03%); Lula 53.879.538 votos (45,16%). A Agência Brasil (4/10, com 99,99% das urnas) informou 56.103.033 votos para Flávio.",
+    "detalhes": "Totais oficiais do arquivo de divulgação do TSE (atualizado em 5 de outubro de 2026, às 12h51): 499.248 seções totalizadas (100%); Flávio Bolsonaro 56.104.503 votos (47,03%); Lula 53.879.538 votos (45,16%). A Agência Brasil (4 de outubro, com 99,99% das urnas) informou 56.103.033 votos para Flávio.",
     "data_inicio": "2026-10-04",
     "contestado": false,
     "fontes": [
@@ -1078,7 +1121,7 @@
         "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "A nova votação ocorrerá dia 25 de outubro."
@@ -1836,8 +1879,8 @@
     "escopo": "pessoal",
     "categoria": "posicao",
     "tema": "instituicoes",
-    "titulo": "Votou Sim no PL da Dosimetria, que reduz penas do 8/1",
-    "resumo": "Em 17 de dezembro de 2025, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do Senado sobre o PL 2.162/2023 (PL da Dosimetria), que reduz penas de condenados pelos atos de 8 de janeiro de 2023 e pela tentativa de golpe. O Senado aprovou a matéria; a lista nominal registra 48 votos Sim e 25 Não.",
+    "titulo": "Votou Sim no PL da Dosimetria, que reduz penas do 8 de Janeiro",
+    "resumo": "Em 17 de dezembro de 2025, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do Senado sobre o PL 2.162/2023 (PL da Dosimetria), que reduz penas de condenados pelos atos de 8 de janeiro de 2023 e por crimes contra o Estado Democrático de Direito julgados pelo STF. O Senado aprovou a matéria; a lista nominal registra 48 votos Sim e 25 Não.",
     "detalhes": "Votação: \"Votação nominal do Projeto de Lei nº 2.162, de 2023, nos termos do parecer.\" (código da sessão de votação 7041).",
     "data_inicio": "2025-12-17",
     "contestado": false,
@@ -1864,7 +1907,7 @@
         "titulo": "PL da dosimetria segue para sanção",
         "veiculo": "Agência Senado",
         "url": "https://www12.senado.leg.br/noticias/materias/2025/12/17/pl-da-dosimetria-segue-para-sancao",
-        "tipo": "primaria",
+        "tipo": "secundaria",
         "data_publicacao": "2025-12-17",
         "data_acesso": "2026-10-07",
         "trecho": "O Plenário do Senado aprovou, nesta quarta-feira (17), o projeto que reduz as penas dos condenados por envolvimento nos atos golpistas do 8 de janeiro de 2023 (PL 2.162/2023). Foram 48 votos a favor e 25 contrários, além de uma abstenção."
@@ -1998,7 +2041,7 @@
     "tema": "tributacao",
     "titulo": "Anunciou voto favorável à isenção do IR, com críticas ao texto",
     "resumo": "Na discussão do PL 1.087/2025 (redução do IR e tributação mínima de altas rendas), em 5 de novembro de 2025, Flávio Bolsonaro disse que votaria a favor por ser compromisso de campanha de Jair Bolsonaro, mas que \"o texto não seria esse\" e criticou a taxação de altas rendas.",
-    "detalhes": "O registro da sessão de 5/11/2025 informa a aprovação do projeto sem menção a votação nominal, e a consulta de votações nominais do Senado para a matéria (votacao?codigoMateria=170775) retornou lista vazia em 7/10/2026. Por isso não há voto individual de Flávio registrado. O projeto virou a Lei 15.270/2025.",
+    "detalhes": "O registro da sessão de 5 de novembro de 2025 informa a aprovação do projeto sem votação nominal, e os dados abertos do Senado não registram votação nominal da matéria (consulta em 7 de outubro de 2026). Por isso não há voto individual de Flávio registrado. O projeto virou a Lei 15.270/2025.",
     "data_inicio": "2025-11-05",
     "contestado": false,
     "fontes": [
@@ -2203,7 +2246,7 @@
     "categoria": "posicao",
     "tema": "seguranca",
     "titulo": "Autor de PEC que reduz a maioridade penal para 16 anos",
-    "resumo": "Em 26 de março de 2019, Flávio Bolsonaro apresentou, como primeiro signatário, a PEC 32/2019, que reduz a maioridade penal para 16 anos. Em 2026 a proposta aguardava designação de relator.",
+    "resumo": "Em 26 de março de 2019, Flávio Bolsonaro apresentou, como primeiro signatário, a PEC 32/2019, que reduz a maioridade penal para 16 anos. Desde 13 de maio de 2026, quando o relator Marcio Bittar devolveu a matéria, a proposta aguarda designação de relator na CCJ, segundo o Senado (consulta em 7 de outubro de 2026).",
     "data_inicio": "2019-03-26",
     "contestado": false,
     "fontes": [
@@ -2214,6 +2257,22 @@
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
         "trecho": "\"ementa\":\"Altera a redação do art. 228 da Constituição Federal, a fim de reduzir a maioridade penal para dezesseis anos.\""
+      },
+      {
+        "titulo": "PEC 32/2019 — processo (Dados Abertos do Senado)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/7733780",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Devolvido pelo relator, Senador Marcio Bittar, em virtude de não mais pertencer aos quadros desta Comissão. A matéria será redistribuída."
+      },
+      {
+        "titulo": "PEC 32/2019 — processo (Dados Abertos do Senado)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/7733780",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"situacaoAtual\":\"AGUARDANDO DESIGNAÇÃO DO RELATOR\""
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2317,7 +2376,7 @@
     "tema": "seguranca",
     "titulo": "Homenageou na Alerj o PM Adriano da Nóbrega em 2003 e 2005",
     "resumo": "Como deputado estadual, Flávio Bolsonaro apresentou moção de louvor ao PM Adriano da Nóbrega em 2003 e, em 2005, com o policial preso por suspeita de homicídio, propôs a Medalha Tiradentes a ele. Nóbrega foi depois acusado pelo MP de chefiar milícia. Flávio disse que o PM \"sofria uma injustiça\".",
-    "detalhes": "Fontes primárias da Alerj: Moção 2.650/2003 (24/10/2003) e Projeto de Resolução 1.067/2005 (15/6/2005), aprovado em plenário em agosto de 2005 e convertido na Resolução 931/2005. A prisão de Nóbrega em 2005 e a declaração de Flávio vêm do Estadão (republicado por Exame e Jornal do Brasil). Os aspectos judiciais envolvendo Adriano da Nóbrega e o gabinete de Flávio na Alerj são tratados na trilha jurídica.",
+    "detalhes": "Fontes primárias da Alerj: Moção 2.650/2003 (24 de outubro de 2003) e Projeto de Resolução 1.067/2005 (15 de junho de 2005), aprovado em plenário em agosto de 2005 e convertido na Resolução 931/2005. A prisão de Nóbrega em 2005 e a declaração de Flávio vêm do Estadão (republicado por Exame e Jornal do Brasil). Os aspectos judiciais envolvendo Adriano da Nóbrega e o gabinete de Flávio na Alerj estão na seção Justiça.",
     "data_inicio": "2003-10",
     "data_fim": "2005-08",
     "contestado": false,
@@ -2394,9 +2453,9 @@
     "escopo": "pessoal",
     "categoria": "controversia",
     "tema": "instituicoes",
-    "titulo": "Disse ter \"um preço\" para desistir da candidatura e depois recuou",
-    "resumo": "Em 7 de dezembro de 2025, dois dias após anunciar a pré-candidatura, Flávio Bolsonaro disse que poderia não ir até o fim e que tinha \"um preço\" para isso. Após críticas, afirmou que o preço seria \"Bolsonaro livre e nas urnas\", ou seja, que \"não há preço\", segundo a Al Jazeera.",
-    "detalhes": "Fonte única secundária (Al Jazeera). A data de 7/12/2025 decorre de a reportagem, publicada em 10/12, situar a fala \"on Sunday\".",
+    "titulo": "Disse ter \"um preço\" para desistir da candidatura; depois, que \"não há preço\"",
+    "resumo": "Em 7 de dezembro de 2025, dois dias após anunciar a pré-candidatura, Flávio Bolsonaro disse que poderia não ir até o fim e que tinha \"um preço\" para isso. Após críticas, entre elas do presidente do PT, Edinho Silva, afirmou que o preço seria \"Bolsonaro livre e nas urnas\", ou seja, que \"não há preço\", segundo a Al Jazeera.",
+    "detalhes": "A data de 7 de dezembro de 2025 decorre de a reportagem, publicada em 10 de dezembro, situar a fala \"on Sunday\" (no domingo).",
     "data_inicio": "2025-12-07",
     "contestado": false,
     "fontes": [
@@ -2417,6 +2476,15 @@
         "data_publicacao": "2025-12-10",
         "data_acesso": "2026-10-07",
         "trecho": "“My price is Bolsonaro free and on the ballot,” he said. “In other words, there is no price.”"
+      },
+      {
+        "titulo": "Flavio Bolsonaro retracts suggestion of a ‘price’ to end 2026 election bid",
+        "veiculo": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2025/12/10/flavio-bolsonaro-retracts-suggestion-of-a-price-to-end-2026-election-bid",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "Critics, including from Lula’s Workers Party, have seized upon Flavio’s suggestion of a “price” to question his ethics and commitment."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2428,8 +2496,8 @@
     "categoria": "controversia",
     "tema": "instituicoes",
     "titulo": "Confirmou ter pedido patrocínio a Daniel Vorcaro para filme sobre o pai",
-    "resumo": "Em 13 de maio de 2026, após reportagem do Intercept Brasil, Flávio Bolsonaro confirmou ter pedido dinheiro ao dono do Banco Master, Daniel Vorcaro, para o filme \"Dark Horse\", sobre Jair Bolsonaro. Disse tratar-se de patrocínio privado e negou ter oferecido vantagens. Relatórios da PF citam pedido de R$ 131 milhões.",
-    "detalhes": "Aspectos de investigação (relatórios da PF, decisões do STF) pertencem à trilha jurídica (T4). Aqui consta só o pedido de patrocínio admitido pelo senador e sua versão.",
+    "resumo": "Em 13 de maio de 2026, após reportagem do Intercept Brasil, Flávio Bolsonaro confirmou ter pedido dinheiro ao dono do Banco Master, Daniel Vorcaro, para o filme \"Dark Horse\", sobre Jair Bolsonaro. Disse tratar-se de patrocínio privado e negou ter oferecido vantagens. O Intercept publicou que o pedido foi de US$ 24 milhões (cerca de R$ 134 milhões, segundo a BBC News Brasil); a TV Brasil, citando relatórios da PF, informou R$ 131 milhões.",
+    "detalhes": "Os aspectos de investigação (relatórios da PF, decisões do STF) estão na seção Justiça, no caso do filme \"Dark Horse\". Aqui consta só o pedido de patrocínio admitido pelo senador e sua versão.",
     "data_inicio": "2026-05-13",
     "contestado": false,
     "fontes": [
@@ -2459,6 +2527,15 @@
         "data_publicacao": "2026-09-12",
         "data_acesso": "2026-10-07",
         "trecho": "De acordo com a PF, Flávio pediu R$ 131 milhões de reais a Vorcaro para a produção do filme."
+      },
+      {
+        "titulo": "Flávio Bolsonaro é investigado por lavagem de dinheiro, evasão de divisas e corrupção no caso 'Dark Horse'; Mendonça mantém inquérito sob sigilo",
+        "veiculo": "BBC News Brasil (via Terra)",
+        "url": "https://www.terra.com.br/noticias/brasil/flavio-bolsonaro-e-investigado-pelo-stf-no-caso-dark-horse-mendonca-mantem-inquerito-sob-sigilo,d7b2f99f70d7dd5213db9db6bf3bb0a5hj46z5zs.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em maio, o site The Intercept Brasil revelou que Flávio teria pedido a Vorcaro US$ 24 milhões, o equivalente a R$ 134 milhões, para financiar a produção do filme."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2467,7 +2544,7 @@
     "id": "flavio-encontro-trump-casa-branca-2026-05",
     "candidato": "flavio",
     "escopo": "pessoal",
-    "categoria": "controversia",
+    "categoria": "posicao",
     "tema": "politica_externa",
     "titulo": "Reuniu-se com Donald Trump na Casa Branca em maio de 2026",
     "resumo": "Em 26 de maio de 2026, o pré-candidato Flávio Bolsonaro reuniu-se a portas fechadas com Donald Trump na Casa Branca; disse ter tratado de tarifas e crime organizado. Dias depois, os EUA propuseram tarifa de 25% sobre produtos brasileiros; Flávio afirmou ter pedido \"expressamente\" que Trump não anunciasse novas medidas.",
@@ -2499,7 +2576,7 @@
     "id": "flavio-manifestacao-ustr-tarifa-2026-07",
     "candidato": "flavio",
     "escopo": "pessoal",
-    "categoria": "controversia",
+    "categoria": "posicao",
     "tema": "politica_externa",
     "titulo": "Pediu aos EUA suspensão de tarifa e discursou em audiência do USTR",
     "resumo": "Em 1º de julho de 2026, Flávio Bolsonaro enviou ao Escritório do Representante Comercial dos EUA (USTR) manifestação de 86 páginas pedindo que não fosse aplicada tarifa de 25% a exportações brasileiras, argumentando que ela fortaleceria Lula. Depois discursou em audiência pública do USTR sobre o tema.",
@@ -2652,9 +2729,9 @@
     "escopo": "pessoal",
     "categoria": "controversia",
     "tema": "instituicoes",
-    "titulo": "PF apura financiamento do BRB para mansão de Flávio em Brasília",
-    "resumo": "Em 2021, Flávio Bolsonaro comprou casa de cerca de R$ 6 milhões em Brasília, com R$ 3,1 milhões financiados pelo BRB a 3,71% ao ano, abaixo da média de cerca de 4,85% citada pela imprensa. Em outubro de 2026, veículos informaram que a PF apura a operação no inquérito BRB/Banco Master. Flávio afirmou à época ter renda para pagar o financiamento.",
-    "detalhes": "Em 2021, o MPDFT abriu procedimento sobre as condições do empréstimo; o desfecho não foi localizado. As reportagens de outubro de 2026 não informam se Flávio foi formalmente incluído como investigado nessa frente; por isso o tema não consta como caso jurídico. Segundo as reportagens, a dívida foi quitada cerca de três anos após a compra.",
+    "titulo": "Financiamento do BRB para compra de casa em Brasília (2021)",
+    "resumo": "Em 2021, Flávio Bolsonaro comprou casa de cerca de R$ 6 milhões em Brasília, com R$ 3,1 milhões financiados pelo Banco de Brasília (BRB) a 3,71% ao ano, abaixo da média de cerca de 4,85% citada pela imprensa. Em outubro de 2026, veículos informaram que a PF apura a operação no inquérito BRB/Banco Master. Flávio afirmou à época ter renda para pagar o financiamento.",
+    "detalhes": "Em 2021, o Ministério Público do Distrito Federal e Territórios (MPDFT) abriu procedimento sobre as condições do empréstimo; o desfecho não foi localizado. As reportagens de outubro de 2026 não informam se Flávio foi formalmente incluído como investigado nessa frente; por isso o tema não consta como caso jurídico. Segundo as reportagens, a dívida foi quitada cerca de três anos após a compra.",
     "data_inicio": "2021",
     "contestado": true,
     "versoes_conflitantes": "Segundo o Estadão Conteúdo, investigadores analisam a diferença de taxa como possível indicativo de favorecimento [fonte 0]. Flávio Bolsonaro afirmou, quando o caso veio a público, que tinha renda mensal de R$ 56 mil e condições de arcar com o compromisso, e disse que a transação foi legal [fonte 3].",

@@ -93,7 +93,7 @@ const r1 = eleicao?.primeiro_turno;
             {casos[c].filter((x) => x.escopo === 'pessoal').map((x) => (
               <li class="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
                 <a href={`/justica#caso-${x.id}`}>{x.nome}</a>
-                <StatusBadge status={x.status} data={x.status_atualizado_em} />
+                <span class="shrink-0"><StatusBadge status={x.status} data={x.status_atualizado_em} /></span>
               </li>
             ))}
           </ul>

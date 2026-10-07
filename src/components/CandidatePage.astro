@@ -103,7 +103,7 @@ const secoes = [
         {pessoais.map((c) => (
           <li class="flex flex-col gap-2 p-4 md:flex-row md:items-center md:justify-between">
             <a href={`/justica#caso-${c.id}`} class="font-medium">{c.nome}</a>
-            <StatusBadge status={c.status} data={c.status_atualizado_em} />
+            <span class="shrink-0"><StatusBadge status={c.status} data={c.status_atualizado_em} /></span>
           </li>
         ))}
       </ul>

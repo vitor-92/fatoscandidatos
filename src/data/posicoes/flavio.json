@@ -40,7 +40,7 @@
     "tema_id": "impostos-ir",
     "tema": "Impostos e isenção do IR",
     "candidato": "flavio",
-    "posicao_resumo": "Votou contra o substitutivo do PLP 68/2024, que regulamentou a reforma tributária do consumo, em 2024. O plano propõe rever a reforma tributária e os aumentos de impostos do atual governo, reduzir o IVA e impostos sobre energia e combustíveis. Não trata da isenção do IR.",
+    "posicao_resumo": "Votou contra o substitutivo do PLP 68/2024 (regulamentação da reforma tributária) em 2024. Em 2025, anunciou apoio à isenção do IR (PL 1.087/2025, aprovado sem votação nominal), com críticas ao texto. O plano propõe rever a reforma tributária e reduzir o IVA e impostos sobre energia e combustíveis.",
     "evidencias": [
       {
         "titulo": "Mapa de Votação Nominal — PLP 68/2024 (regulamentação da reforma tributária — IBS, CBS e Imposto Seletivo, substitutivo), Plenário do Senado, 12/12/2024; resultado: Aprovado, 49 a 19",
@@ -51,6 +51,16 @@
         "data_publicacao": "2024-12-12",
         "data_acesso": "2026-10-07",
         "trecho": "Flávio Bolsonaro RJ PL Não"
+      },
+      {
+        "titulo": "Pronunciamento de Flávio Bolsonaro no Plenário do Senado na discussão do PL 1.087/2025 (isenção do IR), 05/11/2025 — o projeto foi aprovado sem votação nominal",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/518071",
+        "tipo": "primaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2025-11-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "é óbvio que o nosso voto vai ser a favor desse projeto, até porque também era um compromisso de campanha do Presidente Bolsonaro. Mas, certamente, o texto não seria esse"
       },
       {
         "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 30",
@@ -224,7 +234,7 @@
         "veiculo": "Senado Federal",
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158826",
         "tipo": "primaria",
-        "tipo_evidencia": "declaracao",
+        "tipo_evidencia": "proposicao",
         "data_publicacao": "2023-07-25",
         "data_acesso": "2026-10-07",
         "trecho": "Ementa: Susta os efeitos do Decreto nº 11.615, de 21 de julho de 2023, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003"
@@ -309,7 +319,7 @@
         "veiculo": "Senado Federal",
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/160163",
         "tipo": "primaria",
-        "tipo_evidencia": "declaracao",
+        "tipo_evidencia": "proposicao",
         "data_publicacao": "2023-02-23",
         "data_acesso": "2026-10-07",
         "trecho": "Ementa: Altera o caput do art. 5º da Constituição Federal para ampliar o alcance do direito à vida ao nascituro."
@@ -542,7 +552,7 @@
         "veiculo": "Senado Federal",
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169787",
         "tipo": "primaria",
-        "tipo_evidencia": "declaracao",
+        "tipo_evidencia": "proposicao",
         "data_publicacao": "2025-08-11",
         "data_acesso": "2026-10-07",
         "trecho": "Ementa: Oferece representação contra o Ministro do STF, Alexandre de Moraes, com fundamento na Lei nº 1.079/1950 e no art. 52, II da CF."
@@ -580,7 +590,7 @@
         "veiculo": "Senado Federal",
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/161755",
         "tipo": "primaria",
-        "tipo_evidencia": "declaracao",
+        "tipo_evidencia": "proposicao",
         "data_publicacao": "2023-12-20",
         "data_acesso": "2026-10-07",
         "trecho": "Ementa: Altera o Ato das Disposições Constitucionais Transitórias para conceder anistia aos envolvidos nos atos de 8 de janeiro de 2023"
@@ -609,7 +619,7 @@
         "veiculo": "Senado Federal",
         "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172830",
         "tipo": "primaria",
-        "tipo_evidencia": "declaracao",
+        "tipo_evidencia": "proposicao",
         "data_publicacao": "2026-03-02",
         "data_acesso": "2026-10-07",
         "trecho": "Ementa: Altera a Constituição Federal para determinar a inelegibilidade para o cargo de Presidente da República no período subsequente."
@@ -630,8 +640,38 @@
     "tema_id": "lgbtqia-costumes",
     "tema": "Direitos LGBTQIA+ e pautas de costumes",
     "candidato": "flavio",
-    "posicao_resumo": "O plano propõe que a categoria feminina no esporte seja disputada apenas por atletas do sexo feminino e afirma que valores morais cabem aos pais, não à escola. Não foram encontrados votos nominais ou declarações específicas sobre direitos LGBTQIA+ nesta coleta.",
+    "posicao_resumo": "Votou Sim no projeto de proteção à população LGBT+ encarcerada (PLP 150/2021, 2024), do qual foi relator ad hoc na CSP, e Não à urgência do projeto sobre jogos e apostas (2025). O plano reserva a categoria feminina no esporte a atletas mulheres e atribui aos pais os valores.",
     "evidencias": [
+      {
+        "titulo": "Mapa de Votação Nominal — PLP 150/2021 (mecanismos de proteção à população LGBT+ encarcerada), Plenário do Senado, 22/05/2024; resultado: Aprovado, 62 a 2",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/150077/votacao/6833/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2024-05-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Sim"
+      },
+      {
+        "titulo": "PLP 150/2021 — parecer favorável aprovado na CSP, com Flávio Bolsonaro como relator ad hoc (Dados Abertos do Senado, processo 8147236)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8147236",
+        "tipo": "primaria",
+        "tipo_evidencia": "proposicao",
+        "data_publicacao": "2023-12-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "a Comissão aprova o relatório, que passa a constituir o parecer, favorável ao Projeto de Lei Complementar nº 150 de 2021"
+      },
+      {
+        "titulo": "Mapa de Votação Nominal — Requerimento 857/2024, urgência para o PL 2234/2022 (exploração de jogos e apostas), Plenário do Senado, 17/12/2025; resultado: Rejeitado, 28 a 36",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/parlam-servicosweb/api/v1/relatorios/mapa-votacao/materia/154401/votacao/7045/ordenacao/nome",
+        "tipo": "primaria",
+        "tipo_evidencia": "voto",
+        "data_publicacao": "2025-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro RJ PL Não"
+      },
       {
         "titulo": "Para o Brasil vencer o atraso — Diretrizes do Plano de Governo 2027-2030 (proposta registrada no TSE), p. 41",
         "veiculo": "TSE — proposta de governo registrada",

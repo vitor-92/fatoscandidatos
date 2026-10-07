@@ -208,7 +208,7 @@
     "id": "flavio-dark-horse-banco-master",
     "candidato": "flavio",
     "escopo": "pessoal",
-    "nome": "Financiamento do filme \"Dark Horse\" pelo Banco Master (Pet 16369)",
+    "nome": "Financiamento do filme \"Dark Horse\" pelo Banco Master (Pet 16369 / Inq 5070)",
     "orgao": "STF (relator André Mendonça) / Polícia Federal / PGR",
     "crimes_imputados": [
       "corrupção",
@@ -228,9 +228,19 @@
         "fonte_idx": 1
       },
       {
+        "data": "2026-07-08",
+        "evento": "A petição da Polícia Federal é protocolada no STF como Pet 16369 e distribuída ao ministro André Mendonça por prevenção.",
+        "fonte_idx": 7
+      },
+      {
         "data": "2026-07-22",
         "evento": "O ministro André Mendonça, com concordância da PGR, autoriza a instauração de procedimento investigatório (Petição 16369).",
         "fonte_idx": 0
+      },
+      {
+        "data": "2026-08-06",
+        "evento": "A Pet 16369 é reautuada como Inquérito 5070, no qual Flávio Nantes Bolsonaro figura entre os investigados.",
+        "fonte_idx": 5
       },
       {
         "data": "2026-09-10",
@@ -241,10 +251,15 @@
         "data": "2026-09-12",
         "evento": "Documentos mostram que a defesa de Flávio tentou quatro vezes, entre 3 e 29 de julho, transferir para Mendonça a investigação conexa sobre emendas parlamentares ligadas à produtora do filme, relatada por Flávio Dino.",
         "fonte_idx": 2
+      },
+      {
+        "data": "2026-09-29",
+        "evento": "Após manifestação da PGR em 28 de setembro, o inquérito vai concluso ao relator; os andamentos públicos não registram denúncia nem arquivamento.",
+        "fonte_idx": 6
       }
     ],
     "status": "investigado",
-    "status_motivo": "Inquérito em curso no STF, sob sigilo, sem denúncia até a data da última fonte.",
+    "status_motivo": "Inquérito 5070 em curso no STF, sob sigilo, sem denúncia; última movimentação pública em 29/09/2026 (andamentos consultados em 07/10/2026).",
     "status_atualizado_em": "2026-10-02",
     "valores": [],
     "envolvidos_relevantes": [
@@ -290,6 +305,41 @@
         "data_publicacao": "2026-10-02",
         "data_acesso": "2026-10-07",
         "trecho": "Flávio já é investigado formalmente em outro inquérito da PF por suspeita de evasão de divisas, corrupção e lavagem de dinheiro envolvendo o pedido de 134 milhões de reais a Vorcaro para a produção de"
+      },
+      {
+        "titulo": "Inq 5070 — partes (Portal do STF)",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7661993",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "INVEST.(A/S) FLAVIO NANTES BOLSONARO"
+      },
+      {
+        "titulo": "Inq 5070 — andamentos (Portal do STF)",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7661993",
+        "tipo": "primaria",
+        "data_publicacao": "2026-08-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "06/08/2026 Protocolado Reautuação do processo: Pet / 16369"
+      },
+      {
+        "titulo": "Inq 5070 — andamentos (Portal do STF)",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7661993",
+        "tipo": "primaria",
+        "data_publicacao": "2026-09-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "29/09/2026 Conclusos ao(à) Relator(a) O processo foi encaminhado para análise do(a) ministro(a) responsável pelo caso. 28/09/2026 Manifestação da PGR PROCURADOR-GERAL DA REPÚBLICA"
+      },
+      {
+        "titulo": "Pet 16369 — andamentos (Portal do STF)",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7642290",
+        "tipo": "primaria",
+        "data_publicacao": "2026-07-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "08/07/2026 Protocolado Petição Inicial (nº 88354) recebida em 08/07/2026"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -298,7 +348,7 @@
     "id": "flavio-inquerito-cpi-covid",
     "candidato": "flavio",
     "escopo": "pessoal",
-    "nome": "Inquérito no STF a partir do relatório da CPI da Covid",
+    "nome": "Inquérito no STF a partir do relatório da CPI da Covid (Pet 10.064)",
     "orgao": "STF (relator Flávio Dino) / Polícia Federal",
     "crimes_imputados": [
       "incitação ao crime"
@@ -324,6 +374,11 @@
         "data": "2025-09-17",
         "evento": "Atendendo pedido da Polícia Federal, Dino determina a abertura de inquérito policial contra Jair Bolsonaro, Flávio, Eduardo e Carlos Bolsonaro e outros investigados, com prazo inicial de 60 dias.",
         "fonte_idx": 1
+      },
+      {
+        "data": "2025-09-19",
+        "evento": "Os andamentos públicos da Pet 10.064 (relator Flávio Dino), autuada em novembro de 2021 a partir do relatório da CPI, registram \"Processo findo\"; o inquérito derivado tramita sob sigilo.",
+        "fonte_idx": 3
       },
       {
         "data": "2026-08-06",
@@ -372,6 +427,15 @@
         "data_publicacao": "2026-08-06",
         "data_acesso": "2026-10-07",
         "trecho": "O processo corre em sigilo e tem como alvo, além de Bolsonaro, seus três filhos — Flávio, Eduardo e Carlos — e outros parlamentares aliados, como a deputada Bia Kicis (PL-DF) e a ex-deputada Carla Zambelli (PL-SP)."
+      },
+      {
+        "titulo": "Pet 10064 — andamentos (Portal do STF)",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6307908",
+        "tipo": "primaria",
+        "data_publicacao": "2025-09-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "19/09/2025 Processo findo"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -510,7 +574,7 @@
     "id": "flavio-familia-jair-joias-sauditas",
     "candidato": "flavio",
     "escopo": "familia_entorno",
-    "nome": "Jair Bolsonaro: joias e presentes do acervo presidencial",
+    "nome": "Jair Bolsonaro: joias e presentes do acervo presidencial (Pet 11.645)",
     "orgao": "Polícia Federal / PGR / STF (relator Alexandre de Moraes)",
     "crimes_imputados": [
       "peculato (apropriação de bens públicos)",
@@ -538,12 +602,22 @@
         "data": "2026-07-02",
         "evento": "Moraes autoriza a transferência da custódia das joias à Receita Federal, que conduz procedimento fiscal de perdimento para incorporá-las ao patrimônio da União.",
         "fonte_idx": 2
+      },
+      {
+        "data": "2026-09-18",
+        "evento": "Moraes determina o envio de cópia de documentos do processo (Pet 11.645) à Receita Federal.",
+        "fonte_idx": 4
+      },
+      {
+        "data": "2026-09-28",
+        "evento": "O processo vai concluso ao relator; até esta data, os andamentos públicos da Pet 11.645 não registram decisão sobre o pedido de arquivamento da PGR.",
+        "fonte_idx": 5
       }
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi investigado neste inquérito.",
-    "status_envolvidos": "Jair Bolsonaro: investigado (indiciado pela PF em 2024-07; PGR pediu arquivamento em 2026-03-05; decisão de Moraes sobre o arquivamento não localizada até 2026-07-03).",
-    "status_atualizado_em": "2026-07-03",
+    "status_envolvidos": "Jair Bolsonaro: investigado (indiciado pela PF em 2024-07; PGR pediu arquivamento em 2026-03-05; até 2026-09-28 os andamentos públicos da Pet 11.645 no STF não registram decisão sobre o arquivamento).",
+    "status_atualizado_em": "2026-09-28",
     "valores": [
       {
         "tipo": "alegado",
@@ -587,6 +661,33 @@
         "data_publicacao": "2026-07-03",
         "data_acesso": "2026-10-07",
         "trecho": "Na decisão é apontado o parecer da PGR, que apontou não haver mais interesse criminal sobre os objetos. O entendimento é de que a transferência se faz necessária para o andamento do procedimento fiscal, com a incorporação dos itens ao patrimônio da União."
+      },
+      {
+        "titulo": "Pet 11645 — andamentos (Portal do STF)",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6696458",
+        "tipo": "primaria",
+        "data_publicacao": "2024-08-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "DEFIRO PARCIALMENTE OS REQUERIMENTOS da defesa do investigado JAIR MESSIAS BOLSONARO"
+      },
+      {
+        "titulo": "Pet 11645 — andamentos (Portal do STF)",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6696458",
+        "tipo": "primaria",
+        "data_publicacao": "2026-09-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "DETERMINO à Secretaria Judiciária deste SUPREMO TRIBUNAL FEDERAL que proceda ao envio de cópia dos documentos solicitados (petição STF nº 2.309/2025) à Receita Federal do Brasil."
+      },
+      {
+        "titulo": "Pet 11645 — andamentos (Portal do STF)",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6696458",
+        "tipo": "primaria",
+        "data_publicacao": "2026-09-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "28/09/2026 Conclusos ao(à) Relator(a) O processo foi encaminhado para análise do(a) ministro(a) responsável pelo caso."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1017,7 +1118,7 @@
     "id": "flavio-governo-covaxin-prevaricacao",
     "candidato": "flavio",
     "escopo": "governo",
-    "nome": "Compra da vacina Covaxin: inquérito por prevaricação contra Jair Bolsonaro",
+    "nome": "Compra da vacina Covaxin: inquérito por prevaricação contra Jair Bolsonaro (Inq 4875)",
     "orgao": "PGR / STF (relatora Rosa Weber)",
     "crimes_imputados": [
       "prevaricação"
@@ -1031,8 +1132,13 @@
       },
       {
         "data": "2022-04-22",
-        "evento": "Diante de novo pedido da PGR, fundado na ausência de justa causa, Rosa Weber arquiva o inquérito.",
+        "evento": "Diante de novo pedido da PGR, fundado na ausência de justa causa, Rosa Weber arquiva o Inquérito 4875.",
         "fonte_idx": 0
+      },
+      {
+        "data": "2022-04-22",
+        "evento": "Na decisão, a ministra recebe o agravo regimental da PGR como nova promoção de arquivamento e a defere (Inq 4875, em que a PF havia requisitado os processos de contratação da Covaxin).",
+        "fonte_idx": 1
       }
     ],
     "status": "sem_envolvimento_pessoal",
@@ -1055,6 +1161,23 @@
         "data_publicacao": "2022-04-23",
         "data_acesso": "2026-10-07",
         "trecho": "Weber aceitou um novo recurso apresentado pela Procuradoria-Geral da República (PGR). Na nova decisão, assinada nesta 6ª feira (22.abr.2022), Weber disse que o procurador-geral solicitou o arquivamento da investigação por"
+      },
+      {
+        "titulo": "Inq 4875 — andamentos (Portal do STF)",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6215789",
+        "tipo": "primaria",
+        "data_publicacao": "2022-04-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "recebo, em parte, o agravo regimental interposto pela Procuradoria-Geral da República como distinta promoção de arquivamento do presente inquérito"
+      },
+      {
+        "titulo": "Inq 4875 — andamentos (Portal do STF)",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6215789",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "cópia integral dos processos administrativos referentes à contratação e à importação da vacina Covaxin (Contrato n. 29/2021)"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1180,6 +1303,92 @@
         "data_publicacao": "2022-12-19",
         "data_acesso": "2026-10-07",
         "trecho": "Por maioria de votos, o Plenário do Supremo Tribunal Federal (STF) julgou inconstitucional o chamado orçamento secreto, como ficaram conhecidas as emendas de relator ao Orçamento Geral da União, identificadas pela sigla RP-9."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-governo-inss-descontos-associativos-2019-2022",
+    "candidato": "flavio",
+    "escopo": "governo",
+    "nome": "Descontos associativos não autorizados no INSS (Operação Sem Desconto): período 2019–2022",
+    "orgao": "PF / CGU / Justiça Federal",
+    "crimes_imputados": [
+      "corrupção ativa",
+      "corrupção passiva",
+      "violação de sigilo funcional",
+      "falsificação de documento",
+      "organização criminosa",
+      "lavagem de capitais"
+    ],
+    "resumo": "A Operação Sem Desconto, de PF e CGU (23 de abril de 2025), apura descontos associativos não autorizados em aposentadorias e pensões entre 2019 e 2024. Segundo a investigação, as irregularidades começaram em 2019, no governo Jair Bolsonaro. A CGU informou descontos associativos totais de R$ 604 milhões (2019), R$ 510 milhões (2020), R$ 536 milhões (2021) e R$ 706 milhões (2022); nem todo valor é irregular. Flávio Bolsonaro não é parte.",
+    "linha_do_tempo": [
+      {
+        "data": "2019",
+        "evento": "Segundo a investigação citada pela Agência Brasil, as irregularidades nos descontos associativos começam em 2019, durante o governo Jair Bolsonaro.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2019",
+        "evento": "Descontos associativos totais em benefícios do INSS: R$ 604 milhões em 2019, R$ 510 milhões em 2020, R$ 536 milhões em 2021 e R$ 706 milhões em 2022, segundo o ministro da CGU (valores totais, não apenas os irregulares).",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2025-04-23",
+        "evento": "PF e CGU deflagram a Operação Sem Desconto; a estimativa é de R$ 6,3 bilhões descontados por entidades investigadas entre 2019 e 2024, período que inclui os governos Bolsonaro e Lula III.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2025-09-04",
+        "evento": "Na CPMI do INSS, auditora da CGU apresenta série com valores diferentes para 2021 (R$ 564 milhões) e 2022 (R$ 784 milhões).",
+        "fonte_idx": 3
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Flávio Bolsonaro não figura como investigado nas fontes consultadas.",
+    "status_envolvidos": "Entidades associativas, dirigentes e servidores do INSS: investigados (Operação Sem Desconto, deflagrada em 2025-04-23; seis servidores afastados).",
+    "status_atualizado_em": "2025-09-04",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Entidades associativas com acordos de cooperação técnica com o INSS"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Desconto ilegal terá que ser restituído a aposentados, dizem ministros",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/desconto-ilegal-tera-que-ser-restituido-aposentados-dizem-ministros",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "em 2019, R$ 604 milhões. Em 2020, em meio à pandemia da covid-19, o valor caiu para R$ 510 milhões. Em 2021 foram descontados R$ 536 milhões. Em 2022, R$ 706 milhões."
+      },
+      {
+        "titulo": "Após fraude no INSS, Lupi pede demissão do Ministério da Previdência",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2025-05/apos-fraude-no-inss-lupi-pede-demissao-do-ministerio-da-previdencia",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-05-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "A investigação aponta que as irregularidades começaram em 2019, durante a gestão de Jair Bolsonaro, e prosseguiram nos últimos anos."
+      },
+      {
+        "titulo": "Operação da PF investiga descontos irregulares em benefícios do INSS",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/operacao-da-pf-investiga-descontos-irregulares-em-beneficios-do-inss",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os investigados poderão responder pelos crimes de corrupção ativa, corrupção passiva, violação de sigilo funcional, falsificação de documento, organização criminosa e lavagem de capitais."
+      },
+      {
+        "titulo": "CPMI: ex-presidente do INSS não acatou recomendações da CGU, diz depoente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2025/09/04/cpmi-ex-presidente-do-inss-nao-acatou-recomendacoes-da-cgu-diz-depoente/view",
+        "tipo": "primaria",
+        "data_publicacao": "2025-09-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "No entanto, um aumento mais acentuado foi observado a partir de 2021, passando de R$ 564 milhões para R$ 784 em 2022 e, então, para R$ 1,64 bilhão em 2023, dobrando o total no ano seguinte."
       }
     ],
     "verificado_em": "2026-10-07"

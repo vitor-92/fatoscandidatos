@@ -941,7 +941,7 @@
     "tema": "instituicoes",
     "titulo": "Registro no TSE: chapa só do PL, número 22, vice Alfredo Gaspar",
     "resumo": "A candidatura de Flávio Bolsonaro foi protocolada no TSE em 13 de agosto de 2026, em chapa formada apenas pelo PL, com o deputado federal Alfredo Gaspar (PL-AL) como vice e o número 22 na urna.",
-    "detalhes": "O número 22 consta da reportagem do Terra (\"O número de urna do candidato à Presidência Flávio Bolsonaro (PL) é 22 nas eleições de 2026\"). A página de divulgação de candidaturas do TSE recusou acesso automatizado (HTTP 403) nesta pesquisa.",
+    "detalhes": "O arquivo oficial de resultados do TSE registra o número 22, a agremiação \"PARTIDO LIBERAL\" (sem coligação) e o vice Alfredo Gaspar de Mendonça Neto (PL). A data do protocolo (13/8/2026) vem da Gazeta do Povo. A página de divulgação de candidaturas do TSE recusou acesso automatizado (HTTP 403).",
     "data_inicio": "2026-08-13",
     "contestado": false,
     "fontes": [
@@ -971,6 +971,24 @@
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "O vice-presidente na chapa de Flávio é Alfredo Gaspar (PL), ex-promotor de justiça de Alagoas, que se tornou deputado federal pela primeira vez em 2023."
+      },
+      {
+        "titulo": "Resultado oficial — Presidente, 1º turno, Brasil (arquivo de divulgação do TSE)",
+        "veiculo": "TSE",
+        "url": "https://resultados.tse.jus.br/oficial/ele2026/6257/dados/br/br-c0001-e006257-u.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "{ \"n\" : \"22\", \"sqcand\" : \"280002551544\", \"nm\" : \"FLAVIO NANTES BOLSONARO\""
+      },
+      {
+        "titulo": "Resultado oficial — Presidente, 1º turno, Brasil (arquivo de divulgação do TSE)",
+        "veiculo": "TSE",
+        "url": "https://resultados.tse.jus.br/oficial/ele2026/6257/dados/br/br-c0001-e006257-u.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "{ \"tp\" : \"v\", \"sqcand\" : \"280002551543\", \"nm\" : \"ALFREDO GASPAR DE MENDONÇA NETO\", \"nmu\" : \"ALFREDO GASPAR\", \"sgp\" : \"PL\" }"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1015,11 +1033,29 @@
     "categoria": "eleicao_2026",
     "tema": "instituicoes",
     "titulo": "Primeiro lugar no 1º turno de 2026, com 47,03% dos votos válidos",
-    "resumo": "No 1º turno, em 4 de outubro de 2026, Flávio Bolsonaro (PL) obteve 47,03% dos votos válidos (cerca de 56,1 milhões de votos) e ficou em primeiro lugar. Lula (PT) teve 45,16%. Os dois disputam o 2º turno em 25 de outubro.",
-    "detalhes": "Totais divulgados: 56.103.033 votos com 99,99% das urnas (Agência Brasil, 4/10, 23h21) e 56.104.503 votos na apuração encerrada (CartaCapital, 5/10). O portal do TSE recusou acesso automatizado (HTTP 403) nesta pesquisa.",
+    "resumo": "No 1º turno, em 4 de outubro de 2026, Flávio Bolsonaro (PL) obteve 56.104.503 votos (47,03% dos válidos) e ficou em primeiro lugar, com 100% das seções totalizadas pelo TSE. Lula (PT) teve 45,16%. Os dois disputam o 2º turno em 25 de outubro.",
+    "detalhes": "Totais oficiais do arquivo de divulgação do TSE (atualizado em 5/10/2026, 12h51): 499.248 seções totalizadas (100%); Flávio Bolsonaro 56.104.503 votos (47,03%); Lula 53.879.538 votos (45,16%). A Agência Brasil (4/10, com 99,99% das urnas) informou 56.103.033 votos para Flávio.",
     "data_inicio": "2026-10-04",
     "contestado": false,
     "fontes": [
+      {
+        "titulo": "Resultado oficial — Presidente, 1º turno, Brasil (arquivo de divulgação do TSE)",
+        "veiculo": "TSE",
+        "url": "https://resultados.tse.jus.br/oficial/ele2026/6257/dados/br/br-c0001-e006257-u.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"nm\" : \"FLAVIO NANTES BOLSONARO\", \"nmu\" : \"FLAVIO BOLSONARO\", \"dt\" : \"30/04/1981\", \"dvt\" : \"Válido\", \"seq\" : \"1\", \"e\" : \"s\", \"st\" : \"2º turno\", \"vap\" : \"56104503\", \"pvap\" : \"47,03\""
+      },
+      {
+        "titulo": "Resultado oficial — Presidente, 1º turno, Brasil (arquivo de divulgação do TSE)",
+        "veiculo": "TSE",
+        "url": "https://resultados.tse.jus.br/oficial/ele2026/6257/dados/br/br-c0001-e006257-u.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "{ \"ts\" : \"499248\", \"st\" : \"499248\", \"pst\" : \"100,00\""
+      },
       {
         "titulo": "Flávio e Lula disputarão 2º turno para presidente da República",
         "veiculo": "Agência Brasil",
@@ -1944,7 +1980,7 @@
     "tema": "tributacao",
     "titulo": "Anunciou voto favorável à isenção do IR, com críticas ao texto",
     "resumo": "Na discussão do PL 1.087/2025 (redução do IR e tributação mínima de altas rendas), em 5 de novembro de 2025, Flávio Bolsonaro disse que votaria a favor por ser compromisso de campanha de Jair Bolsonaro, mas que \"o texto não seria esse\" e criticou a taxação de altas rendas.",
-    "detalhes": "A votação do PL 1.087/2025 não consta da lista de votações nominais do senador nos Dados Abertos do Senado.",
+    "detalhes": "O registro da sessão de 5/11/2025 informa a aprovação do projeto sem menção a votação nominal, e a consulta de votações nominais do Senado para a matéria (votacao?codigoMateria=170775) retornou lista vazia em 7/10/2026. Por isso não há voto individual de Flávio registrado. O projeto virou a Lei 15.270/2025.",
     "data_inicio": "2025-11-05",
     "contestado": false,
     "fontes": [
@@ -1956,6 +1992,15 @@
         "data_publicacao": "2025-11-05",
         "data_acesso": "2026-10-07",
         "trecho": "é óbvio que o nosso voto vai ser a favor desse projeto, até porque também era um compromisso de campanha do Presidente Bolsonaro. Mas, certamente, o texto não seria esse"
+      },
+      {
+        "titulo": "PL 1087/2025 — Dados Abertos do Senado (processo 8926350)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8926350",
+        "tipo": "primaria",
+        "data_publicacao": "2025-11-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "Aprovado o Projeto e as Emendas n°s 136 a 140, de redação, nos termos dos Pareceres."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2236,11 +2281,38 @@
     "tema": "seguranca",
     "titulo": "Homenageou na Alerj o PM Adriano da Nóbrega em 2003 e 2005",
     "resumo": "Como deputado estadual, Flávio Bolsonaro apresentou moção de louvor ao PM Adriano da Nóbrega em 2003 e, em 2005, com o policial preso por suspeita de homicídio, propôs a Medalha Tiradentes a ele. Nóbrega foi depois acusado pelo MP de chefiar milícia. Flávio disse que o PM \"sofria uma injustiça\".",
-    "detalhes": "Fonte única de origem (Estadão), republicada por Exame e Jornal do Brasil. Os aspectos judiciais envolvendo Adriano da Nóbrega e o gabinete de Flávio na Alerj são tratados na trilha jurídica (T4).",
+    "detalhes": "Fontes primárias da Alerj: Moção 2.650/2003 (24/10/2003) e Projeto de Resolução 1.067/2005 (15/6/2005), aprovado em plenário em agosto de 2005 e convertido na Resolução 931/2005 (datas da tramitação no formato mês/dia no sistema da Alerj). A prisão de Nóbrega em 2005 e a declaração de Flávio vêm do Estadão (republicado por Exame e Jornal do Brasil). Os aspectos judiciais envolvendo Adriano da Nóbrega e o gabinete de Flávio na Alerj são tratados na trilha jurídica.",
     "data_inicio": "2003-10",
     "data_fim": "2005-08",
     "contestado": false,
     "fontes": [
+      {
+        "titulo": "MOÇÃO Nº 2650/2003 — De louvor ao 1º Tenente PM Adriano Magalhães da Nóbrega",
+        "veiculo": "Alerj",
+        "url": "https://alerjln1.alerj.rj.gov.br/scpro0307.nsf/0c5bf5cde95601f903256caa0023131b/7c5e3718a895341783256dc9004b6f49?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2003-10-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "MOÇÃO Nº 2650/2003 EMENTA: DE LOUVOR AO 1º TENENTE PM ADRIANO MAGALHÃES DA NÓBREGA, DA POLÍCIA MILITAR DO ESTADO DO RIO DE JANEIRO, PELOS INÚMEROS SERVIÇOS PRESTADOS À SOCIEDADE. Autor(es): Deputado FLÁVIO BOLSONARO"
+      },
+      {
+        "titulo": "PROJETO DE RESOLUÇÃO Nº 1067/2005 — Concede a Medalha Tiradentes ao 1º Ten PM Adriano Magalhães da Nóbrega",
+        "veiculo": "Alerj",
+        "url": "https://alerjln1.alerj.rj.gov.br/scpro0307.nsf/9665df2600e114f703256caa00231316/66ed6d7f6f4d035583257021004902c3?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2005-06-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "PROJETO DE RESOLUÇÃO Nº 1067/2005 EMENTA: CONCEDE A MEDALHA TIRADENTES E RESPECTIVO DIPLOMA AO 1º TEN PM ADRIANO MAGALHÃES DA NÓBREGA. Autor(es): Deputado FLÁVIO BOLSONARO"
+      },
+      {
+        "titulo": "PROJETO DE RESOLUÇÃO Nº 1067/2005 — tramitação",
+        "veiculo": "Alerj",
+        "url": "https://alerjln1.alerj.rj.gov.br/scpro0307.nsf/9665df2600e114f703256caa00231316/66ed6d7f6f4d035583257021004902c3?OpenDocument",
+        "tipo": "primaria",
+        "data_publicacao": "2005-09-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Votação => 20050501067 => Proposição => Aprovado (a) (s) 08/24/2005 Arquivo => 20050501067 09/20/2005 Resultado Final => 20050501067 => Resolução 931/2005"
+      },
       {
         "titulo": "Ex-PM estava preso quando recebeu homenagem de Flávio Bolsonaro",
         "veiculo": "Exame (Estadão Conteúdo)",
@@ -2415,6 +2487,260 @@
         "data_publicacao": "2026-07-15",
         "data_acesso": "2026-10-07",
         "trecho": "Na semana passada, Flávio participou de uma audiência organizada pelo USTR"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-relator-mpv-983-2020-assinaturas-eletronicas",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "instituicoes",
+    "titulo": "Relator no Senado da MP que virou a Lei 14.063/2020",
+    "resumo": "Flávio Bolsonaro foi relator no Plenário do Senado da Medida Provisória 983/2020, sobre assinaturas eletrônicas em comunicações com entes públicos e em questões de saúde. O Senado aprovou o projeto de lei de conversão em 1º de setembro de 2020, e o texto virou a Lei 14.063, de 23 de setembro de 2020, com veto parcial.",
+    "data_inicio": "2020-09-23",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Relatorias do senador Flávio Bolsonaro — Dados Abertos do Senado (processo/relatoria)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/relatoria?codigoParlamentar=5894",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"identificacaoProcesso\":\"MPV 983/2020\",\"nomeColegiado\":\"Plenário do Senado Federal\",\"nomeCompleto\":\"Flávio Nantes Bolsonaro\""
+      },
+      {
+        "titulo": "MPV 983/2020 — Dados Abertos do Senado (processo 7926977)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/7926977",
+        "tipo": "primaria",
+        "data_publicacao": "2020-09-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"descricao\":\"Lei nº 14.063 de 23/09/2020\""
+      },
+      {
+        "titulo": "MPV 983/2020 — Dados Abertos do Senado (processo 7926977)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/7926977",
+        "tipo": "primaria",
+        "data_publicacao": "2020-09-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"deliberacao\":{\"data\":\"2020-09-01\",\"siglaTipo\":\"APROVADO_PLV\",\"tipoDeliberacao\":\"Aprovada na forma de Projeto de Lei de Conversão\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-relator-pl-548-2019-assembleias-virtuais",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "titulo": "Relator no Senado da lei sobre assembleias virtuais de condomínios",
+    "resumo": "Flávio Bolsonaro relatou no Plenário do Senado o substitutivo da Câmara ao PL 548/2019, que permite assembleias e reuniões virtuais de condomínios e de pessoas jurídicas e trata de restrições sanitárias em condomínios na pandemia. Aprovado em 15 de fevereiro de 2022, o texto virou a Lei 14.309, de 8 de março de 2022.",
+    "data_inicio": "2022-03-08",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Relatorias do senador Flávio Bolsonaro — Dados Abertos do Senado (processo/relatoria)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/relatoria?codigoParlamentar=5894",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"identificacaoProcesso\":\"PL 548/2019 (Substitutivo-CD)\",\"nomeColegiado\":\"Plenário do Senado Federal\",\"nomeCompleto\":\"Flávio Nantes Bolsonaro\""
+      },
+      {
+        "titulo": "PL 548/2019 (Substitutivo-CD) — Dados Abertos do Senado (processo 8124373)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8124373",
+        "tipo": "primaria",
+        "data_publicacao": "2022-03-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"descricao\":\"Lei nº 14.309 de 08/03/2022\""
+      },
+      {
+        "titulo": "PL 548/2019 (Substitutivo-CD) — Dados Abertos do Senado (processo 8124373)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8124373",
+        "tipo": "primaria",
+        "data_publicacao": "2022-02-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"deliberacao\":{\"data\":\"2022-02-15\",\"siglaTipo\":\"APROVADA_PARCIALMENTE\",\"tipoDeliberacao\":\"Aprovada parcialmente pelo Plenário\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-relator-mpv-1108-2022-auxilio-alimentacao",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "trabalho",
+    "titulo": "Relator no Senado da MP do auxílio-alimentação (Lei 14.442/2022)",
+    "resumo": "Flávio Bolsonaro foi relator no Plenário do Senado da Medida Provisória 1.108/2022, que trata do pagamento do auxílio-alimentação e altera a Consolidação das Leis do Trabalho. O Senado aprovou o projeto de lei de conversão em 3 de agosto de 2022, e o texto virou a Lei 14.442, de 2 de setembro de 2022, com veto parcial.",
+    "data_inicio": "2022-09-02",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Relatorias do senador Flávio Bolsonaro — Dados Abertos do Senado (processo/relatoria)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/relatoria?codigoParlamentar=5894",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"identificacaoProcesso\":\"MPV 1108/2022\",\"nomeColegiado\":\"Plenário do Senado Federal\",\"nomeCompleto\":\"Flávio Nantes Bolsonaro\""
+      },
+      {
+        "titulo": "MPV 1108/2022 — Dados Abertos do Senado (processo 8231544)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8231544",
+        "tipo": "primaria",
+        "data_publicacao": "2022-09-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"descricao\":\"Lei nº 14.442 de 02/09/2022\""
+      },
+      {
+        "titulo": "MPV 1108/2022 — Dados Abertos do Senado (processo 8231544)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8231544",
+        "tipo": "primaria",
+        "data_publicacao": "2022-08-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"deliberacao\":{\"data\":\"2022-08-03\",\"siglaTipo\":\"APROVADO_PLV\",\"tipoDeliberacao\":\"Aprovada na forma de Projeto de Lei de Conversão\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-financiamento-brb-mansao-brasilia",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "controversia",
+    "tema": "instituicoes",
+    "titulo": "PF apura financiamento do BRB para mansão de Flávio em Brasília",
+    "resumo": "Em 2021, Flávio Bolsonaro comprou casa de cerca de R$ 6 milhões em Brasília, com R$ 3,1 milhões financiados pelo BRB a 3,71% ao ano, abaixo da média de cerca de 4,85% citada pela imprensa. Em outubro de 2026, veículos informaram que a PF apura a operação no inquérito BRB/Banco Master. Flávio afirmou à época ter renda para pagar o financiamento.",
+    "detalhes": "Em 2021, o MPDFT abriu procedimento sobre as condições do empréstimo; o desfecho não foi localizado. As reportagens de outubro de 2026 não informam se Flávio foi formalmente incluído como investigado nessa frente; por isso o tema não consta como caso jurídico. Segundo as reportagens, a dívida foi quitada cerca de três anos após a compra.",
+    "data_inicio": "2021",
+    "contestado": true,
+    "versoes_conflitantes": "Segundo o Estadão Conteúdo, investigadores analisam a diferença de taxa como possível indicativo de favorecimento [fonte 0]. Flávio Bolsonaro afirmou, quando o caso veio a público, que tinha renda mensal de R$ 56 mil e condições de arcar com o compromisso, e disse que a transação foi legal [fonte 3].",
+    "fontes": [
+      {
+        "titulo": "PF apura condições de financiamento do BRB a Flávio Bolsonaro para mansão de R$ 6 milhões",
+        "veiculo": "Diario de Pernambuco (Estadão Conteúdo)",
+        "url": "https://www.diariodepernambuco.com.br/politica/2026/10/11725606-pf-apura-condicoes-de-financiamento-do-brb-a-flavio-bolsonaro-para-mansao-de-rs-6-milhoes.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "O financiamento, com taxa de juros abaixo da média praticada pelo próprio banco na época, integra o inquérito que apura a relação entre o BRB e o Banco Master, do ex-banqueiro Daniel Vorcaro."
+      },
+      {
+        "titulo": "PF investiga financiamento do BRB a Flávio Bolsonaro para compra de mansão de R$ 6 milhões",
+        "veiculo": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/politica/pf-investiga-financiamento-do-brb-a-flavio-bolsonaro-para-compra-de-mansao-de-r-6-milhoes/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Polícia Federal investiga as condições de um financiamento de 3,1 milhões de reais concedido pelo Banco de Brasília (BRB) ao senador e candidato à Presidência Flávio Bolsonaro (PL) para a compra de uma mansão de 6 milhões de reais em Brasília."
+      },
+      {
+        "titulo": "PF investiga empréstimo de R$ 3,1 milhões do BRB a Flávio Bolsonaro para compra de mansão, diz revista",
+        "veiculo": "Terra",
+        "url": "https://www.terra.com.br/noticias/brasil/politica/pf-investiga-emprestimo-de-r-31-milhoes-do-brb-a-flavio-bolsonaro-para-compra-de-mansao-diz-revista,b6dd5bc379d8314996ebdcb78567e0204w27bu4e.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Naquele ano, o Ministério Público do Distrito Federal e Territórios abriu procedimento para apurar se o empréstimo havia sido concedido dentro das condições normais oferecidas pelo BRB."
+      },
+      {
+        "titulo": "PF investiga financiamento de mansão de Flávio Bolsonaro em Brasília",
+        "veiculo": "Jornal do Brasil",
+        "url": "https://www.jb.com.br/brasil/policia/2026/10/1061098-pf-investiga-financiamento-de-mansao-de-flavio-bolsonaro-em-brasilia.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Quando o caso veio a público, Flávio Bolsonaro afirmou que tinha renda mensal de R$ 56 mil, incluindo o salário no Senado e outras fontes de renda, e sustentou que teria condições de arcar com o compromisso financeiro."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-plp-150-2021-lgbt-encarcerados",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "costumes",
+    "titulo": "Votou Sim em projeto de proteção à população LGBT+ encarcerada",
+    "resumo": "Em 22 de maio de 2024, Flávio Bolsonaro (PL-RJ) votou Sim no PLP 150/2021, que altera a lei do Fundo Penitenciário para instituir mecanismos de proteção à população LGBT+ encarcerada. O Senado aprovou o projeto; a lista nominal registra 62 votos Sim e 2 Não. Em dezembro de 2023, ele foi relator ad hoc da matéria na CSP.",
+    "detalhes": "Votação: \"Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.\" Na CSP (12/12/2023), Flávio foi designado relator ad hoc e a comissão aprovou o relatório favorável ao projeto. Autor do projeto: senador Fabiano Contarato.",
+    "data_inicio": "2024-05-22",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PLP 150/2021 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=150077",
+        "tipo": "primaria",
+        "data_publicacao": "2024-05-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações nominais — PLP 150/2021 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=150077",
+        "tipo": "primaria",
+        "data_publicacao": "2024-05-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"descricaoVotacao\":\"Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.\""
+      },
+      {
+        "titulo": "Relatorias do senador Flávio Bolsonaro — Dados Abertos do Senado (processo/relatoria)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/relatoria?codigoParlamentar=5894",
+        "tipo": "primaria",
+        "data_publicacao": "2023-12-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"identificacaoProcesso\":\"PLP 150/2021\",\"nomeColegiado\":\"Comissão de Segurança Pública\",\"nomeCompleto\":\"Flávio Nantes Bolsonaro\""
+      },
+      {
+        "titulo": "PLP 150/2021 — Dados Abertos do Senado (processo 8147236)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8147236",
+        "tipo": "primaria",
+        "data_publicacao": "2023-12-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "a Comissão aprova o relatório, que passa a constituir o parecer, favorável ao Projeto de Lei Complementar nº 150 de 2021"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-urgencia-pl-2234-2022-jogos",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "costumes",
+    "titulo": "Votou Não à urgência do projeto sobre jogos e apostas",
+    "resumo": "Em 17 de dezembro de 2025, Flávio Bolsonaro (PL-RJ) votou Não ao requerimento de urgência para o PL 2.234/2022, que dispõe sobre a exploração de jogos e apostas em todo o território nacional. O requerimento foi rejeitado; a lista nominal registra 28 votos Sim e 36 Não.",
+    "data_inicio": "2025-12-17",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PL 2234/2022 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=154401",
+        "tipo": "primaria",
+        "data_publicacao": "2025-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações nominais — PL 2234/2022 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=154401",
+        "tipo": "primaria",
+        "data_publicacao": "2025-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"descricaoVotacao\":\"Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.\""
       }
     ],
     "verificado_em": "2026-10-07"

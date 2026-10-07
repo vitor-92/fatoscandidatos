@@ -1,0 +1,140 @@
+[
+  {
+    "id": "boom-commodities",
+    "rotulo": "Boom de commodities",
+    "inicio": "2003",
+    "fim": "2011",
+    "descricao": "Alta prolongada dos preços internacionais de commodities. Segundo estudo da ONU (DESA), os preços reais de energia e metais mais que dobraram entre 2003 e 2008; após a queda na crise, voltaram a subir. O recorte 2003–2011 é uma convenção de análise, não uma datação oficial.",
+    "fonte": {
+      "titulo": "Super-cycles of commodity prices since the mid-nineteenth century (DESA Working Paper nº 110)",
+      "veiculo": "ONU – Departamento de Assuntos Econômicos e Sociais (DESA)",
+      "url": "https://www.un.org/esa/desa/papers/2012/wp110_2012.pdf",
+      "tipo": "primaria",
+      "data_publicacao": "2012-02",
+      "data_acesso": "2026-10-07",
+      "trecho": "The recent global economic crisis was preceded by a commodity price boom that was unprecedented in its magnitude and duration. The real prices of energy and metals more than doubled in five years from 2003 to 2008, while the real price of food commodities increased 75 percent."
+    }
+  },
+  {
+    "id": "crise-financeira-global",
+    "rotulo": "Crise financeira global",
+    "inicio": "2008-10",
+    "fim": "2009-03",
+    "descricao": "Crise financeira internacional de 2008–2009. No Brasil, o Comitê de Datação de Ciclos Econômicos (CODACE/FGV IBRE) datou uma recessão de dois trimestres: 4º trimestre de 2008 e 1º trimestre de 2009, com queda de 3,8% do PIB.",
+    "fonte": {
+      "titulo": "Comunicado de Identificação de Fim de Recessão – Dez/09",
+      "veiculo": "FGV IBRE – CODACE",
+      "url": "https://portalibre.fgv.br/sites/default/files/2020-03/comite-de-data_o-de-ciclos-econ_micos-ibre-fgv-28.12.09.pdf",
+      "tipo": "primaria",
+      "data_publicacao": "2009-12-28",
+      "data_acesso": "2026-10-07",
+      "trecho": "Embora tenha durado apenas dois trimestres (quarto de 2008 e primeiro de 2009), a recessão finda no primeiro trimestre de 2009 foi marcada por uma intensa diminuição do nível de atividade econômica."
+    }
+  },
+  {
+    "id": "recessao-2014-2016",
+    "rotulo": "Recessão brasileira 2014–2016",
+    "inicio": "2014-04",
+    "fim": "2016-12",
+    "descricao": "Recessão de 11 trimestres, do 2º trimestre de 2014 ao 4º trimestre de 2016, segundo o CODACE/FGV IBRE, com perda acumulada de 8,6% do PIB.",
+    "fonte": {
+      "titulo": "Comunicado de Datação de Ciclos Mensais Brasileiros – Out/2017",
+      "veiculo": "FGV IBRE – CODACE",
+      "url": "https://portalibre.fgv.br/sites/default/files/2020-03/comite-de-data_o-de-ciclos-econ_micos-comunicado-de-30_10_2017-_1_.pdf",
+      "tipo": "primaria",
+      "data_publicacao": "2017-10-30",
+      "data_acesso": "2026-10-07",
+      "trecho": "O vale representa o fim de uma recessão que durou 11 trimestres — entre o segundo trimestre de 2014 e o quarto de 2016 — e a entrada do país em um período de expansão a partir do primeiro trimestre de 2017."
+    }
+  },
+  {
+    "id": "crise-hidrica-2014-2015",
+    "rotulo": "Crise hídrica no Sudeste",
+    "inicio": "2014",
+    "fim": "2015",
+    "descricao": "Seca iniciada em 2012, com auge em 2014, reduziu o armazenamento de reservatórios de abastecimento de grandes centros urbanos do Sudeste, com destaque para São Paulo, segundo a Agência Nacional de Águas (ANA).",
+    "fonte": {
+      "titulo": "Conjuntura dos Recursos Hídricos no Brasil 2022 – Informe Anual",
+      "veiculo": "ANA – Agência Nacional de Águas e Saneamento Básico",
+      "url": "https://www.snirh.gov.br/portal/centrais-de-conteudos/conjuntura-dos-recursos-hidricos/ConjunturaInforme_2022_PDF_Final_RevDIREC.pdf",
+      "tipo": "primaria",
+      "data_acesso": "2026-10-07",
+      "trecho": "A seca de 2013/2014, por sua vez, causou uma grave crise hídrica impactando os reservatórios de abastecimento de alguns grandes centros urbanos da Região Sudeste, com destaque para São Paulo. A seca teve início em 2012 e seu auge de gravidade ocorreu em 2014."
+    }
+  },
+  {
+    "id": "pandemia-covid-19",
+    "rotulo": "Pandemia de Covid-19",
+    "inicio": "2020-01-30",
+    "fim": "2023-05-05",
+    "descricao": "A OMS declarou emergência de saúde pública de importância internacional em 30 de janeiro de 2020, caracterizou a Covid-19 como pandemia em 11 de março de 2020 e declarou o fim da emergência em 5 de maio de 2023.",
+    "fonte": {
+      "titulo": "Histórico da emergência internacional de COVID-19",
+      "veiculo": "OPAS/OMS",
+      "url": "https://www.paho.org/pt/covid19/historico-da-pandemia-covid-19",
+      "tipo": "primaria",
+      "data_acesso": "2026-10-07",
+      "trecho": "Em 11 de março de 2020, a COVID-19 foi caracterizada pela OMS como uma pandemia , devido à ampla distribuição geográfica da doença no mundo. Em 5 de maio de 2023, a OMS declarou o fim da Emergência de Saúde Pública de Importância Internacional (ESPII) referente à COVID-19."
+    }
+  },
+  {
+    "id": "crise-hidrica-2021",
+    "rotulo": "Crise hídrica de 2021",
+    "inicio": "2021",
+    "fim": "2021",
+    "descricao": "Baixo armazenamento dos reservatórios da bacia do Paraná em 2021, segundo a Agência Nacional de Águas e Saneamento Básico (ANA).",
+    "fonte": {
+      "titulo": "Conjuntura dos Recursos Hídricos no Brasil 2022 – Informe Anual",
+      "veiculo": "ANA – Agência Nacional de Águas e Saneamento Básico",
+      "url": "https://www.snirh.gov.br/portal/centrais-de-conteudos/conjuntura-dos-recursos-hidricos/ConjunturaInforme_2022_PDF_Final_RevDIREC.pdf",
+      "tipo": "primaria",
+      "data_acesso": "2026-10-07",
+      "trecho": "Destaca-se, no ano de 2021, a crise hídrica enfrentada pela bacia do Paraná, expressa, principalmente, pela situação verificada no armazenamento de seus reservatórios."
+    }
+  },
+  {
+    "id": "guerra-ucrania",
+    "rotulo": "Guerra na Ucrânia",
+    "inicio": "2022-02-24",
+    "descricao": "Invasão da Ucrânia pela Rússia a partir de 24 de fevereiro de 2022. A Assembleia Geral da ONU condenou a declaração russa de \"operação militar especial\" (Resolução ES-11/1).",
+    "fonte": {
+      "titulo": "Resolução A/RES/ES-11/1 – Aggression against Ukraine",
+      "veiculo": "ONU – Assembleia Geral",
+      "url": "https://documents.un.org/doc/undoc/gen/n22/293/36/pdf/n2229336.pdf",
+      "tipo": "primaria",
+      "data_publicacao": "2022-03-02",
+      "data_acesso": "2026-10-07",
+      "trecho": "Condemning the 24 February 2022 declaration by the Russian Federation of a “special military operation” in Ukraine"
+    }
+  },
+  {
+    "id": "enchentes-rs-2024",
+    "rotulo": "Enchentes no Rio Grande do Sul",
+    "inicio": "2024-05",
+    "descricao": "Eventos climáticos extremos no Rio Grande do Sul. O Congresso reconheceu estado de calamidade pública em parte do território nacional pelo Decreto Legislativo nº 36, de 7 de maio de 2024.",
+    "fonte": {
+      "titulo": "Decreto Legislativo nº 36 de 07/05/2024",
+      "veiculo": "Senado Federal – Legislação Federal",
+      "url": "https://legis.senado.leg.br/norma/38454538",
+      "tipo": "primaria",
+      "data_publicacao": "2024-05-07",
+      "data_acesso": "2026-10-07",
+      "trecho": "Lei de Responsabilidade Fiscal), a ocorrência do estado de calamidade pública em parte do território nacional, para atendimento às consequências derivadas de eventos climáticos no Estado do Rio Grande do Sul."
+    }
+  },
+  {
+    "id": "tarifas-eua-2025",
+    "rotulo": "Tarifas dos EUA sobre produtos brasileiros",
+    "inicio": "2025-08",
+    "descricao": "A Ordem Executiva 14323, de 30 de julho de 2025, impôs tarifa adicional de 40% sobre produtos do Brasil, em vigor sete dias após a assinatura, com exceções listadas em anexo.",
+    "fonte": {
+      "titulo": "Addressing Threats to the United States by the Government of Brazil (Executive Order 14323)",
+      "veiculo": "Casa Branca (The White House)",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/07/addressing-threats-to-the-us/",
+      "tipo": "primaria",
+      "data_publicacao": "2025-07-30",
+      "data_acesso": "2026-10-07",
+      "trecho": "Articles of Brazil imported into the customs territory of the United States shall be, consistent with law, subject to an additional ad valorem rate of duty of 40 percent."
+    }
+  }
+]

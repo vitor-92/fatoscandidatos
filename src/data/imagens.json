@@ -1,0 +1,20 @@
+[
+  {
+    "candidato": "flavio",
+    "arquivo": "/img/candidatos/flavio.jpg",
+    "autor": "Agência Senado",
+    "licenca": "Uso livre com atribuição (política de uso da Agência Senado: reprodução livre, sem descaracterização, com citação da Agência Senado e do autor)",
+    "url_licenca": "https://www12.senado.leg.br/noticias/politica-de-uso",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:Foto_oficial_do_senador_Fl%C3%A1vio_Bolsonaro_(v._AgSen)_(3x4).jpg",
+    "descricao": "Foto oficial do senador Flávio Bolsonaro (Senado Federal, 1º/02/2019), recorte 3x4 publicado no Wikimedia Commons; redimensionada para 800 px de largura. Crédito: Agência Senado."
+  },
+  {
+    "candidato": "lula",
+    "arquivo": "/img/candidatos/lula.jpg",
+    "autor": "Ricardo Stuckert/PR (Palácio do Planalto)",
+    "licenca": "CC BY 2.0",
+    "url_licenca": "https://creativecommons.org/licenses/by/2.0/",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:Foto_oficial_do_Presidente_da_Rep%C3%BAblica_Luiz_In%C3%A1cio_Lula_da_Silva_(3x4).jpg",
+    "descricao": "Retrato oficial do presidente Luiz Inácio Lula da Silva (Palácio do Planalto, fevereiro de 2023), recorte 3x4 publicado no Wikimedia Commons a partir do Flickr do Palácio do Planalto; redimensionado para 800 px de largura. Crédito: Ricardo Stuckert/PR."
+  }
+]

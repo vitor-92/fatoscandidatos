@@ -113,7 +113,7 @@ Array; um objeto por pauta (20 pautas, briefing §13.3), com `tema_id` slug fixo
   "verificado_em": "2026-10-07"
 }
 ```
-- `tipo_evidencia`: `voto` | `ato_de_governo` | `declaracao` | `plano_de_governo`.
+- `tipo_evidencia`: `voto` | `ato_de_governo` | `proposicao` (projeto de lei de autoria) | `declaracao` | `plano_de_governo`.
 - Se não houver evidência para uma pauta: `posicao_resumo: "Sem posição pública documentada encontrada."` e `evidencias: []` (e registrar nas notas).
 
 ### PlanoGoverno (src/data/planos/flavio.json, src/data/planos/lula.json) — trilha T7

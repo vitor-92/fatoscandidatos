@@ -1,0 +1,307 @@
+{
+  "calendario": [
+    {
+      "data": "2026-07-20",
+      "evento": "Início do período de convenções partidárias para escolha de candidatos e deliberação sobre coligações (20 de julho a 5 de agosto).",
+      "fonte_idx": 7
+    },
+    {
+      "data": "2026-08-05",
+      "evento": "Fim do período de convenções partidárias.",
+      "fonte_idx": 7
+    },
+    {
+      "data": "2026-08-15",
+      "evento": "Prazo final para pedir à Justiça Eleitoral o registro de candidaturas (até 19h).",
+      "fonte_idx": 8
+    },
+    {
+      "data": "2026-08-16",
+      "evento": "Início da propaganda eleitoral (permitida após 15 de agosto).",
+      "fonte_idx": 9
+    },
+    {
+      "data": "2026-10-04",
+      "evento": "1º turno da eleição geral (primeiro domingo de outubro).",
+      "fonte_idx": 6
+    },
+    {
+      "data": "2026-10-05",
+      "evento": "Retomada da campanha para o 2º turno, 24 horas após o encerramento da votação.",
+      "fonte_idx": 13
+    },
+    {
+      "data": "2026-10-09",
+      "evento": "Início da propaganda eleitoral gratuita no rádio e na TV do 2º turno.",
+      "fonte_idx": 12
+    },
+    {
+      "data": "2026-10-23",
+      "evento": "Fim da propaganda eleitoral gratuita no rádio e na TV do 2º turno.",
+      "fonte_idx": 12
+    },
+    {
+      "data": "2026-10-25",
+      "evento": "2º turno da eleição presidencial (último domingo de outubro).",
+      "fonte_idx": 11
+    },
+    {
+      "data": "2027-01-05",
+      "evento": "Início do mandato presidencial (posse), em 5 de janeiro, regra da EC 111/2021 aplicada a partir das eleições de 2026.",
+      "fonte_idx": 14
+    }
+  ],
+  "chapas": [
+    {
+      "candidato": "flavio",
+      "nome_urna": "Flávio Bolsonaro",
+      "nome_completo": "Flávio Nantes Bolsonaro",
+      "numero": 22,
+      "partido": "PL",
+      "coligacao": "Partido isolado (sem coligação)",
+      "vice": "Alfredo Gaspar",
+      "vice_partido": "PL",
+      "fonte_idx": 3
+    },
+    {
+      "candidato": "lula",
+      "nome_urna": "Lula",
+      "nome_completo": "Luiz Inácio Lula da Silva",
+      "numero": 13,
+      "partido": "PT",
+      "coligacao": "Brasil Pronto pra Mais (PSB, PDT, Federação Brasil da Esperança – PT/PCdoB/PV, Federação PSOL Rede)",
+      "vice": "Geraldo Alckmin",
+      "vice_partido": "PSB",
+      "fonte_idx": 2
+    }
+  ],
+  "primeiro_turno": {
+    "data": "2026-10-04",
+    "resultados": [
+      {
+        "nome_urna": "Flávio Bolsonaro",
+        "candidato": "flavio",
+        "partido": "PL",
+        "votos": 56104503,
+        "percentual_validos": 47.03
+      },
+      {
+        "nome_urna": "Lula",
+        "candidato": "lula",
+        "partido": "PT",
+        "votos": 53879538,
+        "percentual_validos": 45.16
+      },
+      {
+        "nome_urna": "Escritor Augusto Cury",
+        "partido": "AVANTE",
+        "votos": 3448569,
+        "percentual_validos": 2.89
+      },
+      {
+        "nome_urna": "Renan Santos",
+        "partido": "MISSÃO",
+        "votos": 2675887,
+        "percentual_validos": 2.24
+      },
+      {
+        "nome_urna": "Ronaldo Caiado",
+        "partido": "PSD",
+        "votos": 2605148,
+        "percentual_validos": 2.18
+      },
+      {
+        "nome_urna": "Zema",
+        "partido": "NOVO",
+        "votos": 326488,
+        "percentual_validos": 0.27
+      },
+      {
+        "nome_urna": "Samara",
+        "partido": "UP",
+        "votos": 122911,
+        "percentual_validos": 0.1
+      },
+      {
+        "nome_urna": "Hertz Dias",
+        "partido": "PSTU",
+        "votos": 43103,
+        "percentual_validos": 0.04
+      },
+      {
+        "nome_urna": "Clariana Barão",
+        "partido": "DC",
+        "votos": 40043,
+        "percentual_validos": 0.03
+      },
+      {
+        "nome_urna": "Edmilson Costa",
+        "partido": "PCB",
+        "votos": 22693,
+        "percentual_validos": 0.02
+      },
+      {
+        "nome_urna": "Veterinário Wilson Grassi",
+        "partido": "DEMOCRATA",
+        "votos": 16881,
+        "percentual_validos": 0.01
+      },
+      {
+        "nome_urna": "Rui Costa Pimenta",
+        "partido": "PCO",
+        "votos": 15024,
+        "percentual_validos": 0.01
+      }
+    ],
+    "comparecimento": 125275835,
+    "abstencao": 33469244,
+    "votos_brancos": 2300798,
+    "votos_nulos": 3674249,
+    "fonte_idx": 0
+  },
+  "fontes": [
+    {
+      "titulo": "Resultado oficial do 1º turno para Presidente, Brasil (arquivo br-c0001-e006257-u.json, totalização finalizada)",
+      "veiculo": "TSE (resultados.tse.jus.br)",
+      "url": "https://resultados.tse.jus.br/oficial/ele2026/6257/dados/br/br-c0001-e006257-u.json",
+      "tipo": "primaria",
+      "data_publicacao": "2026-10-05",
+      "data_acesso": "2026-10-07",
+      "trecho": "\"c\" : \"125275835\", \"pc\" : \"78,92\", \"pcn\" : \"78,916358094\", \"a\" : \"33469244\", \"pa\" : \"21,08\", \"pan\" : \"21,083641906\""
+    },
+    {
+      "titulo": "Resultado oficial do 1º turno para Presidente, Brasil (arquivo br-c0001-e006257-u.json, totalização finalizada): votos brancos e nulos",
+      "veiculo": "TSE (resultados.tse.jus.br)",
+      "url": "https://resultados.tse.jus.br/oficial/ele2026/6257/dados/br/br-c0001-e006257-u.json",
+      "tipo": "primaria",
+      "data_publicacao": "2026-10-05",
+      "data_acesso": "2026-10-07",
+      "trecho": "\"vb\" : \"2300798\", \"pvb\" : \"1,84\", \"pvbn\" : \"1,836585643\", \"tvn\" : \"3674249\", \"ptvn\" : \"2,93\", \"ptvnn\" : \"2,932927168\", \"vn\" : \"3669003\", \"pvn\" : \"99,86\", \"pvnn\" : \"99,857222524\", \"vnt\" : \"5246\", \"pvnt\" : \"0,14\""
+    },
+    {
+      "titulo": "Candidatos 2026 (consulta_cand_2026_BR.csv): Luiz Inácio Lula da Silva, nº 13, agremiação",
+      "veiculo": "TSE (Portal de Dados Abertos)",
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
+      "tipo": "primaria",
+      "data_publicacao": "2026-10-05",
+      "data_acesso": "2026-10-07",
+      "trecho": "13;\"PT\";\"PARTIDO DOS TRABALHADORES\";101;\"FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL\";\"13-PT/65-PC do B/43-PV\";\"13-PT/65-PC do B/43-PV\";280001800617;\"BRASIL PRONTO PRA MAIS\";\"PSB / PDT / FEDERAÇÃO BRASIL DA ESPERANÇA - FE BRASIL (13-PT / 65-PC do B / 43-PV) / FEDERAÇÃO PSOL REDE (50-PSOL / 18-REDE)\""
+    },
+    {
+      "titulo": "Candidatos 2026 (consulta_cand_2026_BR.csv): Flávio Nantes Bolsonaro, nº 22, agremiação",
+      "veiculo": "TSE (Portal de Dados Abertos)",
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
+      "tipo": "primaria",
+      "data_publicacao": "2026-10-05",
+      "data_acesso": "2026-10-07",
+      "trecho": "\"PARTIDO ISOLADO\";22;\"PL\";\"PARTIDO LIBERAL\";-1;\"#NULO\";\"#NULO\";\"#NULO\";280001801177;\"PARTIDO ISOLADO\";\"PL\""
+    },
+    {
+      "titulo": "Candidatos 2026 (consulta_cand_2026_BR.csv): candidato a vice na chapa 13",
+      "veiculo": "TSE (Portal de Dados Abertos)",
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
+      "tipo": "primaria",
+      "data_publicacao": "2026-10-05",
+      "data_acesso": "2026-10-07",
+      "trecho": "\"VICE-PRESIDENTE\";280002542549;13;\"GERALDO JOSE RODRIGUES ALCKMIN FILHO\";\"GERALDO ALCKMIN\""
+    },
+    {
+      "titulo": "Candidatos 2026 (consulta_cand_2026_BR.csv): candidato a vice na chapa 22",
+      "veiculo": "TSE (Portal de Dados Abertos)",
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
+      "tipo": "primaria",
+      "data_publicacao": "2026-10-05",
+      "data_acesso": "2026-10-07",
+      "trecho": "\"VICE-PRESIDENTE\";280002551543;22;\"ALFREDO GASPAR DE MENDONÇA NETO\";\"ALFREDO GASPAR\""
+    },
+    {
+      "titulo": "Candidatos 2026 (consulta_cand_2026_BR.csv): data da eleição geral federal",
+      "veiculo": "TSE (Portal de Dados Abertos)",
+      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
+      "tipo": "primaria",
+      "data_publicacao": "2026-10-05",
+      "data_acesso": "2026-10-07",
+      "trecho": "6257;\"Eleição Geral Federal 2026\";\"04/10/2026\""
+    },
+    {
+      "titulo": "Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), art. 8º",
+      "veiculo": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm",
+      "tipo": "primaria",
+      "data_publicacao": "1997-09-30",
+      "data_acesso": "2026-10-07",
+      "trecho": "Art. 8 o A escolha dos candidatos pelos partidos e a deliberação sobre coligações deverão ser feitas no período de 20 de julho a 5 de agosto do ano em que se realizarem as eleições"
+    },
+    {
+      "titulo": "Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), art. 11",
+      "veiculo": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm",
+      "tipo": "primaria",
+      "data_publicacao": "1997-09-30",
+      "data_acesso": "2026-10-07",
+      "trecho": "Art. 11. Os partidos e coligações solicitarão à Justiça Eleitoral o registro de seus candidatos até as dezenove horas do dia 15 de agosto do ano em que se realizarem as eleições."
+    },
+    {
+      "titulo": "Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), art. 36",
+      "veiculo": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm",
+      "tipo": "primaria",
+      "data_publicacao": "1997-09-30",
+      "data_acesso": "2026-10-07",
+      "trecho": "Art. 36. A propaganda eleitoral somente é permitida após o dia 15 de agosto do ano da eleição."
+    },
+    {
+      "titulo": "Constituição da República Federativa do Brasil de 1988, art. 77",
+      "veiculo": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "tipo": "primaria",
+      "data_acesso": "2026-10-07",
+      "trecho": "Art. 77. A eleição do Presidente e do Vice-Presidente da República realizar-se-á, simultaneamente, noventa dias antes do término do mandato presidencial vigente."
+    },
+    {
+      "titulo": "Quando será o segundo turno das eleições? Veja a data",
+      "veiculo": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/quando-sera-o-segundo-turno-das-eleicoes-veja-data",
+      "tipo": "secundaria",
+      "data_publicacao": "2026-10-04",
+      "data_acesso": "2026-10-07",
+      "trecho": "Os candidatos Flávio Bolsonaro (PL) e Luiz Inácio Lula da Silva (PT) irão disputar o segundo turno da eleição para presidente da República. Com isso, os eleitores voltam às urnas para o segundo turno no dia 25 de outubro de 2026 (domingo)."
+    },
+    {
+      "titulo": "Campanha eleitoral para o segundo turno começa nesta segunda-feira",
+      "veiculo": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/campanha-eleitoral-para-o-segundo-turno-comeca-nesta-segunda-feira",
+      "tipo": "secundaria",
+      "data_publicacao": "2026-10-05",
+      "data_acesso": "2026-10-07",
+      "trecho": "A propaganda eleitoral gratuita no rádio e na televisão para o 2º turno das Eleições 2026 começa na sexta-feira (9) e vai até 23 de outubro."
+    },
+    {
+      "titulo": "Campanha eleitoral para o segundo turno começa nesta segunda-feira",
+      "veiculo": "Agência Brasil",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/campanha-eleitoral-para-o-segundo-turno-comeca-nesta-segunda-feira",
+      "tipo": "secundaria",
+      "data_publicacao": "2026-10-05",
+      "data_acesso": "2026-10-07",
+      "trecho": "Os candidatos que disputarão o segundo turno das eleições gerais à Presidência da República e aos governos estaduais e do Distrito Federal poderão retomar as campanhas eleitorais nesta segunda-feira (5) – 24 horas depois do encerramento das urnas"
+    },
+    {
+      "titulo": "Constituição Federal, art. 82 (redação dada pela Emenda Constitucional nº 111, de 2021)",
+      "veiculo": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "tipo": "primaria",
+      "data_acesso": "2026-10-07",
+      "trecho": "Art. 82. O mandato do Presidente da República é de 4 (quatro) anos e terá início em 5 de janeiro do ano seguinte ao de sua eleição."
+    },
+    {
+      "titulo": "Emenda Constitucional nº 111, de 28 de setembro de 2021, art. 5º",
+      "veiculo": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc111.htm",
+      "tipo": "primaria",
+      "data_publicacao": "2021-09-28",
+      "data_acesso": "2026-10-07",
+      "trecho": "Art. 5º As alterações efetuadas nos arts. 28 e 82 da Constituição Federal constantes do art. 1º desta Emenda Constitucional, relativas às datas de posse de Governadores, de Vice-Governadores, do Presidente e do Vice-Presidente da República, serão aplicadas somente a partir das eleições de 2026."
+    }
+  ],
+  "verificado_em": "2026-10-07"
+}

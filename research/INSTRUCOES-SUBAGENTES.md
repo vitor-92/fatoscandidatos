@@ -78,3 +78,56 @@ Data de hoje: **2026-10-07**. O 1º turno da eleição presidencial de 2026 ocor
 
 ## Resposta final ao agente principal
 Curta (≤ 200 palavras): nº de itens gravados, arquivos escritos, principais lacunas. Não repita o conteúdo dos arquivos.
+
+### GovernoFato (src/data/fatos/governos.json) — trilha T8
+```json
+{
+  "id": "bolsonaro-reforma-previdencia-2019",
+  "governo": "bolsonaro",
+  "area": "previdencia",
+  "tipo": "lei",
+  "titulo": "EC 103/2019 reformou a Previdência",
+  "resumo": "Até 60 palavras: o que foi feito, quando, instrumento legal.",
+  "resultado": "Resultado medido segundo a fonte (opcional; com número e ano), ou ausente.",
+  "critica": "Crítica/controvérsia documentada, atribuída (opcional).",
+  "data_inicio": "2019-11-12",
+  "contestado": false,
+  "fontes": [ ... ],
+  "verificado_em": "2026-10-07"
+}
+```
+- `governo`: `lula_1` | `lula_2` | `lula_3` | `bolsonaro`.
+- `tipo`: `lei` | `programa` | `politica` | `ato` | `evento` | `crise`.
+- `area`: mesmos valores de `tema` dos fatos.
+
+### Posicao (src/data/posicoes/flavio.json, src/data/posicoes/lula.json) — trilha T7
+Array; um objeto por pauta (20 pautas, briefing §13.3), com `tema_id` slug fixo:
+`economia-regra-fiscal`, `impostos-ir`, `estatais-privatizacoes`, `banco-central`, `salario-minimo-programas-sociais`, `trabalho-clt`, `seguranca-armas`, `drogas`, `aborto`, `meio-ambiente-amazonia`, `agro-marco-temporal`, `educacao`, `saude-sus`, `politica-externa`, `stf-instituicoes`, `anistia-8-de-janeiro`, `reforma-politica-voto`, `lgbtqia-costumes`, `redes-sociais-big-techs`, `previdencia`.
+```json
+{
+  "tema_id": "banco-central",
+  "tema": "Autonomia do Banco Central",
+  "candidato": "flavio",
+  "posicao_resumo": "≤ 50 palavras, neutro, baseado só nas evidências.",
+  "evidencias": [ { "titulo": "...", "veiculo": "Senado Federal", "url": "https://...", "tipo": "primaria", "tipo_evidencia": "voto", "data_publicacao": "2021-02-03", "data_acesso": "2026-10-07", "trecho": "..." } ],
+  "verificado_em": "2026-10-07"
+}
+```
+- `tipo_evidencia`: `voto` | `ato_de_governo` | `declaracao` | `plano_de_governo`.
+- Se não houver evidência para uma pauta: `posicao_resumo: "Sem posição pública documentada encontrada."` e `evidencias: []` (e registrar nas notas).
+
+### PlanoGoverno (src/data/planos/flavio.json, src/data/planos/lula.json) — trilha T7
+Objeto (não array):
+```json
+{
+  "candidato": "lula",
+  "titulo_documento": "Título exato do PDF",
+  "url_pdf_tse": "https://...",
+  "url_pagina_tse": "https://divulgacandcontas.tse.jus.br/...",
+  "arquivo_local": "research/raw/plano-lula-2026.pdf",
+  "paginas": 42,
+  "temas": [ { "tema_id": "economia-regra-fiscal", "tema": "Economia e regra fiscal", "propostas": [ { "texto": "citação literal do PDF", "pagina": 12 } ] } ],
+  "verificado_em": "2026-10-07"
+}
+```
+Use os mesmos `tema_id` das posições quando o plano tratar do tema; temas extras com slug próprio.

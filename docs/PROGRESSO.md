@@ -3,10 +3,10 @@ Formato: `- [ ] ID — tarefa`; ao concluir: `- [x] ID — tarefa (AAAA-MM-DD HH
 
 ## Fase 0 — Infra e skills
 - [x] F0.1 gitignore, README mínimo, DECISOES, LACUNAS, PROGRESSO (2026-10-07 04:52)
-- [ ] F0.2 skills: fontes-primarias-br, checagem-fatos, dados-economicos-br, analise-comparativa-governos, redacao-editorial, design-sistema-site, dataviz-eleitoral, qa-deploy-railway
-- [ ] F0.3 scaffold Astro + deps + estrutura + scripts npm
-- [ ] F0.4 server.mjs, railway.json, Dockerfile, teste local com PORT
-- [ ] F0.5 layout base, home provisória, 404, robots, sitemap
+- [x] F0.2 skills: fontes-primarias-br, checagem-fatos, dados-economicos-br, analise-comparativa-governos, redacao-editorial, design-sistema-site, dataviz-eleitoral, qa-deploy-railway (2026-10-07 05:00)
+- [x] F0.3 scaffold Astro + deps + estrutura + scripts npm (2026-10-07 05:04)
+- [x] F0.4 server.mjs, railway.json, Dockerfile, teste local com PORT (2026-10-07 05:05)
+- [x] F0.5 layout base, home provisória, 404, robots, sitemap (2026-10-07 05:05)
 
 ## Fase 1 — Pesquisa
 - [ ] T1 Lula trajetória (>= 40)

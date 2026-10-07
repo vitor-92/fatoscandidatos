@@ -11,13 +11,16 @@ interface Props {
   crumbs?: Crumb[];
   ogImage?: string;
   updatedAt?: string;
+  noindex?: boolean;
 }
 
-const { title, description = SITE.descricao, crumbs = [], ogImage = '/og/default.png', updatedAt } = Astro.props;
-const fullTitle = Astro.url.pathname === '/' ? `${SITE.nome} · Flávio Bolsonaro e Lula lado a lado` : `${title} · ${SITE.nome}`;
-const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const { title, description = SITE.descricao, crumbs = [], ogImage = '/og/default.png', updatedAt, noindex = false } = Astro.props;
+// Com build.format 'file', o pathname traz .html; a URL pública não.
+const caminho = Astro.url.pathname.replace(/index\.html$/, '').replace(/\.html$/, '') || '/';
+const fullTitle = caminho === '/' ? `${SITE.nome} · Flávio Bolsonaro e Lula lado a lado` : `${title} · ${SITE.nome}`;
+const canonical = new URL(caminho, Astro.site).href;
 const ogUrl = new URL(ogImage, Astro.site).href;
-const current = Astro.url.pathname.replace(/\/$/, '') || '/';
+const current = caminho.replace(/\/$/, '') || '/';
 const fmtData = (iso: string) =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
@@ -28,7 +31,7 @@ const fmtData = (iso: string) =>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="theme-color" content="#f9f9f7" media="(prefers-color-scheme: light)" />

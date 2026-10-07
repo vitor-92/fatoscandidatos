@@ -80,3 +80,12 @@ describe('format', () => {
     expect(reais(2_500_000)).toBe('R$ 2,5 milhões');
   });
 });
+
+import { refsFonte } from '../src/lib/format';
+describe('refsFonte', () => {
+  it('converte índices base 0 para numeração exibida', () => {
+    expect(refsFonte('A diz X [fonte 0]; B diz Y [fonte 2].')).toBe('A diz X [1]; B diz Y [3].');
+    expect(refsFonte('Ambos [fontes 0 e 1].')).toBe('Ambos [1, 2].');
+    expect(refsFonte(undefined)).toBe('');
+  });
+});

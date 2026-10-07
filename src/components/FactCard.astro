@@ -1,7 +1,7 @@
 ---
 import SourceFootnotes from './SourceFootnotes.astro';
 import Cites from './Cites.astro';
-import { ROTULO_CATEGORIA, ROTULO_TEMA, dataExtenso } from '@/lib/format';
+import { ROTULO_CATEGORIA, ROTULO_TEMA, dataExtenso, refsFonte } from '@/lib/format';
 import type { Fato } from '@/lib/schemas';
 interface Props { fato: Fato; headingLevel?: 'h3' | 'h4' }
 const { fato, headingLevel: H = 'h3' } = Astro.props;
@@ -18,8 +18,11 @@ const data = fato.data_inicio ? dataExtenso(fato.data_inicio) + (fato.data_fim ?
   <p class="mt-2 text-sm text-ink-1">{fato.resumo}<Cites n={fato.fontes.length} idPrefix={idp} /></p>
   {fato.contestado && fato.versoes_conflitantes && (
     <p class="mt-2 rounded border border-line bg-surface-2 p-2 text-xs text-ink-1">
-      <span class="font-semibold">Informação contestada:</span> {fato.versoes_conflitantes}
+      <span class="font-semibold">Informação contestada:</span> {refsFonte(fato.versoes_conflitantes)}
     </p>
   )}
-  <SourceFootnotes fontes={fato.fontes} idPrefix={idp} />
+  <details class="mt-auto pt-3 text-xs">
+    <summary class="cursor-pointer font-semibold text-link">Fontes ({fato.fontes.length})</summary>
+    <SourceFootnotes fontes={fato.fontes} idPrefix={idp} />
+  </details>
 </article>

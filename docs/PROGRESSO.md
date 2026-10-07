@@ -30,15 +30,30 @@ Formato: `- [ ] ID — tarefa`; ao concluir: `- [x] ID — tarefa (AAAA-MM-DD HH
 ## Fase 3 — Dados
 - [x] F3.1 schemas Zod (2026-10-07 05:10)
 - [x] F3.2 fetch-series (2026-10-07 05:35)
-- [ ] F3.3 validate, check-links, aggregates + testes
+- [x] F3.3 validate, check-links, aggregates + testes (2026-10-07 05:45)
 - [x] F3.4 mandatos + utilitários (2026-10-07 05:10)
 
 ## Fase 4 — Site
-- [ ] F4.1 design system
-- [ ] F4.2 componentes
-- [ ] F4.3 páginas (uma linha por rota da seção 14.1)
-- [ ] F4.4 gráficos
-- [ ] F4.5 OG e SEO
+- [x] F4.1 design system (2026-10-07 05:20)
+- [x] F4.2 componentes (2026-10-07 05:40)
+- [x] F4.3 páginas (uma linha por rota da seção 14.1)
+  - [x] / (2026-10-07 05:40)
+  - [x] /flavio-bolsonaro (2026-10-07 05:40)
+  - [x] /lula (2026-10-07 05:40)
+  - [x] /comparar (2026-10-07 05:40)
+  - [x] /economia (2026-10-07 05:40)
+  - [x] /desenvolvimento (2026-10-07 05:40)
+  - [x] /justica (2026-10-07 05:40)
+  - [x] /planos-de-governo (2026-10-07 05:40)
+  - [x] /posicoes (2026-10-07 05:40)
+  - [x] /linha-do-tempo (2026-10-07 05:40)
+  - [x] /eleicao-2026 (2026-10-07 05:40)
+  - [x] /fontes (2026-10-07 05:40)
+  - [x] /metodologia (2026-10-07 05:40)
+  - [x] /sobre (2026-10-07 05:40)
+  - [x] /404 (2026-10-07 05:40)
+- [x] F4.4 gráficos (2026-10-07 05:40)
+- [x] F4.5 OG e SEO (2026-10-07 05:44)
 - [ ] F4.6 performance
 
 ## Fase 5 — QA

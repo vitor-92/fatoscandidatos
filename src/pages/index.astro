@@ -73,6 +73,7 @@ const r1 = eleicao?.primeiro_turno;
               </div>
             ))}
           </dl>
+          {vals.some((v) => !v.l) && <p class="mt-2 text-xs text-ink-2">— : sem dado nesta série para o mandato (a série começa em {s.dados.find((d) => d.valor !== null)?.periodo.slice(0, 4)}).</p>}
           <p class="mt-2 text-xs text-ink-2">Fonte: {s.fonte.orgao} · coletado em {dataCurta(s.fonte.coletado_em)}</p>
         </a>
       ))}

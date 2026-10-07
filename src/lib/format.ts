@@ -140,3 +140,12 @@ export const ROTULO_CATEGORIA = {
   controversia: 'Controvérsia',
   eleicao_2026: 'Eleição 2026',
 } as const;
+
+/** Converte referências "[fonte 0]" (índice base 0 nos dados) para a numeração exibida "[1]". */
+export function refsFonte(t: string | undefined): string {
+  if (!t) return '';
+  return t.replace(/\[fontes? (\d+)((?:\s*(?:,|e)\s*\d+)*)\]/gi, (_m, a: string, resto: string) => {
+    const nums = [a, ...(resto.match(/\d+/g) ?? [])].map((n) => Number(n) + 1);
+    return `[${nums.join(', ')}]`;
+  });
+}

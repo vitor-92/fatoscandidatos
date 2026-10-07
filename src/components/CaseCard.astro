@@ -3,7 +3,7 @@ import SourceFootnotes from './SourceFootnotes.astro';
 import StatusBadge from './StatusBadge.astro';
 import ScopeTag from './ScopeTag.astro';
 import Cites from './Cites.astro';
-import { ROTULO_TIPO_VALOR, dataCurta, reais } from '@/lib/format';
+import { ROTULO_TIPO_VALOR, dataCurta, reais, refsFonte } from '@/lib/format';
 import type { CasoJuridico } from '@/lib/schemas';
 interface Props { caso: CasoJuridico; open?: boolean }
 const { caso, open = false } = Astro.props;
@@ -19,9 +19,9 @@ const idp = `caso-${caso.id}`;
   {caso.crimes_imputados.length > 0 && (
     <p class="mt-2 text-sm"><span class="font-semibold">Imputações:</span> {caso.crimes_imputados.join('; ')}.</p>
   )}
-  <p class="mt-2 text-sm">{caso.resumo}</p>
-  {caso.status_motivo && <p class="mt-2 text-sm"><span class="font-semibold">Situação:</span> {caso.status_motivo}</p>}
-  {caso.status_envolvidos && <p class="mt-2 text-sm"><span class="font-semibold">Situação dos envolvidos:</span> {caso.status_envolvidos}</p>}
+  <p class="mt-2 text-sm">{refsFonte(caso.resumo)}</p>
+  {caso.status_motivo && <p class="mt-2 text-sm"><span class="font-semibold">Situação:</span> {refsFonte(caso.status_motivo)}</p>}
+  {caso.status_envolvidos && <p class="mt-2 text-sm"><span class="font-semibold">Situação dos envolvidos:</span> {refsFonte(caso.status_envolvidos)}</p>}
   {caso.valores.length > 0 && (
     <div class="mt-3">
       <p class="text-sm font-semibold">Valores citados</p>
@@ -36,7 +36,7 @@ const idp = `caso-${caso.id}`;
     </div>
   )}
   {caso.contestado && caso.versoes_conflitantes && (
-    <p class="mt-2 rounded border border-line bg-surface-2 p-2 text-xs"><span class="font-semibold">Versões conflitantes:</span> {caso.versoes_conflitantes}</p>
+    <p class="mt-2 rounded border border-line bg-surface-2 p-2 text-xs"><span class="font-semibold">Versões conflitantes:</span> {refsFonte(caso.versoes_conflitantes)}</p>
   )}
   <details class="mt-3" open={open}>
     <summary class="cursor-pointer text-sm font-semibold text-link">Linha do tempo ({caso.linha_do_tempo.length} eventos)</summary>

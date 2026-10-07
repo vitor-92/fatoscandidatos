@@ -27,23 +27,28 @@
     },
     {
       "data": "2026-10-05",
-      "evento": "Retomada da campanha para o 2º turno, 24 horas após o encerramento da votação.",
-      "fonte_idx": 13
+      "evento": "Retomada da campanha para o 2º turno, 24 horas após o encerramento da votação (comícios permitidos até 22 de outubro).",
+      "fonte_idx": 16
     },
     {
       "data": "2026-10-09",
       "evento": "Início da propaganda eleitoral gratuita no rádio e na TV do 2º turno.",
-      "fonte_idx": 12
+      "fonte_idx": 17
     },
     {
       "data": "2026-10-23",
       "evento": "Fim da propaganda eleitoral gratuita no rádio e na TV do 2º turno.",
-      "fonte_idx": 12
+      "fonte_idx": 17
     },
     {
       "data": "2026-10-25",
       "evento": "2º turno da eleição presidencial (último domingo de outubro).",
-      "fonte_idx": 11
+      "fonte_idx": 18
+    },
+    {
+      "data": "2026-12-18",
+      "evento": "Último dia para a diplomação dos eleitos pela Justiça Eleitoral.",
+      "fonte_idx": 19
     },
     {
       "data": "2027-01-05",
@@ -301,6 +306,42 @@
       "data_publicacao": "2021-09-28",
       "data_acesso": "2026-10-07",
       "trecho": "Art. 5º As alterações efetuadas nos arts. 28 e 82 da Constituição Federal constantes do art. 1º desta Emenda Constitucional, relativas às datas de posse de Governadores, de Vice-Governadores, do Presidente e do Vice-Presidente da República, serão aplicadas somente a partir das eleições de 2026."
+    },
+    {
+      "titulo": "Resolução nº 23.760, de 2 de março de 2026 (Calendário Eleitoral – Eleições 2026)",
+      "veiculo": "TSE",
+      "url": "https://www.tse.jus.br/legislacao/compilada/res/2026/resolucao-no-23-760-de-2-de-marco-de-2026",
+      "tipo": "primaria",
+      "data_publicacao": "2026-03-02",
+      "data_acesso": "2026-10-07",
+      "trecho": "Data a partir da qual, decorrido o prazo de 24 (vinte e quatro) horas do encerramento da votação, até 22 de outubro, poderão ser realizados comícios e utilizada aparelhagem de sonorização fixa"
+    },
+    {
+      "titulo": "Resolução nº 23.760, de 2 de março de 2026 (Calendário Eleitoral – Eleições 2026)",
+      "veiculo": "TSE",
+      "url": "https://www.tse.jus.br/legislacao/compilada/res/2026/resolucao-no-23-760-de-2-de-marco-de-2026",
+      "tipo": "primaria",
+      "data_publicacao": "2026-03-02",
+      "data_acesso": "2026-10-07",
+      "trecho": "9 de outubro - sexta-feira (5 dias após o 1º turno) 1. Data a partir da qual, até 23 de outubro de 2026, será veiculada propaganda eleitoral gratuita no rádio e na televisão relativa ao segundo turno"
+    },
+    {
+      "titulo": "Resolução nº 23.760, de 2 de março de 2026 (Calendário Eleitoral – Eleições 2026)",
+      "veiculo": "TSE",
+      "url": "https://www.tse.jus.br/legislacao/compilada/res/2026/resolucao-no-23-760-de-2-de-marco-de-2026",
+      "tipo": "primaria",
+      "data_publicacao": "2026-03-02",
+      "data_acesso": "2026-10-07",
+      "trecho": "25 de outubro - domingo DIA DAS ELEIÇÕES (2º turno) 1. Data em que se realizará a votação, em segundo turno, para os cargos de Presidente e Vice-Presidente da República"
+    },
+    {
+      "titulo": "Resolução nº 23.760, de 2 de março de 2026 (Calendário Eleitoral – Eleições 2026)",
+      "veiculo": "TSE",
+      "url": "https://www.tse.jus.br/legislacao/compilada/res/2026/resolucao-no-23-760-de-2-de-marco-de-2026",
+      "tipo": "primaria",
+      "data_publicacao": "2026-03-02",
+      "data_acesso": "2026-10-07",
+      "trecho": "18 de dezembro - sexta-feira 1. Último dia para a diplomação das eleitas e dos eleitos."
     }
   ],
   "verificado_em": "2026-10-07"

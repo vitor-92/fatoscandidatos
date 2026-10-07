@@ -69,9 +69,37 @@
         "data_publicacao": "2014",
         "data_acesso": "2026-10-07",
         "trecho": "ao longo de uma década, o ProUni já beneficiou 1,49 milhão de alunos brasileiros em cursos de graduação e sequenciais de formação específica."
+      },
+      {
+        "titulo": "TCU constata falhas no ProUni e Fies",
+        "veiculo": "TCU",
+        "url": "https://revista.tcu.gov.br/ojs/index.php/RTCU/article/download/353/399/718",
+        "tipo": "primaria",
+        "data_publicacao": "2009",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo o Tribunal, há falhas na implementação dos programas. O ProUni, por exemplo, concede bolsa a estudantes com renda familiar superior aos limites previstos."
+      },
+      {
+        "titulo": "TCU constata falhas no ProUni e Fies",
+        "veiculo": "TCU",
+        "url": "https://revista.tcu.gov.br/ojs/index.php/RTCU/article/download/353/399/718",
+        "tipo": "primaria",
+        "data_publicacao": "2009",
+        "data_acesso": "2026-10-07",
+        "trecho": "O relatório aponta também que o Ministério da Educação (MEC) não possui rotina de fiscalização das instituições de ensino participantes."
+      },
+      {
+        "titulo": "TCU constata falhas no ProUni e Fies",
+        "veiculo": "TCU",
+        "url": "https://revista.tcu.gov.br/ojs/index.php/RTCU/article/download/353/399/718",
+        "tipo": "primaria",
+        "data_publicacao": "2009",
+        "data_acesso": "2026-10-07",
+        "trecho": "instituições têm isenção fiscal mesmo quando não têm ocupadas todas as vagas destinadas ao programa e ao fundo."
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "critica": "Em auditoria noticiada em 2009, o TCU apontou falhas na implementação do programa: bolsas concedidas a estudantes com renda familiar acima do limite, falta de comprovantes dos beneficiários, ausência de rotina de fiscalização das instituições pelo MEC e isenção fiscal mantida mesmo com vagas do programa não ocupadas."
   },
   {
     "id": "lula1-luz-para-todos-2003",
@@ -80,7 +108,7 @@
     "tipo": "programa",
     "titulo": "Decreto 4.873/2003 instituiu o programa Luz para Todos",
     "resumo": "O Decreto 4.873, de 11 de novembro de 2003, instituiu o Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica, \"Luz para Todos\". O decreto foi revogado em 2019 pelo Decreto 10.087.",
-    "resultado": "Segundo a Agência Brasil, em abril de 2018, mais de 16 milhões de pessoas haviam sido beneficiadas pelo programa até dezembro de 2017. O número inclui os governos Dilma e Temer; não foi encontrado em fonte aberta o total até 2010.",
+    "resultado": "Segundo a Mensagem ao Congresso Nacional de 2011, da Presidência da República, o programa havia beneficiado cerca de 13,2 milhões de pessoas desde 2003, das quais 1,72 milhão em 2010. Segundo a Agência Brasil, até dezembro de 2017 o total passou de 16 milhões de pessoas, número que inclui os governos Dilma e Temer.",
     "data_inicio": "2003-11-11",
     "contestado": false,
     "fontes": [
@@ -101,6 +129,15 @@
         "data_publicacao": "2018-04-27",
         "data_acesso": "2026-10-07",
         "trecho": "Até dezembro de 2017, mais de 16 milhões de pessoas foram beneficiadas com o programa."
+      },
+      {
+        "titulo": "Mensagem ao Congresso Nacional 2011",
+        "veiculo": "Presidência da República",
+        "url": "https://www.gov.br/secretariageral/pt-br/centrais-de-conteudo/biblioteca-da-pr/galeria-dos-ex-presidentes/dilma-vana-rousseff/copy_of_mensagens-presidenciais/mensagem-ao-congresso-nacional-2011/@@download/file/mensagem-ao-congresso-nacional-2011.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2011",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Programa já beneficiou cerca de 13,2 milhões de brasileiros, sendo 1,72 milhão de pessoas atendidas em 2010."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -176,7 +213,7 @@
     "tipo": "lei",
     "titulo": "Lei 10.826/2003 instituiu o Estatuto do Desarmamento",
     "resumo": "A Lei 10.826, de 22 de dezembro de 2003, conhecida como Estatuto do Desarmamento, passou a regular registro, posse e comercialização de armas de fogo e munição e o Sistema Nacional de Armas (Sinarm), e definiu crimes.",
-    "resultado": "Segundo o Mapa da Violência 2015, citado pela Agência Brasil, os homicídios por arma de fogo caíram de 39.325 em 2003 para 37.113 em 2004, primeira queda após mais de uma década de alta. Em 2012, 42.416 pessoas morreram por disparo no país.",
+    "resultado": "Segundo o Mapa da Violência 2015, citado pela Agência Brasil, os homicídios por arma de fogo passaram de 39.325 em 2003 para 37.113 em 2004, primeiro ano de vigência da lei e primeira queda após mais de uma década de alta. Em 2012, 42.416 pessoas morreram por disparo no país. Os números descrevem o período e não isolam o efeito da lei.",
     "critica": "Em abril de 2016, o juiz Alexandre Abrahão, do 3º Tribunal do Júri do Rio de Janeiro, afirmou que o estatuto se mostrou ineficaz para impedir mortes violentas, segundo a Agência Brasil.",
     "data_inicio": "2003-12-22",
     "contestado": false,
@@ -456,7 +493,7 @@
     "tipo": "ato",
     "titulo": "Governo quitou antecipadamente US$ 15,5 bilhões devidos ao FMI",
     "resumo": "Em dezembro de 2005, o governo decidiu pagar antecipadamente US$ 15,5 bilhões ao Fundo Monetário Internacional, dívida que venceria em parcelas até 2007. Segundo a Agência Brasil, Lula declarou que a decisão mostrava que o país podia controlar o próprio destino.",
-    "resultado": "Segundo o Banco Central (série SGS 3546), as reservas internacionais eram de US$ 37,8 bilhões em dezembro de 2002, US$ 53,8 bilhões em dezembro de 2005, mês da quitação, e US$ 288,6 bilhões em dezembro de 2010.",
+    "resultado": "Segundo o Banco Central (série SGS 3546), as reservas internacionais eram de US$ 37,8 bilhões em dezembro de 2002, US$ 53,8 bilhões em dezembro de 2005, mês da quitação, e US$ 288,6 bilhões em dezembro de 2010. A série mostra a evolução no período e não mede, isoladamente, o efeito da quitação.",
     "data_inicio": "2005-12",
     "contestado": false,
     "fontes": [
@@ -504,9 +541,82 @@
         "data_publicacao": "2010-12",
         "data_acesso": "2026-10-07",
         "trecho": "[{\"data\":\"01/12/2010\",\"valor\":\"288575\"}]"
+      },
+      {
+        "titulo": "Por que pagamos antecipado ao FMI",
+        "veiculo": "IstoÉ Dinheiro",
+        "url": "https://istoedinheiro.com.br/por-que-pagamos-antecipado-ao-fmi",
+        "tipo": "secundaria",
+        "data_publicacao": "2005-12-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Mas entre os economistas que têm o pé na economia real, há ressalvas contra a antecipação."
+      },
+      {
+        "titulo": "Por que pagamos antecipado ao FMI",
+        "veiculo": "IstoÉ Dinheiro",
+        "url": "https://istoedinheiro.com.br/por-que-pagamos-antecipado-ao-fmi",
+        "tipo": "secundaria",
+        "data_publicacao": "2005-12-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Foi uma escolha política, deram prioridade a um pagamento que não precisava ser feito"
+      },
+      {
+        "titulo": "Por que pagamos antecipado ao FMI",
+        "veiculo": "IstoÉ Dinheiro",
+        "url": "https://istoedinheiro.com.br/por-que-pagamos-antecipado-ao-fmi",
+        "tipo": "secundaria",
+        "data_publicacao": "2005-12-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "disse o professor Carlos Pio, da Universidade de Brasília"
+      },
+      {
+        "titulo": "Por que pagamos antecipado ao FMI",
+        "veiculo": "IstoÉ Dinheiro",
+        "url": "https://istoedinheiro.com.br/por-que-pagamos-antecipado-ao-fmi",
+        "tipo": "secundaria",
+        "data_publicacao": "2005-12-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Paga-se o FMI a custo de uma recessão interna"
+      },
+      {
+        "titulo": "Por que pagamos antecipado ao FMI",
+        "veiculo": "IstoÉ Dinheiro",
+        "url": "https://istoedinheiro.com.br/por-que-pagamos-antecipado-ao-fmi",
+        "tipo": "secundaria",
+        "data_publicacao": "2005-12-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "faz coro Júlio Gomes de Almeida, secretário-executivo do Instituto de Estudos para o Desenvolvimento Industrial, IEDI"
+      },
+      {
+        "titulo": "Quitação antecipada de dívida com FMI causa polêmica",
+        "veiculo": "Rádio Câmara",
+        "url": "https://www.camara.leg.br/radio/programas/266702-quitacao-antecipada-de-divida-com-fmi-causa-polemica-05-18/",
+        "tipo": "secundaria",
+        "data_publicacao": "2006-01-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "A principal crítica da oposição é que o governo decidiu zerar a dívida justamente com o credor que cobrava as taxas de juros mais baixas."
+      },
+      {
+        "titulo": "Quitação antecipada de dívida com FMI causa polêmica",
+        "veiculo": "Rádio Câmara",
+        "url": "https://www.camara.leg.br/radio/programas/266702-quitacao-antecipada-de-divida-com-fmi-causa-polemica-05-18/",
+        "tipo": "secundaria",
+        "data_publicacao": "2006-01-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Piscitelli ressalta que, do ponto de vista estritamente financeiro, o Brasil fez um mau negócio."
+      },
+      {
+        "titulo": "Quitação antecipada de dívida com FMI causa polêmica",
+        "veiculo": "Rádio Câmara",
+        "url": "https://www.camara.leg.br/radio/programas/266702-quitacao-antecipada-de-divida-com-fmi-causa-polemica-05-18/",
+        "tipo": "secundaria",
+        "data_publicacao": "2006-01-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Para antecipar o pagamento, o País captou recursos externos em 2005 a taxas mais elevadas, com títulos lançados a taxas que chegam a 12,75% ao ano."
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "critica": "Segundo a IstoÉ Dinheiro, economistas fizeram ressalvas à antecipação: o professor Carlos Pio (UnB) disse que foi uma escolha política e que o pagamento não precisava ser feito; Júlio Gomes de Almeida, do Iedi, afirmou que o FMI era pago a custo de uma recessão interna. Segundo a Rádio Câmara, a oposição criticou a quitação da dívida com o credor de juros mais baixos, e o economista Roberto Piscitelli (UnB) afirmou que, do ponto de vista financeiro, o país fez um mau negócio, pois captara recursos externos a taxas maiores."
   },
   {
     "id": "lula1-mensalao-2005",
@@ -547,7 +657,7 @@
     "tipo": "ato",
     "titulo": "Brasil assumiu o comando militar da missão da ONU no Haiti",
     "resumo": "Em 2004, o Brasil assumiu o comando militar da Missão das Nações Unidas para Estabilização do Haiti (Minustah), após a renúncia do presidente Jean-Bertrand Aristide. A operação durou 13 anos.",
-    "resultado": "Segundo a Agência Brasil, em maio de 2017, cerca de 37 mil militares brasileiros teriam passado pela missão até outubro daquele ano (30.359 do Exército, 6.299 da Marinha e 350 da Aeronáutica). A ONU encerrou a Minustah em 15 de outubro de 2017.",
+    "resultado": "Segundo o Ministério da Defesa, 36.108 militares brasileiros (somente tropa) integraram o contingente na Minustah entre 2004 e 2017: 29.663 do Exército, 6.102 da Marinha e 343 da Força Aérea. A ONU encerrou a missão em 15 de outubro de 2017.",
     "data_inicio": "2004",
     "data_fim": "2017",
     "contestado": false,
@@ -562,15 +672,6 @@
         "trecho": "Explodia a violência em Porto Príncipe, em 2004, quando o Brasil assumiu o comando militar da missão das Nações Unidas para Estabilização do Haiti (Minustah)."
       },
       {
-        "titulo": "Após 13 anos, missão no Haiti comandada pelo Brasil se aproxima do fim",
-        "veiculo": "Agência Brasil",
-        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2017-05/apos-13-anos-missao-no-haiti-comandada-pelo-brasil-se-aproxima-do-fim",
-        "tipo": "secundaria",
-        "data_publicacao": "2017-05-20",
-        "data_acesso": "2026-10-07",
-        "trecho": "Foram 30.359 integrantes do Exército, 6.299 da Marinha e 350 da Aeronáutica."
-      },
-      {
         "titulo": "ONU encerra missão no Haiti comandada pelo Brasil",
         "veiculo": "Agência Brasil",
         "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2017-10/onu-encerra-missao-no-haiti-comandada-pelo-brasil",
@@ -578,6 +679,24 @@
         "data_publicacao": "2017-10-16",
         "data_acesso": "2026-10-07",
         "trecho": "A Organização das Nações Unidas (ONU) encerrou oficialmente neste domingo (15) a Missão de Estabilização no Haiti (Minustah), que será substituída por uma nova operação."
+      },
+      {
+        "titulo": "Missão do contingente brasileiro / Minustah – Haiti 2004–2017",
+        "veiculo": "Ministério da Defesa",
+        "url": "https://www.gov.br/defesa/pt-br/assuntos/relacoes-internacionais/copy_of_missoes-de-paz/arquivos/historico-da-participacao-brasileira-em-missoes-da-onu/copy_of__ParticipaoCONTBRASnaMINUSTAH.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2025-03-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "MISSÃO DO CONTINGENTE BRASILEIRO / MINUSTAH - HAITI 2004 - 2017 36.108 * (*) somente tropa Marinha do Brasil: 6.102 (GptOpFuzNav) Exército Brasileiro: 29.663 (Btl Inf + Cia Eng) Força Aérea Brasileira: 343 (Pel Inf Aer)"
+      },
+      {
+        "titulo": "Brasil encerra missão de paz no Haiti",
+        "veiculo": "Rádio Senado",
+        "url": "https://www12.senado.leg.br/radio/1/noticia/2017/09/01/brasil-encerra-missao-de-paz-no-haiti",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-09-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Militares brasileiros lideraram por 13 anos a Missão das Nações Unidas para Manutenção no Haiti, conhecida como Minustah. Ela começou em 2004 para garantir a ordem, após a deposição do presidente Jean-Bertrand Aristide."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1579,8 +1698,8 @@
     "tipo": "ato",
     "titulo": "Decretos de 2019 flexibilizaram a compra e o porte de armas",
     "resumo": "A partir do Decreto 9.785, de 7 de maio de 2019 (depois revogado e substituído por outros decretos no mesmo ano), o governo alterou a regulamentação do Estatuto do Desarmamento sobre aquisição, registro, posse, porte e comercialização de armas e munições.",
-    "resultado": "Segundo o Anuário Brasileiro de Segurança Pública, as armas com registro ativo no Sinarm chegaram a 1,5 milhão em 2022 (+47,5% sobre 2019); as de cidadãos comuns somaram 803 mil (+116%).",
-    "critica": "Segundo reportagem do ABC do ABC (jul/2023) sobre o Anuário Brasileiro de Segurança Pública, os números refletem a série de flexibilizações normativas e o incentivo sistemático do governo anterior. Em 21 de julho de 2023, o Decreto 11.615, do governo Lula, estabeleceu nova regulamentação do Estatuto do Desarmamento e revogou dispositivos dos Decretos 9.847/2019 e 10.030/2019 e a íntegra do Decreto 9.981/2019.",
+    "resultado": "Segundo o Anuário Brasileiro de Segurança Pública 2023 (FBSP), os certificados de registro ativos de caçadores, atiradores e colecionadores (CAC) no Exército passaram de 117.467 em 2018 para 783.385 em 2022. No Sinarm, da Polícia Federal, havia 1,5 milhão de armas com registro ativo em 2022, ante 637.972 em 2017.",
+    "critica": "Segundo texto do Anuário Brasileiro de Segurança Pública 2023, assinado por pesquisadores do FBSP, houve quatro anos de aumento de CAC, armas, clubes de tiro e munições em circulação sem investimento em fiscalização e controle; o texto ressalva que as mudanças começaram no governo Temer. Em 21 de julho de 2023, o Decreto 11.615, do governo Lula, estabeleceu nova regulamentação do Estatuto do Desarmamento e revogou dispositivos dos Decretos 9.847/2019 e 10.030/2019 e a íntegra do Decreto 9.981/2019.",
     "data_inicio": "2019-05-07",
     "contestado": false,
     "fontes": [
@@ -1594,22 +1713,49 @@
         "trecho": "Regulamenta a Lei nº 10.826, de 22 de dezembro de 2003, para dispor sobre a aquisição, o cadastro, o registro, a posse, o porte e a comercialização de armas de fogo e de munição"
       },
       {
-        "titulo": "Sob Bolsonaro, número de armas de cidadãos comuns mais que dobra",
-        "veiculo": "ABC do ABC",
-        "url": "https://abcdoabc.com.br/sob-bolsonaro-numero-de-armas-de-cidadaos-comuns-mais-que-dobra/",
-        "tipo": "secundaria",
-        "data_publicacao": "2023-07-20",
+        "titulo": "A herança de meia década de descontrole sobre as armas de fogo no Brasil (17º Anuário Brasileiro de Segurança Pública, 2023)",
+        "veiculo": "Fórum Brasileiro de Segurança Pública (FBSP)",
+        "url": "https://forumseguranca.org.br/wp-content/uploads/2023/08/anuario-2023-texto-11-a-heranaa-de-meia-decada-de-descontrole-sobre-as-armas-de-fogo-no-brasil.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2023",
         "data_acesso": "2026-10-07",
-        "trecho": "O número total de armas com registro ativo no Sinarm (Sistema Nacional de Armas, da Polícia Federal) chegou a 1,5 milhão em 2022, um crescimento de 47,5% em relação a 2019."
+        "trecho": "Interessante notar que, entre 2018 e 2022, foi observado um crescimento de 665.918 CR concedidos/ativados no período, visto que em 2018, tínhamos 117.467 CR de CAC ativos"
       },
       {
-        "titulo": "Sob Bolsonaro, número de armas de cidadãos comuns mais que dobra",
-        "veiculo": "ABC do ABC",
-        "url": "https://abcdoabc.com.br/sob-bolsonaro-numero-de-armas-de-cidadaos-comuns-mais-que-dobra/",
-        "tipo": "secundaria",
-        "data_publicacao": "2023-07-20",
+        "titulo": "A herança de meia década de descontrole sobre as armas de fogo no Brasil (17º Anuário Brasileiro de Segurança Pública, 2023)",
+        "veiculo": "Fórum Brasileiro de Segurança Pública (FBSP)",
+        "url": "https://forumseguranca.org.br/wp-content/uploads/2023/08/anuario-2023-texto-11-a-heranaa-de-meia-decada-de-descontrole-sobre-as-armas-de-fogo-no-brasil.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2023",
         "data_acesso": "2026-10-07",
-        "trecho": "Os números refletem a série de flexibilizações normativas nos últimos anos e o incentivo sistemático por parte do governo passado."
+        "trecho": "Em 2022, o Exército Brasileiro (EB) identificava 783.385 Certificados de Registro (CR) ativos para as atividades de caçador, atirador esportivo e colecionador (CAC)"
+      },
+      {
+        "titulo": "A herança de meia década de descontrole sobre as armas de fogo no Brasil (17º Anuário Brasileiro de Segurança Pública, 2023)",
+        "veiculo": "Fórum Brasileiro de Segurança Pública (FBSP)",
+        "url": "https://forumseguranca.org.br/wp-content/uploads/2023/08/anuario-2023-texto-11-a-heranaa-de-meia-decada-de-descontrole-sobre-as-armas-de-fogo-no-brasil.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2023",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 2022, no Sinarm, da Polícia Federal (PF), havia 1,5 milhões de armas de fogo com registros ativos, com um crescimento de 4,6% em relação à 2021. Em 2017, esse número era de 637.972"
+      },
+      {
+        "titulo": "A herança de meia década de descontrole sobre as armas de fogo no Brasil (17º Anuário Brasileiro de Segurança Pública, 2023)",
+        "veiculo": "Fórum Brasileiro de Segurança Pública (FBSP)",
+        "url": "https://forumseguranca.org.br/wp-content/uploads/2023/08/anuario-2023-texto-11-a-heranaa-de-meia-decada-de-descontrole-sobre-as-armas-de-fogo-no-brasil.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2023",
+        "data_acesso": "2026-10-07",
+        "trecho": "Foram 4 anos de aumento no número de CAC, de armas em circulação, do número de clubes de tiro e de lojas de armas, além da quantidade de munições em circulação, enquanto isso o investimento em fiscalização e controle foi inexistente."
+      },
+      {
+        "titulo": "A herança de meia década de descontrole sobre as armas de fogo no Brasil (17º Anuário Brasileiro de Segurança Pública, 2023)",
+        "veiculo": "Fórum Brasileiro de Segurança Pública (FBSP)",
+        "url": "https://forumseguranca.org.br/wp-content/uploads/2023/08/anuario-2023-texto-11-a-heranaa-de-meia-decada-de-descontrole-sobre-as-armas-de-fogo-no-brasil.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2023",
+        "data_acesso": "2026-10-07",
+        "trecho": "Apesar de existir uma percepção de que o recente crescimento na busca por armas de fogo no país começou durante o governo Bolsonaro, a realidade é mais complexa."
       },
       {
         "titulo": "Decreto nº 11.615, de 21 de julho de 2023",
@@ -2238,7 +2384,7 @@
     "tipo": "evento",
     "titulo": "Leilão do 5G movimentou R$ 47,2 bilhões em novembro de 2021",
     "resumo": "Em novembro de 2021, a Anatel realizou o leilão de frequências para a quinta geração de telefonia móvel (5G).",
-    "resultado": "Segundo a Agência Brasil, o leilão movimentou R$ 47,2 bilhões (valor corrigido; a Anatel informara inicialmente R$ 46,79 bilhões), e seis novas operadoras entrariam no mercado de telefonia móvel.",
+    "resultado": "O leilão movimentou R$ 47,2 bilhões (valor corrigido; a Anatel informara inicialmente R$ 46,79 bilhões), e seis novas operadoras entrariam no mercado de telefonia móvel, segundo a Agência Brasil. Segundo balanço da Anatel citado pelo InfoMoney, R$ 4,8 bilhões vieram das outorgas, destinados ao Tesouro; os R$ 42,4 bilhões restantes correspondem a obrigações de investimento das vencedoras.",
     "data_inicio": "2021-11-05",
     "contestado": false,
     "fontes": [
@@ -2259,6 +2405,15 @@
         "data_publicacao": "2021-11-05",
         "data_acesso": "2026-10-07",
         "trecho": "O leilão movimentou R$ 47,2 bilhões e não R$ 46,79 bilhões como informado inicialmente pela Anatel"
+      },
+      {
+        "titulo": "Governo arrecada R$ 4,8 bilhões com leilão do 5G, aponta Anatel",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=1729819",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-11-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "O leilão das faixas de frequência para o 5G rendeu R$ 4,8 bilhões aos cofres públicos do país, segundo balanço da Anatel (Agência Nacional de Telecomunicações). O certame foi realizado na semana passada e movimentou R$ 47,2 bilhões."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2687,7 +2842,7 @@
     "tipo": "lei",
     "titulo": "Lei 14.601/2023 recriou o Bolsa Família",
     "resumo": "A Lei 14.601, de 19 de junho de 2023 (conversão da MP 1.164/2023), instituiu novamente o Programa Bolsa Família, em substituição ao Auxílio Brasil.",
-    "resultado": "Segundo o IBGE, citado pela Agência Brasil, 8,6 milhões de pessoas saíram da pobreza em 2024 e a proporção caiu de 27,3% (2023) para 23,1%, o menor nível desde 2012. Segundo nota técnica do Ipea, mercado de trabalho e transferências de renda explicam quase metade da queda da extrema pobreza entre 2021 e 2024; o efeito das transferências perdeu força em 2023 e 2024.",
+    "resultado": "Segundo o IBGE, citado pela Agência Brasil, 8,6 milhões de pessoas saíram da pobreza em 2024, e a proporção caiu de 27,3% (2023) para 23,1%, o menor nível desde 2012. O pesquisador do IBGE responsável pelo estudo atribuiu a melhora, desde 2022, à recuperação do mercado de trabalho e às transferências de renda, entre elas Bolsa Família e Auxílio Brasil. Segundo nota técnica do Ipea, trabalho e transferências explicam quase metade da queda da extrema pobreza entre 2021 e 2024; o efeito das transferências perdeu força em 2023 e 2024.",
     "data_inicio": "2023-06-19",
     "contestado": false,
     "fontes": [
@@ -2708,6 +2863,15 @@
         "data_publicacao": "2025-12-04",
         "data_acesso": "2026-10-07",
         "trecho": "Más de 8,6 millones de brasileños superaron el umbral de la pobreza en 2024. Este logro socioeconómico redujo la proporción de la población en situación de pobreza del 27,3% en 2023 al 23,1%. Este es el nivel más bajo registrado desde 2012"
+      },
+      {
+        "titulo": "Más de 8,6 millones de brasileños superan umbral de la pobreza",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/es/economia/noticia/2025-12/mas-de-86-millones-de-brasilenos-superan-umbral-de-la-pobreza",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Simões agrega que, a partir de 2022, el mercado laboral comenzó a reactivarse, junto con programas de asistencia con importes más altos, lo que contribuyó al progreso socioeconómico."
       },
       {
         "titulo": "Brasil tem melhor renda, menor pobreza e desigualdade desde 1995",
@@ -2791,6 +2955,15 @@
         "data_publicacao": "2025-02-15",
         "data_acesso": "2026-10-07",
         "trecho": "A partir desta sexta-feira (14), todos os itens oferecidos pelo Programa Farmácia Popular passam a ser distribuídos gratuitamente em estabelecimentos credenciados. O anúncio foi feito esta semana pelo Ministério da Saúde."
+      },
+      {
+        "titulo": "Farmácia Popular: como retirar novos medicamentos e itens? Veja quando começa a valer nova lista",
+        "veiculo": "Exame (Agência O Globo)",
+        "url": "https://exame.com/brasil/farmacia-popular-como-retirar-novos-medicamentos-e-itens-veja-quando-comeca-a-valer-nova-lista",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-02-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "Antes, esses produtos tinham desconto de até 90%, enquanto os demais já eram integralmente gratuitos."
       },
       {
         "titulo": "Saúde descredencia mais de 9 mil estabelecimentos do Farmácia Popular",
@@ -2928,7 +3101,7 @@
     "area": "agro",
     "tipo": "programa",
     "titulo": "Plano Safra 2025/26 destinou R$ 516,2 bilhões à agricultura empresarial",
-    "resumo": "Em 1º de julho de 2025, o governo lançou o Plano Safra 2025/26 para a agricultura empresarial, com R$ 516,2 bilhões em crédito rural para custeio, comercialização e investimento.",
+    "resumo": "Em 1º de julho de 2025, o governo lançou o Plano Safra 2025/26 para a agricultura empresarial, com R$ 516,2 bilhões em crédito rural: R$ 414,7 bilhões para custeio e comercialização e R$ 101,5 bilhões para investimento.",
     "critica": "Segundo o Poder360, apesar do crescimento nominal, não houve aumento real do volume disponibilizado em relação à safra anterior.",
     "data_inicio": "2025-07-01",
     "contestado": false,
@@ -2950,6 +3123,15 @@
         "data_publicacao": "2025-07-01",
         "data_acesso": "2026-10-07",
         "trecho": "O governo federal lançou nesta 3ª feira (01.jul.2025) o Plano Safra 2025/26 para a Agricultura Empresarial, que tem R$ 516,2 bilhões"
+      },
+      {
+        "titulo": "Governo Lula lança Plano Safra com R$ 516 bi para financiamento",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/governo-lula-lanca-plano-safra-com-r-516-bi-para-financiamento",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Já para o setor empresarial, o volume de recursos será de R$ 516,2 bilhões, divididos em R$ 414,7 bilhões para o financiamento de operações de custeio e comercialização"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -3199,7 +3381,7 @@
     "area": "previdencia",
     "tipo": "crise",
     "titulo": "Operação Sem Desconto investigou descontos indevidos em aposentadorias do INSS",
-    "resumo": "Em 23 de abril de 2025, a PF e a CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em benefícios do INSS. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III; a CGU ressalvou que nem todo o valor é necessariamente irregular. A operação levou ao afastamento do presidente do INSS, Alessandro Stefanutto, e de outros servidores.",
+    "resumo": "Em 23 de abril de 2025, a PF e a CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em benefícios do INSS. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III; segundo a investigação, parte desse valor pode ter sido descontada ilegalmente, e o ministro da CGU, Vinicius de Carvalho, afirmou que seria precipitado considerar ilegal todo o montante. A operação levou ao afastamento do presidente do INSS, Alessandro Stefanutto, e de outros servidores.",
     "resultado": "Até 26 de dezembro de 2025, o governo havia ressarcido R$ 2,82 bilhões a vítimas dos descontos irregulares, em 4.137.951 solicitações de contestação, segundo balanço do INSS citado pela Agência Brasil.",
     "critica": "Em depoimento à CPMI do INSS em setembro de 2025, a diretora de Auditoria de Previdência da CGU, Eliane Viegas Mota, afirmou que o ex-presidente do INSS Alessandro Stefanutto resistiu a seguir recomendações da CGU para suspender os descontos associativos automáticos (Agência Senado).",
     "data_inicio": "2025-04-23",
@@ -3222,6 +3404,15 @@
         "data_publicacao": "2025-04-23",
         "data_acesso": "2026-10-07",
         "trecho": "Mas seria precipitado dizer que todo este montante é ilegal; que 100% dos aposentados [que pagam o desconto associativo] tiveram seus consentimentos fraudados”, completou o ministro da CGU"
+      },
+      {
+        "titulo": "Desconto ilegal terá que ser restituído a aposentados, dizem ministros",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/desconto-ilegal-tera-que-ser-restituido-aposentados-dizem-ministros",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Parte deste montante pode ter sido deduzida ilegalmente dos benefícios pagos a aposentados e pensionistas por um grupo de ao menos 11 entidades que são alvo da operação deflagrada pela manhã."
       },
       {
         "titulo": "Desconto ilegal terá que ser restituído a aposentados, dizem ministros",

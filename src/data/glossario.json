@@ -332,14 +332,15 @@
   {
     "id": "rachadinha",
     "termo": "“Rachadinha”",
-    "definicao": "Nome popular dado à prática em que funcionários nomeados para cargos comissionados devolvem parte do salário ao grupo responsável pelas nomeações. Em denúncia do MP-RJ sobre a Assembleia Legislativa do Rio, por exemplo, os fatos foram enquadrados como peculato, lavagem de dinheiro e organização criminosa.",
+    "definicao": "Nome popular, registrado em notícia do Supremo Tribunal Federal (STF) sobre ação penal, da prática em que o titular de um gabinete se apropria de salários de assessores pagos com dinheiro público para trabalhar com ele.",
     "fonte": {
-      "titulo": "MP-RJ detalha denúncia contra Flávio Bolsonaro por “rachadinha”",
-      "veiculo": "IstoÉ",
-      "url": "https://istoe.com.br/mp-rj-detalha-denuncia-contra-flavio-bolsonaro-por-rachadinha/",
-      "tipo": "secundaria",
+      "titulo": "STF inicia julgamento de ação penal contra deputado acusado de se apropriar de salários de assessores",
+      "veiculo": "STF",
+      "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=496812&ori=1",
+      "tipo": "primaria",
+      "data_publicacao": "2022-11-03",
       "data_acesso": "2026-10-07",
-      "trecho": "Eles devolviam parte do seu salário para o grupo, no esquema que ficou conhecido como “rachadinha”."
+      "trecho": "ele teria se apropriado dos salários de secretários parlamentares pagos pela Câmara dos Deputados para trabalharem em seu gabinete em Brasília e no Amazonas. A prática é chamada popularmente de \"rachadinha\"."
     }
   },
   {
@@ -605,6 +606,19 @@
     }
   },
   {
+    "id": "pontos-percentuais",
+    "termo": "Pontos percentuais (p.p.)",
+    "definicao": "Diferença, em valores absolutos, entre duas porcentagens. Uma taxa que passa de 5% para 10% sobe 5 pontos percentuais, o que equivale a um aumento de 100% sobre o valor inicial.",
+    "fonte": {
+      "titulo": "Manual de Comunicação da Secom: Porcentagem/ponto percentual",
+      "veiculo": "Senado Federal",
+      "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/porcentagem-ponto-percentual",
+      "tipo": "primaria",
+      "data_acesso": "2026-10-07",
+      "trecho": "Ponto percentual é a diferença, em valores absolutos, entre duas porcentagens. Uma taxa que passa de 5% para 10% aumenta cinco pontos percentuais (10-5=5) ou sobe 100% (dobra o valor percentual)."
+    }
+  },
+  {
     "id": "arcabouco-fiscal",
     "termo": "Arcabouço fiscal",
     "definicao": "Regime fiscal sustentável instituído pela Lei Complementar 200/2023, com fundamento no art. 6º da Emenda Constitucional 126/2022. Estabelece limites individualizados para as despesas primárias e metas anuais de resultado primário.",
@@ -819,6 +833,20 @@
       "data_publicacao": "1997-09-30",
       "data_acesso": "2026-10-07",
       "trecho": "Art. 11. Os partidos e coligações solicitarão à Justiça Eleitoral o registro de seus candidatos até as dezenove horas do dia 15 de agosto do ano em que se realizarem as eleições."
+    }
+  },
+  {
+    "id": "divulgacandcontas",
+    "termo": "DivulgaCandContas",
+    "definicao": "Sistema do Tribunal Superior Eleitoral (TSE) que divulga, na internet, os dados de cada pedido de registro de candidatura, como cargo pretendido, situação do registro, partido, federação ou coligação e declaração de bens.",
+    "fonte": {
+      "titulo": "Sistema DivulgaCandContas do TSE é atualizado para as Eleições 2024",
+      "veiculo": "TSE",
+      "url": "https://www.tse.jus.br/comunicacao/noticias/2024/Julho/sistema-divulgacandcontas-do-tse-e-atualizado-para-as-eleicoes-2024",
+      "tipo": "primaria",
+      "data_publicacao": "2024-07-09",
+      "data_acesso": "2026-10-07",
+      "trecho": "visualizar as informações sobre a tramitação do requerimento de registro de cada candidata ou candidato (qual é o cargo pretendido, qual é a situação do registro, se a candidatura é por um partido isolado, uma federação ou uma coligação), assim como a declaração de bens apresentada"
     }
   }
 ]

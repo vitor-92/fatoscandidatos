@@ -80,6 +80,7 @@
     "tipo": "programa",
     "titulo": "Decreto 4.873/2003 instituiu o programa Luz para Todos",
     "resumo": "O Decreto 4.873, de 11 de novembro de 2003, instituiu o Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica, \"Luz para Todos\". O decreto foi revogado em 2019 pelo Decreto 10.087.",
+    "resultado": "Segundo o Ministério de Minas e Energia, citado pela Agência Brasil em abril de 2018, mais de 16 milhões de pessoas foram beneficiadas pelo programa até dezembro de 2017. O número inclui os governos Dilma e Temer; não foi encontrado em fonte aberta o total até 2010.",
     "data_inicio": "2003-11-11",
     "contestado": false,
     "fontes": [
@@ -91,6 +92,15 @@
         "data_publicacao": "2003-11-11",
         "data_acesso": "2026-10-07",
         "trecho": "DECRETO Nº 4.873, DE 11 DE NOVEMBRO DE 2003. Institui o Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica - \"LUZ PARA TODOS\" e dá outras providências."
+      },
+      {
+        "titulo": "Temer assina decreto que prorroga Luz Para Todos",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2018-04/temer-assina-decreto-que-prorroga-luz-para-todos",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-04-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "Até dezembro de 2017, mais de 16 milhões de pessoas foram beneficiadas com o programa."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -102,6 +112,7 @@
     "tipo": "lei",
     "titulo": "Lei 10.820/2003 autorizou o crédito consignado em folha",
     "resumo": "A Lei 10.820, de 17 de dezembro de 2003 (conversão da MP 130/2003), autorizou o desconto de prestações de empréstimos em folha de pagamento, modalidade conhecida como crédito consignado.",
+    "critica": "Em 2020, as reclamações sobre crédito consignado na plataforma consumidor.gov.br, da Secretaria Nacional do Consumidor, aumentaram 683%, o maior salto entre os setores, segundo a Agência Brasil.",
     "data_inicio": "2003-12-17",
     "contestado": false,
     "fontes": [
@@ -113,6 +124,15 @@
         "data_publicacao": "2003-12-17",
         "data_acesso": "2026-10-07",
         "trecho": "Dispõe sobre a autorização para desconto de prestações em folha de pagamento, e dá outras providências."
+      },
+      {
+        "titulo": "Aumenta o número de reclamações relacionadas a crédito consignado",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2021-03/aumenta-o-numero-de-reclamacoes-relacionadas-credito-consignado",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-03-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "O número de reclamações relacionadas a crédito consignado aumentou 683% durante o ano de 2020, na plataforma digital consumidor.gov.br , administrada pela Secretaria Nacional do Consumidor (Senacon), do Ministério da Justiça e Segurança Pública."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -124,6 +144,7 @@
     "tipo": "lei",
     "titulo": "EC 41/2003 reformou a Previdência dos servidores públicos",
     "resumo": "A Emenda Constitucional 41, de 19 de dezembro de 2003, alterou o regime previdenciário dos servidores públicos e passou a prever contribuição de servidores ativos, inativos e pensionistas.",
+    "critica": "A oposição à reforma dentro do PT levou à expulsão dos parlamentares Luciana Genro, Heloísa Helena, João Batista (Babá) e João Fontes, que depois fundaram o PSOL, segundo O Globo.",
     "data_inicio": "2003-12-19",
     "contestado": false,
     "fontes": [
@@ -135,6 +156,15 @@
         "data_publicacao": "2003-12-19",
         "data_acesso": "2026-10-07",
         "trecho": "mediante contribuição do respectivo ente público, dos servidores ativos e inativos e dos pensionistas, observados critérios que preservem o equilíbrio financeiro e atua"
+      },
+      {
+        "titulo": "Antes de Tabata Amaral, reforma da Previdência gerou expulsões do PT que formaram o PSOL",
+        "veiculo": "O Globo",
+        "url": "https://oglobo.globo.com/politica/antes-de-tabata-amaral-reforma-da-previdencia-gerou-expulsoes-do-pt-que-formaram-psol-23803995",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-07-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Há 16 anos, a oposição dentro do PT ao projeto do governo Lula para alterar as regras previdenciárias levou à expulsão de Luciana Genro (RS), Heloísa Helena (AL), João Batista (BA) e João Fontes (SE)."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -146,6 +176,8 @@
     "tipo": "lei",
     "titulo": "Lei 10.826/2003 instituiu o Estatuto do Desarmamento",
     "resumo": "A Lei 10.826, de 22 de dezembro de 2003, conhecida como Estatuto do Desarmamento, passou a regular registro, posse e comercialização de armas de fogo e munição e o Sistema Nacional de Armas (Sinarm), e definiu crimes.",
+    "resultado": "Segundo o Mapa da Violência 2015, citado pela Agência Brasil, os homicídios por arma de fogo caíram de 39.325 em 2003 para 37.113 em 2004, primeira queda após mais de uma década de alta. Em 2012, 42.416 pessoas morreram por disparo no país.",
+    "critica": "Em abril de 2016, o juiz Alexandre Abrahão, do 3º Tribunal do Júri do Rio de Janeiro, afirmou que o estatuto se mostrou ineficaz para impedir mortes violentas, segundo a Agência Brasil.",
     "data_inicio": "2003-12-22",
     "contestado": false,
     "fontes": [
@@ -157,6 +189,24 @@
         "data_publicacao": "2003-12-22",
         "data_acesso": "2026-10-07",
         "trecho": "Dispõe sobre registro, posse e comercialização de armas de fogo e munição, sobre o Sistema Nacional de Armas"
+      },
+      {
+        "titulo": "Estatuto do Desarmamento não diminuiu mortes no país, diz juiz",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2016-04/estatuto-do-desarmamento-nao-diminuiu-mortes-no-pais-diz-juiz",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-04-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 2004, primeiro ano após a vigência do Estatuto do Desarmamento, o número de homicídios por arma de fogo registrou queda pela primeira vez após mais de uma década de crescimento ininterrupto – de 39.325 mortes (2003) para 37.113 (2004)."
+      },
+      {
+        "titulo": "Estatuto do Desarmamento não diminuiu mortes no país, diz juiz",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2016-04/estatuto-do-desarmamento-nao-diminuiu-mortes-no-pais-diz-juiz",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-04-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "O juiz do 3° Tribunal de Júri do Rio de Janeiro Alexandre Abrahão disse hoje (8) que o Estatuto do Desarmamento (Lei 10.826/2003) se mostrou totalmente ineficaz, ao longo dos últimos 13 anos, para impedir mortes violentas no país."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -212,6 +262,7 @@
     "tipo": "lei",
     "titulo": "LC 123/2006 instituiu o Estatuto da Microempresa (Simples Nacional)",
     "resumo": "A Lei Complementar 123, de 14 de dezembro de 2006, instituiu o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte, que criou o regime unificado de arrecadação de tributos conhecido como Simples Nacional.",
+    "resultado": "Segundo estatísticas da Receita Federal citadas pela Agência Brasil, 10,9 milhões de pessoas jurídicas pagavam tributos pelo Simples Nacional em 2016, após a ampliação do regime aprovada pelo Congresso no fim de 2014.",
     "data_inicio": "2006-12-14",
     "contestado": false,
     "fontes": [
@@ -223,6 +274,15 @@
         "data_publicacao": "2006-12-14",
         "data_acesso": "2026-10-07",
         "trecho": "Institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte; altera dispositivos das Leis n o 8.212 e 8.213, ambas de 24 de julho de 1991"
+      },
+      {
+        "titulo": "Ampliação do Simples reduz arrecadação de tributos pagos por pequenas empresas",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2016-06/ampliacao-do-simples-reduz-arrecadacao-de-tributos-pagos-por-pequenas",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-06-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 2016, mais 530,7 mil micro e pequenas empresas pediram o enquadramento, o que elevou para 10,9 milhões o total de pessoas jurídicas que pagam tributos de forma simplificada."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -234,6 +294,7 @@
     "tipo": "lei",
     "titulo": "Lei 11.340/2006 (Maria da Penha) contra violência doméstica",
     "resumo": "A Lei 11.340, de 7 de agosto de 2006, conhecida como Lei Maria da Penha, criou mecanismos para coibir a violência doméstica e familiar contra a mulher.",
+    "critica": "Em agosto de 2016, participantes da 10ª Jornada Maria da Penha, do CNJ, apontaram que a lei completou dez anos sem a instalação de delegacias 24 horas para atendimento às mulheres, uma de suas principais metas; a atribuição é dos governos estaduais, segundo a Agência Brasil.",
     "data_inicio": "2006-08-07",
     "contestado": false,
     "fontes": [
@@ -245,6 +306,15 @@
         "data_publicacao": "2006-08-07",
         "data_acesso": "2026-10-07",
         "trecho": "LEI Nº 11.340, DE 7 DE AGOSTO DE 2006 Vigência (Vide ADI nº 4424) (Vide Lei nº 14.149, de 2021) Cria mecanismos para coibir a violência doméstica e familiar contra a mulher"
+      },
+      {
+        "titulo": "Maria da Penha: falta de delegacias 24 horas prejudica aplicação da lei",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2016-08/maria-da-penha-falta-de-delegacias-24-horas-prejudica-aplicacao-da",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-08-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Lei Maria da Penha completou uma década sem que uma de suas principais metas fosse cumprida: a instalação de delegacias 24 horas para atendimento especializado e multidisciplinar às mulheres vítimas de violência."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -377,6 +447,7 @@
     "tipo": "ato",
     "titulo": "Governo quitou antecipadamente US$ 15,5 bilhões devidos ao FMI",
     "resumo": "Em dezembro de 2005, o governo decidiu pagar antecipadamente US$ 15,5 bilhões ao Fundo Monetário Internacional, dívida que venceria em parcelas até 2007. Segundo a Agência Brasil, Lula declarou que a decisão mostrava que o país podia controlar o próprio destino.",
+    "resultado": "Segundo o Banco Central (série SGS 3546), as reservas internacionais eram de US$ 37,8 bilhões em dezembro de 2002, US$ 53,8 bilhões em dezembro de 2005, mês da quitação, e US$ 288,6 bilhões em dezembro de 2010.",
     "data_inicio": "2005-12",
     "contestado": false,
     "fontes": [
@@ -397,6 +468,33 @@
         "data_publicacao": "2005-12-21",
         "data_acesso": "2026-10-07",
         "trecho": "decidiu quitar a dívida do País com o FMI. Numa tacada, US$ 15,5 bilhões, e dois anos antes do prazo combinado."
+      },
+      {
+        "titulo": "SGS 3546 — Reservas internacionais (conceito liquidez), total mensal, US$ milhões — dezembro de 2002",
+        "veiculo": "Banco Central do Brasil (SGS)",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3546/dados?formato=json&dataInicial=01/12/2002&dataFinal=31/12/2002",
+        "tipo": "primaria",
+        "data_publicacao": "2002-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "[{\"data\":\"01/12/2002\",\"valor\":\"37823\"}]"
+      },
+      {
+        "titulo": "SGS 3546 — Reservas internacionais (conceito liquidez), total mensal, US$ milhões — dezembro de 2005",
+        "veiculo": "Banco Central do Brasil (SGS)",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3546/dados?formato=json&dataInicial=01/12/2005&dataFinal=31/12/2005",
+        "tipo": "primaria",
+        "data_publicacao": "2005-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "[{\"data\":\"01/12/2005\",\"valor\":\"53799\"}]"
+      },
+      {
+        "titulo": "SGS 3546 — Reservas internacionais (conceito liquidez), total mensal, US$ milhões — dezembro de 2010",
+        "veiculo": "Banco Central do Brasil (SGS)",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3546/dados?formato=json&dataInicial=01/12/2010&dataFinal=31/12/2010",
+        "tipo": "primaria",
+        "data_publicacao": "2010-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "[{\"data\":\"01/12/2010\",\"valor\":\"288575\"}]"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -407,7 +505,8 @@
     "area": "instituicoes",
     "tipo": "crise",
     "titulo": "Crise do mensalão (2005) resultou em 25 condenações no STF",
-    "resumo": "Em 2005, denúncias de pagamentos a parlamentares da base aliada originaram a Ação Penal 470 (mensalão). O STF concluiu o julgamento em 17 de dezembro de 2012, após 53 sessões, com a condenação de 25 réus. O detalhamento jurídico fica na trilha de casos jurídicos.",
+    "resumo": "Em 2005, denúncias de pagamentos a parlamentares da base aliada originaram a Ação Penal 470 (mensalão), julgada pelo STF. O detalhamento jurídico fica na trilha de casos jurídicos.",
+    "resultado": "O STF concluiu o julgamento em 17 de dezembro de 2012, após 53 sessões, com a condenação de 25 réus, entre eles ex-dirigentes do PT, segundo Migalhas e BBC. As primeiras prisões ocorreram em novembro de 2013.",
     "data_inicio": "2005",
     "contestado": false,
     "fontes": [
@@ -419,6 +518,15 @@
         "data_publicacao": "2012-12-18",
         "data_acesso": "2026-10-07",
         "trecho": "O Supremo concluiu nesta segunda-feira, 17/12, o julgamento do mensalão, após 53 sessões de julgamentos e condenação de 25 réus."
+      },
+      {
+        "titulo": "Q&A: Brazil's 'big monthly' corruption trial",
+        "veiculo": "BBC News",
+        "url": "https://www.bbc.co.uk/news/world-latin-america-19081519",
+        "tipo": "secundaria",
+        "data_publicacao": "2012-08-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Some 25 defendants were convicted, among them former senior members of the governing Workers Party (PT). The first arrests happened nearly a year later, between 15 and 16 November 2013."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -430,6 +538,7 @@
     "tipo": "ato",
     "titulo": "Brasil assumiu o comando militar da missão da ONU no Haiti",
     "resumo": "Em 2004, o Brasil assumiu o comando militar da Missão das Nações Unidas para Estabilização do Haiti (Minustah), após a renúncia do presidente Jean-Bertrand Aristide. A operação durou 13 anos.",
+    "resultado": "Segundo a Agência Brasil, com dados do Ministério da Defesa, cerca de 37 mil militares passaram pela missão em 13 anos (30.359 do Exército, 6.299 da Marinha e 350 da Aeronáutica). A ONU encerrou a Minustah em 15 de outubro de 2017.",
     "data_inicio": "2004",
     "data_fim": "2017",
     "contestado": false,
@@ -442,6 +551,24 @@
         "data_publicacao": "2017",
         "data_acesso": "2026-10-07",
         "trecho": "Explodia a violência em Porto Príncipe, em 2004, quando o Brasil assumiu o comando militar da missão das Nações Unidas para Estabilização do Haiti (Minustah)."
+      },
+      {
+        "titulo": "Após 13 anos, missão no Haiti comandada pelo Brasil se aproxima do fim",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2017-05/apos-13-anos-missao-no-haiti-comandada-pelo-brasil-se-aproxima-do-fim",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-05-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Foram 30.359 integrantes do Exército, 6.299 da Marinha e 350 da Aeronáutica."
+      },
+      {
+        "titulo": "ONU encerra missão no Haiti comandada pelo Brasil",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2017-10/onu-encerra-missao-no-haiti-comandada-pelo-brasil",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-10-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Organização das Nações Unidas (ONU) encerrou oficialmente neste domingo (15) a Missão de Estabilização no Haiti (Minustah), que será substituída por uma nova operação."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -487,6 +614,7 @@
     "titulo": "Lei 11.977/2009 criou o Minha Casa, Minha Vida",
     "resumo": "A Lei 11.977, de 7 de julho de 2009 (conversão da MP 459/2009), criou o Programa Minha Casa, Minha Vida (PMCMV), de subsídio e financiamento habitacional, e regras de regularização fundiária urbana.",
     "resultado": "Segundo a Caixa, o programa contratou 1 milhão de unidades entre 2009 e 2010, com R$ 51,31 bilhões em subsídios e financiamentos (Agência Estado, fev/2011).",
+    "critica": "Em auditoria operacional citada pelo g1 em 2019, o TCU constatou que nove de dez empreendimentos analisados foram implantados em áreas carentes de serviços como escolas e postos de saúde.",
     "data_inicio": "2009-07-07",
     "contestado": false,
     "fontes": [
@@ -507,6 +635,15 @@
         "data_publicacao": "2011-02-11",
         "data_acesso": "2026-10-07",
         "trecho": "O total de operações dentro do programa habitacional \"Minha Casa Minha Vida\" atingiu R$ 51,31 bilhões desde o seu lançamento, em 2009. O valor é referente à contratação de 1 milhão de unidades e inclui subsídios e financiamentos"
+      },
+      {
+        "titulo": "Programa criou novas periferias urbanas ao entregar imóveis em áreas sem infraestrutura, apontam estudos",
+        "veiculo": "g1",
+        "url": "https://g1.globo.com/pe/pernambuco/noticia/2019/05/15/minha-casa-minha-vida-criou-novas-periferias-urbanas-apontam-estudos.ghtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-05-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ao analisar dez empreendimentos do Minha Casa Minha Vida, TCU constatou que nove deles foram implantados em áreas carentes de serviços como escolas e postos de saúde."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -518,6 +655,8 @@
     "tipo": "programa",
     "titulo": "Decreto 6.096/2007 instituiu o Reuni nas universidades federais",
     "resumo": "O Decreto 6.096, de 24 de abril de 2007, instituiu o Programa de Apoio a Planos de Reestruturação e Expansão das Universidades Federais (Reuni).",
+    "resultado": "Segundo o MEC, com dados do Censo da Educação Superior, a oferta de vagas nas universidades federais passou de 109,2 mil em 2003 para 187 mil em 2010, e as matrículas presenciais de graduação, de 527,7 mil em 2003 para 696,7 mil em 2009.",
+    "critica": "Em janeiro de 2013, a Gazeta do Povo informou que o Reuni terminou sem que as universidades federais do Paraná recebessem nem metade dos investimentos prometidos e sem cumprimento de metas como a taxa de conclusão de curso.",
     "data_inicio": "2007-04-24",
     "contestado": false,
     "fontes": [
@@ -529,6 +668,24 @@
         "data_publicacao": "2007-04-24",
         "data_acesso": "2026-10-07",
         "trecho": "DECRETO Nº 6.096, DE 24 DE ABRIL DE 2007. Institui o Programa de Apoio a Planos de Reestruturação e Expansão das Universidades Federais - REUNI."
+      },
+      {
+        "titulo": "Recursos dobram em oito anos nas universidades federais",
+        "veiculo": "Ministério da Educação (portal Reuni)",
+        "url": "http://reuni.mec.gov.br/noticias/37-noticia-destaque/902-recursos-dobram-em-oito-anos-nas-universidades-federais",
+        "tipo": "primaria",
+        "data_publicacao": "2011",
+        "data_acesso": "2026-10-07",
+        "trecho": "O total de matrículas nos cursos de graduação presenciais nas universidades federais passou de 527,7 mil em 2003 para 696,7 mil em 2009. A oferta de vagas, que em 2003 era de 109,2 mil chegou a 187 mil em 2010"
+      },
+      {
+        "titulo": "Reuni chega ao fim sem ter cumprido metas importantes",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/vida-e-cidadania/reuni-chega-ao-fim-sem-ter-cumprido-metas-importantes-aclfmf8dk2tuluau6udk9xqko/",
+        "tipo": "secundaria",
+        "data_publicacao": "2013-01-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "terminou sem que as universidades recebessem nem metade dos investimentos prometidos pelo governo federal e, no fim das contas, nem todas as metas colocadas pelo Ministério da Educação (MEC) foram cumpridas pela UFPR e UTFPR"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -540,6 +697,7 @@
     "tipo": "lei",
     "titulo": "Lei 11.892/2008 criou os Institutos Federais",
     "resumo": "A Lei 11.892, de 29 de dezembro de 2008, instituiu a Rede Federal de Educação Profissional, Científica e Tecnológica e criou os Institutos Federais de Educação, Ciência e Tecnologia.",
+    "resultado": "Segundo o MEC, de 1909 a 2002 foram construídas 140 escolas técnicas federais; entre 2003 e 2016, mais de 500 novas unidades, totalizando 644 campi em funcionamento. O período inclui os governos Dilma e Temer.",
     "data_inicio": "2008-12-29",
     "contestado": false,
     "fontes": [
@@ -551,6 +709,15 @@
         "data_publicacao": "2008-12-29",
         "data_acesso": "2026-10-07",
         "trecho": "Institui a Rede Federal de Educação Profissional, Científica e Tecnológica, cria os Institutos Federais de Educação, Ciência e Tecnologia, e dá outras providências."
+      },
+      {
+        "titulo": "Expansão da Rede Federal",
+        "veiculo": "Ministério da Educação (portal da Rede Federal)",
+        "url": "http://redefederal.mec.gov.br/expansao-da-rede-federal",
+        "tipo": "primaria",
+        "data_publicacao": "2016",
+        "data_acesso": "2026-10-07",
+        "trecho": "De 1909 a 2002, foram construídas 140 escolas técnicas no país. Entre 2003 e 2016, o Ministério da Educação concretizou a construção de mais de 500 novas unidades referentes ao plano de expansão da educação profissional, totalizando 644 campi em funcionamento."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -562,6 +729,8 @@
     "tipo": "lei",
     "titulo": "Lei 12.351/2010 criou o regime de partilha do pré-sal",
     "resumo": "Após a Petrobras anunciar, em 8 de novembro de 2007, o potencial do campo de Tupi (5 a 8 bilhões de barris recuperáveis, segundo a estatal), a Lei 12.351, de 22 de dezembro de 2010, instituiu o regime de partilha de produção no pré-sal e criou o Fundo Social.",
+    "resultado": "Segundo a Pré-Sal Petróleo (PPSA), citada pela Agência Brasil, desde o início da produção em regime de partilha, em novembro de 2017, até dezembro de 2020, a União acumulou 7,7 milhões de barris de petróleo.",
+    "critica": "Em 2015, a Abimaq defendeu que a Petrobras deixasse de ser operadora única do pré-sal. Em outubro de 2016, a Câmara aprovou, por 292 a 101, projeto que retirou a obrigatoriedade de participação mínima de 30% da Petrobras, segundo a Agência Brasil.",
     "data_inicio": "2010-12-22",
     "contestado": false,
     "fontes": [
@@ -582,6 +751,33 @@
         "data_publicacao": "2020-11-21",
         "data_acesso": "2026-10-07",
         "trecho": "a estatal apontava para um volume recuperável de óleo leve estimado entre 5 e 8 bilhões de barris de petróleo e gás natural."
+      },
+      {
+        "titulo": "União tem 2,9 milhões de barris de petróleo nos contratos de partilha",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2021-02/uniao-tem-29-milhoes-de-barris-de-petroleo-nos-contratos-de-partilha",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-02-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Desde o início da produção do regime de partilha, em novembro de 2017, até dezembro de 2020, a União acumula produção de 7,7 milhões de barris de petróleo e 52,4 milhões de m³ de gás natural."
+      },
+      {
+        "titulo": "Abimaq defende mudanças no regime de partilha do pré-sal",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2015-06/abimaq-defende-mudancas-no-regime-de-partilha-do-pre-sal",
+        "tipo": "secundaria",
+        "data_publicacao": "2015-06-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Petrobras deve deixar de ser a operadora única do pré-sal e ficar desobrigada de manter participação mínima de 30% nos blocos licitados pelo governo"
+      },
+      {
+        "titulo": "Câmara derruba obrigatoriedade da Petrobras na exploração do pré-sal",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2016-10/camara-derruba-obrigatoriedade-da-petrobras-na-exploracao-do-pre-sal",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "O texto foi aprovado por 292 votos a favor, 101 contrários e uma abstenção."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -659,6 +855,8 @@
     "tipo": "lei",
     "titulo": "Lei 11.705/2008 (Lei Seca) endureceu regras sobre álcool ao volante",
     "resumo": "A Lei 11.705, de 19 de junho de 2008 (conversão da MP 415/2008), alterou o Código de Trânsito Brasileiro, endurecendo regras sobre consumo de bebida alcoólica por motoristas.",
+    "resultado": "Segundo a pesquisa Vigitel, do Ministério da Saúde, a frequência de adultos que dirigiam após consumo abusivo de álcool caiu 45%, de 2% em 2007 para 1,1% em 2013. Estudo do Centro de Pesquisa e Economia do Seguro estimou que a lei teria evitado quase 41 mil mortes entre 2008 e 2016.",
+    "critica": "Em 2016, 7,3% dos adultos das capitais declararam beber e dirigir, ante 5,5% em 2015, segundo dados do Vigitel publicados pela Agência Brasil em 2017, que registrou que a lei não impediu a prática.",
     "data_inicio": "2008-06-19",
     "contestado": false,
     "fontes": [
@@ -670,6 +868,33 @@
         "data_publicacao": "2008-06-19",
         "data_acesso": "2026-10-07",
         "trecho": "LEI Nº 11.705, DE 19 DE JUNHO DE 2008. Mensagem de Veto Conversão da Medida Provisória nº 415, de 2008 Altera a Lei n o 9.503, de 23 de setembro de 1997"
+      },
+      {
+        "titulo": "Em sete anos, Lei Seca reduz em 45% índice de motoristas que dirigem embriagados",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2014-10/em-sete-anos-lei-seca-reduz-em-45-indice-de-motoristas-que-dirigem-embriagados",
+        "tipo": "secundaria",
+        "data_publicacao": "2014-10-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "Sete anos depois de aprovada a Lei Seca, pesquisa do Ministério da Saúde mostra que a frequência com que adultos dirigem depois de consumir álcool abusivamente caiu 45%. O índice passou de 2%, em 2007, para 1,1%, em 2013."
+      },
+      {
+        "titulo": "Lei Seca soma dados positivos após 10 anos, mas levanta questões",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2018-06/lei-seca-soma-dados-positivos-apos-10-anos-mas-levanta-questoes",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-06-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "Um estudo - conduzido pelo Centro de Pesquisa e Economia do Seguro (CPES) e divulgado no ano passado - aponta que, entre 2008 e 2016, a Lei Seca teria evitado a morte de quase 41 mil pessoas."
+      },
+      {
+        "titulo": "Ao completar 9 anos, Lei Seca não impede que motoristas dirijam alcoolizados",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2017-06/ao-completar-9-anos-lei-seca-nao-impede-que-motoristas-dirijam-alcoolizados",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-06-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 2016, 7,3% da população adulta das capitais brasileiras declararam que bebem e dirigem. No ano anterior, o índice foi de apenas 5,5%."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -735,6 +960,8 @@
     "tipo": "lei",
     "titulo": "LC 135/2010 (Ficha Limpa) ampliou hipóteses de inelegibilidade",
     "resumo": "A Lei Complementar 135, de 4 de junho de 2010, conhecida como Lei da Ficha Limpa, alterou a LC 64/1990 para incluir hipóteses de inelegibilidade voltadas a proteger a probidade administrativa.",
+    "resultado": "O STF declarou a lei constitucional em 2012. Em março de 2022, manteve o prazo de inelegibilidade de oito anos, contados após o cumprimento da pena, segundo a Agência Brasil.",
+    "critica": "O prazo de inelegibilidade foi questionado no STF por ação do PDT, rejeitada em 2022, segundo a Agência Brasil.",
     "data_inicio": "2010-06-04",
     "contestado": false,
     "fontes": [
@@ -746,6 +973,15 @@
         "data_publicacao": "2010-06-04",
         "data_acesso": "2026-10-07",
         "trecho": "para incluir hipóteses de inelegibilidade que visam a proteger a probidade administr"
+      },
+      {
+        "titulo": "STF mantém prazo de inelegibilidade da Lei da Ficha Limpa",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2022-03/stf-mantem-prazo-de-inelegibilidade-da-lei-da-ficha-limpa",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-03-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "A lei foi declarada constitucional pelo Supremo em 2012, mas a aplicação do trecho que definiu o prazo de inelegibilidade foi questionada recentemente por meio de uma ação do PDT."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -823,6 +1059,7 @@
     "tipo": "lei",
     "titulo": "Lei 11.887/2008 criou o Fundo Soberano do Brasil",
     "resumo": "A Lei 11.887, de 24 de dezembro de 2008, criou o Fundo Soberano do Brasil (FSB), vinculado ao Ministério da Fazenda. A lei foi revogada em 2019 pela Lei 13.874.",
+    "resultado": "Segundo a Agência Brasil, até o fim de 2012 o Tesouro havia sacado R$ 12 bilhões do fundo para cumprir a meta de superávit primário; em 2014 sacou mais R$ 3,5 bilhões. Em maio de 2018, medida provisória do governo Temer extinguiu o fundo e destinou os recursos ao pagamento da dívida pública.",
     "data_inicio": "2008-12-24",
     "contestado": false,
     "fontes": [
@@ -834,6 +1071,24 @@
         "data_publicacao": "2008-12-24",
         "data_acesso": "2026-10-07",
         "trecho": "Fica criado o Fundo Soberano do Brasil - FSB, fundo especial de natureza contábil e financeira, vinculado ao Ministério da Fazenda"
+      },
+      {
+        "titulo": "Queda da receita leva governo a sacar R$ 3,5 bilhões do Fundo Soberano",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2014-09/queda-da-receita-leva-governo-sacar-r-35-bilhoes-do-fundo-soberano",
+        "tipo": "secundaria",
+        "data_publicacao": "2014-09-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "No fim de 2012, o Tesouro Nacional tinha sacado R$ 12 bilhões para alcançar a meta de superávit primário daquele ano."
+      },
+      {
+        "titulo": "Diário Oficial publica MP que extingue Fundo Soberano",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2018-05/diario-oficial-publica-mp-que-extingue-fundo-soberano",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-05-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente Michel Temer extinguiu, por medida provisória, o Fundo Soberano do Brasil (FSB). A medida foi publicada hoje (22) no Diário Oficial da União . Os recursos, pertencentes à União, serão destinados ao pagamento da Dívida Pública Federal."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -911,6 +1166,15 @@
         "data_publicacao": "2007-12",
         "data_acesso": "2026-10-07",
         "trecho": "O governo conseguiu apenas 45 votos favoráveis à prorrogação da cobrança da Contribuição Provisória sobre Movimentação Financeira (CPMF) até 2011. Para que o imposto do cheque fosse aprovado, seriam necessários 49 votos."
+      },
+      {
+        "titulo": "Senado rejeita prorrogação da CPMF",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2007/12/13/senado-rejeita-prorrogacao-da-cpmf",
+        "tipo": "primaria",
+        "data_publicacao": "2007-12-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Plenário do Senado acaba de rejeitar a proposta de emenda à Constituição (PEC 89/07) que prorrogaria até 2011 a cobrança da Contribuição Provisória sobre Movimentação Financeira (CPMF). Faltaram quatro votos favoráveis para que se efetivasse a aprovação."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -954,7 +1218,8 @@
     "tipo": "ato",
     "titulo": "Brasil e Turquia negociaram com o Irã a Declaração de Teerã",
     "resumo": "Em maio de 2010, Brasil e Turquia firmaram com o Irã a Declaração de Teerã, acordo sobre o programa nuclear iraniano que previa o envio de urânio enriquecido à Turquia.",
-    "critica": "Segundo o Poder360, o acordo foi depois rejeitado pelos Estados Unidos.",
+    "resultado": "Em 9 de junho de 2010, o Conselho de Segurança da ONU aprovou a Resolução 1929, com novas sanções ao Irã, por 12 votos a 2 e uma abstenção; Brasil e Turquia votaram contra, segundo The Guardian e BBC.",
+    "critica": "Segundo The Guardian, Estados Unidos, Reino Unido e outros países ocidentais afirmaram que o acordo negociado por Brasil e Turquia não era sério e não interrompia o enriquecimento de urânio. O Poder360 registrou que o acordo foi rejeitado pelos Estados Unidos.",
     "data_inicio": "2010-05-17",
     "contestado": false,
     "fontes": [
@@ -966,6 +1231,33 @@
         "data_publicacao": "2026-03-02",
         "data_acesso": "2026-10-07",
         "trecho": "retomou a Declaração de Teerã, acordo de 2010 encabeçado pelo Brasil e depois rejeitado pelos EUA"
+      },
+      {
+        "titulo": "UN approves new Iran sanctions",
+        "veiculo": "The Guardian",
+        "url": "https://www.theguardian.com/world/2010/jun/09/iran-sanctions-united-nations-nuclear",
+        "tipo": "secundaria",
+        "data_publicacao": "2010-06-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Brazil and Turkey voted against, saying sanctions would not have the desired effect. Lebanon abstained."
+      },
+      {
+        "titulo": "UN approves new Iran sanctions",
+        "veiculo": "The Guardian",
+        "url": "https://www.theguardian.com/world/2010/jun/09/iran-sanctions-united-nations-nuclear",
+        "tipo": "secundaria",
+        "data_publicacao": "2010-06-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "The US, Britain and other western countries reacted indifferently to a recent nuclear fuel swap negotiated by Turkey and Brazil, saying it was not serious and did not halt uranium enrichment."
+      },
+      {
+        "titulo": "UN votes for new sanctions on Iran over nuclear issue",
+        "veiculo": "BBC News",
+        "url": "http://news.bbc.co.uk/1/hi/world/middle_east/10276276.stm",
+        "tipo": "secundaria",
+        "data_publicacao": "2010-06-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "The Security Council resolution was opposed by Turkey and Brazil. They had earlier brokered a deal with Iran on uranium enrichment. Lebanon abstained."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1053,6 +1345,8 @@
     "tipo": "lei",
     "titulo": "Lei 14.026/2020 atualizou o marco legal do saneamento",
     "resumo": "A Lei 14.026, de 15 de julho de 2020, atualizou o marco legal do saneamento básico e atribuiu à Agência Nacional de Águas e Saneamento Básico (ANA) a competência para editar normas de referência para o setor.",
+    "resultado": "Segundo o BNDES, citado pela Agência Brasil em junho de 2022, nove leilões de saneamento realizados desde a aprovação do marco resultaram em R$ 30 bilhões em outorgas para estados e municípios e R$ 42 bilhões de investimentos comprometidos.",
+    "critica": "Em agosto de 2025, municípios apontaram insegurança jurídica e falta de apoio técnico para cumprir as metas de universalização até 2033; pesquisa do Instituto Trata Brasil indicou 16,9% da população sem água potável e 44,8% sem coleta de esgoto, segundo a Agência Brasil.",
     "data_inicio": "2020-07-15",
     "contestado": false,
     "fontes": [
@@ -1064,6 +1358,24 @@
         "data_publicacao": "2020-07-15",
         "data_acesso": "2026-10-07",
         "trecho": "Atualiza o marco legal do saneamento básico e altera a Lei nº 9.984, de 17 de julho de 2000, para atribuir à Agência Nacional de Águas e Saneamento Básico (ANA) competência para editar normas de referência sobre o serviço de saneamento"
+      },
+      {
+        "titulo": "BNDES fez nove leilões de saneamento com R$ 42 bi em investimentos",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2022-06/bndes-fez-nove-leiloes-de-saneamento-com-r-42-bi-em-investimentos",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-06-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) realizou nove leilões do setor de saneamento que resultaram em R$ 30 bilhões em outorgas para os cofres de estados e municípios e R$ 42 bilhões de investimentos comprometidos."
+      },
+      {
+        "titulo": "Municípios reclamam de apoio técnico para universalizar o saneamento",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-08/municipios-reclamam-de-apoio-tecnico-para-universalizar-o-saneamento",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-08-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "pesquisa divulgada esta semana pelo Instituto Trata Brasil mostra, no entanto, que o cenário atual ainda é precário, com 16,9% da população brasileira sem acesso à água potável e 44,8% sem coleta de esgoto."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1158,6 +1470,8 @@
     "tipo": "lei",
     "titulo": "Lei 14.284/2021 substituiu o Bolsa Família pelo Auxílio Brasil",
     "resumo": "A Lei 14.284, de 29 de dezembro de 2021 (conversão da MP 1.061/2021), instituiu o Programa Auxílio Brasil e o Alimenta Brasil, definiu metas para taxas de pobreza e revogou a lei do Bolsa Família.",
+    "resultado": "Em agosto de 2022, com a inclusão de mais de 2,2 milhões de famílias, o Auxílio Brasil chegou a 20,2 milhões de beneficiários, com valor médio de R$ 607,88 e investimento superior a R$ 12,1 bilhões no mês, segundo o Ministério da Cidadania, citado pela Agência Brasil.",
+    "critica": "Em outubro de 2022, o Ministério Público de Contas junto ao TCU pediu a suspensão do consignado do Auxílio Brasil, apontando indícios de desvio de finalidade e objetivo eleitoral; o ministro Aroldo Cedraz deu 24 horas para a Caixa se explicar e orientou a suspensão dos empréstimos, segundo a Agência Brasil.",
     "data_inicio": "2021-12-29",
     "contestado": false,
     "fontes": [
@@ -1169,6 +1483,33 @@
         "data_publicacao": "2021-12-29",
         "data_acesso": "2026-10-07",
         "trecho": "Institui o Programa Auxílio Brasil e o Programa Alimenta Brasil; define metas para taxas de pobreza; altera a Lei nº 8.742, de 7 de dezembro de 1993; revoga a Lei nº 10.836, de 9 de janeiro de"
+      },
+      {
+        "titulo": "Auxílio Brasil chega a 20,2 milhões de beneficiários este mês",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2022-08/auxilio-brasil-chega-202-milhoes-de-beneficiarios-este-mes",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-08-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com a inclusão de mais de 2,2 milhões de novas famílias, 20,2 milhões de beneficiários, em condição de vulnerabilidade social, vão receber o mínimo de R$ 600 este mês."
+      },
+      {
+        "titulo": "Auxílio Brasil chega a 20,2 milhões de beneficiários este mês",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2022-08/auxilio-brasil-chega-202-milhoes-de-beneficiarios-este-mes",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-08-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "“O investimento total do Ministério da Cidadania para o pagamento do Auxílio Brasil, em agosto de 2022, é superior a R$ 12,1 bilhões. O valor médio é de R$ 607,88”, informou a pasta."
+      },
+      {
+        "titulo": "TCU dá 24 horas para Caixa explicar consignado do Auxílio Brasil",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2022-10/tcu-da-24-horas-para-caixa-explicar-consignado-do-auxilio-brasil",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-10-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "No último dia 18, o Ministério Público de Contas que atua junto ao TCU pediu a suspensão do empréstimo consignado do Auxílio Brasil. Segundo a representação, feita pelo subprocurador Lucas Furtado, haveria indícios de desvio de finalidade e objetivo meramente eleitoral na linha de crédito"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1179,7 +1520,8 @@
     "area": "infraestrutura",
     "tipo": "lei",
     "titulo": "Lei 14.182/2021 autorizou a privatização da Eletrobras, concluída em 2022",
-    "resumo": "A Lei 14.182, de 12 de julho de 2021 (conversão da MP 1.031/2021), dispôs sobre a desestatização da Eletrobras. A privatização foi concluída em junho de 2022 por meio de oferta de ações de R$ 33,7 bilhões, a R$ 42 por ação.",
+    "resumo": "A Lei 14.182, de 12 de julho de 2021 (conversão da MP 1.031/2021), dispôs sobre a desestatização da Eletrobras.",
+    "resultado": "A privatização foi concluída em junho de 2022 por meio de oferta de ações de R$ 33,7 bilhões, a R$ 42 por ação.",
     "data_inicio": "2021-07-12",
     "contestado": false,
     "fontes": [
@@ -1252,7 +1594,9 @@
     "area": "saude",
     "tipo": "crise",
     "titulo": "Pandemia de Covid-19: 691 mil mortes registradas até dezembro de 2022",
-    "resumo": "A pandemia de Covid-19 atingiu o Brasil a partir de 2020. Segundo dados do Ministério da Saúde divulgados pela Agência Brasil, o país havia registrado 691 mil mortes pela doença até 12 de dezembro de 2022.",
+    "resumo": "A pandemia de Covid-19 atingiu o Brasil a partir de 2020. A gestão federal da crise foi investigada pela CPI da Pandemia do Senado em 2021 (item próprio).",
+    "resultado": "Segundo dados do Ministério da Saúde divulgados pela Agência Brasil, o país havia registrado 691 mil mortes pela doença até 12 de dezembro de 2022. A série da OMS registra 690.677 mortes acumuladas no Brasil em 11 de dezembro de 2022.",
+    "critica": "Em abril de 2021, às vésperas da CPI, o colunista Octavio Guedes, do g1, publicou que o governo havia recusado onze ofertas formais de fornecimento de vacinas, com base em documentos que seriam entregues aos senadores.",
     "data_inicio": "2020-02",
     "contestado": false,
     "fontes": [
@@ -1264,6 +1608,24 @@
         "data_publicacao": "2022-12-12",
         "data_acesso": "2026-10-07",
         "trecho": "Desde o início da pandemia, país registrou 691 mil mortes pela doença"
+      },
+      {
+        "titulo": "WHO COVID-19 global data (WHO-COVID-19-global-data.csv)",
+        "veiculo": "Organização Mundial da Saúde (OMS)",
+        "url": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-data.csv",
+        "tipo": "primaria",
+        "data_publicacao": "2022-12-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "2022-12-11,BR,Brazil,AMRO,194170,35531716,603,690677"
+      },
+      {
+        "titulo": "CPI da Covid: Governo Bolsonaro recusou 11 vezes ofertas para compras de vacina",
+        "veiculo": "g1 (blog de Octavio Guedes)",
+        "url": "https://g1.globo.com/politica/blog/octavio-guedes/post/2021/04/27/cpi-da-covid-governo-bolsonaro-recusou-11-vezes-ofertas-para-compras-de-vacina.ghtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-04-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "O governo brasileiro recusou onze ofertas formais de fornecimento de vacinas contra a Covid."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1274,7 +1636,8 @@
     "area": "saude",
     "tipo": "evento",
     "titulo": "CPI da Covid aprovou relatório pedindo indiciamento de Bolsonaro",
-    "resumo": "Em 26 de outubro de 2021, a CPI da Pandemia do Senado aprovou, por 7 votos a 4, relatório final que recomenda o indiciamento de 78 pessoas e duas empresas, entre elas o presidente Jair Bolsonaro.",
+    "resumo": "Em 2021, a CPI da Pandemia do Senado investigou ações e omissões do governo federal no enfrentamento da Covid-19.",
+    "resultado": "Em 26 de outubro de 2021, a CPI aprovou, por 7 votos a 4, relatório final que recomenda o indiciamento de 78 pessoas e duas empresas, entre elas o presidente Jair Bolsonaro.",
     "critica": "Senadores governistas votaram contra o relatório; o desdobramento judicial das recomendações fica na trilha de casos jurídicos.",
     "data_inicio": "2021-10-26",
     "contestado": false,
@@ -1296,9 +1659,10 @@
     "governo": "bolsonaro",
     "area": "ambiente",
     "tipo": "evento",
-    "titulo": "Desmatamento na Amazônia ficou acima de 11 mil km² ao ano",
-    "resumo": "Segundo o Prodes/Inpe, o desmatamento na Amazônia Legal foi de 11.088 km² entre agosto de 2019 e julho de 2020, alta de 9,5%. Pelo sistema de monitoramento do Imazon, 2022 teve o maior desmatamento desde 2008 (10.573 km²).",
-    "critica": "A Agência Brasil registrou que o período coincide com o mandato de Jair Bolsonaro, \"que costumava desacreditar dados sobre o desmatamento\".",
+    "titulo": "Desmatamento na Amazônia subiu de 2019 a 2021 (Prodes/Inpe)",
+    "resumo": "O desmatamento na Amazônia Legal, medido pelo Prodes/Inpe no ciclo de agosto a julho, cresceu nos três primeiros ciclos do governo (2019, 2020 e 2021). Pelo sistema de monitoramento do Imazon, 2022 teve o maior desmatamento desde 2008.",
+    "resultado": "Segundo estimativas do Prodes/Inpe divulgadas em novembro de cada ano: 9.762 km² em 2019 (alta de 29,54%), 11.088 km² em 2020 (alta de 9,5%) e 13.235 km² em 2021 (alta de 21,97%), maior valor desde 2006, segundo a BBC. Pelo Imazon (sistema diferente do Prodes), 2022 teve 10.573 km².",
+    "critica": "Em 2021, o Observatório do Clima afirmou que o governo foi à COP26 conhecendo os dados de desmatamento e os escondeu, segundo The Guardian. A BBC registrou que Bolsonaro acusou o Inpe, em 2019, de prejudicar a reputação do Brasil. A Agência Brasil registrou que ele \"costumava desacreditar dados sobre o desmatamento\".",
     "data_inicio": "2019",
     "data_fim": "2022",
     "contestado": false,
@@ -1329,6 +1693,51 @@
         "data_publicacao": "2023-01-18",
         "data_acesso": "2026-10-07",
         "trecho": "O período coincide com o mandato do ex-presidente Jair Bolsonaro, que costumava desacreditar dados sobre o desmatamento."
+      },
+      {
+        "titulo": "Inpe estima em 9.762 km² desmatamento na Amazônia Legal em um ano",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2019-11/inpe-estima-em-9762-km2-desmatamento-na-amazonia-em-12-meses",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "no período de agosto de 2018 a julho de 2019, o desmatamento da Amazônia Legal foi estimado em 9.762 quilômetros quadrados (km²). A área de vegetação nativa desmatada aumentou 29,54% em relação ao período anterior"
+      },
+      {
+        "titulo": "Inpe: desmatamento na Amazônia Legal tem aumento de 21,97% em 2021",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2021-11/desmatamento-na-amazonia-legal-tem-aumento-de-2197-em-2021",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "a taxa de desmatamento na Amazônia Legal Brasileira (ALB) ficou em 13.235 quilômetros quadrados (km²) no período de 01 agosto de 2020 a 31 julho de 2021. O índice apurado pelo Projeto de Monitoramento do Desmatamento na Amazônia Legal por Satélite (Prodes) representa um aumento de 21,97%"
+      },
+      {
+        "titulo": "Brazil: Amazon sees worst deforestation levels in 15 years",
+        "veiculo": "BBC News",
+        "url": "https://www.bbc.com/news/world-latin-america-59341770",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-11-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "According to the latest data, some 13,235 sq km (5110 sq miles) was lost during the 2020-21 period, the highest amount since 2006."
+      },
+      {
+        "titulo": "Brazil: Amazon sees worst deforestation levels in 15 years",
+        "veiculo": "BBC News",
+        "url": "https://www.bbc.com/news/world-latin-america-59341770",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-11-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "He has also clashed with Inpe in the past over its deforestation, accusing the agency in 2019 of smearing Brazil's reputation."
+      },
+      {
+        "titulo": "Deforestation in Brazil’s Amazon at highest level since 2006",
+        "veiculo": "The Guardian (Reuters)",
+        "url": "https://www.theguardian.com/environment/2021/nov/18/deforestation-in-brazils-amazon-rises-by-more-than-a-fifth-in-a-year",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-11-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "“The government went to Cop26 knowing the deforestation data and hid it,” said Brazilian advocacy group, Climate Observatory."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1449,6 +1858,15 @@
         "data_publicacao": "2020-01-16",
         "data_acesso": "2026-10-07",
         "trecho": "O Palácio do Itamaraty argumenta que a Celac não está em condições de atuar no “atual contexto de crise regional”"
+      },
+      {
+        "titulo": "Ernesto Araújo anuncia suspensão do Brasil da Celac",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2020-01/ernesto-araujo-anuncia-suspensao-do-brasil-da-celac",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-01-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ministro das Relações Exteriores, Ernesto Araújo, anunciou por sua conta no Twitter que o Brasil decidiu suspender sua participação da Comunidade dos Estados Latinoamericanos e Caribenhos (Celac)."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1460,6 +1878,7 @@
     "tipo": "lei",
     "titulo": "LC 194/2022 limitou o ICMS sobre combustíveis, energia e comunicações",
     "resumo": "A Lei Complementar 194, de 23 de junho de 2022, passou a considerar essenciais os bens e serviços de combustíveis, energia elétrica, comunicações e transporte coletivo, limitando a alíquota de ICMS cobrada pelos estados. A lei foi questionada no STF (ADI 7191).",
+    "resultado": "Até 4 de julho de 2022, pelo menos 20 estados haviam anunciado redução do ICMS sobre combustíveis, segundo a Agência Brasil. A Lei Complementar 201/2023 fixou em R$ 27,01 bilhões a compensação devida pela União aos estados pela perda de arrecadação.",
     "data_inicio": "2022-06-23",
     "contestado": false,
     "fontes": [
@@ -1471,6 +1890,24 @@
         "data_publicacao": "2022-06-23",
         "data_acesso": "2026-10-07",
         "trecho": "para considerar bens e serviços essenciais os relativos aos combustíveis, à energia elétrica, às comunicações e ao transporte coletivo"
+      },
+      {
+        "titulo": "Pelo menos 20 estados anunciaram a redução do ICMS sobre combustíveis",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2022-07/pelo-menos-20-estados-anunciaram-reducao-do-icms-sobre-combustiveis",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-07-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Pelo menos 20 estados já anunciaram a redução do ICMS sobre combustíveis."
+      },
+      {
+        "titulo": "Lei Complementar nº 201, de 24 de outubro de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp201.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-10-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "a União compensará a quantia nominal de R$ 27.014.900.000,00 (vinte e sete bilhões quatorze milhões e novecentos mil reais)"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1545,6 +1982,8 @@
     "tipo": "programa",
     "titulo": "Decreto 10.004/2019 criou o programa de escolas cívico-militares",
     "resumo": "O Decreto 10.004, de 5 de setembro de 2019, instituiu o Programa Nacional das Escolas Cívico-Militares. O decreto foi revogado em 2023.",
+    "resultado": "Segundo o MEC, 216 escolas aderiram ao modelo nas cinco regiões do país até julho de 2023, quando o governo seguinte anunciou o encerramento do programa.",
+    "critica": "Segundo a Agência Brasil, o programa foi alvo de elogios e de críticas, além de denúncias de abusos de militares nas escolas.",
     "data_inicio": "2019-09-05",
     "data_fim": "2023",
     "contestado": false,
@@ -1557,6 +1996,24 @@
         "data_publicacao": "2019-09-05",
         "data_acesso": "2026-10-07",
         "trecho": "Institui o Programa Nacional das Escolas Cívico-Militares."
+      },
+      {
+        "titulo": "Governo federal vai encerrar programa de escolas cívico-militares",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2023-07/governo-federal-vai-encerrar-programa-de-escolas-civico-militares",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-07-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo o MEC, 216 escolas aderiram ao modelo nas cinco regiões do país."
+      },
+      {
+        "titulo": "Governo federal vai encerrar programa de escolas cívico-militares",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2023-07/governo-federal-vai-encerrar-programa-de-escolas-civico-militares",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-07-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "O programa foi alvo de elogios e de críticas, além de denúncias de abusos de militares nas escolas."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1568,6 +2025,7 @@
     "tipo": "lei",
     "titulo": "Lei 13.958/2019 instituiu o Programa Médicos pelo Brasil",
     "resumo": "A Lei 13.958, de 18 de dezembro de 2019 (conversão da MP 890/2019), instituiu o Programa Médicos pelo Brasil na atenção primária do SUS e autorizou a criação de serviço social autônomo para executá-lo.",
+    "resultado": "Os primeiros profissionais contratados chegaram em abril de 2022, mais de dois anos após o lançamento: 529 médicos e tutores chamados na primeira etapa e cerca de 1,7 mil previstos até o fim daquele mês, segundo a Agência Brasil.",
     "data_inicio": "2019-12-18",
     "contestado": false,
     "fontes": [
@@ -1579,6 +2037,15 @@
         "data_publicacao": "2019-12-18",
         "data_acesso": "2026-10-07",
         "trecho": "Institui o Programa Médicos pelo Brasil, no âmbito da atenção primária à saúde no Sistema Único de Saúde (SUS)"
+      },
+      {
+        "titulo": "Governo anuncia contratações do programa Médicos Pelo Brasil",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2022-04/governo-anuncia-contratacoes-do-programa-medicos-pelo-brasil",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-04-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Nesta primeira etapa, 529 profissionais foram chamados, entre médicos e tutores."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1612,6 +2079,7 @@
     "tipo": "lei",
     "titulo": "Lei 14.273/2021 estabeleceu a Lei das Ferrovias",
     "resumo": "A Lei 14.273, de 23 de dezembro de 2021, estabeleceu a Lei das Ferrovias, com novas regras para exploração do transporte ferroviário, incluindo o regime de autorização.",
+    "resultado": "Em dezembro de 2021, o Ministério da Infraestrutura autorizou seis grupos empresariais a construir nove ferrovias, com investimento previsto de cerca de R$ 50 bilhões e 3,5 mil km de trilhos, segundo a Agência Brasil. Os valores são previsões, não obras concluídas.",
     "data_inicio": "2021-12-23",
     "contestado": false,
     "fontes": [
@@ -1623,6 +2091,15 @@
         "data_publicacao": "2021-12-23",
         "data_acesso": "2026-10-07",
         "trecho": "LEI Nº 14.273, DE 23 DE DEZEMBRO DE 2021 Mensagem de veto Vigência Regulamento (Promulgação partes vetadas) (Promulgação partes vetadas) Estabelece a Lei das Ferrovias"
+      },
+      {
+        "titulo": "Ministério autoriza construção de 9 ferrovias pela iniciativa privada",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2021-12/ministerio-autoriza-construcao-de-9-ferrovias-pela-iniciativa-privada",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-12-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com assinatura, as empresas devem investir cerca de R$ 50 bilhões e agregar 3,5 mil quilômetros (km) à malha brasileira."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1633,7 +2110,8 @@
     "area": "infraestrutura",
     "tipo": "evento",
     "titulo": "Leilão do 5G movimentou R$ 47 bilhões em novembro de 2021",
-    "resumo": "Em novembro de 2021, a Anatel realizou o leilão de frequências para a quinta geração de telefonia móvel (5G), que movimentou R$ 46,79 bilhões e levou seis novas operadoras ao mercado, segundo a Agência Brasil.",
+    "resumo": "Em novembro de 2021, a Anatel realizou o leilão de frequências para a quinta geração de telefonia móvel (5G).",
+    "resultado": "O leilão movimentou R$ 46,79 bilhões e levou seis novas operadoras ao mercado, segundo a Agência Brasil.",
     "data_inicio": "2021-11-05",
     "contestado": false,
     "fontes": [
@@ -1744,6 +2222,56 @@
         "data_publicacao": "2022-11-03",
         "data_acesso": "2026-10-07",
         "trecho": "o STF, por maioria, determinou que a União providencie , em 60 dias, a reativação do Fundo Amazônia . De acordo com o Supremo, é inconstitucional os decretos que alteraram seu formato e impediram o financiamento de novos projetos."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "bolsonaro-acordo-mercosul-ue-2019",
+    "governo": "bolsonaro",
+    "area": "politica_externa",
+    "tipo": "ato",
+    "titulo": "Mercosul e União Europeia fecharam acordo político de comércio",
+    "resumo": "Em 28 de junho de 2019, após cerca de 20 anos de negociação, Mercosul e União Europeia anunciaram acordo político para um tratado de livre comércio, segundo a Comissão Europeia. O texto ainda dependia de revisão, assinatura e ratificação.",
+    "critica": "Em agosto de 2019, durante os incêndios na Amazônia, França e Irlanda disseram que votariam contra o acordo se o Brasil não agisse para proteger a floresta; um assessor do presidente Emmanuel Macron afirmou que Bolsonaro havia mentido sobre compromissos climáticos (Al Jazeera). Em setembro, o Parlamento da Áustria votou pela rejeição (The Guardian).",
+    "data_inicio": "2019-06-28",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "EU and Mercosur reach agreement on trade",
+        "veiculo": "Comissão Europeia",
+        "url": "https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/19/3396&language=en",
+        "tipo": "primaria",
+        "data_publicacao": "2019-06-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "The EU is the first major partner to strike a trade pact with Mercosur, a bloc comprising Argentina, Brazil Paraguay and Uruguay. The agreement concluded today will cover a population of 780 million"
+      },
+      {
+        "titulo": "Ireland, France set to block EU-Mercosur trade deal over Amazon",
+        "veiculo": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2019/08/23/ireland-france-set-to-block-eu-mercosur-trade-deal-over-amazon/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-08-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Irish Prime Minister Leo Varadkar and French President Emmanuel Macron have said they will vote against a trade deal between the European Union and South American trade bloc Mercosur unless Brazil takes action to protect the rainforest."
+      },
+      {
+        "titulo": "Ireland, France set to block EU-Mercosur trade deal over Amazon",
+        "veiculo": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2019/08/23/ireland-france-set-to-block-eu-mercosur-trade-deal-over-amazon/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-08-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Given the attitude of Brazil over the last weeks, the president can only conclude that President Bolsonaro lied to him at the Osaka [G20] summit [in June],” a French presidential official said on Friday"
+      },
+      {
+        "titulo": "Austria rejects EU-Mercosur trade deal over Amazon fires",
+        "veiculo": "The Guardian",
+        "url": "https://www.theguardian.com/world/2019/sep/19/austria-rejects-eu-mercosur-trade-deal-over-amazon-fires",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-09-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lawmakers on the Austrian parliament’s EU subcommittee on Wednesday almost unanimously voted to reject the draft free trade agreement, thus obliging their government to veto the pact at EU level"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1945,6 +2473,7 @@
     "tipo": "lei",
     "titulo": "Lei 14.818/2024 criou o Pé-de-Meia para alunos do ensino médio",
     "resumo": "A Lei 14.818, de 16 de janeiro de 2024, instituiu incentivo financeiro-educacional, na modalidade de poupança, para estudantes do ensino médio público, programa conhecido como Pé-de-Meia.",
+    "resultado": "O Ministério da Educação estima que o programa alcançou 6 milhões de estudantes desde 2024, segundo a Agência Brasil (setembro de 2026).",
     "critica": "Em janeiro de 2025, o TCU bloqueou recursos do programa por considerar que os valores, por não passarem pela conta única do Tesouro, estavam fora do Orçamento e burlavam o limite do arcabouço fiscal. Em fevereiro, liberou os pagamentos e deu 120 dias para a regularização.",
     "data_inicio": "2024-01-16",
     "contestado": false,
@@ -1975,6 +2504,15 @@
         "data_publicacao": "2025-02",
         "data_acesso": "2026-10-07",
         "trecho": "O tribunal também concedeu ao governo federal prazo de 120 dias para regularizar o programa e inserir os gastos no Orçamento de 2025"
+      },
+      {
+        "titulo": "Pé-de-Meia começa a pagar sexta parcela a estudantes nesta segunda",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-09/pe-de-meia-comeca-pagar-sexta-parcela-estudantes-nesta-segunda",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Ministério da Educação estima que, desde 2024, o programa alcançou 6 milhões de estudantes em todo o Brasil."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2059,6 +2597,8 @@
     "tipo": "programa",
     "titulo": "Farmácia Popular passou a oferecer todos os itens gratuitamente",
     "resumo": "A partir de 14 de fevereiro de 2025, todos os itens oferecidos pelo Programa Farmácia Popular passaram a ser distribuídos gratuitamente em estabelecimentos credenciados, segundo anúncio do Ministério da Saúde. Em julho de 2024, a gratuidade havia sido ampliada para 95% dos itens.",
+    "resultado": "Segundo o Ministério da Saúde, citado pela Agência Brasil, quase 22 milhões de pessoas foram beneficiadas no primeiro semestre de 2025, com 41 itens fornecidos gratuitamente.",
+    "critica": "Em agosto de 2025, o Ministério da Saúde descredenciou 9.180 estabelecimentos após retomar a renovação anual obrigatória do credenciamento, interrompida em 2018, e suspendeu outros 5 mil para \"coibir irregularidades\", segundo a Agência Brasil.",
     "data_inicio": "2025-02-14",
     "contestado": false,
     "fontes": [
@@ -2070,6 +2610,33 @@
         "data_publicacao": "2025-02-15",
         "data_acesso": "2026-10-07",
         "trecho": "A partir desta sexta-feira (14), todos os itens oferecidos pelo Programa Farmácia Popular passam a ser distribuídos gratuitamente em estabelecimentos credenciados. O anúncio foi feito esta semana pelo Ministério da Saúde."
+      },
+      {
+        "titulo": "Saúde descredencia mais de 9 mil estabelecimentos do Farmácia Popular",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2025-08/saude-descredencia-mais-de-9-mil-estabelecimentos-do-farmacia-popular",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-08-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dados do ministério indicam que, no primeiro semestre de 2025, quase 22 milhões de pessoas foram beneficiadas."
+      },
+      {
+        "titulo": "Saúde descredencia mais de 9 mil estabelecimentos do Farmácia Popular",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2025-08/saude-descredencia-mais-de-9-mil-estabelecimentos-do-farmacia-popular",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-08-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Ministério da Saúde anunciou o descredenciamento de 9.180 estabelecimentos que integravam o Programa Farmácia Popular. Em nota, a pasta informou que a medida acontece após a retomada da renovação anual obrigatória do credenciamento , interrompida em 2018."
+      },
+      {
+        "titulo": "Saúde descredencia mais de 9 mil estabelecimentos do Farmácia Popular",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2025-08/saude-descredencia-mais-de-9-mil-estabelecimentos-do-farmacia-popular",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-08-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Atualmente, 41 itens são fornecidos gratuitamente via Farmácia Popular."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2081,6 +2648,7 @@
     "tipo": "lei",
     "titulo": "Lei 14.663/2023 retomou a política de valorização do salário mínimo",
     "resumo": "A Lei 14.663, de 28 de agosto de 2023 (conversão da MP 1.172/2023), definiu o salário mínimo a partir de maio de 2023 e estabeleceu política de valorização permanente a partir de 2024: inflação (INPC) mais o crescimento do PIB de dois anos antes.",
+    "resultado": "Com a regra, o salário mínimo passou de R$ 1.518 em 2025 para R$ 1.621 em janeiro de 2026, reajuste de 6,79%, segundo o Ministério do Planejamento e Orçamento, citado pela Agência Brasil.",
     "data_inicio": "2023-08-28",
     "contestado": false,
     "fontes": [
@@ -2101,6 +2669,15 @@
         "data_publicacao": "2024-12-29",
         "data_acesso": "2026-10-07",
         "trecho": "Desde 2023, o salário mínimo é corrigido pela soma da inflação medida pelo Í"
+      },
+      {
+        "titulo": "Salário mínimo de R$ 1.621 começa a valer nesta quinta-feira",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/salario-minimo-de-r-1621-comeca-valer-nesta-quinta",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "O reajuste, de 6,79% ou R$ 103, foi confirmado pelo Ministério do Planejamento e Orçamento no último dia 10. O salário mínimo anterior era de R$ 1.518."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2175,7 +2752,9 @@
     "area": "ambiente",
     "tipo": "evento",
     "titulo": "Desmatamento na Amazônia caiu três anos seguidos (Prodes 2023–2025)",
-    "resumo": "Segundo o Prodes/Inpe, o desmatamento na Amazônia Legal caiu 21,8% em 2023 (9.064 km², agosto de 2022 a julho de 2023) e chegou a 5.796 km² em 2025, terceira menor taxa da série iniciada em 1988 e terceiro ano consecutivo de redução.",
+    "resumo": "O desmatamento na Amazônia Legal, medido pelo Prodes/Inpe no ciclo de agosto a julho, caiu nos três primeiros ciclos encerrados no governo (2023, 2024 e 2025). No Cerrado, a taxa de 2023 subiu.",
+    "resultado": "Segundo o Prodes/Inpe: 9.064 km² em 2023 (queda de 21,8%, taxa consolidada), 6.288 km² em 2024 (queda de 30,6%) e 5.796 km² em 2025, terceira menor taxa da série iniciada em 1988. Pelo sistema de alertas Deter, a área sob alerta entre agosto de 2025 e julho de 2026 foi de 2.874 km², queda de 36,87%.",
+    "critica": "No Cerrado, a taxa de desmatamento de 2023 foi consolidada em 11.011 km², alta de 3%, segundo dados do Inpe citados pela Agência Brasil.",
     "data_inicio": "2023",
     "contestado": false,
     "fontes": [
@@ -2196,6 +2775,42 @@
         "data_publicacao": "2025-10-30",
         "data_acesso": "2026-10-07",
         "trecho": "Na Amazônia, os dados mostram que foram desmatados 5.796 km². Esta é a terceira menor taxa da série histórica, que começou a ser medida em 1988, e o terceiro ano consecutivo de redução."
+      },
+      {
+        "titulo": "Desmatamento na Amazônia tem queda de 21,8% e no Pantanal, de 9,2%",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-05/desmatamento-na-amazonia-tem-queda-de-218-e-no-pantanal-de-92",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-05-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "apontam queda de 21,8% no desmatamento na Amazônia Legal"
+      },
+      {
+        "titulo": "Desmatamento na Amazônia tem queda de 21,8% e no Pantanal, de 9,2%",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-05/desmatamento-na-amazonia-tem-queda-de-218-e-no-pantanal-de-92",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-05-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os dados sobre o Cerrado foram divulgados em dezembro de 2023, quando a taxa de desmatamento foi consolidada em 11.011 km², e apontou um crescimento de 3% na destruição do bioma."
+      },
+      {
+        "titulo": "Desmatamento na Amazônia cai 30,6% com menor área desmatada desde 2013",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2024-11/desmatamento-na-amazonia-cai-306-com-menor-area-desmatada-desde-2015",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "O desmatamento na Amazônia Legal, no período de agosto de 2023 a julho de 2024, alcançou 6.288 quilômetros quadrados (km²), valor que representa uma redução de 30,6% em relação ao ano anterior (2022/2023)"
+      },
+      {
+        "titulo": "Desmatamento na Amazônia cai 36,87% no último ano",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-08/desmatamento-na-amazonia-cai-3687-no-ultimo-ano",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "O desmatamento na Amazônia teve queda de 36,87% entre agosto de 2025 e julho de 2026. Foram 2.874,38 km² de área sob alerta. É o menor valor desde 2016, quando iniciou a série histórica."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2228,7 +2843,8 @@
     "area": "politica_externa",
     "tipo": "evento",
     "titulo": "Brasil sediou a COP30 em Belém em novembro de 2025",
-    "resumo": "O Brasil sediou em Belém, em novembro de 2025, a 30ª Conferência da ONU sobre Mudança do Clima (COP30). O principal acordo aprovado foi o texto do \"mutirão\", junto com outros 17 acordos; o número de NDCs entregues passou de 94 para 122 durante o evento.",
+    "resumo": "O Brasil sediou em Belém, em novembro de 2025, a 30ª Conferência da ONU sobre Mudança do Clima (COP30).",
+    "resultado": "O principal acordo aprovado foi o texto do \"mutirão\", junto com outros 17 acordos, segundo a ONU News; o número de NDCs entregues passou de 94 para 122 durante o evento, segundo a CNN Brasil.",
     "critica": "O texto final não incluiu o \"mapa do caminho\" para a eliminação gradual dos combustíveis fósseis proposto pelo Brasil e apoiado por mais de 80 países, segundo a ONU News e a Agência Brasil.",
     "data_inicio": "2025-11-10",
     "data_fim": "2025-11-22",
@@ -2271,7 +2887,8 @@
     "tipo": "politica",
     "titulo": "Nova Indústria Brasil previu R$ 300 bilhões para política industrial",
     "resumo": "Em 22 de janeiro de 2024, o governo lançou a Nova Indústria Brasil, plano de estímulo à indústria com R$ 300 bilhões em financiamentos de BNDES, Finep e Embrapii, segundo a Agência Estado.",
-    "critica": "Segundo a Agência Estado, economistas criticaram o formato do plano e apontaram a volta da política de estímulo à industrialização; o anúncio acentuou o receio com o quadro fiscal.",
+    "resultado": "Segundo o BNDES, citado pela Agência Brasil, o banco havia investido R$ 205 bilhões no programa até maio de 2025, quando ampliou a previsão de R$ 259 bilhões para R$ 300 bilhões.",
+    "critica": "Segundo a Agência Estado, economistas criticaram o formato do plano e apontaram a volta da política de estímulo à industrialização; o anúncio acentuou o receio com o quadro fiscal. No dia do lançamento, o dólar fechou a R$ 4,988, maior cotação do ano, e o Ibovespa caiu 0,81%; a Agência Brasil registrou que a política \"não teve boa recepção no mercado financeiro\".",
     "data_inicio": "2024-01-22",
     "contestado": false,
     "fontes": [
@@ -2283,6 +2900,24 @@
         "data_publicacao": "2024-01-23",
         "data_acesso": "2026-10-07",
         "trecho": "Plano de R$ 300 bi para a indústria acentua receio com quadro fiscal Economistas são críticos ao formato do plano e apontam para volta da política de estímulo à industrialização"
+      },
+      {
+        "titulo": "Dólar aproxima-se de R$ 5 após anúncio de nova política industrial",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2024-01/dolar-aproxima-se-de-r-5-apos-anuncio-de-nova-politica-industrial",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-01-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "A nova política industrial, lançada nesta segunda-feira (22), não teve boa recepção no mercado financeiro. O dólar aproximou-se de R$ 5 e fechou na maior cotação do ano. A bolsa de valores caiu quase 1% e atingiu o menor nível em 40 dias."
+      },
+      {
+        "titulo": "BNDES amplia em R$ 41 bilhões investimentos na Nova Indústria Brasil",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-05/bndes-amplia-em-r-41-bilhoes-investimentos-na-nova-industria-brasil",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-05-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "Até o momento, o BNDES já investiu R$ 205 bilhões no NIB"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2348,6 +2983,7 @@
     "tipo": "crise",
     "titulo": "Operação Sem Desconto revelou descontos indevidos em aposentadorias do INSS",
     "resumo": "Em abril de 2025, a PF e a CGU deflagraram operação contra descontos associativos não autorizados em benefícios do INSS. Segundo a CGU, os prejuízos chegam a R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III. O presidente do INSS foi demitido.",
+    "resultado": "Até 26 de dezembro de 2025, o governo havia ressarcido R$ 2,82 bilhões a vítimas dos descontos irregulares, em 4.137.951 solicitações de contestação, segundo balanço do INSS citado pela Agência Brasil.",
     "critica": "Em depoimento à CPMI, uma diretora da CGU afirmou que o ex-presidente do INSS Alessandro Stefanutto resistiu a seguir recomendações para suspender os descontos automáticos.",
     "data_inicio": "2025-04-23",
     "contestado": false,
@@ -2369,6 +3005,24 @@
         "data_publicacao": "2025-09-04",
         "data_acesso": "2026-10-07",
         "trecho": "O ex-presidente do INSS, Alessandro Stefanutto, resistiu em seguir recomendações da Controladoria-Geral da União (CGU) para suspender descontos associativos automáticos nas aposentadorias."
+      },
+      {
+        "titulo": "Governo devolve R$ 2,8 bilhões a aposentados com descontos indevidos",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-12/governo-devolve-r-28-bilhoes-aposentados-com-descontos-indevidos",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "O governo federal ressarciu R$ 2.820.799.182,93 às vítimas de descontos irregulares de mensalidades cobradas por associações, sindicatos, entidades de classe e organizações em benefícios previdenciários do Instituto Nacional do Seguro Social (INSS)."
+      },
+      {
+        "titulo": "Governo devolve R$ 2,8 bilhões a aposentados com descontos indevidos",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-12/governo-devolve-r-28-bilhoes-aposentados-com-descontos-indevidos",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "O total ressarcido atende 4.137.951 solicitações de contestação apresentadas por aposentados e pensionistas que questionaram os descontos irregulares."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2434,6 +3088,7 @@
     "tipo": "lei",
     "titulo": "Lei 14.611/2023 tratou da igualdade salarial entre mulheres e homens",
     "resumo": "A Lei 14.611, de 3 de julho de 2023, dispôs sobre a igualdade salarial e de critérios remuneratórios entre mulheres e homens e alterou a CLT.",
+    "resultado": "O 2º Relatório de Transparência Salarial, de setembro de 2024, apontou que as mulheres ganhavam 20,7% menos que os homens em 50.692 empresas com 100 ou mais empregados; no primeiro relatório, de março de 2024, a diferença era de 19,4%, segundo a Agência Brasil.",
     "data_inicio": "2023-07-03",
     "contestado": false,
     "fontes": [
@@ -2445,6 +3100,24 @@
         "data_publicacao": "2023-07-03",
         "data_acesso": "2026-10-07",
         "trecho": "Dispõe sobre a igualdade salarial e de critérios remuneratórios entre mulheres e homens; e altera a Consolidação das Leis do Trabalho"
+      },
+      {
+        "titulo": "Mulheres ganham 20% menos do que homens em mais de 50 mil empresas",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2024-09/Mulheres-ganham-20-menos-do-que-homens-em-mais-de-50-mil-empresas",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-09-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "As trabalhadoras mulheres ganham 20,7% menos do que os homens, em 50.692 empresas com 100 ou mais empregados, no Brasil."
+      },
+      {
+        "titulo": "Mulheres ganham 20% menos do que homens em mais de 50 mil empresas",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2024-09/Mulheres-ganham-20-menos-do-que-homens-em-mais-de-50-mil-empresas",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-09-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "na comparação ao primeiro relatório, divulgado em março deste ano, que indicava a diferença salarial de 19,4%."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2542,6 +3215,280 @@
         "data_publicacao": "2023-01-05",
         "data_acesso": "2026-10-07",
         "trecho": "O recém-empossado governo de Luiz Inácio Lula da Silva anunciou, nesta quinta-feira (5), o retorno do Brasil à Comunidade dos Estados Latino-Americanos e Caribenhos (Celac), da qual o país se afastou há três anos por ordem do então presidente Jair Bolsonaro."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-g20-rio-2024",
+    "governo": "lula_3",
+    "area": "politica_externa",
+    "tipo": "evento",
+    "titulo": "Brasil presidiu o G20 e sediou a cúpula de líderes no Rio",
+    "resumo": "Sob presidência brasileira, a cúpula de líderes do G20 ocorreu em 18 e 19 de novembro de 2024, no Rio de Janeiro. A declaração final incluiu a tributação de super-ricos, sem alíquota específica, e o lançamento da Aliança Global contra a Fome e a Pobreza, proposta brasileira.",
+    "resultado": "Segundo a Agência Brasil, a Aliança Global contra a Fome e a Pobreza recebeu a adesão de 82 países e de dezenas de instituições multilaterais e privadas. A Argentina foi a última integrante do G20 a aderir, no dia da abertura da cúpula.",
+    "data_inicio": "2024-11-18",
+    "data_fim": "2024-11-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Taxação dos super-ricos é aprovada em declaração de líderes do G20",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2024-11/taxacao-dos-super-ricos-e-aprovada-em-declaracao-de-lideres-do-g20",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "a carta pede um compromisso mais eficaz e menciona o lançamento da Aliança Global contra a Fome e a Pobreza, proposta brasileira que recebeu a adesão de 82 países e dezenas de outras instituições multilaterais e privadas."
+      },
+      {
+        "titulo": "Taxação dos super-ricos é aprovada em declaração de líderes do G20",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2024-11/taxacao-dos-super-ricos-e-aprovada-em-declaracao-de-lideres-do-g20",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "O texto do G20, no entanto, não propõe uma alíquota específica."
+      },
+      {
+        "titulo": "Lançada pelo Brasil, Aliança Global contra Fome tem adesão da Noruega",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2024-11/lancada-pelo-brasil-alianca-global-contra-fome-tem-adesao-da-noruega",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "A expectativa é que todos os países do G20 e os convidados para a Cúpula de Líderes, que ocorrerá nos próximos dias 18 e 19, no Rio de Janeiro, confirmem a participação na Aliança."
+      },
+      {
+        "titulo": "Argentina é único país do G20 que não aderiu à Aliança contra fome",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2024-11/argentina-e-unico-pais-do-g20-que-ainda-nao-aderiu-alianca-contra-fome",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ainda nesta segunda-feira, a Argentina decidiu aderir à Aliança Global contra a Fome e a Pobreza."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-enchentes-rs-2024",
+    "governo": "lula_3",
+    "area": "social",
+    "tipo": "crise",
+    "titulo": "Enchentes no Rio Grande do Sul e Auxílio Reconstrução de R$ 5.100",
+    "resumo": "Em abril e maio de 2024, enchentes atingiram 478 municípios gaúchos e deixaram 176 mortos. A MP 1.219, de 15 de maio de 2024, instituiu apoio financeiro em parcela única de R$ 5.100 a famílias desalojadas ou desabrigadas (Auxílio Reconstrução).",
+    "resultado": "Em julho de 2024, o auxílio havia chegado a 350 mil famílias, segundo o ministro Paulo Pimenta. Relatório do BID, da Cepal e do Banco Mundial estimou os danos em R$ 88,9 bilhões e afirmou que as ações federais reduziram em 1,1% do PIB gaúcho o impacto do desastre, que teria sido de 2,4% sem elas.",
+    "critica": "Em junho de 2024, a Agência Brasil registrou que muitas famílias não haviam acessado o auxílio por erro no cadastro, não envio de dados ou falta de informação; 182 prefeituras ainda não tinham enviado as informações dos atingidos.",
+    "data_inicio": "2024-04",
+    "data_fim": "2024-12",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Medida Provisória nº 1.219, de 15 de maio de 2024",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/mpv/mpv1219.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2024-05-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "§ 2º O Apoio Financeiro consiste no pagamento de parcela única no valor de R$ 5.100,00 (cinco mil e cem reais)"
+      },
+      {
+        "titulo": "Número de mortes por enchentes no RS aumenta para 176",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-06/numero-de-mortes-por-enchentes-no-rs-aumenta-para-176",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-06-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ao todo, 478 municípios foram atingidos e a população afetada chega a 2.398.255 pessoas."
+      },
+      {
+        "titulo": "Número de mortes por enchentes no RS aumenta para 176",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-06/numero-de-mortes-por-enchentes-no-rs-aumenta-para-176",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-06-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "Aumentou para 176 o número de mortes confirmadas no Rio Grande do Sul em decorrência das enchentes que atingiram o estado."
+      },
+      {
+        "titulo": "Auxílio Reconstrução já chegou a 350 mil famílias do RS, diz Pimenta",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2024-07/auxilio-reconstrucao-ja-chegou-350-mil-familias-do-rs-diz-pimenta",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-07-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "O número de famílias gaúchas beneficiadas com o Auxílio Reconstrução no valor de R$ 5,1 mil chegou a 350 mil. A informação é do ministro Extraordinário de Apoio à Reconstrução do Rio Grande do Sul , Paulo Pimenta."
+      },
+      {
+        "titulo": "RS: organismos internacionais calculam danos de R$ 88,9 bi com chuvas",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2024-11/rs-organismos-internacionais-calculam-danos-de-r-889-bi-com-chuvas",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "O estudo conjunto avalia em R$ 88,9 bilhões os efeitos das cheias nos municípios gaúchos, em 2024"
+      },
+      {
+        "titulo": "RS: organismos internacionais calculam danos de R$ 88,9 bi com chuvas",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2024-11/rs-organismos-internacionais-calculam-danos-de-r-889-bi-com-chuvas",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "se o governo federal não tivesse atuado com transferências às pessoas e alocação de recursos para os governos estadual e municipal, o impacto teria sido de 2,4% no PIB. Em outras palavras, essas ações reduziram o impacto do desastre em 1,1% no PIB"
+      },
+      {
+        "titulo": "Usado para recomeço, auxílio não foi acessado por todos os atingidos",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-06/usado-para-recomeco-auxilio-nao-foi-acessado-por-todos-os-atingidos",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-06-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Porém, muitas famílias ainda não acessaram o recurso por erro no cadastro, pelo não envio de dados ou por falta de informação."
+      },
+      {
+        "titulo": "Usado para recomeço, auxílio não foi acessado por todos os atingidos",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2024-06/usado-para-recomeco-auxilio-nao-foi-acessado-por-todos-os-atingidos",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-06-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ao todo, 182 prefeituras com famílias atingidas ainda não haviam enviado as informações."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-gas-do-povo-2025",
+    "governo": "lula_3",
+    "area": "social",
+    "tipo": "programa",
+    "titulo": "MP 1.313/2025 criou o Gás do Povo, com botijão gratuito",
+    "resumo": "A MP 1.313, de 4 de setembro de 2025, convertida na Lei 15.348/2026, renomeou o Auxílio Gás para Auxílio Gás do Povo e criou a modalidade de botijão gratuito retirado em revendas credenciadas. A recarga gratuita começou em 24 de novembro de 2025, com cerca de 1 milhão de famílias previstas na primeira etapa.",
+    "data_inicio": "2025-09-04",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Medida Provisória nº 1.313, de 4 de setembro de 2025",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/mpv/mpv1313.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2025-09-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "consiste na disponibilização gratuita de botijão de GLP diretamente na revenda varejista autorizada pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis"
+      },
+      {
+        "titulo": "Lei nº 15.348, de 13 de fevereiro de 2026",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15348.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2026-02-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "para modificar a denominação do Auxílio Gás dos Brasileiros para Auxílio Gás do Povo, criar modalidades de operacionalização do auxílio e instituir o Programa Nacional de Acesso ao Cozimento Limpo"
+      },
+      {
+        "titulo": "Gás gratuito para 1 milhão de famílias tem início hoje",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-11/gas-gratuito-para-1-milhao-de-familias-tem-inicio-hoje",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-11-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Teve início nesta segunda-feira (24) a recarga gratuita de gás de cozinha para famílias em situação de vulnerabilidade social. É o que prevê o programa Gás do Povo. Cerca de um milhão de famílias devem ser beneficiadas na primeira etapa."
+      },
+      {
+        "titulo": "Gás do Povo chega a todas as capitais a partir desta segunda",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/gas-do-povo-chega-todas-capitais-partir-desta-segunda",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "o Gás do Povo deve estar em pleno funcionamento em março, quando 15 milhões de famílias serão beneficiadas."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula3-acordo-mercosul-ue-2026",
+    "governo": "lula_3",
+    "area": "politica_externa",
+    "tipo": "ato",
+    "titulo": "Acordo Mercosul–União Europeia foi assinado e entrou em vigor provisório",
+    "resumo": "O acordo comercial Mercosul–UE foi aprovado pelo Conselho da UE em 9 de janeiro de 2026 e assinado em 17 de janeiro, em Assunção. O Congresso brasileiro promulgou o acordo em março, e a parte comercial passou a vigorar provisoriamente em 1º de maio de 2026. O Mercosul prevê zerar tarifas sobre 91% dos bens europeus em até 15 anos.",
+    "critica": "Em janeiro de 2026, agricultores franceses bloquearam estradas de Paris em protesto contra o acordo (Agência Brasil). O Parlamento Europeu votou por enviar o acordo para revisão do Tribunal de Justiça da UE, o que adia a ratificação final; se o tribunal ou os eurodeputados rejeitarem o texto, a Comissão terá de recomeçar, segundo o Politico.",
+    "data_inicio": "2026-01-17",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Entenda em 13 pontos o acordo Mercosul–UE",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/entenda-em-13-pontos-o-acordo-mercosul-ue",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Após mais de 25 anos de negociações, o acordo comercial entre Mercosul e União Europeia (UE) foi aprovado nesta sexta-feira (9) pelo Conselho da EU. Com a previsão de ser assinado no dia 17 em Assunção, Paraguai"
+      },
+      {
+        "titulo": "Entenda em 13 pontos o acordo Mercosul–UE",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-01/entenda-em-13-pontos-o-acordo-mercosul-ue",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Mercosul: zerará tarifas sobre 91% dos bens europeus em até 15 anos;"
+      },
+      {
+        "titulo": "Acordo Mercosul-UE valerá provisoriamente em maio, confirma governo",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/acordo-mercosul-ue-valera-provisoriamente-em-maio-confirma-governo",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "O acordo provisório de comércio entre o Mercosul e a União Europeia (UE) entrará em vigor em 1º de maio de 2026, confirmou o governo brasileiro nesta terça-feira (24)."
+      },
+      {
+        "titulo": "Acordo Mercosul-UE valerá provisoriamente em maio, confirma governo",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/acordo-mercosul-ue-valera-provisoriamente-em-maio-confirma-governo",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na semana passada, o Congresso Nacional promulgou o acordo , mas faltam algumas formalidades."
+      },
+      {
+        "titulo": "EU-Mercosur trade deal takes provisional effect, boosting hopes and concerns for millions",
+        "veiculo": "The Hill (Associated Press)",
+        "url": "https://thehill.com/homenews/ap/ap-international/ap-eu-mercosur-trade-deal-takes-provisional-effect-boosting-hopes-and-concerns-for-millions/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "The trade deal was signed Jan. 17 at a meeting of the South American group."
+      },
+      {
+        "titulo": "EU-Mercosur deal takes effect — but the fight over it goes on",
+        "veiculo": "Politico Europe",
+        "url": "https://www.politico.eu/article/eu-mercosur-deal-takes-effect-but-the-fight-goes-on/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Final ratification of the agreement will take a while longer, however, after the European Parliament voted to send it for legal review to the EU’s highest court."
+      },
+      {
+        "titulo": "EU-Mercosur deal takes effect — but the fight over it goes on",
+        "veiculo": "Politico Europe",
+        "url": "https://www.politico.eu/article/eu-mercosur-deal-takes-effect-but-the-fight-goes-on/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "If either the Court of Justice or lawmakers ultimately reject the agreement, the European Commission would have to go back to the drawing board."
+      },
+      {
+        "titulo": "Agricultores bloqueiam ruas de Paris contra acordo UE-Mercosul",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-01/agricultores-bloqueiam-ruas-de-paris-contra-acordo-ue-mercosul",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Agricultores franceses iniciaram um bloqueio antes do amanhecer desta quinta-feira (8) nas estradas que levam a Paris e em vários pontos turísticos da cidade, em protesto contra o acordo comercial que a União Europeia espera assinar em breve com o Mercosul"
       }
     ],
     "verificado_em": "2026-10-07"

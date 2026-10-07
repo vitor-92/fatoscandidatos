@@ -21,8 +21,11 @@ export function mandatosParaGrafico(mandatos: Mandato[]): ChartMandato[] {
   }));
 }
 
+/** Choques exibidos como linhas nos gráficos (os demais aparecem só no texto de contexto). */
+export const CHOQUES_GRAFICO = ['crise-financeira-global', 'recessao-2014-2016', 'pandemia-covid-19', 'guerra-ucrania'];
+
 export function choquesParaGrafico(choques: Choque[]): ChartChoque[] {
-  return choques.map((c) => ({
+  return choques.filter((c) => CHOQUES_GRAFICO.includes(c.id)).map((c) => ({
     rotulo: c.rotulo,
     inicio: /^\d{4}$/.test(c.inicio) ? Number(c.inicio) : anoFrac(c.inicio.length === 7 ? `${c.inicio}-01` : c.inicio),
     fim: c.fim ? (/^\d{4}$/.test(c.fim) ? Number(c.fim) + 1 : anoFrac(c.fim.length === 7 ? `${c.fim}-28` : c.fim)) : undefined,
@@ -83,10 +86,19 @@ export function leitura(s: SerieIndicador, linhas: LinhaTabela[], choques: Choqu
   const fato = partes.length
     ? `${s.nome}, ${agreg} (${s.unidade}) — ${partes.join('; ')}.`
     : `A série disponível não cobre os mandatos de Lula e de Jair Bolsonaro.`;
-  const anosCobertos = new Set(linhas.flatMap((l) => l.anosComDado));
-  const choquesNoPeriodo = choques.filter((c) => anosCobertos.has(Number(c.inicio.slice(0, 4))));
-  const contexto = choquesNoPeriodo.length
-    ? `No período da série houve choques externos ou internos que afetam o indicador: ${choquesNoPeriodo.map((c) => c.rotulo.toLowerCase()).join('; ')}.`
+  const anosCobertos = new Set(linhas.filter((l) => ['lula_1', 'lula_2', 'bolsonaro', 'lula_3'].includes(l.mandato)).flatMap((l) => l.anosComDado));
+  const anosDe = (c: Choque) => {
+    const a = Number(c.inicio.slice(0, 4));
+    const b = c.fim ? Number(c.fim.slice(0, 4)) : a;
+    return { a, b, txt: a === b ? String(a) : `${a}–${b}` };
+  };
+  const relevantes = choques.filter((c) => {
+    const { a, b } = anosDe(c);
+    for (let x = a; x <= b; x++) if (anosCobertos.has(x)) return true;
+    return false;
+  });
+  const contexto = relevantes.length
+    ? `Choques e crises nos mandatos comparados: ${relevantes.map((c) => `${c.rotulo.replace(/\s\d{4}(–\d{4})?$/, '')} (${anosDe(c).txt})`).join('; ')}.`
     : '';
   const ressalva = [
     'A comparação mostra a evolução do indicador em cada mandato, mas não mede, isoladamente, o efeito das decisões de cada governo, que dependem também do cenário internacional, do Congresso, do Banco Central e de decisões anteriores.',

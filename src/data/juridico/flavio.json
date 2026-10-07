@@ -309,7 +309,7 @@
       {
         "titulo": "Inq 5070 — partes (Portal do STF)",
         "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7661993",
+        "url": "https://portal.stf.jus.br/processos/abaPartes.asp?incidente=7661993",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
         "trecho": "INVEST.(A/S) FLAVIO NANTES BOLSONARO"
@@ -317,7 +317,7 @@
       {
         "titulo": "Inq 5070 — andamentos (Portal do STF)",
         "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7661993",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=7661993",
         "tipo": "primaria",
         "data_publicacao": "2026-08-06",
         "data_acesso": "2026-10-07",
@@ -326,7 +326,7 @@
       {
         "titulo": "Inq 5070 — andamentos (Portal do STF)",
         "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7661993",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=7661993",
         "tipo": "primaria",
         "data_publicacao": "2026-09-29",
         "data_acesso": "2026-10-07",
@@ -335,7 +335,7 @@
       {
         "titulo": "Pet 16369 — andamentos (Portal do STF)",
         "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7642290",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=7642290",
         "tipo": "primaria",
         "data_publicacao": "2026-07-08",
         "data_acesso": "2026-10-07",
@@ -431,7 +431,7 @@
       {
         "titulo": "Pet 10064 — andamentos (Portal do STF)",
         "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6307908",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=6307908",
         "tipo": "primaria",
         "data_publicacao": "2025-09-19",
         "data_acesso": "2026-10-07",
@@ -665,7 +665,7 @@
       {
         "titulo": "Pet 11645 — andamentos (Portal do STF)",
         "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6696458",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=6696458",
         "tipo": "primaria",
         "data_publicacao": "2024-08-07",
         "data_acesso": "2026-10-07",
@@ -674,7 +674,7 @@
       {
         "titulo": "Pet 11645 — andamentos (Portal do STF)",
         "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6696458",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=6696458",
         "tipo": "primaria",
         "data_publicacao": "2026-09-21",
         "data_acesso": "2026-10-07",
@@ -683,7 +683,7 @@
       {
         "titulo": "Pet 11645 — andamentos (Portal do STF)",
         "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6696458",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=6696458",
         "tipo": "primaria",
         "data_publicacao": "2026-09-28",
         "data_acesso": "2026-10-07",
@@ -1165,7 +1165,7 @@
       {
         "titulo": "Inq 4875 — andamentos (Portal do STF)",
         "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6215789",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=6215789",
         "tipo": "primaria",
         "data_publicacao": "2022-04-22",
         "data_acesso": "2026-10-07",
@@ -1174,7 +1174,7 @@
       {
         "titulo": "Inq 4875 — andamentos (Portal do STF)",
         "veiculo": "STF",
-        "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6215789",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=6215789",
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
         "trecho": "cópia integral dos processos administrativos referentes à contratação e à importação da vacina Covaxin (Contrato n. 29/2021)"

@@ -35,7 +35,7 @@ const titulo = s.nome;
       <span class="inline-flex items-center gap-1.5"><span class="legend-swatch" style="background: var(--c-lula-wash); border-color: var(--c-lula)"></span>Governos Lula</span>
       <span class="inline-flex items-center gap-1.5"><span class="legend-swatch" style="background: var(--c-flavio-wash); border-color: var(--c-flavio)"></span>Governo Jair Bolsonaro</span>
       <span class="inline-flex items-center gap-1.5"><span class="legend-swatch" style="background: var(--c-neutral-wash); border-color: var(--axis)"></span>Outros governos</span>
-      <span class="inline-flex items-center gap-1.5"><span class="legend-line" aria-hidden="true"></span>Choques e crises</span>
+      <span class="inline-flex items-center gap-1.5"><span class="legend-line" aria-hidden="true"></span>Crise de 2008, recessão de 2014–16, pandemia, guerra na Ucrânia</span>
     </p>
   </div>
 
@@ -45,7 +45,7 @@ const titulo = s.nome;
       <thead>
         <tr>
           <th scope="col">Mandato</th>
-          <th scope="col">Anos com dado</th>
+          <th scope="col" class="hidden sm:table-cell">Anos com dado</th>
           <th scope="col">{rotuloAgregacao(s).replace(/^./, (c) => c.toUpperCase())}</th>
           {s.id === 'ipca_anual' && <th scope="col">Acumulado no mandato</th>}
           <th scope="col" title="Último ano do mandato comparado ao último ano do mandato anterior">Ponta a ponta</th>
@@ -55,7 +55,7 @@ const titulo = s.nome;
         {linhas.map((r) => (
           <tr class={destaqueCls[r.destaque]}>
             <th scope="row">{r.rotulo}{r.parcial && r.mandato === 'lula_3' ? ' (parcial)' : ''}</th>
-            <td>{r.anosComDado[0]}–{r.anosComDado.at(-1)}</td>
+            <td class="hidden sm:table-cell">{r.anosComDado[0]}–{r.anosComDado.at(-1)}</td>
             <td>{numero(r.principal, s.casas_decimais)}</td>
             {s.id === 'ipca_anual' && <td>{numero(r.acumulado, 1)}%</td>}
             <td>{r.pontaFmt}</td>

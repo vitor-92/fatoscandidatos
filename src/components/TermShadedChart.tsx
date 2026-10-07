@@ -176,7 +176,7 @@ export default function TermShadedChart({ titulo, dados, mandatos, choques = [],
             tick={{ fill: tk['--ink-2'], fontSize: 11 }}
             tickLine={false}
             axisLine={false}
-            width={estreito ? 44 : 56}
+            width={Math.max(...ticks.map((t) => fmt(t, tickCasas).length)) * (estreito ? 6.5 : 7.2) + 12}
           />
           <Tooltip
             cursor={{ stroke: tk['--ink-3'], strokeWidth: 1 }}

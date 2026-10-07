@@ -1,0 +1,1187 @@
+[
+  {
+    "id": "flavio-rachadinha-alerj",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "\"Rachadinha\" no gabinete da Alerj (caso Queiroz)",
+    "orgao": "MP-RJ / 27ª Vara Criminal do Rio / Órgão Especial do TJ-RJ / STJ / STF",
+    "crimes_imputados": [
+      "peculato",
+      "lavagem de dinheiro",
+      "apropriação indébita",
+      "organização criminosa"
+    ],
+    "resumo": "O MP-RJ denunciou Flávio Bolsonaro em 2020 sob acusação de liderar um esquema de devolução de salários de assessores em seu gabinete de deputado estadual na Alerj entre 2007 e 2018. O STJ e o STF anularam quebras de sigilo e relatórios do Coaf. A pedido do próprio MP-RJ, o Órgão Especial do TJ-RJ rejeitou a denúncia em 16 de maio de 2022 por falta de justa causa. Recursos para reabrir o caso foram negados.",
+    "linha_do_tempo": [
+      {
+        "data": "2018",
+        "evento": "A investigação do MP-RJ começa após relatório do Coaf apontar movimentações atípicas de R$ 1,2 milhão nas contas de Fabrício Queiroz, ex-assessor de Flávio Bolsonaro (movimentação de 2016 a 2017).",
+        "fonte_idx": 8
+      },
+      {
+        "data": "2019-10-01",
+        "evento": "O ministro Gilmar Mendes (STF) julga procedente a Reclamação 36679 da defesa e suspende as investigações no Rio até o julgamento do RE 1055941 (compartilhamento de dados do Coaf).",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2020-06-18",
+        "evento": "Fabrício Queiroz é preso preventivamente em Atibaia (SP), em imóvel do advogado Frederick Wassef, na Operação Anjo do MP-RJ.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2020-06",
+        "evento": "A 3ª Câmara Criminal do TJ-RJ conclui que Flávio Bolsonaro tem foro no Órgão Especial por ser deputado estadual à época dos fatos.",
+        "fonte_idx": 10
+      },
+      {
+        "data": "2020-10-19",
+        "evento": "O MP-RJ oferece denúncia ao Órgão Especial do TJ-RJ contra Flávio Bolsonaro e Fabrício Queiroz por peculato, lavagem de dinheiro, apropriação indébita e organização criminosa (divulgada em novembro de 2020).",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2021-02-23",
+        "evento": "A 5ª Turma do STJ, por 4 votos a 1, anula as decisões de quebra de sigilo bancário e fiscal de Flávio Bolsonaro determinadas pelo juiz Flávio Itabaiana (27ª Vara Criminal), por falta de fundamentação adequada.",
+        "fonte_idx": 4
+      },
+      {
+        "data": "2021-11-09",
+        "evento": "A 5ª Turma do STJ, por 4 votos a 1, anula todas as decisões do juiz da 27ª Vara Criminal no caso, por entender que a competência era do Órgão Especial do TJ-RJ (\"mandato cruzado\").",
+        "fonte_idx": 5
+      },
+      {
+        "data": "2021-11-30",
+        "evento": "A 2ª Turma do STF anula quatro dos cinco relatórios de inteligência financeira do Coaf (HC 201965), declara a imprestabilidade das provas colhidas pelo MP-RJ contra o senador e mantém o foro no Órgão Especial (Rcl 41910).",
+        "fonte_idx": 6
+      },
+      {
+        "data": "2022-05-16",
+        "evento": "A pedido do MP-RJ, o Órgão Especial do TJ-RJ rejeita a denúncia por falta de justa causa, já que as provas haviam sido anuladas; a decisão não impede nova investigação.",
+        "fonte_idx": 7
+      },
+      {
+        "data": "2024",
+        "evento": "O Conselho Superior do MP-RJ arquiva o procedimento cível contra Flávio Bolsonaro, por entender que a eventual improbidade estaria prescrita em relação a ele sem a quebra de sigilo negada pela Justiça (arquivamento no fim de 2024, segundo a Folha).",
+        "fonte_idx": 9
+      },
+      {
+        "data": "2025-02-26",
+        "evento": "O ministro Gilmar Mendes (STF) nega dois recursos do MP-RJ que buscavam reabrir o caso criminal.",
+        "fonte_idx": 8
+      },
+      {
+        "data": "2025-09",
+        "evento": "A 2ª Câmara de Direito Público do TJ-RJ rejeita recurso do MP-RJ por nova quebra de sigilo do senador, pedida junto com ação de improbidade contra oito ex-assessores, entre eles Queiroz.",
+        "fonte_idx": 9
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Denúncia rejeitada por falta de justa causa pelo Órgão Especial do TJ-RJ em 16/05/2022, a pedido do MP-RJ, após o STJ e o STF anularem as quebras de sigilo e os relatórios do Coaf que a embasavam. Recursos do MP-RJ negados pelo STF em 26/02/2025. Na esfera cível, o procedimento contra Flávio foi arquivado pelo Conselho Superior do MP-RJ por prescrição.",
+    "status_atualizado_em": "2026-03-06",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 6100000,
+        "ano_referencia": 2020,
+        "descricao": "Valor que, segundo a denúncia do MP-RJ, corresponde aos salários de 12 ex-assessores apontados como funcionários fantasmas; o MP pediu que Flávio Bolsonaro, Fabrício Queiroz e Coronel Braga devolvessem R$ 6,1 milhões. A denúncia foi rejeitada.",
+        "fonte_idx": 1
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Fabrício Queiroz (ex-assessor, apontado pelo MP-RJ como operador)",
+      "Coronel Braga (citado pela IstoÉ entre os alvos do pedido de devolução)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "O MP-RJ afirmou que Flávio Bolsonaro liderou organização criminosa que desviou R$ 6,1 milhões da Alerj, com lavagem por meio de dinheiro vivo, loja de chocolates e imóveis [fontes 0 e 1]. A defesa afirmou em 2020 que não havia prova de crime e chamou a acusação de \"crônica macabra\" [fonte 0]; em 2022 disse que o caso estava encerrado [fonte 7]; em 2026 a assessoria afirmou que as investigações são \"prova irrefutável\" de sua honestidade [fonte 9].",
+    "fontes": [
+      {
+        "titulo": "MP denuncia Flávio Bolsonaro por esquema de “rachadinha” na Alerj",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2020-nov-04/mp-denuncia-flavio-bolsonaro-esquema-rachadinha-alerj/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-11-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "por peculato, lavagem de dinheiro, apropriação indébita e organização criminosa por um esquema de “rachadinha”, ocorrido entre 2007 e 2018, no gabinete do político quando ele era deputado estadual do Rio. A denúncia foi oferecida em 19 de outubro."
+      },
+      {
+        "titulo": "Caso Flávio Bolsonaro: rastreio de dinheiro vivo é obstáculo em denúncia",
+        "veiculo": "A Gazeta (Folhapress)",
+        "url": "https://www.agazeta.com.br/brasil/caso-flavio-bolsonaro-rastreio-de-dinheiro-vivo-e-obstaculo-em-denuncia-1220",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-12-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio foi denunciado sob acusação de desviar R$ 6,1 milhões de recursos públicos, valor que corresponde ao salário dos 12 ex-assessores na Assembleia Legislativa supostamente envolvidos no esquema de \"rachadinha\". O MP-RJ afirma que eles eram funcionários fantasmas."
+      },
+      {
+        "titulo": "Fabrício Queiroz, ex-assessor de Flavio Bolsonaro, é preso em Atibaia",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/fabricio-queiroz-ex-assessor-de-flavio-bolsonaro-e-preso/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-06-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Queiroz é investigado depois de constatação de movimentações bancárias atípicas em suas contas. Relatório do Coaf (Conselho de Controle de Atividades Financeiras) apresentou a movimentação de R$ 1,2 milhão de 2016 a 2017."
+      },
+      {
+        "titulo": "Suspensa investigação contra Flávio Bolsonaro até decisão do STF sobre compartilhamento de dados",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/suspensa-investigacao-contra-flavio-bolsonaro-ate-decisao-do-stf-sobre-compartilhamento-de-dados/",
+        "tipo": "primaria",
+        "data_publicacao": "2019-10-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), julgou procedente a Reclamação (RCL) 36679, ajuizada pela defesa do senador Flávio Bolsonaro (PSL/RJ), e determinou a suspensão de procedimentos de investigação e processos instaurados no Rio de Janeiro contra o parlamentar."
+      },
+      {
+        "titulo": "STJ anula quebra do sigilo de Flávio Bolsonaro sobre supostas “rachadinhas”",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/stj-anula-quebra-do-sigilo-de-flavio-bolsonaro-sobre-supostas-rachadinhas/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-02-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por 4 votos a 1, a 5ª Turma do STJ (Superior Tribunal de Justiça) decidiu, nesta 3ª feira (23.fev.2021), anular as quebras dos sigilos do senador Flávio Bolsonaro (Republicanos-RJ) no caso das supostas “rachadinhas” na Alerj (Assembleia Legislativa no Rio de Janeiro)."
+      },
+      {
+        "titulo": "STJ anula decisões contra Flávio Bolsonaro em processo sobre rachadinhas",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/artigo/30315/stj-anula-decisoes-contra-flavio-bolsonaro-em-processo-sobre-rachadinhas",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-11-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em novo recurso, a turma aceitou, por quatro votos (João Otávio de Noronha, Reynaldo da Fonseca, Ribeiro Dantas e Joel Ilan Paciornik) a um (Jesuíno Rissato) o argumento de que Flávio teria a chamada \"imunidade cruzada\", porque deixou de ser deputado e passou a ser senador"
+      },
+      {
+        "titulo": "2ª Turma decide que provas contra Flávio Bolsonaro no caso das chamadas “rachadinhas” são ilegais",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/2a-turma-decide-que-provas-contra-flavio-bolsonaro-no-caso-das-chamadas-rachadinhas-sao-ilegais/",
+        "tipo": "primaria",
+        "data_publicacao": "2021-11-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por maioria, a Segunda Turma do Supremo Tribunal Federal (STF) deferiu, nesta terça-feira (30), habeas corpus (HC 201965) e anulou quatro dos cinco relatórios de inteligência financeira (RIFs) elaborados pelo Conselho de Controle de Atividades Financeiras (COAF)"
+      },
+      {
+        "titulo": "Justiça do Rio arquiva processo de caso de supostas rachadinhas",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2022-05/justica-do-rio-arquiva-processo-de-caso-de-supostas-rachadinhas",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-05-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "O próprio MP pediu a extinção da denúncia, depois que as provas usadas na peça acusatória foram anuladas pelo Superior Tribunal de Justiça (STJ) e pelo Supremo Tribunal Federal (STF)."
+      },
+      {
+        "titulo": "Gilmar nega recursos e mantém arquivado caso das “rachadinhas” de Flávio Bolsonaro",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/politica/gilmar-nega-recursos-e-mantem-arquivado-caso-das-rachadinhas-de-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-02-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ministro do Supremo Tribunal Federal (STF), Gilmar Mendes, negou na quarta-feira (26) dois recursos do Ministério Público do Rio de Janeiro (MP-RJ) que tentavam reabrir o caso das rachadinhas no antigo gabinete do senador Flávio Bolsonaro (PL-RJ)."
+      },
+      {
+        "titulo": "TJ-RJ negou tentativa de retomada do caso 'rachadinha' contra Flávio Bolsonaro",
+        "veiculo": "Notícias ao Minuto (Folhapress)",
+        "url": "https://www.noticiasaominuto.com.br/politica/2363992/tj-rj-negou-tentativa-de-retomada-do-caso-rachadinha-contra-flavio-bolsonaro",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "No período entre as decisões de primeira e segunda instâncias, o Conselho Superior do MP-RJ arquivou o procedimento cível contra Flávio. O colegiado entendeu que a quebra de sigilo negada era imprescindível para o avanço da investigação"
+      },
+      {
+        "titulo": "TJ-RJ arquiva denúncia contra Flávio Bolsonaro por “rachadinha”",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2022-mai-16/tj-rj-arquiva-denuncia-flavio-bolsonaro-rachadinha/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-05-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em junho de 2020, a 3ª Câmara Criminal do Tribunal de Justiça do Rio de Janeiro concluiu que Flávio Bolsonaro tem foro privilegiado no caso porque era deputado estadual à época dos fatos."
+      },
+      {
+        "titulo": "MP-RJ detalha denúncia contra Flávio Bolsonaro por “rachadinha”",
+        "veiculo": "IstoÉ",
+        "url": "https://istoe.com.br/mp-rj-detalha-denuncia-contra-flavio-bolsonaro-por-rachadinha/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-11-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Ministério Público ainda pede que o senador, Queiroz e Coronel Braga devolvam R$ 6, 1 milhões pelos supostos crimes de peculato."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-dark-horse-banco-master",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Financiamento do filme \"Dark Horse\" pelo Banco Master (Pet 16369)",
+    "orgao": "STF (relator André Mendonça) / Polícia Federal / PGR",
+    "crimes_imputados": [
+      "corrupção",
+      "lavagem de dinheiro",
+      "evasão de divisas"
+    ],
+    "resumo": "A pedido da Polícia Federal e com aval da PGR, o ministro André Mendonça (STF) autorizou em 22 de julho de 2026 a abertura de inquérito para investigar Flávio Bolsonaro por suspeita de corrupção, lavagem de dinheiro e evasão de divisas no financiamento do filme \"Dark Horse\", sobre Jair Bolsonaro, pelo banqueiro Daniel Vorcaro, do Banco Master. A decisão tornou-se pública em setembro de 2026. O inquérito está sob sigilo; não há denúncia. Flávio nega irregularidades.",
+    "linha_do_tempo": [
+      {
+        "data": "2026-05",
+        "evento": "O site The Intercept Brasil publica que Flávio Bolsonaro teria pedido a Vorcaro US$ 24 milhões (cerca de R$ 134 milhões) para financiar a produção do filme.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-07-08",
+        "evento": "A Polícia Federal apresenta representação de 16 páginas pedindo a investigação; descreve Flávio como \"interlocutor direto\" de Vorcaro nas tratativas de financiamento.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2026-07-22",
+        "evento": "O ministro André Mendonça, com concordância da PGR, autoriza a instauração de procedimento investigatório (Petição 16369).",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-09-10",
+        "evento": "Com o levantamento parcial do sigilo do caso Master, torna-se pública a decisão que incluiu Flávio Bolsonaro como investigado; o inquérito sobre ele segue sob sigilo.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-09-12",
+        "evento": "Documentos mostram que a defesa de Flávio tentou quatro vezes, entre 3 e 29 de julho, transferir para Mendonça a investigação conexa sobre emendas parlamentares ligadas à produtora do filme, relatada por Flávio Dino.",
+        "fonte_idx": 2
+      }
+    ],
+    "status": "investigado",
+    "status_motivo": "Inquérito em curso no STF, sob sigilo, sem denúncia até a data da última fonte.",
+    "status_atualizado_em": "2026-10-02",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Daniel Vorcaro (ex-controlador do Banco Master, preso)",
+      "Eduardo Bolsonaro (fundo nos EUA que recebeu recursos, segundo a PF)",
+      "Mario Frias (alvo da investigação conexa sobre emendas)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "A PF afirma que Flávio participou da \"viabilização e cobrança dos aportes\" de Vorcaro e que cerca de US$ 12 milhões foram transferidos em 2025 a um fundo nos EUA ligado a Eduardo Bolsonaro [fonte 1]. Flávio afirma que se tratou de \"patrocínio privado\" a um filme privado, sem dinheiro público e sem contrapartida [fontes 0 e 1]; Eduardo Bolsonaro nega que fosse propina [fonte 1].",
+    "fontes": [
+      {
+        "titulo": "Flávio Bolsonaro é investigado por lavagem de dinheiro, evasão de divisas e corrupção no caso 'Dark Horse'; Mendonça mantém inquérito sob sigilo",
+        "veiculo": "BBC News Brasil (via Terra)",
+        "url": "https://www.terra.com.br/noticias/brasil/flavio-bolsonaro-e-investigado-pelo-stf-no-caso-dark-horse-mendonca-mantem-inquerito-sob-sigilo,d7b2f99f70d7dd5213db9db6bf3bb0a5hj46z5zs.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "A determinação de Mendonça está na petição 16369, de 22 de julho, e tornou-se pública com o fim do sigilo de parte do caso Master, determinado nesta quinta-feira (10/9) pelo presidente do Supremo, Edson Fachin. O inquérito referente a Bolsonaro, no entanto, permanece em sigilo."
+      },
+      {
+        "titulo": "Mendonça abriu inquérito contra Flávio por corrupção, lavagem de dinheiro e evasão em caso \"Dark Horse\"",
+        "veiculo": "Reuters (via Terra)",
+        "url": "https://www.terra.com.br/noticias/brasil/mendonca-abriu-inquerito-contra-flavio-por-corrupcao-lavagem-de-dinheiro-e-evasao-em-caso-dark-horse,87463bc378527e3e607723fc19650cbboel8gi7o.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "A abertura do inquérito por Mendonça foi requerida pela Polícia Federal, que defendia o aprofundamento das investigações, e teve o aval da Procuradoria-Geral da República (PGR)."
+      },
+      {
+        "titulo": "Defesa de Flávio Bolsonaro tentou levar caso Dark Horse a Mendonça",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/defesa-de-flavio-bolsonaro-tentou-levar-caso-dark-horse-mendonca",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "A defesa do senador Flávio Bolsonaro tentou quatro vezes transferir do ministro Flávio Dino para André Mendonça a investigação sobre a destinação de emendas parlamentares a entidades ligadas à produtora de Dark Horse"
+      },
+      {
+        "titulo": "PF investiga financiamento do BRB a Flávio Bolsonaro para compra de mansão de R$ 6 milhões",
+        "veiculo": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/politica/pf-investiga-financiamento-do-brb-a-flavio-bolsonaro-para-compra-de-mansao-de-r-6-milhoes/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio já é investigado formalmente em outro inquérito da PF por suspeita de evasão de divisas, corrupção e lavagem de dinheiro envolvendo o pedido de 134 milhões de reais a Vorcaro para a produção de"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-inquerito-cpi-covid",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Inquérito no STF a partir do relatório da CPI da Covid",
+    "orgao": "STF (relator Flávio Dino) / Polícia Federal",
+    "crimes_imputados": [
+      "incitação ao crime"
+    ],
+    "resumo": "O relatório final da CPI da Covid (2021) pediu o indiciamento de Flávio Bolsonaro, de seu pai e de outras dezenas de pessoas. A petição sobre suposta incitação ao crime durante a pandemia ficou sem andamento até 17 de setembro de 2025, quando o ministro Flávio Dino, a pedido da PF, determinou a abertura de inquérito contra Jair Bolsonaro, seus três filhos mais velhos e outros 20 investigados. Em agosto de 2026 o inquérito seguia em andamento, sob sigilo.",
+    "linha_do_tempo": [
+      {
+        "data": "2021-10",
+        "evento": "O relatório final da CPI da Pandemia pede o indiciamento de Jair Bolsonaro e de outras 77 pessoas físicas, entre elas o senador Flávio Bolsonaro.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2021-11-26",
+        "evento": "A petição originada do relatório, sobre suspeita de incitação ao crime, é distribuída no STF ao ministro Luís Roberto Barroso; a PGR, sob Augusto Aras, apontou deficiências no relatório.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2024-02-22",
+        "evento": "Flávio Dino toma posse no STF e herda a relatoria do procedimento.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2025-09-17",
+        "evento": "Atendendo pedido da Polícia Federal, Dino determina a abertura de inquérito policial contra Jair Bolsonaro, Flávio, Eduardo e Carlos Bolsonaro e outros investigados, com prazo inicial de 60 dias.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2026-08-06",
+        "evento": "Checagem do Aos Fatos informa que o inquérito segue em andamento no STF, sob sigilo, tendo os três filhos de Bolsonaro entre os alvos.",
+        "fonte_idx": 2
+      }
+    ],
+    "status": "investigado",
+    "status_motivo": "Inquérito em curso no STF, sob sigilo, sem denúncia até a data da última fonte.",
+    "status_atualizado_em": "2026-08-06",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Jair Bolsonaro",
+      "Eduardo Bolsonaro",
+      "Carlos Bolsonaro",
+      "Carla Zambelli",
+      "Bia Kicis",
+      "Luciano Hang",
+      "Carlos Wizard"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Dino determina que PF investigue conduta de Bolsonaro durante pandemia",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-09/dino-determina-que-pf-investigue-conduta-de-bolsonaro-durante-pandemia",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-09-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Outras 77 pessoas físicas e duas pessoas jurídicas foram indiciadas pela CPI, incluindo o senador Flávio Bolsonaro (PL-RJ) e o deputado Eduardo Pazuello (PL-RJ), que foi ministro da Saúde durante a pandemia."
+      },
+      {
+        "titulo": "Dino abre inquérito contra Bolsonaro e filhos com base em relatório da CPI da Covid",
+        "veiculo": "SBT News",
+        "url": "https://sbtnews.sbt.com.br/noticia/politica/dino-abre-inquerito-contra-bolsonaro-e-filhos-com-base-em-relatorio-da-cpi-da-covid",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-09-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "O pedido de abertura de inquérito feito por Dino foi tomado em um procedimento preliminar que chegou ao STF em novembro de 2021, após o fim da CPI. Ele apurava a suspeita de \"incitação ao crime\"."
+      },
+      {
+        "titulo": "Bolsonaro não foi inocentado de acusações da CPI da Covid-19",
+        "veiculo": "Aos Fatos",
+        "url": "https://www.aosfatos.org/noticias/bolsonaro-acusacoes-cpi-covid-19/",
+        "tipo": "checagem",
+        "data_publicacao": "2026-08-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "O processo corre em sigilo e tem como alvo, além de Bolsonaro, seus três filhos — Flávio, Eduardo e Carlos — e outros parlamentares aliados, como a deputada Bia Kicis (PL-DF) e a ex-deputada Carla Zambelli (PL-SP)."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-familia-jair-trama-golpista-ap2668",
+    "candidato": "flavio",
+    "escopo": "familia_entorno",
+    "nome": "Jair Bolsonaro: tentativa de golpe de Estado (AP 2668)",
+    "orgao": "PGR / STF (1ª Turma, relator Alexandre de Moraes)",
+    "crimes_imputados": [
+      "tentativa de abolição violenta do Estado Democrático de Direito",
+      "golpe de Estado",
+      "organização criminosa armada",
+      "dano qualificado",
+      "deterioração de patrimônio tombado"
+    ],
+    "resumo": "Jair Bolsonaro, pai de Flávio, foi denunciado pela PGR em fevereiro de 2025, tornou-se réu em 26 de março de 2025 e foi condenado pela 1ª Turma do STF em 11 de setembro de 2025 a 27 anos e 3 meses de prisão, como líder de organização criminosa que tentou um golpe de Estado após a eleição de 2022. A condenação transitou em julgado em 25 de novembro de 2025. Flávio Bolsonaro não é parte do processo.",
+    "linha_do_tempo": [
+      {
+        "data": "2025-02",
+        "evento": "A PGR denuncia Jair Bolsonaro e mais 33 pessoas ao STF por golpe de Estado, abolição violenta do Estado Democrático de Direito e organização criminosa.",
+        "fonte_idx": 4
+      },
+      {
+        "data": "2025-03-26",
+        "evento": "A 1ª Turma do STF recebe por unanimidade a denúncia contra Bolsonaro e outros sete acusados do \"Núcleo 1\"; eles se tornam réus.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2025-09-11",
+        "evento": "A 1ª Turma, por 4 votos a 1 (vencido Luiz Fux), condena Bolsonaro a 27 anos e 3 meses em regime inicial fechado e 124 dias-multa; os condenados devem pagar solidariamente R$ 30 milhões por danos morais coletivos.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2025-11-25",
+        "evento": "O STF reconhece o trânsito em julgado e Bolsonaro começa a cumprir a pena na Superintendência da Polícia Federal em Brasília.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2026-01-15",
+        "evento": "Bolsonaro é transferido para a Sala de Estado-Maior do 19º Batalhão da PM do DF (\"Papudinha\").",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2026-03-24",
+        "evento": "Bolsonaro obtém prisão domiciliar humanitária pelo prazo inicial de 90 dias, por broncopneumonia.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2026-05-12",
+        "evento": "A defesa apresenta a Revisão Criminal 6021 pedindo a anulação do processo; o relator sorteado é Nunes Marques e o julgamento cabe ao Plenário.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2026-09-11",
+        "evento": "Um ano após a condenação, Bolsonaro cumpre a pena em casa por ordem do ministro Alexandre de Moraes.",
+        "fonte_idx": 3
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Flávio Bolsonaro não foi investigado nem denunciado neste processo.",
+    "status_envolvidos": "Jair Bolsonaro: condenado_transito_em_julgado em 2025-11-25 (27 anos e 3 meses); em prisão domiciliar segundo fonte de 2026-09-11; revisão criminal (RVC 6021) pendente.",
+    "status_atualizado_em": "2026-09-11",
+    "valores": [
+      {
+        "tipo": "condenacao_vigente",
+        "brl_nominal": 30000000,
+        "ano_referencia": 2025,
+        "descricao": "Indenização por danos morais coletivos imposta de forma solidária a todos os condenados pelos atos de 8 de janeiro de 2023, incluídos os réus do Núcleo 1. Não envolve Flávio Bolsonaro.",
+        "fonte_idx": 1
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Jair Bolsonaro",
+      "Walter Braga Netto",
+      "Anderson Torres",
+      "Almir Garnier",
+      "Augusto Heleno",
+      "Paulo Sérgio Nogueira",
+      "Alexandre Ramagem",
+      "Mauro Cid (colaborador)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "A 1ª Turma do STF considerou Bolsonaro líder da organização criminosa [fonte 1]. A defesa afirmou no julgamento que \"não há uma única prova\" de sua participação e que a delação de Mauro Cid não é confiável [fonte 4]; na revisão criminal, pede a anulação do processo por incompetência da Turma e nulidade da colaboração [fonte 2].",
+    "fontes": [
+      {
+        "titulo": "STF recebe denúncia contra Núcleo 1 por tentativa de golpe de Estado",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/stf-recebe-denuncia-contra-nucleo-1-por-tentativa-de-golpe-de-estado/",
+        "tipo": "primaria",
+        "data_publicacao": "2025-03-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por unanimidade, a Primeira Turma do Supremo Tribunal Federal (STF) recebeu, nesta quarta-feira (26), a denúncia apresentada pela Procuradoria-Geral da República (PGR) contra o ex-presidente Jair Bolsonaro e sete ex-integrantes de seu governo por tentativa de golpe de Estado."
+      },
+      {
+        "titulo": "STF fixa penas de 16 a 27 anos para condenados por tentativa de golpe de Estado",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/stf-fixa-penas-de-16-a-27-anos-para-condenados-por-tentativa-de-golpe-de-estado/",
+        "tipo": "primaria",
+        "data_publicacao": "2025-09-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Todos também foram condenados a pagar, de forma solidária, uma indenização de R$ 30 milhões por danos morais coletivos. O valor foi imposto a todos os condenados por envolvimento nos atos de 8 de janeiro de 2023."
+      },
+      {
+        "titulo": "Ex-presidente Bolsonaro apresenta revisão criminal contra condenação por tentativa de golpe de Estado",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/ex-presidente-bolsonaro-apresenta-revisao-criminal-contra-condenacao-por-tentativa-de-golpe-de-estado/",
+        "tipo": "primaria",
+        "data_publicacao": "2026-05-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Bolsonaro começou a cumprir a pena em 25/11/2025, quando foi reconhecido o trânsito em julgado da condenação, encerrando-se a possibilidade de recurso."
+      },
+      {
+        "titulo": "Condenação de Bolsonaro no STF pela trama golpista completa 1 ano",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/condenacao-de-bolsonaro-no-stf-pela-trama-golpista-completa-1-ano/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ex-presidente foi condenado pela Primeira Turma do Supremo a 27 anos e 3 meses de prisão, sendo o primeiro chefe do Executivo preso por golpe de Estado; cumpre a pena em casa por ordem do ministro Alexandre de Moraes"
+      },
+      {
+        "titulo": "Defesa afirma que não há uma única prova que ligue Bolsonaro a golpe",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-09/defesa-afirma-que-nao-ha-uma-unica-prova-que-ligue-bolsonaro-golpe-de-801",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-09-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em fevereiro deste ano, a PGR denunciou o ex-presidente Jair Bolsonaro e mais 33 pessoas ao Supremo Tribunal Federal (STF) pelos crimes de golpe de Estado, abolição violenta do Estado Democrático de Direito e organização criminosa."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-familia-jair-joias-sauditas",
+    "candidato": "flavio",
+    "escopo": "familia_entorno",
+    "nome": "Jair Bolsonaro: joias e presentes do acervo presidencial",
+    "orgao": "Polícia Federal / PGR / STF (relator Alexandre de Moraes)",
+    "crimes_imputados": [
+      "peculato (apropriação de bens públicos)",
+      "associação criminosa",
+      "lavagem de dinheiro"
+    ],
+    "resumo": "A Polícia Federal indiciou Jair Bolsonaro e mais 11 pessoas em julho de 2024 sob suspeita de desviar e vender nos Estados Unidos presentes de alto valor recebidos em viagens oficiais, como joias da Arábia Saudita. Em 5 de março de 2026 a PGR pediu o arquivamento, alegando indefinição legal sobre a propriedade dos presentes. Moraes pediu novo parecer sobre o advogado Frederick Wassef. Flávio Bolsonaro não é parte.",
+    "linha_do_tempo": [
+      {
+        "data": "2024-07",
+        "evento": "A PF indicia Jair Bolsonaro e mais 11 investigados pelo desvio de presentes do acervo presidencial; segundo o relatório, o valor somado dos itens chegaria a R$ 6,8 milhões.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-03-05",
+        "evento": "A PGR pede o arquivamento do inquérito, por entender que as regras não deixam claro se os presentes pertencem ao presidente ou à União.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-03-18",
+        "evento": "O ministro Alexandre de Moraes pede novo parecer da PGR sobre o material da PF relativo ao advogado Frederick Wassef antes de decidir sobre o arquivamento.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2026-07-02",
+        "evento": "Moraes autoriza a transferência da custódia das joias à Receita Federal, que conduz procedimento fiscal de perdimento para incorporá-las ao patrimônio da União.",
+        "fonte_idx": 2
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Flávio Bolsonaro não foi investigado neste inquérito.",
+    "status_envolvidos": "Jair Bolsonaro: investigado (indiciado pela PF em 2024-07; PGR pediu arquivamento em 2026-03-05; decisão de Moraes sobre o arquivamento não localizada até 2026-07-03).",
+    "status_atualizado_em": "2026-07-03",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 6800000,
+        "ano_referencia": 2024,
+        "descricao": "Valor somado dos itens que, segundo o relatório da PF, foram desviados do acervo presidencial. A PGR pediu o arquivamento. Não envolve Flávio Bolsonaro.",
+        "fonte_idx": 0
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Jair Bolsonaro",
+      "Mauro Cid",
+      "Frederick Wassef"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "A PF afirma que houve associação criminosa para desviar e vender presentes em proveito de Bolsonaro [fonte 0]. A PGR entende que não há crime por indefinição normativa sobre a propriedade dos bens [fonte 0]. A defesa sempre afirmou que Bolsonaro não tinha \"qualquer ingerência\" sobre os presentes [fonte 0].",
+    "fontes": [
+      {
+        "titulo": "PGR pede arquivamento de inquérito sobre desvio de joias por Bolsonaro",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-03/pgr-pede-arquivamento-de-inquerito-sobre-desvio-de-joias-por-bolsonaro",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "A manifestação contraria relatório da Polícia Federal (PF), que em julho de 2024 indiciou Bolsonaro e mais 11 investigados pelo desvio de presentes de alto valor do acervo presidencial para serem vendidos em proveito pessoal do ex-presidente"
+      },
+      {
+        "titulo": "STF pede novo parecer da PGR sobre caso das joias sauditas",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-03/stf-pede-novo-parecer-da-pgr-sobre-caso-das-joias-saudita",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu pedir à Procuradoria-Geral da República (PGR) novo parecer sobre o caso das joias sauditas recebidas pelo então presidente Jair Bolsonaro em viagens internacionais. A decisão foi assinada nesta quarta-feira (18)."
+      },
+      {
+        "titulo": "Moraes determina transferência de joias sauditas recebidas por Bolsonaro",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/moraes-determina-transferencia-de-joias-sauditas-recebidas-por-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na decisão é apontado o parecer da PGR, que apontou não haver mais interesse criminal sobre os objetos. O entendimento é de que a transferência se faz necessária para o andamento do procedimento fiscal, com a incorporação dos itens ao patrimônio da União."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-familia-jair-cartao-vacina",
+    "candidato": "flavio",
+    "escopo": "familia_entorno",
+    "nome": "Jair Bolsonaro: dados falsos no cartão de vacinação",
+    "orgao": "Polícia Federal / PGR / STF (relator Alexandre de Moraes)",
+    "crimes_imputados": [
+      "inserção de dados falsos em sistema de informação",
+      "associação criminosa"
+    ],
+    "resumo": "A Polícia Federal concluiu em 2024 que Jair Bolsonaro cometeu associação criminosa e inserção de dados falsos de vacinação contra a covid-19 no sistema do Ministério da Saúde. A pedido da PGR, que considerou a acusação apoiada apenas na delação de Mauro Cid, o ministro Alexandre de Moraes arquivou o inquérito em relação a Bolsonaro em 28 de março de 2025. Flávio Bolsonaro não é parte.",
+    "linha_do_tempo": [
+      {
+        "data": "2024-03",
+        "evento": "A PF conclui que o ex-presidente cometeu os crimes de associação criminosa e inserção de dados falsos.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2025-03-27",
+        "evento": "A PGR pede o arquivamento em relação a Bolsonaro, por falta de provas que corroborem a delação de Mauro Cid.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2025-03-28",
+        "evento": "Moraes arquiva a investigação contra Bolsonaro e o deputado Gutemberg Reis e envia o caso dos demais investigados à Justiça do Distrito Federal.",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Flávio Bolsonaro não foi investigado neste inquérito.",
+    "status_envolvidos": "Jair Bolsonaro: arquivado em 2025-03-28 (a pedido da PGR, por insuficiência de provas autônomas além da delação).",
+    "status_atualizado_em": "2025-03-28",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Jair Bolsonaro",
+      "Mauro Cid",
+      "Gutemberg Reis"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Moraes arquiva inquérito contra Bolsonaro por suposta fraude em cartão de vacina",
+        "veiculo": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/427327/moraes-arquiva-inquerito-contra-bolsonaro-por-suposta-fraude-em-cartao-de-vacina",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-03-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ministro Alexandre de Moraes, do STF, determinou o arquivamento do inquérito que apurava suposta falsificação de certificados de vacinação contra a covid-19 pelo ex-presidente Jair Bolsonaro. A decisão foi tomada nesta sexta-feira, 28, após manifestação da Procuradoria-Geral da República."
+      },
+      {
+        "titulo": "Moraes arquiva investigação contra Bolsonaro por fraude em cartão de vacina",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/blogs/teo-cury/politica/moraes-arquiva-investigacao-contra-bolsonaro-por-fraude-em-cartao-de-vacina/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-03-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "Há um ano, a Polícia Federal concluiu que o ex-presidente cometeu os crimes de associação criminosa e inserção de dados falsos"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-familia-jair-inelegibilidade-tse",
+    "candidato": "flavio",
+    "escopo": "familia_entorno",
+    "nome": "Jair Bolsonaro: inelegibilidade decretada pelo TSE (reunião com embaixadores e 7 de Setembro)",
+    "orgao": "TSE",
+    "crimes_imputados": [
+      "abuso de poder político",
+      "uso indevido dos meios de comunicação",
+      "abuso de poder econômico"
+    ],
+    "resumo": "O TSE declarou Jair Bolsonaro inelegível por oito anos, contados a partir da eleição de 2022, em duas ações: em 30 de junho de 2023, por abuso de poder político e uso indevido dos meios de comunicação na reunião com embaixadores; e em 31 de outubro de 2023, com Braga Netto, pelo uso eleitoral do 7 de Setembro de 2022. Ele fica impedido de disputar eleições até 2030. Flávio Bolsonaro não é parte.",
+    "linha_do_tempo": [
+      {
+        "data": "2023-06-30",
+        "evento": "Por 5 votos a 2, o TSE condena Bolsonaro à inelegibilidade por oito anos pela reunião com embaixadores no Palácio da Alvorada em julho de 2022; ação proposta pelo PDT.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2023-10-31",
+        "evento": "O TSE condena Bolsonaro e Walter Braga Netto à inelegibilidade por oito anos e a multas de R$ 425 mil e R$ 212 mil pelo uso eleitoral das comemorações do Bicentenário da Independência.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2024-05-24",
+        "evento": "O presidente do TSE, Alexandre de Moraes, nega seguimento ao recurso extraordinário de Bolsonaro ao STF contra a condenação do 7 de Setembro.",
+        "fonte_idx": 2
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Flávio Bolsonaro não foi parte nas ações eleitorais.",
+    "status_envolvidos": "Jair Bolsonaro: inelegível até 2030 por decisões do TSE de 2023-06-30 e 2023-10-31 (recurso extraordinário negado em 2024-05-24). Walter Braga Netto: inelegível pela decisão de 2023-10-31.",
+    "status_atualizado_em": "2024-05-26",
+    "valores": [
+      {
+        "tipo": "condenacao_vigente",
+        "brl_nominal": 425000,
+        "ano_referencia": 2023,
+        "descricao": "Multa eleitoral imposta pelo TSE a Jair Bolsonaro pelo uso da estrutura do Bicentenário da Independência. Não envolve Flávio Bolsonaro.",
+        "fonte_idx": 1
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Jair Bolsonaro",
+      "Walter Braga Netto"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Por 5 votos a 2, TSE torna Bolsonaro inelegível por oito anos",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2023-06/por-5-votos-2-tse-torna-bolsonaro-inelegivel-por-oito-anos",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-06-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por 5 votos a 2, o Tribunal Superior Eleitoral (TSE) condenou, nesta sexta-feira (30), o ex-presidente Jair Bolsonaro à inelegibilidade pelo período de oito anos. Com o entendimento, o ex-presidente fica impedido de disputar as eleições até 2030. Cabe recurso da decisão."
+      },
+      {
+        "titulo": "TSE condena Bolsonaro e Braga Netto por uso político do 7 de setembro",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2023-10/maioria-do-tse-condena-bolsonaro-por-uso-politico-do-7-de-setembro",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-11-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "A decisão do TSE também multa Bolsonaro e Braga Netto em R$ 425 mil e R$ 212 mil, respectivamente, pelo uso da estrutura do evento do Bicentenário da Independência para promover a candidatura à reeleição."
+      },
+      {
+        "titulo": "Moraes nega recurso de Bolsonaro contra inelegibilidade",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2024-05/moraes-nega-recurso-de-bolsonaro-contra-inelegibilidade",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-05-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente do Tribunal Superior Eleitoral (TSE), Alexandre de Moraes, negou recurso apresentado pela defesa do ex-presidente Jair Bolsonaro para que o Supremo Tribunal Federal (STF) analise a decisão da Corte Eleitoral que o tornou inelegível."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-familia-eduardo-coacao-ap2782",
+    "candidato": "flavio",
+    "escopo": "familia_entorno",
+    "nome": "Eduardo Bolsonaro: coação no curso do processo da trama golpista (AP 2782)",
+    "orgao": "PGR / STF (1ª Turma, relator Alexandre de Moraes)",
+    "crimes_imputados": [
+      "coação no curso do processo"
+    ],
+    "resumo": "Eduardo Bolsonaro, irmão de Flávio, foi denunciado pela PGR em novembro de 2025 sob acusação de buscar, a partir dos Estados Unidos, constranger autoridades brasileiras para interferir na ação penal contra o pai. A 1ª Turma do STF o condenou por unanimidade em 16 de junho de 2026 a 4 anos e 2 meses de prisão em regime semiaberto, com inelegibilidade. Os embargos foram rejeitados em 18 de setembro de 2026. Flávio Bolsonaro não é parte.",
+    "linha_do_tempo": [
+      {
+        "data": "2025-11",
+        "evento": "A PGR apresenta denúncia contra Eduardo Bolsonaro por coação no curso do processo.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2026-06-16",
+        "evento": "A 1ª Turma do STF condena Eduardo Bolsonaro por unanimidade a 4 anos e 2 meses de prisão em regime inicial semiaberto e 50 dias-multa; declara inelegibilidade e perda do cargo de escrivão da PF.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-09-18",
+        "evento": "A 1ª Turma rejeita por unanimidade os embargos de declaração e mantém a condenação.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Flávio Bolsonaro não foi denunciado nesta ação penal.",
+    "status_envolvidos": "Eduardo Bolsonaro: condenado pela 1ª Turma do STF em 2026-06-16 (4 anos e 2 meses, semiaberto); embargos rejeitados em 2026-09-18; trânsito em julgado não confirmado nas fontes.",
+    "status_atualizado_em": "2026-09-19",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Eduardo Bolsonaro",
+      "Paulo Figueiredo"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "STF condena Eduardo Bolsonaro por coação no curso do processo sobre tentativa de golpe",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/stf-condena-eduardo-bolsonaro-por-coacao-no-curso-do-processo-sobre-tentativa-de-golpe/",
+        "tipo": "primaria",
+        "data_publicacao": "2026-06-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "De acordo com o colegiado, ficou comprovado que ele atuou para interferir no julgamento da ação penal em que seu pai, o ex-presidente Jair Bolsonaro, foi condenado por tentativa de golpe de Estado."
+      },
+      {
+        "titulo": "STF mantém condenação de Eduardo Bolsonaro por coação no curso do processo",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2026-set-19/stf-mantem-condenacao-de-eduardo-bolsonaro-por-coacao-no-curso-do-processo/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "De acordo com denúncia apresentada pela Procuradoria-Geral da República em novembro de 2025, acolhida pelo colegiado, o ex-deputado buscou constranger autoridades brasileiras e criar mecanismos de pressão internacional para interferir no andamento das ações penais que envolviam seu pai"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-familia-carlos-rachadinha-camara-rio",
+    "candidato": "flavio",
+    "escopo": "familia_entorno",
+    "nome": "Carlos Bolsonaro: suposta \"rachadinha\" na Câmara Municipal do Rio",
+    "orgao": "MP-RJ / Procuradoria-Geral de Justiça",
+    "crimes_imputados": [
+      "apropriação indébita (segundo a investigação do MP-RJ)"
+    ],
+    "resumo": "O MP-RJ investigou suspeita de devolução de salários no gabinete de Carlos Bolsonaro, irmão de Flávio, na Câmara do Rio entre 2005 e 2021. Em 2024, sete funcionários e ex-funcionários foram denunciados e o caso contra Carlos foi arquivado por falta de indícios suficientes. Em fevereiro de 2026, a Procuradoria-Geral de Justiça rejeitou o arquivamento como prematuro e o MP-RJ reabriu a investigação. Flávio Bolsonaro não é parte.",
+    "linha_do_tempo": [
+      {
+        "data": "2024",
+        "evento": "O MP-RJ denuncia sete funcionários e ex-funcionários do gabinete e arquiva o caso em relação a Carlos Bolsonaro por não encontrar provas suficientes.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2026-02-09",
+        "evento": "O subprocurador-geral de Justiça Marcelo Pereira Marques rejeita o arquivamento por considerá-lo prematuro e envia o caso à 4ª Promotoria de Investigação Penal Especializada.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-02-24",
+        "evento": "É divulgada a reabertura da investigação; segundo o MP-RJ, teriam participado do esquema Carlos Bolsonaro e outros 25 funcionários.",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Flávio Bolsonaro não é investigado neste caso.",
+    "status_envolvidos": "Carlos Bolsonaro: investigado (investigação reaberta em fevereiro de 2026). Sete funcionários e ex-funcionários: denunciados em 2024.",
+    "status_atualizado_em": "2026-02-25",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Carlos Bolsonaro",
+      "Jorge Luiz Fernandes (ex-chefe de gabinete)",
+      "Ana Cristina Siqueira Valle"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "MP-RJ reabre investigação contra Carlos Bolsonaro por rachadinha",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-justica/mp-rj-reabre-investigacao-contra-carlos-bolsonaro-por-rachadinha/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-02-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 9 de fevereiro, o subprocurador-geral de Justiça de Atribuição Originária, Marcelo Pereira Marques, rejeitou o arquivamento por considerar a medida prematura e enviou o processo para análise da 4ª Promotoria de Justiça de Investigação Penal Especializada."
+      },
+      {
+        "titulo": "MP reabre investigação contra Carlos Bolsonaro por suposta rachadinha",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/mp-investigacao-carlos-bolsonaro-rachadinha",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-02-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ao todo, sete funcionários e ex-funcionários da Câmara Municipal foram denunciados pela prática criminosa. Em 2024, o Ministério Público do Rio disse não ter encontrado provas suficientes que ligassem Carlos Bolsonaro ao esquema de rachadinha e não indiciou o político."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-governo-abin-paralela",
+    "candidato": "flavio",
+    "escopo": "governo",
+    "nome": "\"Abin paralela\": monitoramento ilegal no governo Bolsonaro",
+    "orgao": "Polícia Federal / PGR / STF (relator Alexandre de Moraes)",
+    "crimes_imputados": [
+      "organização criminosa",
+      "tentativa de abolição violenta do Estado Democrático de Direito",
+      "crimes contra a administração pública"
+    ],
+    "resumo": "A Polícia Federal concluiu em junho de 2025 que a Abin foi usada no governo Bolsonaro para monitorar autoridades, jornalistas e adversários, e indiciou 36 pessoas, entre elas Carlos Bolsonaro e Alexandre Ramagem. Entre os alvos monitorados estava um auditor da Receita ligado ao relatório que embasou a investigação da \"rachadinha\" de Flávio Bolsonaro. Flávio não foi indiciado. Em junho de 2026 a PGR pediu o envio dos fatos remanescentes à 1ª instância.",
+    "linha_do_tempo": [
+      {
+        "data": "2024-07-11",
+        "evento": "Na 4ª fase da Operação Última Milha, a PF aponta como alvo monitorado o auditor Christiano Paes Leme Botelho, exonerado da Corregedoria da Receita no Rio após a defesa de Flávio Bolsonaro questionar acesso a seus dados fiscais.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2025-06-18",
+        "evento": "Moraes levanta o sigilo do relatório final da PF, que indicia 36 pessoas; Jair Bolsonaro não é indiciado por já responder à ação da tentativa de golpe.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2025-06-18",
+        "evento": "Carlos Bolsonaro e a assessora Luciana de Almeida são indiciados por organização criminosa armada e tentativa de abolição violenta do Estado, entre outros crimes.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2026-06-18",
+        "evento": "A PGR pede que a investigação sobre fatos ainda não denunciados seja enviada à 1ª instância, por não haver mais investigado com foro no STF.",
+        "fonte_idx": 2
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Flávio Bolsonaro não foi indiciado nem denunciado neste caso.",
+    "status_envolvidos": "Carlos Bolsonaro: investigado (indiciado pela PF em 2025-06-18; sem denúncia até 2026-06-19). Alexandre Ramagem: condenado na AP 2668 por fatos ligados à trama golpista. Pedido da PGR de remessa à 1ª instância pendente em 2026-06-19.",
+    "status_atualizado_em": "2026-06-19",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Carlos Bolsonaro",
+      "Alexandre Ramagem",
+      "Jair Bolsonaro",
+      "Luiz Fernando Corrêa"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Saiba quem são os indiciados no caso da “Abin paralela”",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-justica/saiba-quem-sao-os-indiciados-no-caso-da-abin-paralela/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-06-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Bolsonaro, identificado como “01” e principal beneficiário das operações, não foi indiciado por já responder à ação penal da tentativa de golpe."
+      },
+      {
+        "titulo": "Carlos Bolsonaro e assessora são indiciados por atuação em desinformação",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/carlos-bolsonaro-e-assessora-sao-indiciados-por-atuacao-em-desinformacao/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-06-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Carlos e Luciana foram indiciados pelos crimes de organização criminosa armada, tentativa de abolição violenta do Estado e por integrar organização criminosa, majorada pela participação de funcionário público."
+      },
+      {
+        "titulo": "PGR quer que investigação sobre \"Abin paralela\" vá para 1ª instância",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-justica/pgr-quer-que-investigacao-sobre-abin-paralela-va-para-1a-instancia/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Procuradoria Geral da República pediu na 5ª feira (18.jun.2026) que a investigação sobre a chamada “Abin paralela” seja transferida do Supremo Tribunal Federal para a 1ª instância da Justiça."
+      },
+      {
+        "titulo": "Alvo da Abin paralela, auditor da Receita foi exonerado após relatório de rachadinhas contra Flávio",
+        "veiculo": "Folha de Pernambuco (Agência O Globo)",
+        "url": "https://www.folhape.com.br/politica/alvo-da-abin-paralela-auditor-da-receita-foi-exonerado-apos-relatorio/348191/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-07-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "o servidor Christiano Paes Leme Botelho é um dos alvos monitorados pela Agência Brasileira de Inteligência (Abin) paralela."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-governo-mec-pastores-milton-ribeiro",
+    "candidato": "flavio",
+    "escopo": "governo",
+    "nome": "MEC/FNDE: pastores e o ex-ministro Milton Ribeiro (Operação Acesso Pago)",
+    "orgao": "PGR / STF / Polícia Federal / Justiça Federal do DF",
+    "crimes_imputados": [
+      "tráfico de influência",
+      "advocacia administrativa",
+      "prevaricação",
+      "corrupção passiva"
+    ],
+    "resumo": "Em março de 2022, o STF abriu inquérito contra o então ministro da Educação Milton Ribeiro por suspeita de que dois pastores intermediassem a liberação de verbas do FNDE a prefeituras. Após a saída do cargo, o caso foi enviado à Justiça Federal. Em 22 de junho de 2022, Ribeiro e os pastores Arilton Moura e Gilmar Santos foram presos preventivamente na Operação Acesso Pago. Flávio Bolsonaro não é parte.",
+    "linha_do_tempo": [
+      {
+        "data": "2022-03-24",
+        "evento": "É instaurado no STF o Inquérito 4896 contra o ministro Milton Ribeiro.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2022-05-05",
+        "evento": "A pedido da PGR, a ministra Cármen Lúcia envia o inquérito à Justiça Federal, já que Ribeiro deixara o cargo e perdera o foro.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2022-06-22",
+        "evento": "A PF deflagra a Operação Acesso Pago; Milton Ribeiro e os pastores Arilton Moura e Gilmar Santos são presos preventivamente.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2022-07-05",
+        "evento": "A defesa de Ribeiro pede ao STF a anulação e o arquivamento das investigações, alegando uso de gravações clandestinas ilegais.",
+        "fonte_idx": 2
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Flávio Bolsonaro não é investigado neste caso.",
+    "status_envolvidos": "Milton Ribeiro: investigado (situação processual posterior a julho de 2022 não localizada nesta pesquisa).",
+    "status_atualizado_em": "2022-07-05",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Milton Ribeiro",
+      "Arilton Moura",
+      "Gilmar Santos"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "A PGR apontou que dois pastores coordenariam um \"gabinete paralelo\" para liberar recursos [fonte 0]. A defesa de Ribeiro pediu a anulação das investigações por uso de gravações clandestinas [fonte 2].",
+    "fontes": [
+      {
+        "titulo": "Ministra Cármen Lúcia remete inquérito contra Milton Ribeiro à Justiça Federal",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/ministra-carmen-lucia-remete-inquerito-contra-milton-ribeiro-a-justica-federal/",
+        "tipo": "primaria",
+        "data_publicacao": "2022-05-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ribeiro é investigado pela possível prática dos delitos de tráfico de influência, advocacia administrativa, prevaricação e corrupção passiva na liberação de verbas."
+      },
+      {
+        "titulo": "Ex-ministro Milton Ribeiro é preso em operação da PF",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/ex-ministro-milton-ribeiro-e-preso-em-operacao-da-pf/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-06-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ex-ministro da Educação Milton Ribeiro foi preso preventivamente, nesta quarta-feira (22), em Santos. O mandado foi expedido no âmbito de uma operação da Polícia Federal (PF) deflagrada nesta quarta."
+      },
+      {
+        "titulo": "Defesa de Milton Ribeiro pede que STF arquive inquérito que investiga ex-gestor",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/defesa-de-milton-ribeiro-pede-que-stf-arquive-inquerito-que-investiga-ex-gestor/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-07-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo a defesa, foram usadas, no início das investigações, gravações clandestinas ilegais."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-governo-covaxin-prevaricacao",
+    "candidato": "flavio",
+    "escopo": "governo",
+    "nome": "Compra da vacina Covaxin: inquérito por prevaricação contra Jair Bolsonaro",
+    "orgao": "PGR / STF (relatora Rosa Weber)",
+    "crimes_imputados": [
+      "prevaricação"
+    ],
+    "resumo": "Depoimentos à CPI da Covid sobre irregularidades na compra da vacina indiana Covaxin levaram à abertura de inquérito no STF para apurar se o então presidente Jair Bolsonaro cometeu prevaricação ao não acionar órgãos de controle. Em 22 de abril de 2022, a ministra Rosa Weber arquivou o inquérito a pedido da PGR, por ausência de justa causa. Flávio Bolsonaro não é parte.",
+    "linha_do_tempo": [
+      {
+        "data": "2022-03",
+        "evento": "Rosa Weber nega o primeiro pedido de arquivamento da PGR.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2022-04-22",
+        "evento": "Diante de novo pedido da PGR, fundado na ausência de justa causa, Rosa Weber arquiva o inquérito.",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Flávio Bolsonaro não foi investigado neste inquérito.",
+    "status_envolvidos": "Jair Bolsonaro: arquivado em 2022-04-22 (a pedido da PGR, por ausência de justa causa).",
+    "status_atualizado_em": "2022-04-22",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Jair Bolsonaro",
+      "Luis Miranda",
+      "Luís Ricardo Miranda"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Rosa Weber arquiva inquérito contra Bolsonaro no caso Covaxin",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/rosa-weber-arquiva-inquerito-contra-bolsonaro-no-caso-covaxin/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Weber aceitou um novo recurso apresentado pela Procuradoria-Geral da República (PGR). Na nova decisão, assinada nesta 6ª feira (22.abr.2022), Weber disse que o procurador-geral solicitou o arquivamento da investigação por"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-governo-salles-contrabando-madeira",
+    "candidato": "flavio",
+    "escopo": "governo",
+    "nome": "Ricardo Salles: facilitação de exportação ilegal de madeira (Operação Akuanduba)",
+    "orgao": "Polícia Federal / PGR / STF (relator Alexandre de Moraes)",
+    "crimes_imputados": [
+      "corrupção passiva",
+      "prevaricação",
+      "advocacia administrativa",
+      "contrabando",
+      "organização criminosa"
+    ],
+    "resumo": "A Operação Akuanduba da PF, de maio de 2021, apurou suspeita de que servidores do Ministério do Meio Ambiente e do Ibama facilitaram a exportação de madeira sem licença na gestão do ministro Ricardo Salles. O ex-ministro e outras 20 pessoas foram acusados. Em 4 de setembro de 2025, o ministro Alexandre de Moraes aceitou manifestação da PGR e Salles tornou-se réu no STF. A ação estava em fase de instrução em dezembro de 2025. Flávio Bolsonaro não é parte.",
+    "linha_do_tempo": [
+      {
+        "data": "2021-05",
+        "evento": "A PF deflagra a Operação Akuanduba; o caso leva à saída de Salles do governo.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2025-09-04",
+        "evento": "O STF aceita manifestação da PGR e Ricardo Salles, então deputado federal, torna-se réu por contrabando florestal.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2025-12-08",
+        "evento": "O interrogatório de Salles, marcado para 9 de dezembro, é adiado para novas oitivas de testemunhas de defesa.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Flávio Bolsonaro não é parte nesta ação penal.",
+    "status_envolvidos": "Ricardo Salles: réu no STF desde 2025-09-04; ação penal em instrução (fonte de 2025-12-08).",
+    "status_atualizado_em": "2025-12-08",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Ricardo Salles",
+      "Eduardo Bim (ex-presidente do Ibama)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "A PF e o MPF apontam organização criminosa no Ministério do Meio Ambiente para facilitar a exportação ilegal de madeira [fonte 2]. Salles afirmou que \"não há nada de novo\" e que o processo já tramitava na 1ª instância [fonte 0].",
+    "fontes": [
+      {
+        "titulo": "Ricardo Salles vira réu no STF por ação envolvendo contrabando florestal",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/ricardo-salles-vira-reu-no-stf-por-acao-envolvendo-contrabando-florestal/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-09-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "O STF (Supremo Tribunal Federal) aceitou nesta quinta-feira (4) uma manifestação da PGR (Procuradoria-Geral da República) para tornar o deputado federal Ricardo Salles (Novo-SP) réu em uma ação por contrabando florestal."
+      },
+      {
+        "titulo": "STF: réu, ex-ministro Ricardo Salles depõe sobre contrabando florestal",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/stf-reu-ex-ministro-ricardo-salles-depoe-sobre-contrabando-florestal",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "O interrogatório estava marcado para esta terça-feira (9/12), mas acabou adiado, pois o ministro Alexandre de Moraes aceitou novas oitivas de testemunhas de defesa."
+      },
+      {
+        "titulo": "Moraes marca interrogatório de Ricardo Salles em caso de contrabando de madeira",
+        "veiculo": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/politica/moraes-marca-interrogatorio-de-ricardo-salles-em-caso-de-contrabando-de-madeira/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-11-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Polícia Federal e o Ministério Público Federal (MPF) apontam a existência de uma organização criminosa atuando dentro de órgãos do Ministério do Meio Ambiente durante o governo do ex-presidente Jair Bolsonaro (PL)."
+      },
+      {
+        "titulo": "Ex-ministro do meio ambiente de Bolsonaro vira réu por contrabando de madeira",
+        "veiculo": "ClimaInfo",
+        "url": "https://climainfo.org.br/2025/09/07/ex-ministro-do-meio-ambiente-de-bolsonaro-vira-reu-por-contrabando-de-madeira/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-09-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "O esquema foi desbaratado a partir da Operação Akuanduba, deflagrada em maio de 2021. O escândalo resultou na saída de Salles do governo federal."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-governo-orcamento-secreto-rp9",
+    "candidato": "flavio",
+    "escopo": "governo",
+    "nome": "\"Orçamento secreto\" (emendas de relator RP-9) declarado inconstitucional",
+    "orgao": "STF (ADPFs 850, 851, 854 e 1014, relatora Rosa Weber)",
+    "crimes_imputados": [],
+    "resumo": "Em 19 de dezembro de 2022, o Plenário do STF julgou inconstitucional, por 6 votos a 5, o uso ampliado das emendas de relator-geral (RP-9), adotado no período do governo Bolsonaro, por violar transparência, impessoalidade, moralidade e publicidade. A Corte determinou a publicação dos dados das despesas de 2020 a 2022 com identificação de solicitantes e beneficiários. É uma ação de controle de constitucionalidade, sem réus. Flávio Bolsonaro não é parte.",
+    "linha_do_tempo": [
+      {
+        "data": "2022-12-14",
+        "evento": "A relatora Rosa Weber vota pela inconstitucionalidade das emendas RP-9.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2022-12-19",
+        "evento": "O Plenário conclui o julgamento das ADPFs 850, 851, 854 e 1014 e declara o orçamento secreto inconstitucional; em 2022 essas emendas somaram R$ 16,5 bilhões.",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Ação de controle de constitucionalidade sem partes acusadas; Flávio Bolsonaro não é parte.",
+    "status_envolvidos": "Sem réus: decisão do Plenário do STF de 2022-12-19 declarou a prática inconstitucional.",
+    "status_atualizado_em": "2022-12-19",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Congresso Nacional (relatoria-geral do orçamento)",
+      "Poder Executivo federal"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "STF julga orçamento secreto inconstitucional",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=499330&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2022-12-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por maioria de votos, o Plenário do Supremo Tribunal Federal (STF) julgou inconstitucional o chamado orçamento secreto, como ficaram conhecidas as emendas de relator ao Orçamento Geral da União, identificadas pela sigla RP-9."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  }
+]

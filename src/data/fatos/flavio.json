@@ -1,0 +1,2422 @@
+[
+  {
+    "id": "flavio-nascimento-1981",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "biografia",
+    "titulo": "Nasceu em 30 de abril de 1981, em Resende (RJ)",
+    "resumo": "Flávio Nantes Bolsonaro nasceu em 30 de abril de 1981, em Resende, no estado do Rio de Janeiro, segundo o cadastro oficial do Senado Federal.",
+    "data_inicio": "1981-04-30",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Detalhes do parlamentar Flávio Bolsonaro (código 5894) — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"NomeCompletoParlamentar\":\"Flávio Nantes Bolsonaro\""
+      },
+      {
+        "titulo": "Detalhes do parlamentar Flávio Bolsonaro (código 5894) — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DataNascimento\":\"1981-04-30\",\"Naturalidade\":\"Resende\",\"UfNaturalidade\":\"RJ\""
+      },
+      {
+        "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Nascido em Resende (RJ) em 1981, Flávio formou-se em direito."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-formacao-direito",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "biografia",
+    "tema": "educacao",
+    "titulo": "Formou-se em Direito",
+    "resumo": "Flávio Bolsonaro é formado em Direito, segundo perfil publicado pela Agência Senado em 4 de outubro de 2026. O cadastro de dados abertos do Senado não traz o histórico acadêmico preenchido.",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Nascido em Resende (RJ) em 1981, Flávio formou-se em direito."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-filho-de-jair-bolsonaro",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "biografia",
+    "titulo": "Filho mais velho do ex-presidente Jair Bolsonaro",
+    "resumo": "Flávio é o filho mais velho do ex-presidente Jair Bolsonaro (2019–2022). É casado com a cirurgiã-dentista Fernanda Bolsonaro, que discursou na convenção do PL que oficializou sua candidatura em 25 de julho de 2026.",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "PL oficializa candidatura de Flávio Bolsonaro à Presidência",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-07/pl-oficializa-candidatura-de-flavio-bolsonaro-presidencia",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em seu discurso, Flávio disse que, como filho mais velho, dá continuidade ao legado do pai."
+      },
+      {
+        "titulo": "PL oficializa candidatura de Flávio Bolsonaro à Presidência",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-07/pl-oficializa-candidatura-de-flavio-bolsonaro-presidencia",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "o que incluiu um discurso de sua esposa, a cirurgiã-dentista Fernanda Bolsonaro."
+      },
+      {
+        "titulo": "Flávio confirma que foi escolhido por Bolsonaro para disputar Presidência",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/flavio-bolsonaro-confirma-que-sera-candidato-ao-planalto-em-2026/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "Como mostrou a CNN, a escolha de Bolsonaro pelo filho mais velho, enfrenta resistências na direita e até na família do ex-presidente."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-filiacao-pp-2002-2014",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "biografia",
+    "tema": "instituicoes",
+    "titulo": "Disputou as eleições de 2002 a 2014 pelo PPB/PP",
+    "resumo": "Nas quatro eleições para deputado estadual (2002, 2006, 2010 e 2014), Flávio Bolsonaro concorreu com o número 11120 pelo Partido Progressista Brasileiro (PPB), depois Partido Progressista (PP), segundo os arquivos de votação do TSE.",
+    "data_inicio": "2002",
+    "data_fim": "2014",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votação nominal por município e zona — eleições 2002, arquivo RJ (TSE, Repositório de Dados Eleitorais)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2002.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Deputado Estadual\";851;11120;\"FLAVIO NANTES BOLSONARO\";\"BOLSONARO\";\"#NE\";12;\"APTO\";2;\"DEFERIDO\";\"Partido isolado\";11;\"PPB\";\"Partido Progressista Brasileiro\""
+      },
+      {
+        "titulo": "Votação nominal por município e zona — eleições 2014, arquivo RJ (TSE, Repositório de Dados Eleitorais)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2014.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "11120;\"FLAVIO NANTES BOLSONARO\";\"FLÁVIO BOLSONARO\";\"#NULO#\";12;\"APTO\";2;\"DEFERIDO\";\"PARTIDO ISOLADO\";11;\"PP\";\"Partido Progressista\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-filiacao-psc-2016",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "biografia",
+    "tema": "instituicoes",
+    "titulo": "Concorreu à Prefeitura do Rio pelo PSC em 2016",
+    "resumo": "Em 2016, Flávio Bolsonaro disputou a Prefeitura do Rio de Janeiro pelo Partido Social Cristão (PSC), com o número 20, na coligação \"O Rio precisa de força para mudar\" (PSC/PRP), segundo o TSE.",
+    "detalhes": "A mesma linha do arquivo do TSE registra \"PSC\";\"Partido Social Cristão\" e a coligação \"O RIO PRECISA DE FORÇA PARA MUDAR\";\"PSC / PRP\".",
+    "data_inicio": "2016",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votação nominal por município e zona — eleições 2016, arquivo RJ (TSE, Repositório de Dados Eleitorais)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2016.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Prefeito\";190000011736;20;\"FLÁVIO NANTES BOLSONARO\";\"FLÁVIO BOLSONARO\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-filiacao-psl-2018-2019",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "biografia",
+    "tema": "instituicoes",
+    "titulo": "Eleito senador pelo PSL; deixou o partido em novembro de 2019",
+    "resumo": "Flávio Bolsonaro disputou o Senado em 2018 pelo Partido Social Liberal (PSL). Segundo o Senado, esteve filiado ao PSL durante o mandato até 19 de novembro de 2019.",
+    "data_inicio": "2018",
+    "data_fim": "2019-11-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votação nominal por município e zona — eleições 2018, arquivo RJ (TSE, Repositório de Dados Eleitorais)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2018.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Senador\";190000614721;177;\"FLÁVIO NANTES BOLSONARO\";\"FLÁVIO BOLSONARO\""
+      },
+      {
+        "titulo": "Filiações partidárias do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/filiacoes.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"Partido\":{\"CodigoPartido\":\"85\",\"SiglaPartido\":\"PSL\",\"NomePartido\":\"Partido Social Liberal\"},\"DataFiliacao\":\"2019-01-01\",\"DataDesfiliacao\":\"2019-11-19\"}"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-filiacao-republicanos-2020-2021",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "biografia",
+    "tema": "instituicoes",
+    "titulo": "Filiado ao Republicanos de março de 2020 a maio de 2021",
+    "resumo": "Após deixar o PSL, Flávio Bolsonaro filiou-se ao Republicanos em março de 2020 e anunciou a desfiliação em 26 de maio de 2021, segundo o Poder360. O cadastro do Senado registra o período de 20/11/2019 a 30/05/2021 como \"Sem Partido\".",
+    "data_inicio": "2020-03",
+    "data_fim": "2021-05-26",
+    "contestado": true,
+    "versoes_conflitantes": "O Poder360 informa filiação ao Republicanos de março de 2020 a maio de 2021 [fonte 0]; o cadastro de filiações do Senado registra \"Sem Partido\" de 20/11/2019 a 30/05/2021 [fonte 1]. A divergência é de registro, não de fato alegado por partes.",
+    "fontes": [
+      {
+        "titulo": "Flávio Bolsonaro anuncia filiação ao Patriota",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/congresso/flavio-bolsonaro-anuncia-filiacao-ao-patriota",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-05-31",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro anunciou em 26 de maio que se havia se desfiliado do Republicanos. Ele estava na sigla desde março de 2020."
+      },
+      {
+        "titulo": "Filiações partidárias do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/filiacoes.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"Partido\":{\"CodigoPartido\":\"163\",\"SiglaPartido\":\"S/Partido\",\"NomePartido\":\"Sem Partido\"},\"DataFiliacao\":\"2019-11-20\",\"DataDesfiliacao\":\"2021-05-30\"}"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-filiacao-patriota-2021",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "biografia",
+    "tema": "instituicoes",
+    "titulo": "Filiou-se ao Patriota em maio de 2021",
+    "resumo": "Flávio Bolsonaro filiou-se ao Patriota em 31 de maio de 2021, anúncio feito na convenção nacional do partido. Permaneceu na sigla até 29 de novembro de 2021, segundo o Senado.",
+    "data_inicio": "2021-05-31",
+    "data_fim": "2021-11-29",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Filiações partidárias do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/filiacoes.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"Partido\":{\"CodigoPartido\":\"579\",\"SiglaPartido\":\"PATRIOTA\",\"NomePartido\":\"Patriota\"},\"DataFiliacao\":\"2021-05-31\",\"DataDesfiliacao\":\"2021-11-29\"}"
+      },
+      {
+        "titulo": "Flávio Bolsonaro anuncia filiação ao Patriota",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/congresso/flavio-bolsonaro-anuncia-filiacao-ao-patriota",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-05-31",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro anunciou em 26 de maio que se havia se desfiliado do Republicanos."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-filiacao-pl-2021",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "biografia",
+    "tema": "instituicoes",
+    "titulo": "Filiado ao PL desde 30 de novembro de 2021",
+    "resumo": "Flávio Bolsonaro está filiado ao Partido Liberal (PL) desde 30 de novembro de 2021, segundo o cadastro de filiações do Senado Federal. É pelo PL que disputa a Presidência em 2026.",
+    "data_inicio": "2021-11-30",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Filiações partidárias do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/filiacoes.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"Partido\":{\"CodigoPartido\":\"523\",\"SiglaPartido\":\"PL\",\"NomePartido\":\"Partido Liberal\"},\"DataFiliacao\":\"2021-11-30\"}"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-eleito-deputado-estadual-2002",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "titulo": "Eleito deputado estadual no Rio de Janeiro em 2002",
+    "resumo": "Em 6 de outubro de 2002, aos 21 anos, Flávio Bolsonaro foi eleito deputado estadual pelo PPB com 31.293 votos nominais, segundo a soma por zona eleitoral dos dados do TSE. Assumiu na Alerj em 2003.",
+    "detalhes": "Total calculado nesta pesquisa somando as 259 linhas (município/zona) do candidato no arquivo oficial do TSE. Uma reportagem consultada citava 22.860 votos; prevaleceu o dado do TSE (ver notas da trilha).",
+    "data_inicio": "2002-10-06",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votação nominal por município e zona — eleições 2002, arquivo RJ (TSE, Repositório de Dados Eleitorais)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2002.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"ELEIÇÕES GERAIS 2002 PRIMEIRO TURNO\";\"06/10/2002\""
+      },
+      {
+        "titulo": "Votação nominal por município e zona — eleições 2002, arquivo RJ (TSE, Repositório de Dados Eleitorais)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2002.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "11120;\"FLAVIO NANTES BOLSONARO\";\"BOLSONARO\";\"#NE\";12;\"APTO\";2;\"DEFERIDO\";\"Partido isolado\";11;\"PPB\";\"Partido Progressista Brasileiro\";-1;\"PARTIDO ISOLADO\";\"PPB\";1;\"ELEITO\""
+      },
+      {
+        "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Iniciou a carreira pública como deputado estadual em 2003"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-reeleito-deputado-estadual-2006",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "titulo": "Reeleito deputado estadual em 2006",
+    "resumo": "Em 1º de outubro de 2006, Flávio Bolsonaro foi reeleito deputado estadual pelo PP com 43.099 votos nominais, 36º mais votado entre 1.377 candidatos, segundo a soma dos dados do TSE.",
+    "detalhes": "Total e posição calculados nesta pesquisa a partir do arquivo oficial do TSE (soma por município/zona).",
+    "data_inicio": "2006-10-01",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votação nominal por município e zona — eleições 2006, arquivo RJ (TSE, Repositório de Dados Eleitorais)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2006.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "11120;\"FLAVIO NANTES BOLSONARO\";\"FLAVIO BOLSONARO\";\"#NE\";12;\"APTO\";2;\"DEFERIDO\";\"Partido isolado\";11;\"PP\";\"PARTIDO PROGRESSISTA\";-1;\"PARTIDO ISOLADO\";\"PP\";1;\"ELEITO\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-reeleito-deputado-estadual-2010",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "titulo": "Reeleito deputado estadual em 2010",
+    "resumo": "Em 3 de outubro de 2010, Flávio Bolsonaro foi reeleito deputado estadual pelo PP com 58.322 votos nominais, 22º mais votado entre 1.514 candidatos, segundo a soma dos dados do TSE.",
+    "detalhes": "Total e posição calculados nesta pesquisa a partir do arquivo oficial do TSE (soma por município/zona).",
+    "data_inicio": "2010-10-03",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votação nominal por município e zona — eleições 2010, arquivo RJ (TSE, Repositório de Dados Eleitorais)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2010.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "11120;\"FLAVIO NANTES BOLSONARO\";\"FLAVIO BOLSONARO\";\"#NE\";12;\"APTO\";2;\"DEFERIDO\";\"COLIGAÇÃO\";11;\"PP\";\"PARTIDO PROGRESSISTA\";190000000003;\"#NULO#\";\"PP\";1;\"ELEITO\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-reeleito-deputado-estadual-2014",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "titulo": "Reeleito em 2014 como terceiro deputado estadual mais votado",
+    "resumo": "Em 5 de outubro de 2014, Flávio Bolsonaro foi reeleito deputado estadual pelo PP com 160.359 votos nominais, o terceiro mais votado do Rio de Janeiro, atrás de Marcelo Freixo e Wagner Montes, segundo a soma dos dados do TSE.",
+    "detalhes": "Total e posição calculados nesta pesquisa a partir do arquivo oficial do TSE (soma por município/zona). Cumpriu quatro mandatos consecutivos na Alerj (2003–2019).",
+    "data_inicio": "2014-10-05",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votação nominal por município e zona — eleições 2014, arquivo RJ (TSE, Repositório de Dados Eleitorais)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2014.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "11120;\"FLAVIO NANTES BOLSONARO\";\"FLÁVIO BOLSONARO\";\"#NULO#\";12;\"APTO\";2;\"DEFERIDO\";\"PARTIDO ISOLADO\";11;\"PP\";\"Partido Progressista\";190000000002;\"PARTIDO ISOLADO\";\"PP\";2;\"ELEITO POR QP\""
+      },
+      {
+        "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Saiu da Assembleia Legislativa em 2019 para o Senado."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-candidato-prefeito-rio-2016",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "titulo": "Quarto colocado na eleição para prefeito do Rio em 2016",
+    "resumo": "Em 2 de outubro de 2016, Flávio Bolsonaro (PSC) obteve 424.307 votos (13,99% dos votos nominais) para prefeito do Rio de Janeiro e ficou em quarto lugar, sem ir ao segundo turno, segundo a soma dos dados do TSE.",
+    "detalhes": "Classificação no 1º turno: Marcelo Crivella (842.201), Marcelo Freixo (553.424), Pedro Paulo (488.775), Flávio Bolsonaro (424.307). Cálculo desta pesquisa sobre o arquivo do TSE.",
+    "data_inicio": "2016-10-02",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votação nominal por município e zona — eleições 2016, arquivo RJ (TSE, Repositório de Dados Eleitorais)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2016.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"O RIO PRECISA DE FORÇA PARA MUDAR\";\"PSC / PRP\";\"N\";2304;\"Válido\";2304;4;\"NÃO ELEITO\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-eleito-senador-2018",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "titulo": "Eleito senador pelo Rio de Janeiro em 2018, em primeiro lugar",
+    "resumo": "Em 7 de outubro de 2018, Flávio Bolsonaro (PSL) foi eleito senador pelo Rio de Janeiro com 4.380.418 votos (31,36% dos votos nominais), o mais votado entre 15 candidatos, segundo a soma dos dados do TSE.",
+    "detalhes": "Segundo eleito: Arolde de Oliveira (2.382.265). Cálculo desta pesquisa sobre o arquivo do TSE (soma por município/zona).",
+    "data_inicio": "2018-10-07",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votação nominal por município e zona — eleições 2018, arquivo RJ (TSE, Repositório de Dados Eleitorais)",
+        "veiculo": "TSE",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2018.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Senador\";190000614721;177;\"FLÁVIO NANTES BOLSONARO\";\"FLÁVIO BOLSONARO\";\"#NULO#\";12;\"APTO\";2;\"DEFERIDO\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-mandato-senado-2019-2027",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Senador pelo Rio de Janeiro desde 1º de fevereiro de 2019",
+    "resumo": "O mandato de Flávio Bolsonaro no Senado abrange as legislaturas 56 e 57, de 1º de fevereiro de 2019 a 31 de janeiro de 2027. O primeiro suplente é Paulo Marinho, segundo o Senado.",
+    "data_inicio": "2019-02-01",
+    "data_fim": "2027-01-31",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Mandatos do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/mandatos.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"PrimeiraLegislaturaDoMandato\":{\"NumeroLegislatura\":\"56\",\"DataInicio\":\"2019-02-01\",\"DataFim\":\"2023-01-31\"},\"SegundaLegislaturaDoMandato\":{\"NumeroLegislatura\":\"57\",\"DataInicio\":\"2023-02-01\",\"DataFim\":\"2027-01-31\"}"
+      },
+      {
+        "titulo": "Mandatos do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/mandatos.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"DescricaoParticipacao\":\"1º Suplente\",\"CodigoParlamentar\":\"5901\",\"NomeParlamentar\":\"Paulo Marinho\"}"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-terceiro-secretario-mesa-2019",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Terceiro-secretário da Mesa do Senado (2019–2020)",
+    "resumo": "Flávio Bolsonaro ocupou o cargo de 3º secretário da Comissão Diretora (Mesa) do Senado de 6 de fevereiro de 2019 a 14 de dezembro de 2020, segundo os dados abertos do Senado.",
+    "data_inicio": "2019-02-06",
+    "data_fim": "2020-12-14",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Cargos do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/cargos.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"NomeComissao\":\"Comissão Diretora do Senado Federal\",\"SiglaCasaComissao\":\"SF\"},\"CodigoCargo\":\"8\",\"DescricaoCargo\":\"3º SECRETÁRIO\",\"DataInicio\":\"2019-02-06\",\"DataFim\":\"2020-12-14\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-vice-lider-governo-congresso-2020",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Vice-líder do governo Bolsonaro no Congresso (2020–2023)",
+    "resumo": "Flávio Bolsonaro foi vice-líder da Liderança do Governo no Congresso Nacional de 6 de abril de 2020 a 31 de janeiro de 2023, durante a gestão de Jair Bolsonaro, segundo o Senado.",
+    "data_inicio": "2020-04-06",
+    "data_fim": "2023-01-31",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lideranças do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/liderancas.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"UnidadeLideranca\":\"Liderança do Governo no Congresso Nacional\",\"SiglaCasaLideranca\":\"CN\",\"NomeCasaLideranca\":\"Congresso Nacional\",\"DescricaoTipoLideranca\":\"Vice-líder do Congresso Nacional\",\"NumeroOrdemViceLideranca\":\"1\",\"DataDesignacao\":\"2020-04-06\",\"DataFim\":\"2023-01-31\"}"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-lider-partido-senado-2021-2023",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Líder do Patriota (2021) e do PL (2022–2023) no Senado",
+    "resumo": "Flávio Bolsonaro foi líder do Patriota no Senado de 4 de junho a 29 de novembro de 2021 e líder do PL de 10 de junho de 2022 a 16 de fevereiro de 2023, segundo os dados abertos do Senado.",
+    "data_inicio": "2021-06-04",
+    "data_fim": "2023-02-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lideranças do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/liderancas.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"SiglaPartido\":\"PATRIOTA\",\"NomePartido\":\"Patriota\"},\"SiglaCasaLideranca\":\"SF\",\"NomeCasaLideranca\":\"Senado Federal\",\"DescricaoTipoLideranca\":\"Líder do Senado Federal\",\"DataDesignacao\":\"2021-06-04\",\"DataFim\":\"2021-11-29\""
+      },
+      {
+        "titulo": "Lideranças do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/liderancas.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"SiglaPartido\":\"PL\",\"NomePartido\":\"Partido Liberal\"},\"SiglaCasaLideranca\":\"SF\",\"NomeCasaLideranca\":\"Senado Federal\",\"DescricaoTipoLideranca\":\"Líder do Senado Federal\",\"DataDesignacao\":\"2022-06-10\",\"DataFim\":\"2023-01-31\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-lider-minoria-congresso-2023",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Líder da Minoria no Congresso Nacional (2023–2025)",
+    "resumo": "Flávio Bolsonaro foi líder da Minoria no Congresso Nacional de 5 de abril de 2023 a 26 de fevereiro de 2025, na oposição ao governo Lula. Desde 10 de março de 2025 é vice-líder da Minoria, segundo o Senado.",
+    "data_inicio": "2023-04-05",
+    "data_fim": "2025-02-26",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lideranças do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/liderancas.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"UnidadeLideranca\":\"Liderança da Minoria no Congresso Nacional\",\"SiglaCasaLideranca\":\"CN\",\"NomeCasaLideranca\":\"Congresso Nacional\",\"DescricaoTipoLideranca\":\"Líder do Congresso Nacional\",\"DataDesignacao\":\"2023-04-05\",\"DataFim\":\"2025-02-26\"}"
+      },
+      {
+        "titulo": "Lideranças do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/liderancas.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoTipoLideranca\":\"Vice-líder do Congresso Nacional\",\"NumeroOrdemViceLideranca\":\"1\",\"DataDesignacao\":\"2025-03-10\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-presidente-csp-2025",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "seguranca",
+    "titulo": "Presidente da Comissão de Segurança Pública do Senado desde 2025",
+    "resumo": "Flávio Bolsonaro preside a Comissão de Segurança Pública (CSP) do Senado desde 19 de fevereiro de 2025, segundo os dados abertos do Senado. Antes, foi vice-presidente da Comissão de Desenvolvimento Regional e Turismo (2021–2023).",
+    "data_inicio": "2025-02-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Cargos do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/cargos.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"SiglaComissao\":\"CSP\",\"NomeComissao\":\"Comissão de Segurança Pública\",\"SiglaCasaComissao\":\"SF\"},\"CodigoCargo\":\"1\",\"DescricaoCargo\":\"PRESIDENTE\",\"DataInicio\":\"2025-02-19\""
+      },
+      {
+        "titulo": "Cargos do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/cargos.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"NomeComissao\":\"Comissão de Desenvolvimento Regional e Turismo\",\"SiglaCasaComissao\":\"SF\"},\"CodigoCargo\":\"2\",\"DescricaoCargo\":\"VICE-PRESIDENTE\",\"DataInicio\":\"2021-02-24\",\"DataFim\":\"2023-01-31\""
+      },
+      {
+        "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Atualmente é senador pelo estado do Rio de Janeiro, com mandato de 2019 a 2026, e preside a Comissão de Segurança Pública (CSP)."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-comissoes-titular-senado",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Titular da CCJ, CAE e CSP em diferentes períodos",
+    "resumo": "Flávio Bolsonaro foi titular da Comissão de Assuntos Econômicos (2019; 2021–2023) e da Comissão de Constituição e Justiça (2023–2025), e é titular da CSP, da CDR e da CTFC na composição iniciada em fevereiro de 2025, segundo o Senado.",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Comissões do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/comissoes.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"SiglaComissao\":\"CCJ\",\"NomeComissao\":\"Comissão de Constituição, Justiça e Cidadania\",\"SiglaCasaComissao\":\"SF\"},\"DescricaoParticipacao\":\"Titular\",\"DataInicio\":\"2023-03-07\",\"DataFim\":\"2025-02-01\""
+      },
+      {
+        "titulo": "Comissões do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/comissoes.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"SiglaComissao\":\"CSP\",\"NomeComissao\":\"Comissão de Segurança Pública\",\"SiglaCasaComissao\":\"SF\"},\"DescricaoParticipacao\":\"Titular\",\"DataInicio\":\"2025-02-18\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-cpmi-8-de-janeiro-suplente",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Suplente na CPMI dos Atos de 8 de Janeiro (2023)",
+    "resumo": "Flávio Bolsonaro integrou como suplente a Comissão Parlamentar Mista de Inquérito dos Atos de 8 de Janeiro de 2023, de 18 de maio a 18 de outubro de 2023. Em 2025, foi titular da CPI do Crime Organizado, segundo o Senado.",
+    "data_inicio": "2023-05-18",
+    "data_fim": "2023-10-18",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Comissões do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/comissoes.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"NomeComissao\":\"Comissão Parlamentar Mista de Inquérito dos Atos de 8 de Janeiro de 2023\",\"SiglaCasaComissao\":\"CN\"},\"DescricaoParticipacao\":\"Suplente\",\"DataInicio\":\"2023-05-18\",\"DataFim\":\"2023-10-18\""
+      },
+      {
+        "titulo": "Comissões do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/comissoes.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"SiglaComissao\":\"CPICRIME\",\"NomeComissao\":\"CPI do Crime Organizado\",\"SiglaCasaComissao\":\"SF\"},\"DescricaoParticipacao\":\"Titular\",\"DataInicio\":\"2025-10-20\",\"DataFim\":\"2025-12-02\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-relator-lei-14843-saidinha",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "seguranca",
+    "titulo": "Relator no Senado do projeto que virou a Lei 14.843/2024",
+    "resumo": "Flávio Bolsonaro relatou na Comissão de Segurança Pública o PL 2.253/2022, que restringiu a saída temporária de presos, previu exame criminológico para progressão de regime e tratou da monitoração eletrônica. O texto virou a Lei 14.843, de 11 de abril de 2024, com veto parcial.",
+    "data_inicio": "2024-04-11",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio foi o relator do texto que resultou na Lei 14.843, de 2024, que restringe a saída temporária de presos"
+      },
+      {
+        "titulo": "PL 2253/2022 — Dados Abertos do Senado (processo 8294609)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8294609",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"normaGerada\":{\"codigo\":38326115,\"siglaTipo\":\"LEI-n\",\"tipo\":\"Lei Numerada\",\"numero\":14843,\"anoAssinatura\":\"2024\",\"dataAssinatura\":\"2024-04-11\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-relator-lei-14978-turismo",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "economia",
+    "titulo": "Relator do projeto que modernizou a legislação do turismo",
+    "resumo": "Flávio Bolsonaro foi relator na CCJ do PL 1.829/2019, que alterou leis do setor para \"promover a modernização do turismo no Brasil\". O projeto foi aprovado e virou a Lei 14.978, de 18 de setembro de 2024, com veto parcial.",
+    "data_inicio": "2024-09-18",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "e do que modernizou a legislação nacional do turismo — Lei 14.978, de 2024."
+      },
+      {
+        "titulo": "PL 1829/2019 — Dados Abertos do Senado (processo 7734340)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/7734340",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"normaGerada\":{\"codigo\":39644783,\"siglaTipo\":\"LEI-n\",\"tipo\":\"Lei Numerada\",\"numero\":14978,\"anoAssinatura\":\"2024\",\"dataAssinatura\":\"2024-09-18\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-relator-mp-866-nav-brasil",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "infraestrutura",
+    "titulo": "Relator da MP que criou a estatal NAV Brasil",
+    "resumo": "Flávio Bolsonaro foi relator da comissão mista da Medida Provisória 866/2018, que autorizou a criação da empresa pública NAV Brasil Serviços de Navegação Aérea. A MP foi aprovada como projeto de lei de conversão e virou a Lei 13.903, de 19 de novembro de 2019.",
+    "data_inicio": "2019-11-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Cargos do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/cargos.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"NomeComissao\":\"Comissão Mista da Medida Provisória nº 866, de 2018.\",\"SiglaCasaComissao\":\"CN\"},\"CodigoCargo\":\"21\",\"DescricaoCargo\":\"RELATOR\",\"DataInicio\":\"2019-03-27\""
+      },
+      {
+        "titulo": "MPV 866/2018 — Dados Abertos do Senado (processo 7708078)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/7708078",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"normaGerada\":{\"codigo\":31750339,\"siglaTipo\":\"LEI-n\",\"tipo\":\"Lei Numerada\",\"numero\":13903,\"anoAssinatura\":\"2019\",\"dataAssinatura\":\"2019-11-19\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-relator-lei-15407-presidios-federais",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "seguranca",
+    "titulo": "Relator na CSP de projeto que virou a Lei 15.407/2026",
+    "resumo": "Flávio Bolsonaro foi designado relator na Comissão de Segurança Pública, em 2023, do PL 5.391/2020, que inclui condenados por homicídio de agentes de segurança em presídios federais de segurança máxima. O texto virou a Lei 15.407, de 11 de maio de 2026, com veto parcial.",
+    "data_inicio": "2026-05-11",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "PL 5391/2020 — Dados Abertos do Senado (processo 8127356)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8127356",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"normaGerada\":{\"codigo\":43283496,\"siglaTipo\":\"LEI-n\",\"tipo\":\"Lei Numerada\",\"numero\":15407,\"anoAssinatura\":\"2026\",\"dataAssinatura\":\"2026-05-11\""
+      },
+      {
+        "titulo": "Relatorias do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/relatorias.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoIdentificacao\":\"PL 5391/2020\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-autor-pl-3071-2019-loterias-abbr",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "saude",
+    "titulo": "Projeto de sua autoria sobre loterias e a ABBR aprovado no Senado",
+    "resumo": "O PL 3.071/2019, de autoria de Flávio Bolsonaro, inclui a Associação Brasileira Beneficente de Reabilitação (ABBR) entre as entidades que recebem renda de concursos de loteria. Foi aprovado pelo Plenário do Senado em 15 de maio de 2024 e enviado à Câmara.",
+    "data_inicio": "2024-05-15",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "PL 3071/2019 — Dados Abertos do Senado (processo 7756612)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/7756612",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"deliberacao\":{\"data\":\"2024-05-15\",\"siglaTipo\":\"APROVADA_NO_PLENARIO\",\"tipoDeliberacao\":\"Aprovada pelo Plenário\",\"idDestino\":1,\"siglaDestino\":\"CAMARA\",\"destino\":\"À Câmara dos Deputados\"}"
+      },
+      {
+        "titulo": "PL 3071/2019 — Dados Abertos do Senado (processo 7756612)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/7756612",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "[{\"autor\":\"Flávio Bolsonaro\",\"sexo\":\"M\",\"siglaTipo\":\"SENADOR\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-autor-pl-2327-2021-baterias",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "ambiente",
+    "titulo": "Projeto sobre reciclagem de baterias de carros elétricos aprovado",
+    "resumo": "O PL 2.327/2021, de Flávio Bolsonaro, determina que a logística reversa de baterias de veículos elétricos priorize a reciclagem. Foi aprovado em decisão terminativa de comissão do Senado em 11 de setembro de 2023 e enviado à Câmara.",
+    "data_inicio": "2023-09-11",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "PL 2327/2021 — Dados Abertos do Senado (processo 8096840)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8096840",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"explicacaoEmenta\":\"Determina que a logística reversa de baterias de veículos elétricos deverá priorizar a reciclagem e reaproveitamento de seus componentes na fabricação de novas baterias.\""
+      },
+      {
+        "titulo": "PL 2327/2021 — Dados Abertos do Senado (processo 8096840)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8096840",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"deliberacao\":{\"data\":\"2023-09-11\",\"siglaTipo\":\"APROVADA_EM_COMISSAO_TERMINATIVA\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-relator-pl-1473-2025-eca",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "seguranca",
+    "titulo": "Relator de projeto que endurece internação de adolescentes",
+    "resumo": "Flávio Bolsonaro relatou na CCJ o PL 1.473/2025, do senador Fabiano Contarato, que torna mais rígida a medida de internação no Estatuto da Criança e do Adolescente. O projeto foi aprovado em decisão terminativa em 30 de outubro de 2025 e enviado à Câmara.",
+    "data_inicio": "2025-10-30",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "PL 1473/2025 — Dados Abertos do Senado (processo 8811923)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8811923",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"deliberacao\":{\"data\":\"2025-10-30\",\"siglaTipo\":\"APROVADA_EM_COMISSAO_TERMINATIVA\",\"tipoDeliberacao\":\"Aprovada por Comissão em decisão terminativa\",\"idDestino\":1,\"siglaDestino\":\"CAMARA\",\"destino\":\"À Câmara dos Deputados\"}"
+      },
+      {
+        "titulo": "Relatorias do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/relatorias.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoIdentificacao\":\"PL 1473/2025\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-anuncio-pre-candidatura-2025",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "eleicao_2026",
+    "tema": "instituicoes",
+    "titulo": "Anunciou em 5/12/2025 que foi escolhido por Jair Bolsonaro",
+    "resumo": "Em 5 de dezembro de 2025, Flávio Bolsonaro confirmou nas redes sociais que o pai, o ex-presidente Jair Bolsonaro, o escolheu para ser o candidato do PL à Presidência em 2026. A CNN Brasil registrou resistências na direita e entre aliados de Michelle Bolsonaro.",
+    "data_inicio": "2025-12-05",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio confirma que foi escolhido por Bolsonaro para disputar Presidência",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/flavio-bolsonaro-confirma-que-sera-candidato-ao-planalto-em-2026/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "É com grande responsabilidade que confirmo a decisão da maior liderança política e moral do Brasil, Jair Messias Bolsonaro, de me conferir a missão de dar continuidade ao nosso projeto de nação."
+      },
+      {
+        "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "A escolha de Flávio como candidato do Partido Liberal (PL) partiu de seu pai, o ex-presidente Jair Bolsonaro"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-convencao-pl-2026",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "eleicao_2026",
+    "tema": "instituicoes",
+    "titulo": "Convenção do PL oficializou a candidatura em 25/7/2026",
+    "resumo": "O PL oficializou a candidatura de Flávio Bolsonaro à Presidência em convenção nacional em São Paulo, em 25 de julho de 2026, com discurso do presidente argentino Javier Milei.",
+    "data_inicio": "2026-07-25",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "PL oficializa candidatura de Flávio Bolsonaro à Presidência",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-07/pl-oficializa-candidatura-de-flavio-bolsonaro-presidencia",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Partido Liberal (PL) formalizou, na tarde deste sábado (25), em São Paulo, a candidatura de Flávio Bolsonaro à Presidência da República."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-registro-candidatura-tse-2026",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "eleicao_2026",
+    "tema": "instituicoes",
+    "titulo": "Registro no TSE: chapa só do PL, número 22, vice Alfredo Gaspar",
+    "resumo": "A candidatura de Flávio Bolsonaro foi protocolada no TSE em 13 de agosto de 2026, em chapa formada apenas pelo PL, com o deputado federal Alfredo Gaspar (PL-AL) como vice e o número 22 na urna.",
+    "detalhes": "O número 22 consta da reportagem do Terra (\"O número de urna do candidato à Presidência Flávio Bolsonaro (PL) é 22 nas eleições de 2026\"). A página de divulgação de candidaturas do TSE recusou acesso automatizado (HTTP 403) nesta pesquisa.",
+    "data_inicio": "2026-08-13",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Candidatura de Flávio Bolsonaro com Gaspar é registrada no TSE",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/eleicoes/2026/candidatura-de-flavio-bolsonaro-com-alfredo-gaspar-e-registrada-no-tse/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "A candidatura da chapa puro-sangue do PL à Presidência da República foi protocolada na noite desta quinta-feira (13) no Tribunal Superior Eleitoral (TSE)."
+      },
+      {
+        "titulo": "Qual é o número de Flávio Bolsonaro, candidato à presidente nas eleições 2026?",
+        "veiculo": "Terra",
+        "url": "https://www.terra.com.br/noticias/eleicoes/eleicoes-qual-e-o-numero-de-flavio-bolsonaro-na-urna,b6505a2b36e429edeb294e205048fe9dlprl3kos.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "tendo como companheiro de candidatura o deputado federal Alfredo Gaspar (PL-AL)."
+      },
+      {
+        "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "O vice-presidente na chapa de Flávio é Alfredo Gaspar (PL), ex-promotor de justiça de Alagoas, que se tornou deputado federal pela primeira vez em 2023."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-filiacao-missao-incidente-2026",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "eleicao_2026",
+    "tema": "instituicoes",
+    "titulo": "Vínculo indevido ao partido Missão atrasou registro da candidatura",
+    "resumo": "Entre 12 e 13 de agosto de 2026, Flávio Bolsonaro apareceu filiado ao partido Missão por cerca de dez horas, o que o desfiliou automaticamente do PL. O TSE atribuiu o caso a sabotagem com credenciais do Missão; Flávio falou em \"armação do sistema\". O registro foi feito após decisão do presidente do TSE.",
+    "data_inicio": "2026-08-12",
+    "data_fim": "2026-08-13",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Candidatura de Flávio Bolsonaro com Gaspar é registrada no TSE",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/eleicoes/2026/candidatura-de-flavio-bolsonaro-com-alfredo-gaspar-e-registrada-no-tse/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "O parlamentar ficou registrado na sigla entre as 23h17 de quarta-feira (12) até as 9h42 desta quinta-feira. A mudança provocou automaticamente sua desfiliação do PL, o que impediu temporariamente o registro da candidatura na Justiça Eleitoral."
+      },
+      {
+        "titulo": "Candidatura de Flávio Bolsonaro com Gaspar é registrada no TSE",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/eleicoes/2026/candidatura-de-flavio-bolsonaro-com-alfredo-gaspar-e-registrada-no-tse/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio atribuiu o episódio a uma \"armação do sistema\". Por sua vez, o TSE declarou que o ato teria sido uma sabotagem realizada por alguém com as credenciais do partido MIssão."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-primeiro-turno-2026",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "eleicao_2026",
+    "tema": "instituicoes",
+    "titulo": "Primeiro lugar no 1º turno de 2026, com 47,03% dos votos válidos",
+    "resumo": "No 1º turno, em 4 de outubro de 2026, Flávio Bolsonaro (PL) obteve 47,03% dos votos válidos (cerca de 56,1 milhões de votos) e ficou em primeiro lugar. Lula (PT) teve 45,16%. Os dois disputam o 2º turno em 25 de outubro.",
+    "detalhes": "Totais divulgados: 56.103.033 votos com 99,99% das urnas (Agência Brasil, 4/10, 23h21) e 56.104.503 votos na apuração encerrada (CartaCapital, 5/10). O portal do TSE recusou acesso automatizado (HTTP 403) nesta pesquisa.",
+    "data_inicio": "2026-10-04",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio e Lula disputarão 2º turno para presidente da República",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/flavio-e-lula-vao-disputar-2o-turno-para-presidente-da-republica",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio terminou a apuração em primeiro lugar, com 47,03% dos votos válidos, o equivalente a 56.103.033 votos. Lula ficou em segundo, com 45,16%, ou 53.870.724 votos."
+      },
+      {
+        "titulo": "TSE encerra apuração do 1º turno",
+        "veiculo": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/politica/tse-encerra-apuracao-do-1o-turno/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro (PL) – 47,03% (56.104.503 votos)"
+      },
+      {
+        "titulo": "Flávio Bolsonaro e Lula disputam o segundo turno das eleições para presidente",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/10/04/flavio-bolsonaro-e-lula-disputam-o-segundo-turno-das-eleicoes-para-presidente",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "A nova votação ocorrerá dia 25 de outubro."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pec-6-2019-previdencia",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "previdencia",
+    "titulo": "Votou Sim na reforma da Previdência (PEC 6/2019)",
+    "resumo": "Em 22 de outubro de 2019, Flávio Bolsonaro (PSL-RJ) votou Sim na votação nominal do Senado sobre a PEC 6/2019, a reforma da Previdência, em 2º turno. O Senado aprovou a matéria; a lista nominal registra 60 votos Sim e 19 Não.",
+    "detalhes": "Votação: \"Modifica o sistema de previdência social, estabelece regras de transição, disposições transitórias, e dá outras providências. (PEC da Previdência).\" (código da sessão de votação 6046).",
+    "data_inicio": "2019-10-22",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PEC 6/2019 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=137999",
+        "tipo": "primaria",
+        "data_publicacao": "2019-10-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PSL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2019-10-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Modifica o sistema de previdência social, estabelece regras de transição, disposições transitórias, e dá outras providências. (PEC da Previdência).\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-plp-19-2019-autonomia-bc",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "economia",
+    "titulo": "Votou Sim na autonomia do Banco Central (PLP 19/2019)",
+    "resumo": "Em 3 de novembro de 2020, Flávio Bolsonaro (S/Partido-RJ) votou Sim na votação nominal do Senado sobre o substitutivo ao PLP 19/2019, que trata da autonomia do Banco Central. O Senado aprovou a matéria; a lista nominal registra 56 votos Sim e 12 Não.",
+    "detalhes": "Votação: \"Votação da Emenda nº 18 - PLEN (Substitutivo) do Relator ao PLP nº 19, de 2019, ressalvado o destaque.\" (código da sessão de votação 6248).",
+    "data_inicio": "2020-11-03",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PLP 19/2019 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=135147",
+        "tipo": "primaria",
+        "data_publicacao": "2020-11-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"S/Partido\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2020-11-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação da Emenda nº 18 - PLEN (Substitutivo) do Relator ao PLP nº 19, de 2019, ressalvado o destaque.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pl-2630-2020-fake-news",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Votou Não no PL 2.630/2020, sobre transparência na internet",
+    "resumo": "Em 30 de junho de 2020, Flávio Bolsonaro (S/Partido-RJ) votou Não na votação nominal do Senado sobre o substitutivo ao PL 2.630/2020, que institui a Lei Brasileira de Liberdade, Responsabilidade e Transparência na Internet. O Senado aprovou a matéria; a lista nominal registra 44 votos Sim e 32 Não.",
+    "detalhes": "Votação: \"Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.\" (código da sessão de votação 6147).",
+    "data_inicio": "2020-06-30",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PL 2630/2020 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=141944",
+        "tipo": "primaria",
+        "data_publicacao": "2020-06-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"S/Partido\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2020-06-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação da Emenda 153 (Subst.) ao PL 2630/2020, com os ajustes propostos pelo Relator, ressalvados os destaques.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pec-186-2019-emergencial",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "economia",
+    "titulo": "Votou Sim na PEC Emergencial (PEC 186/2019)",
+    "resumo": "Em 4 de março de 2021, Flávio Bolsonaro (S/Partido-RJ) votou Sim na votação nominal do Senado sobre a PEC 186/2019 (PEC Emergencial), com medidas permanentes e emergenciais de controle do crescimento das despesas obrigatórias, em 2º turno. O Senado aprovou a matéria; a lista nominal registra 62 votos Sim e 14 Não.",
+    "detalhes": "Votação: \"Votação da Proposta, em segundo turno, nos termos da Emenda nº 194 (Substitutivo). (Dispõe sobre medidas permanentes e emergenciais de controle do crescimento das despesas obrigatórias e de reequilíbrio fiscal no âmbito dos Orçamentos Fiscal e da Seguridade Social da União, e dá outras providências.)\" (código da sessão de votação 6289).",
+    "data_inicio": "2021-03-04",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PEC 186/2019 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=139702",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"S/Partido\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "º 194 (Substitutivo). (Dispõe sobre medidas permanentes e emergenciais de controle do crescimento das despesas obrigatórias e de reequilíbrio fiscal no âmbito dos Orçamentos Fiscal e da Seguridade Social da União, e dá outras providências.)\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pec-23-2021-precatorios",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "economia",
+    "titulo": "Votou Sim na PEC dos Precatórios (PEC 23/2021)",
+    "resumo": "Em 2 de dezembro de 2021, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do Senado sobre a PEC 23/2021, que estabeleceu novo regime de pagamento de precatórios e modificou o Novo Regime Fiscal, em 2º turno. O Senado aprovou a matéria; a lista nominal registra 61 votos Sim e 10 Não.",
+    "detalhes": "Votação: \"Votação nominal da PEC nº 23, de 2021 (2º Turno).\" (código da sessão de votação 6475).",
+    "data_inicio": "2021-12-02",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PEC 23/2021 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=150731",
+        "tipo": "primaria",
+        "data_publicacao": "2021-12-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2021-12-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal da PEC nº 23, de 2021 (2º Turno).\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pec-1-2022-beneficios",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "social",
+    "titulo": "Votou Sim na PEC 1/2022, de auxílios temporários em 2022",
+    "resumo": "Em 30 de junho de 2022, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do Senado sobre a PEC 1/2022, que previu auxílio temporário a caminhoneiros autônomos, subsídio ao gás de cozinha para famílias de baixa renda e outros repasses, em 2º turno. O Senado aprovou a matéria; a lista nominal registra 67 votos Sim e 1 Não.",
+    "detalhes": "Votação: \"Votação nominal da Emenda nº 1 (Substitutivo) à PEC nº 1, de 2022, nos termos do Parecer (2º Turno).\" (código da sessão de votação 6623).",
+    "data_inicio": "2022-06-30",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PEC 1/2022 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=151585",
+        "tipo": "primaria",
+        "data_publicacao": "2022-06-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2022-06-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal da Emenda nº 1 (Substitutivo) à PEC nº 1, de 2022, nos termos do Parecer (2º Turno).\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pec-32-2022-transicao",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "economia",
+    "titulo": "Votou Não na PEC da Transição (PEC 32/2022)",
+    "resumo": "Em 7 de dezembro de 2022, Flávio Bolsonaro (PL-RJ) votou Não na votação nominal do Senado sobre a PEC 32/2022, que permitiu a implementação do Programa Bolsa Família e definiu regras de transição para o Orçamento de 2023, em 2º turno. O Senado aprovou a matéria; a lista nominal registra 64 votos Sim e 13 Não.",
+    "detalhes": "Votação: \"Votação nominal da Emenda nº 55 (Substitutivo) à PEC nº 32/2022, nos termos do Parecer (2º Turno).\" (código da sessão de votação 6665).",
+    "data_inicio": "2022-12-07",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PEC 32/2022 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=155248",
+        "tipo": "primaria",
+        "data_publicacao": "2022-12-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2022-12-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal da Emenda nº 55 (Substitutivo) à PEC nº 32/2022, nos termos do Parecer (2º Turno).\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-mpv-1154-2023-ministerios",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Votou Não na MP que reorganizou os ministérios de Lula",
+    "resumo": "Em 31 de maio de 2023, Flávio Bolsonaro (PL-RJ) votou Não na votação nominal do Senado sobre o projeto de conversão da MP 1.154/2023, que estabeleceu a organização dos ministérios do governo Lula. O Senado aprovou a matéria; a lista nominal registra 51 votos Sim e 19 Não.",
+    "detalhes": "Votação: \"Votação nominal do PLV nº 12/2023 e Pressupostos Constitucionais da MPV nº 1.154/2023, nos termos do Parecer.\" (código da sessão de votação 6704).",
+    "data_inicio": "2023-05-31",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — MPV 1154/2023 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=155651",
+        "tipo": "primaria",
+        "data_publicacao": "2023-05-31",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2023-05-31",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal do PLV nº 12/2023 e Pressupostos Constitucionais da MPV nº 1.154/2023, nos termos do Parecer.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-plp-93-2023-arcabouco",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "economia",
+    "titulo": "Votou Não no arcabouço fiscal (PLP 93/2023)",
+    "resumo": "Em 21 de junho de 2023, Flávio Bolsonaro (PL-RJ) votou Não na votação nominal do Senado sobre o PLP 93/2023, o novo arcabouço fiscal (regime fiscal sustentável). O Senado aprovou a matéria; a lista nominal registra 57 votos Sim e 17 Não.",
+    "detalhes": "Votação: \"Votação nominal do Projeto de Lei Complementar nº 39, de 2023,e das emendas, nos termos do parecer, ressalvados os destaques.\" (código da sessão de votação 6714).",
+    "data_inicio": "2023-06-21",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PLP 93/2023 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=157826",
+        "tipo": "primaria",
+        "data_publicacao": "2023-06-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2023-06-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal do Projeto de Lei Complementar nº 39, de 2023,e das emendas, nos termos do parecer, ressalvados os destaques.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pl-2903-2023-marco-temporal",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "agro",
+    "titulo": "Não votou no PL 2.903/2023, sobre demarcação de terras indígenas",
+    "resumo": "Em 27 de setembro de 2023, Flávio Bolsonaro (PL-RJ) não votou (registro \"Atividade parlamentar\") na votação nominal do Senado sobre o PL 2.903/2023, que regulamenta o reconhecimento e a demarcação de terras indígenas. O Senado aprovou a matéria; a lista nominal registra 43 votos Sim e 21 Não.",
+    "detalhes": "Votação: \"Votação nominal do Projeto de Lei nº 2.903 de 2023, nos termos dos Pareceres, ressalvados os destaques.\" (código da sessão de votação 6756).",
+    "data_inicio": "2023-09-27",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PL 2903/2023 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=157888",
+        "tipo": "primaria",
+        "data_publicacao": "2023-09-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":\"Atividade parlamentar\",\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"AP\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2023-09-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal do Projeto de Lei nº 2.903 de 2023, nos termos dos Pareceres, ressalvados os destaques.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"AP\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pec-45-2019-reforma-tributaria",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "tributacao",
+    "titulo": "Votou Não na reforma tributária (PEC 45/2019)",
+    "resumo": "Em 8 de novembro de 2023, Flávio Bolsonaro (PL-RJ) votou Não na votação nominal do Senado sobre a PEC 45/2019, a reforma tributária sobre o consumo, em 2º turno. O Senado aprovou a matéria; a lista nominal registra 53 votos Sim e 24 Não.",
+    "detalhes": "Votação: \"Votação nominal da Proposta de Emenda à Constituição nº 45, de 2019, nos termos do Parecer, em segundo turno.\" (código da sessão de votação 6777).",
+    "data_inicio": "2023-11-08",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PEC 45/2019 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=158930",
+        "tipo": "primaria",
+        "data_publicacao": "2023-11-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2023-11-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal da Proposta de Emenda à Constituição nº 45, de 2019, nos termos do Parecer, em segundo turno.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pec-8-2021-decisoes-monocraticas",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Votou Sim na PEC que limita decisões monocráticas no STF",
+    "resumo": "Em 22 de novembro de 2023, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do Senado sobre a PEC 8/2021, que limita decisões monocráticas e pedidos de vista nos tribunais, em 2º turno. O Senado aprovou a matéria; a lista nominal registra 52 votos Sim e 18 Não.",
+    "detalhes": "Votação: \"Votação nominal da Proposta de Emenda à Constituição nº 8/2021, nos termos do Parecer da Comissão Diretora (2º Turno).\" (código da sessão de votação 6782).",
+    "data_inicio": "2023-11-22",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PEC 8/2021 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=148030",
+        "tipo": "primaria",
+        "data_publicacao": "2023-11-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2023-11-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal da Proposta de Emenda à Constituição nº 8/2021, nos termos do Parecer da Comissão Diretora (2º Turno).\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pl-2253-2022-saidinha",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "seguranca",
+    "titulo": "Votou Sim no fim da saída temporária de presos",
+    "resumo": "Em 20 de fevereiro de 2024, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do Senado sobre o PL 2.253/2022, que restringiu a saída temporária de presos (projeto que ele relatou na CSP). O Senado aprovou a matéria; a lista nominal registra 62 votos Sim e 2 Não.",
+    "detalhes": "Votação: \"Votação nominal do Projeto de Lei nº 2.253, de 2022, nos termos do parecer, ressalvados os destaques.\" (código da sessão de votação 6818).",
+    "data_inicio": "2024-02-20",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PL 2253/2022 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=154451",
+        "tipo": "primaria",
+        "data_publicacao": "2024-02-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2024-02-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal do Projeto de Lei nº 2.253, de 2022, nos termos do parecer, ressalvados os destaques.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pec-45-2023-drogas",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "costumes",
+    "titulo": "Votou Sim na PEC que criminaliza porte de drogas",
+    "resumo": "Em 16 de abril de 2024, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do Senado sobre a PEC 45/2023, que inclui na Constituição a criminalização da posse e do porte de drogas, em 2º turno. O Senado aprovou a matéria; a lista nominal registra 52 votos Sim e 9 Não.",
+    "detalhes": "Votação: \"Votação nominal da Proposta de Emenda à Constituição nº 45, de 2023, nos termos do parecer (2º Turno).\" (código da sessão de votação 6825).",
+    "data_inicio": "2024-04-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PEC 45/2023 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=160011",
+        "tipo": "primaria",
+        "data_publicacao": "2024-04-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2024-04-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal da Proposta de Emenda à Constituição nº 45, de 2023, nos termos do parecer (2º Turno).\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-plp-68-2024-regulamentacao-tributaria",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "tributacao",
+    "titulo": "Votou Não na regulamentação da reforma tributária (PLP 68/2024)",
+    "resumo": "Em 12 de dezembro de 2024, Flávio Bolsonaro (PL-RJ) votou Não na votação nominal do Senado sobre o substitutivo ao PLP 68/2024, que regulamenta o IBS, a CBS e o Imposto Seletivo. O Senado aprovou a matéria; a lista nominal registra 49 votos Sim e 19 Não.",
+    "detalhes": "Votação: \"Votação nominal da Emenda nº 2.171(Substitutivo) ao PLP 68/24 com Emendas e supressão, nos termos dos pareceres, ressalvados os destaques.\" (código da sessão de votação 6899).",
+    "data_inicio": "2024-12-12",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PLP 68/2024 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=164914",
+        "tipo": "primaria",
+        "data_publicacao": "2024-12-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2024-12-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal da Emenda nº 2.171(Substitutivo) ao PLP 68/24 com Emendas e supressão, nos termos dos pareceres, ressalvados os destaques.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pec-54-2024-corte-gastos",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "economia",
+    "titulo": "Votou Não na PEC 54/2024, sobre regras de despesas públicas",
+    "resumo": "Em 19 de dezembro de 2024, Flávio Bolsonaro (PL-RJ) votou Não na votação nominal do Senado sobre a PEC 54/2024, que altera artigos da Constituição sobre despesas públicas (arts. 37, 163, 165, 212, 212-A e 239), em 2º turno. O Senado aprovou a matéria; a lista nominal registra 55 votos Sim e 18 Não.",
+    "detalhes": "Votação: \"Votação nominal da Proposta de Emenda à Constituição nº 54, de 2024 (2º Turno).\" (código da sessão de votação 6916).",
+    "data_inicio": "2024-12-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PEC 54/2024 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=166889",
+        "tipo": "primaria",
+        "data_publicacao": "2024-12-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2024-12-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal da Proposta de Emenda à Constituição nº 54, de 2024 (2º Turno).\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pl-4614-2024-bpc",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "social",
+    "titulo": "Votou Não no PL 4.614/2024, que alterou leis de políticas públicas",
+    "resumo": "Em 19 de dezembro de 2024, Flávio Bolsonaro (PL-RJ) votou Não na votação nominal do Senado sobre o PL 4.614/2024, que altera leis de políticas públicas, entre elas a Lei Orgânica da Assistência Social (Lei 8.742/1993). O Senado aprovou a matéria; a lista nominal registra 42 votos Sim e 31 Não.",
+    "detalhes": "Votação: \"Votação nominal do Projeto de Lei nº 4.614, de 2024, nos termos do parecer.\" (código da sessão de votação 6917).",
+    "data_inicio": "2024-12-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PL 4614/2024 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=166895",
+        "tipo": "primaria",
+        "data_publicacao": "2024-12-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2024-12-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal do Projeto de Lei nº 4.614, de 2024, nos termos do parecer.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pl-2159-2021-licenciamento",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "ambiente",
+    "titulo": "Votou Sim na nova lei geral do licenciamento ambiental",
+    "resumo": "Em 21 de maio de 2025, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do Senado sobre o PL 2.159/2021, a lei geral do licenciamento ambiental. O Senado aprovou a matéria; a lista nominal registra 54 votos Sim e 13 Não.",
+    "detalhes": "Votação: \"Votação nominal do Projeto de Lei nº 2.159, de 2021, nos termos do parecer de Plenário.\" (código da sessão de votação 6935).",
+    "data_inicio": "2025-05-21",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PL 2159/2021 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=148785",
+        "tipo": "primaria",
+        "data_publicacao": "2025-05-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2025-05-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal do Projeto de Lei nº 2.159, de 2021, nos termos do parecer de Plenário.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-plp-177-2023-numero-deputados",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Votou Não no aumento do número de deputados federais",
+    "resumo": "Em 25 de junho de 2025, Flávio Bolsonaro (PL-RJ) votou Não na votação nominal do Senado sobre o PLP 177/2023, que fixa o número de deputados federais e amplia as cadeiras da Câmara. O Senado aprovou a matéria; a lista nominal registra 41 votos Sim e 33 Não.",
+    "detalhes": "Votação: \"Votação nominal do Projeto de Lei Complementar nº 177, de 2023, nos termos do parecer, ressalvado o destaque\" (código da sessão de votação 6951).",
+    "data_inicio": "2025-06-25",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PLP 177/2023 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=168472",
+        "tipo": "primaria",
+        "data_publicacao": "2025-06-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2025-06-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal do Projeto de Lei Complementar nº 177, de 2023, nos termos do parecer, ressalvado o destaque\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-plp-108-2024-comite-gestor-ibs",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "tributacao",
+    "titulo": "Votou Não no PLP 108/2024, segunda etapa da regulamentação tributária",
+    "resumo": "Em 30 de setembro de 2025, Flávio Bolsonaro (PL-RJ) votou Não na votação nominal do Senado sobre o substitutivo ao PLP 108/2024, que institui o Comitê Gestor do IBS. O Senado aprovou a matéria; a lista nominal registra 51 votos Sim e 10 Não.",
+    "detalhes": "Votação: \"Votação nominal da Emenda nº 721 (Substitutivo) ao PLP nº 108/2024, nos termos do parecer, ressalvado o destaque.\" (código da sessão de votação 7013).",
+    "data_inicio": "2025-09-30",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PLP 108/2024 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=166095",
+        "tipo": "primaria",
+        "data_publicacao": "2025-09-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2025-09-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal da Emenda nº 721 (Substitutivo) ao PLP nº 108/2024, nos termos do parecer, ressalvado o destaque.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pec-48-2023-marco-temporal",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "agro",
+    "titulo": "Votou Sim na PEC do marco temporal (PEC 48/2023)",
+    "resumo": "Em 9 de dezembro de 2025, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do Senado sobre a PEC 48/2023, que inclui na Constituição o marco temporal para terras indígenas, em 2º turno. O Senado aprovou a matéria; a lista nominal registra 52 votos Sim e 15 Não.",
+    "detalhes": "Votação: \"Votação nominal da Proposta de Emenda à Constituição nº 48, de 2023, nos termos do parecer da Comissão Diretora (2º turno).\" (código da sessão de votação 7033).",
+    "data_inicio": "2025-12-09",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PEC 48/2023 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=160148",
+        "tipo": "primaria",
+        "data_publicacao": "2025-12-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2025-12-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal da Proposta de Emenda à Constituição nº 48, de 2023, nos termos do parecer da Comissão Diretora (2º turno).\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pl-5582-2025-crime-organizado",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "seguranca",
+    "titulo": "Votou Sim no marco legal de combate ao crime organizado",
+    "resumo": "Em 10 de dezembro de 2025, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do Senado sobre o substitutivo ao PL 5.582/2025, marco legal do combate ao crime organizado. O Senado aprovou a matéria; a lista nominal registra 64 votos Sim e 0 Não.",
+    "detalhes": "Votação: \"Votação nominal da Emenda nº 117 (Substitutivo) ao Projeto de Lei nº 5.582, de 2025, nos termos do parecer.\" (código da sessão de votação 7037).",
+    "data_inicio": "2025-12-10",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PL 5582/2025 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=171725",
+        "tipo": "primaria",
+        "data_publicacao": "2025-12-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2025-12-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal da Emenda nº 117 (Substitutivo) ao Projeto de Lei nº 5.582, de 2025, nos termos do parecer.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pl-2162-2023-dosimetria",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Votou Sim no PL da Dosimetria, que reduz penas do 8/1",
+    "resumo": "Em 17 de dezembro de 2025, Flávio Bolsonaro (PL-RJ) votou Sim na votação nominal do Senado sobre o PL 2.162/2023 (PL da Dosimetria), que reduz penas de condenados pelos atos de 8 de janeiro de 2023 e pela tentativa de golpe. O Senado aprovou a matéria; a lista nominal registra 48 votos Sim e 25 Não.",
+    "detalhes": "Votação: \"Votação nominal do Projeto de Lei nº 2.162, de 2023, nos termos do parecer.\" (código da sessão de votação 7041).",
+    "data_inicio": "2025-12-17",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PL 2162/2023 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=172003",
+        "tipo": "primaria",
+        "data_publicacao": "2025-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Sim\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2025-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Votação nominal do Projeto de Lei nº 2.162, de 2023, nos termos do parecer.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      },
+      {
+        "titulo": "PL da dosimetria segue para sanção",
+        "veiculo": "Agência Senado",
+        "url": "https://www12.senado.leg.br/noticias/materias/2025/12/17/pl-da-dosimetria-segue-para-sancao",
+        "tipo": "primaria",
+        "data_publicacao": "2025-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Plenário do Senado aprovou, nesta quarta-feira (17), o projeto que reduz as penas dos condenados por envolvimento nos atos golpistas do 8 de janeiro de 2023 (PL 2.162/2023). Foram 48 votos a favor e 25 contrários, além de uma abstenção."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-voto-pdl-233-2019-decreto-armas",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "seguranca",
+    "titulo": "Votou Não no PDL que sustava decreto de armas de 2019",
+    "resumo": "Em 18 de junho de 2019, Flávio Bolsonaro (PSL-RJ) votou Não na votação nominal do Senado sobre o PDL 233/2019, que sustava o Decreto 9.785/2019 do governo Jair Bolsonaro sobre armas de fogo. O Senado aprovou a matéria; a lista nominal registra 47 votos Sim e 28 Não.",
+    "detalhes": "Votação: \"Projeto de Decreto Legislativo nº 233, de 2019\" (código da sessão de votação 5971).",
+    "data_inicio": "2019-06-18",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Votações nominais — PDL 233/2019 — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?codigoMateria=136635",
+        "tipo": "primaria",
+        "data_publicacao": "2019-06-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"codigoParlamentar\":5894,\"descricaoVotoParlamentar\":null,\"nomeParlamentar\":\"Flávio Bolsonaro\",\"sexoParlamentar\":\"M\",\"siglaPartidoParlamentar\":\"PSL\",\"siglaUFParlamentar\":\"RJ\",\"siglaVotoParlamentar\":\"Não\"}"
+      },
+      {
+        "titulo": "Votações do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/votacoes.json",
+        "tipo": "primaria",
+        "data_publicacao": "2019-06-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoVotacao\":\"Projeto de Decreto Legislativo nº 233, de 2019\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-declaracao-fim-reeleicao-stf-2026-10",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Após 1º turno, defendeu fim da reeleição e novas indicações ao STF",
+    "resumo": "Em entrevista após o 1º turno, em 4 de outubro de 2026, Flávio Bolsonaro disse ser \"o único candidato que assumiu o compromisso pelo fim da reeleição\" e que seu governo indicaria \"pelo menos quatro ministros\" ao STF, segundo a Agência Brasil.",
+    "data_inicio": "2026-10-04",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio e Lula disputarão 2º turno para presidente da República",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/flavio-e-lula-vao-disputar-2o-turno-para-presidente-da-republica",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Eu sou o único candidato que assumiu o compromisso pelo fim da reeleição."
+      },
+      {
+        "titulo": "Flávio e Lula disputarão 2º turno para presidente da República",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/flavio-e-lula-vao-disputar-2o-turno-para-presidente-da-republica",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Um governo que vai indicar pelo menos quatro ministros para o Supremo Tribunal Federal, que não vão tentar interferir em eleições"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-autor-pec-4-2026-fim-reeleicao",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Autor da PEC 4/2026, que proíbe reeleição para presidente",
+    "resumo": "Em 2 de março de 2026, Flávio Bolsonaro apresentou, como primeiro signatário, a PEC 4/2026, que torna o presidente da República inelegível para o período subsequente. A proposta aguardava despacho no Senado.",
+    "data_inicio": "2026-03-02",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "PEC 4/2026 — Dados Abertos do Senado (processo 8999790)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8999790",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"ementa\":\"Altera a Constituição Federal para determinar a inelegibilidade para o cargo de Presidente da República no período subsequente.\""
+      },
+      {
+        "titulo": "PEC 4/2026 — Dados Abertos do Senado (processo 8999790)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8999790",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"situacaoAtual\":\"AGUARDANDO DESPACHO\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-declaracao-paulo-guedes-2026-03",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "economia",
+    "titulo": "Disse que daria continuidade à política econômica de Paulo Guedes",
+    "resumo": "Em 24 de março de 2026, o pré-candidato Flávio Bolsonaro afirmou à imprensa que, se eleito, daria continuidade ao trabalho de Paulo Guedes, ministro da Economia no governo de Jair Bolsonaro, sem antecipar nomes da equipe, segundo a CNN Brasil.",
+    "data_inicio": "2026-03-24",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "\"Darei continuidade ao que o Paulo Guedes começou\", diz Flávio Bolsonaro",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/darei-continuidade-ao-que-o-paulo-guedes-comecou-diz-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "todo mundo sabe que eu vou dar continuidade ao que o Paulo Guedes começou a fazer com o país"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-declaracao-isencao-ir-2025-11",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "tributacao",
+    "titulo": "Anunciou voto favorável à isenção do IR, com críticas ao texto",
+    "resumo": "Na discussão do PL 1.087/2025 (redução do IR e tributação mínima de altas rendas), em 5 de novembro de 2025, Flávio Bolsonaro disse que votaria a favor por ser compromisso de campanha de Jair Bolsonaro, mas que \"o texto não seria esse\" e criticou a taxação de altas rendas.",
+    "detalhes": "A votação do PL 1.087/2025 não consta da lista de votações nominais do senador nos Dados Abertos do Senado.",
+    "data_inicio": "2025-11-05",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Pronunciamento de Flávio Bolsonaro no Plenário do Senado — PL 1.087/2025",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/518071",
+        "tipo": "primaria",
+        "data_publicacao": "2025-11-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "é óbvio que o nosso voto vai ser a favor desse projeto, até porque também era um compromisso de campanha do Presidente Bolsonaro. Mas, certamente, o texto não seria esse"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-declaracao-pacote-anticrime-2025-10",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "seguranca",
+    "titulo": "Defendeu no Plenário o pacote anticrimes violentos da CSP",
+    "resumo": "Em 14 de outubro de 2025, como presidente da Comissão de Segurança Pública, Flávio Bolsonaro agradeceu a aprovação do PL 4.809/2024, de autoria da CSP, que endurece penas e regras processuais para crimes violentos, e o chamou de projeto \"de maior impacto na segurança pública\" da década.",
+    "data_inicio": "2025-10-14",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Pronunciamento de Flávio Bolsonaro no Plenário do Senado — PL 4.809/2024",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/517531",
+        "tipo": "primaria",
+        "data_publicacao": "2025-10-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "Trata-se do pacote anticrimes violentos, que, na minha avaliação, é o projeto de maior impacto na segurança pública que este Congresso poderia construir na última década"
+      },
+      {
+        "titulo": "PL 4809/2024 — Dados Abertos do Senado (processo 8768595)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8768595",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"deliberacao\":{\"data\":\"2025-10-14\",\"siglaTipo\":\"APROVADA_NO_PLENARIO\",\"tipoDeliberacao\":\"Aprovada pelo Plenário\",\"idDestino\":1,\"siglaDestino\":\"CAMARA\",\"destino\":\"À Câmara dos Deputados\"}"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-declaracao-stf-abusos-2025-12",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Criticou no Plenário decisão de Gilmar Mendes sobre impeachment de ministros",
+    "resumo": "Em 3 de dezembro de 2025, Flávio Bolsonaro criticou no Plenário a liminar do ministro Gilmar Mendes que suspendeu trechos da Lei 1.079/1950 sobre crimes de responsabilidade, e afirmou que \"abusos\" do STF eram tolerados por serem contra Bolsonaro ou a direita.",
+    "data_inicio": "2025-12-03",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Pronunciamento de Flávio Bolsonaro no Plenário do Senado — decisão sobre a Lei 1.079/1950",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/518947",
+        "tipo": "primaria",
+        "data_publicacao": "2025-12-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "os abusos que vêm sendo praticados, até então tolerados, porque eram contra o Bolsonaro ou porque eram contra alguém de direita."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-declaracao-veto-dosimetria-2026-04",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Orientou o PL a derrubar o veto ao PL da Dosimetria",
+    "resumo": "Em 30 de abril de 2026, na sessão do Congresso sobre o Veto 3/2026 ao PL 2.162/2023, Flávio Bolsonaro orientou a bancada do PL pela derrubada do veto, falando em \"fazer justiça\" a \"perseguidos políticos\" e dizendo que Jair Bolsonaro também pedia esse voto.",
+    "data_inicio": "2026-04-30",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Pronunciamento de Flávio Bolsonaro no Plenário do Senado — Veto 3/2026",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/522002",
+        "tipo": "primaria",
+        "data_publicacao": "2026-04-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Presidente, pela liberdade, pelo primeiro passo para começar a fazer justiça neste País a tantos perseguidos políticos nesta grande farsa"
+      },
+      {
+        "titulo": "Pronunciamento de Flávio Bolsonaro no Plenário do Senado — Veto 3/2026",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/522002",
+        "tipo": "primaria",
+        "data_publicacao": "2026-04-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Orientação à bancada, pelo Partido PL, sobre o Veto (VET) n° 3, de 2026, aposto ao Projeto de Lei nº 2.162, de 2023"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-declaracao-banco-master-moraes-2026-09",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Pediu investigação de Alexandre de Moraes no caso Banco Master",
+    "resumo": "Em 1º de setembro de 2026, Flávio Bolsonaro afirmou no Plenário que mensagens reveladas na investigação do Banco Master indicariam irregularidades do ministro Alexandre de Moraes e defendeu que o Senado investigasse sua conduta. As alegações são do senador.",
+    "data_inicio": "2026-09-01",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Pronunciamento de Flávio Bolsonaro no Plenário do Senado — caso Banco Master",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524016",
+        "tipo": "primaria",
+        "data_publicacao": "2026-09-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Se o Brasil chegou ao ponto em que um Ministro da Suprema Corte é flagrado – não tem outro nome para falar, Damares: é flagrado – trabalhando, advogando para um banqueiro, negociando proteção"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-declaracao-tarifaco-anistia-2025-07",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "politica_externa",
+    "titulo": "Ligou fim do tarifaço de Trump à aprovação da anistia (2025)",
+    "resumo": "Em entrevista à GloboNews em 11 de julho de 2025, Flávio Bolsonaro disse que \"ninguém está feliz\" com a tarifa de 50% anunciada por Donald Trump e defendeu a anistia aos condenados pelo 8 de Janeiro como forma de evitar a taxação, segundo o Estadão Conteúdo.",
+    "data_inicio": "2025-07-11",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio Bolsonaro disse que 'ninguém está feliz' com tarifaço de Trump",
+        "veiculo": "Diário do Grande ABC",
+        "url": "https://www.dgabc.com.br/Noticia/4245146/flavio-bolsonaro-disse-que-ninguem-esta-feliz-com-tarifaco-de-trump",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ninguém está feliz com o que está acontecendo com o Brasil não, eu estou aqui angustiado, preocupadíssimo. Eu estou mais preocupado ainda porque o presidente é o Lula"
+      },
+      {
+        "titulo": "Flávio Bolsonaro condiciona fim da taxação a anistia: 'Se Brasil fizer dever de casa, acaba'",
+        "veiculo": "Folha de Pernambuco (Estadão Conteúdo)",
+        "url": "https://www.folhape.com.br/politica/flavio-bolsonaro-condiciona-fim-da-taxacao-a-anistia-se-brasil-fizer/427062",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "se o Brasil fizer o dever de casa, acaba a sanção no mesmo dia"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-declaracao-tarifa-2026-carta-rubio",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "politica_externa",
+    "titulo": "Atribuiu a Lula nova ameaça de tarifa dos EUA (2026)",
+    "resumo": "Em 3 de junho de 2026, após o escritório comercial dos EUA propor tarifa de 25% sobre importações do Brasil, Flávio Bolsonaro disse ter enviado carta ao secretário de Estado Marco Rubio pedindo que a medida não fosse adotada e atribuiu a tarifa ao comportamento de Lula, segundo a CNN Brasil.",
+    "data_inicio": "2026-06-03",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio diz esperar que governo Trump atenda pedido contra tarifaço",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/flavio-diz-que-se-coloca-a-disposicao-para-impedir-tarifaco-dos-eua/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "Essa taxa, essa tarifa, é do Lula. É por causa do seu comportamento de agressão aos Estados Unidos que as empresas brasileiras podem acabar sendo penalizadas."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-autor-pec-32-2019-maioridade-penal",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "seguranca",
+    "titulo": "Autor de PEC que reduz a maioridade penal para 16 anos",
+    "resumo": "Em 26 de março de 2019, Flávio Bolsonaro apresentou, como primeiro signatário, a PEC 32/2019, que reduz a maioridade penal para 16 anos. Em 2026 a proposta aguardava designação de relator.",
+    "data_inicio": "2019-03-26",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "PEC 32/2019 — Dados Abertos do Senado (processo 7733780)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/7733780",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"ementa\":\"Altera a redação do art. 228 da Constituição Federal, a fim de reduzir a maioridade penal para dezesseis anos.\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-autor-pdl-193-2023-decreto-armas-lula",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "seguranca",
+    "titulo": "Propôs sustar o decreto de armas do governo Lula (2023)",
+    "resumo": "Em 25 de julho de 2023, Flávio Bolsonaro apresentou, como primeiro signatário, o PDL 193/2023, para sustar o Decreto 11.615/2023, que regulamentou o Estatuto do Desarmamento no governo Lula. O projeto aguardava designação de relator.",
+    "data_inicio": "2023-07-25",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "PDL 193/2023 — Dados Abertos do Senado (processo 8498642)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8498642",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"ementa\":\"Susta os efeitos do Decreto nº 11.615, de 21 de julho de 2023, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-coautor-pec-70-2023-anistia-8-janeiro",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Coautor de PEC de anistia aos envolvidos no 8 de Janeiro",
+    "resumo": "Flávio Bolsonaro é um dos 29 senadores autores da PEC 70/2023, apresentada em 20 de dezembro de 2023 pelo senador Marcio Bittar, que concede anistia aos envolvidos nos atos de 8 de janeiro de 2023 e restaura direitos políticos de inelegíveis por atos ligados às eleições de 2022.",
+    "data_inicio": "2023-12-20",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "PEC 70/2023 — Dados Abertos do Senado (processo 8609795)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8609795",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"ementa\":\"Altera o Ato das Disposições Constitucionais Transitórias para conceder anistia aos envolvidos nos atos de 8 de janeiro de 2023 e restaurar os direitos políticos dos cidadãos declarados inelegíveis em face de atos relacionados às Eleições de 2022.\""
+      },
+      {
+        "titulo": "Matérias de autoria do senador Flávio Bolsonaro — Dados Abertos do Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/senador/5894/autorias.json",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"DescricaoIdentificacao\":\"PEC 70/2023\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-pet-14-2025-impeachment-moraes",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "instituicoes",
+    "titulo": "Apresentou pedido de impeachment contra Alexandre de Moraes (2025)",
+    "resumo": "Em 11 de agosto de 2025, Flávio Bolsonaro apresentou ao Senado, como primeiro signatário, a PET 14/2025, representação por crime de responsabilidade contra o ministro do STF Alexandre de Moraes, com base na Lei 1.079/1950. O pedido aguardava despacho.",
+    "data_inicio": "2025-08-11",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "PET 14/2025 — Dados Abertos do Senado (processo 8876377)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8876377",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"ementa\":\"Oferece representação contra o Ministro do STF, Alexandre de Moraes, com fundamento na Lei nº 1.079/1950 e no art. 52, II da CF.\""
+      },
+      {
+        "titulo": "PET 14/2025 — Dados Abertos do Senado (processo 8876377)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8876377",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "[{\"autor\":\"Flávio Bolsonaro\""
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-homenagens-adriano-da-nobrega-alerj",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "controversia",
+    "tema": "seguranca",
+    "titulo": "Homenageou na Alerj o PM Adriano da Nóbrega em 2003 e 2005",
+    "resumo": "Como deputado estadual, Flávio Bolsonaro apresentou moção de louvor ao PM Adriano da Nóbrega em 2003 e, em 2005, com o policial preso por suspeita de homicídio, propôs a Medalha Tiradentes a ele. Nóbrega foi depois acusado pelo MP de chefiar milícia. Flávio disse que o PM \"sofria uma injustiça\".",
+    "detalhes": "Fonte única de origem (Estadão), republicada por Exame e Jornal do Brasil. Os aspectos judiciais envolvendo Adriano da Nóbrega e o gabinete de Flávio na Alerj são tratados na trilha jurídica (T4).",
+    "data_inicio": "2003-10",
+    "data_fim": "2005-08",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Ex-PM estava preso quando recebeu homenagem de Flávio Bolsonaro",
+        "veiculo": "Exame (Estadão Conteúdo)",
+        "url": "https://exame.com/brasil/ex-pm-estava-preso-quando-recebeu-homenagem-de-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-01-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "O PM já havia sido homenageado por Bolsonaro em outubro de 2003, quando o então deputado estadual apresentou moção de louvor ao PM, pela \"dedicação, brilhantismo e galhardia\" do profissional."
+      },
+      {
+        "titulo": "Ex-PM estava preso quando recebeu homenagem de Flávio Bolsonaro",
+        "veiculo": "Exame (Estadão Conteúdo)",
+        "url": "https://exame.com/brasil/ex-pm-estava-preso-quando-recebeu-homenagem-de-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-01-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "O processo tramitava e Nóbrega estava preso quando, em junho de 2005, Flávio Bolsonaro apresentou projeto de resolução para conceder a Medalha Tiradentes ao policial."
+      },
+      {
+        "titulo": "Ex-PM estava preso quando recebeu homenagem de Flávio Bolsonaro",
+        "veiculo": "Exame (Estadão Conteúdo)",
+        "url": "https://exame.com/brasil/ex-pm-estava-preso-quando-recebeu-homenagem-de-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-01-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Foi assim com o então tenente Adriano, que na ocasião específica sofria uma injustiça, reconhecida com sua absolvição na esfera judicial."
+      },
+      {
+        "titulo": "Ex-PM estava preso quando foi homenageado por Flávio Bolsonaro",
+        "veiculo": "Jornal do Brasil (texto do Estadão)",
+        "url": "https://www.jb.com.br/rio/2019/01/975063-ex-pm-estava-preso-quando-foi-homenageado-por-flavio-bolsonaro.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em agosto a proposta foi aprovada pelo plenário da Alerj."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-preco-candidatura-2025-12",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "controversia",
+    "tema": "instituicoes",
+    "titulo": "Disse ter \"um preço\" para desistir da candidatura e depois recuou",
+    "resumo": "Em 7 de dezembro de 2025, dois dias após anunciar a pré-candidatura, Flávio Bolsonaro disse que poderia não ir até o fim e que tinha \"um preço\" para isso. Após críticas, afirmou que o preço seria \"Bolsonaro livre e nas urnas\", ou seja, que \"não há preço\", segundo a Al Jazeera.",
+    "detalhes": "Fonte única secundária (Al Jazeera). A data de 7/12/2025 decorre de a reportagem, publicada em 10/12, situar a fala \"on Sunday\".",
+    "data_inicio": "2025-12-07",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flavio Bolsonaro retracts suggestion of a ‘price’ to end 2026 election bid",
+        "veiculo": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2025/12/10/flavio-bolsonaro-retracts-suggestion-of-a-price-to-end-2026-election-bid",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "“There’s a possibility I won’t go all the way,” Flavio said at the time. “I have a price for that. I will negotiate.”"
+      },
+      {
+        "titulo": "Flavio Bolsonaro retracts suggestion of a ‘price’ to end 2026 election bid",
+        "veiculo": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2025/12/10/flavio-bolsonaro-retracts-suggestion-of-a-price-to-end-2026-election-bid",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-12-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "“My price is Bolsonaro free and on the ballot,” he said. “In other words, there is no price.”"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-patrocinio-vorcaro-filme-dark-horse",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "controversia",
+    "tema": "instituicoes",
+    "titulo": "Confirmou ter pedido patrocínio a Daniel Vorcaro para filme sobre o pai",
+    "resumo": "Em 13 de maio de 2026, após reportagem do Intercept Brasil, Flávio Bolsonaro confirmou ter pedido dinheiro ao dono do Banco Master, Daniel Vorcaro, para o filme \"Dark Horse\", sobre Jair Bolsonaro. Disse tratar-se de patrocínio privado e negou ter oferecido vantagens. Relatórios da PF citam pedido de R$ 131 milhões.",
+    "detalhes": "Aspectos de investigação (relatórios da PF, decisões do STF) pertencem à trilha jurídica (T4). Aqui consta só o pedido de patrocínio admitido pelo senador e sua versão.",
+    "data_inicio": "2026-05-13",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio confirma negociação com Vorcaro para financiar filme sobre Bolsonaro",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/flavio-sobre-pedido-de-dinheiro-a-vorcaro-um-filho-procurando-patrocinio/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "No nosso caso, o que aconteceu foi um filho, procurando patrocínio PRIVADO para um filme PRIVADO sobre a história do próprio pai."
+      },
+      {
+        "titulo": "Flávio confirma negociação com Vorcaro para financiar filme sobre Bolsonaro",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/flavio-sobre-pedido-de-dinheiro-a-vorcaro-um-filho-procurando-patrocinio/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Não ofereci vantagens em troca. Não promovi encontros privados fora da agenda. Não intermediei negócios com o governo. Não recebi dinheiro ou qualquer vantagem"
+      },
+      {
+        "titulo": "Flávio Bolsonaro pediu R$ 131 milhões a Vorcaro para filme, diz PF",
+        "veiculo": "TV Brasil (EBC)",
+        "url": "https://tvbrasil.ebc.com.br/reporter-brasil/2026/09/flavio-bolsonaro-pediu-r-131-milhoes-vorcaro-para-filme-diz-pf",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "De acordo com a PF, Flávio pediu R$ 131 milhões de reais a Vorcaro para a produção do filme."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-encontro-trump-casa-branca-2026-05",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "controversia",
+    "tema": "politica_externa",
+    "titulo": "Reuniu-se com Donald Trump na Casa Branca em maio de 2026",
+    "resumo": "Em 26 de maio de 2026, o pré-candidato Flávio Bolsonaro reuniu-se a portas fechadas com Donald Trump na Casa Branca; disse ter tratado de tarifas e crime organizado. Dias depois, os EUA propuseram tarifa de 25% sobre produtos brasileiros; Flávio afirmou ter pedido \"expressamente\" que Trump não anunciasse novas medidas.",
+    "data_inicio": "2026-05-26",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio Bolsonaro reuniu-se com Trump. Candidato presidencial está em queda nas sondagens",
+        "veiculo": "Observador",
+        "url": "https://observador.pt/2026/05/27/flavio-bolsonaro-reuniu-se-com-trump-candidato-presidencial-esta-em-queda-nas-sondagens-apos-ser-divulgado-um-pedido-a-ex-banqueiro-preso/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "O senador Flávio Bolsonaro, candidato às eleições presidenciais deste ano no Brasil, reuniu-se, na tarde desta terça-feira, com o Presidente dos EUA, Donald Trump, na Casa Branca."
+      },
+      {
+        "titulo": "Flávio diz esperar que governo Trump atenda pedido contra tarifaço",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/flavio-diz-que-se-coloca-a-disposicao-para-impedir-tarifaco-dos-eua/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ele e o presidente republicano se encontraram na última semana na Casa Branca, em Washington."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-manifestacao-ustr-tarifa-2026-07",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "categoria": "controversia",
+    "tema": "politica_externa",
+    "titulo": "Pediu aos EUA suspensão de tarifa e discursou em audiência do USTR",
+    "resumo": "Em 1º de julho de 2026, Flávio Bolsonaro enviou ao Escritório do Representante Comercial dos EUA (USTR) manifestação de 86 páginas pedindo que não fosse aplicada tarifa de 25% a exportações brasileiras, argumentando que ela fortaleceria Lula. Depois discursou em audiência pública do USTR sobre o tema.",
+    "data_inicio": "2026-07-01",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio Bolsonaro diz ao governo Trump que tarifaço daria \"vitória\" a Lula",
+        "veiculo": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/economia/flavio-bolsonaro-diz-ao-governo-trump-que-tarifaco-daria-vitoria-a-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "pedindo que o governo de Donald Trump não aplique um tarifaço de 25% sobre parte das exportações brasileiras"
+      },
+      {
+        "titulo": "Tarifaço: Flávio diz que tentou \"sensibilizar\" Trump em encontro nos EUA",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/tarifaco-flavio-diz-que-tentou-sensibilizar-trump-em-encontro-nos-eua/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na semana passada, Flávio participou de uma audiência organizada pelo USTR"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  }
+]

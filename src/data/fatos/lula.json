@@ -118,7 +118,7 @@
     "escopo": "pessoal",
     "categoria": "biografia",
     "tema": "trabalho",
-    "titulo": "Perdeu o dedo mínimo da mão esquerda em acidente de trabalho em 1964",
+    "titulo": "Perdeu o dedo mínimo em acidente de trabalho em 1964",
     "resumo": "Em 1964, trabalhando como metalúrgico na Metalúrgica Independência, em São Paulo, Lula perdeu o dedo mínimo da mão esquerda ao tentar consertar uma prensa durante o turno da madrugada, segundo relatos do próprio Lula reproduzidos pela imprensa e por checadores.",
     "data_inicio": "1964",
     "contestado": false,
@@ -147,7 +147,7 @@
     "candidato": "lula",
     "escopo": "pessoal",
     "categoria": "biografia",
-    "titulo": "Viúvo de Marisa Letícia desde 2017; casou-se com Rosângela da Silva em 2022",
+    "titulo": "Casou-se com Marisa Letícia em 1974 e com Janja em 2022",
     "resumo": "Lula casou-se em 1974 com Marisa Letícia Lula da Silva, mãe de quatro de seus cinco filhos, que morreu em 3 de fevereiro de 2017. Em 18 de maio de 2022, casou-se em São Paulo com a socióloga Rosângela da Silva, a Janja.",
     "data_inicio": "1974",
     "contestado": false,
@@ -314,7 +314,7 @@
     "escopo": "pessoal",
     "categoria": "carreira",
     "tema": "trabalho",
-    "titulo": "Disputou o governo de SP em 1982 e ajudou a fundar a CUT em 1983",
+    "titulo": "Disputou o governo paulista em 1982 e ajudou a fundar a CUT",
     "resumo": "Em 1982, Lula disputou o governo de São Paulo pelo PT, na primeira eleição para governadores desde 1964, sem ser eleito. Em agosto de 1983, participou da fundação da Central Única dos Trabalhadores (CUT). Em 1984, integrou a campanha das Diretas Já.",
     "data_inicio": "1982",
     "contestado": false,
@@ -373,6 +373,1668 @@
         "tipo": "secundaria",
         "data_acesso": "2026-10-07",
         "trecho": "Em 1986, Lula foi eleito deputado e participou da Assembleia Nacional Constituinte, que elaborou a Constituição Federal de 1988. Ele recebeu o maior número de votos para o cargo, 651.763 no total."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-eleicao-1989-derrota",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Perdeu a eleição presidencial de 1989 para Collor no 2º turno",
+    "resumo": "Na primeira eleição direta para presidente após 29 anos, Lula (PT) chegou ao 2º turno e foi derrotado por Fernando Collor de Mello (PRN), que obteve 53,03% dos votos válidos, segundo o Poder360.",
+    "data_inicio": "1989-12-17",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Aos 80 anos, Lula é candidato à Presidência pela 8ª vez",
+        "veiculo": "Poder360",
+        "url": "https://poder360.com.br/poder-eleicoes-2026/aos-80-anos-lula-e-candidato-a-presidencia-pela-8a-vez",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 1989, Lula perdeu para Fernando Collor de Mello (PRN) no 2º turno. O adversário obteve 53,03% dos votos válidos."
+      },
+      {
+        "titulo": "Biografia do Presidente da República",
+        "veiculo": "Planalto (gov.br)",
+        "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "O PT lançou Lula para disputar a Presidência da República em 1989, após 29 anos sem eleição direta para o cargo no país. Perdeu a disputa, no segundo turno, por pequena diferença de votos."
+      },
+      {
+        "titulo": "Lula: a história do sindicalista que virou presidente do Brasil",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=1751719",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Perdeu para Fernando Collor no segundo turno em 1989, e para Fernando Henrique Cardoso (PSDB) em 1994 e 1998, ambas as vezes no primeiro turno."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-eleicao-1994-derrota",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Perdeu a eleição presidencial de 1994 para FHC no 1º turno",
+    "resumo": "Em 1994, Lula obteve 27% dos votos válidos e ficou em segundo lugar; Fernando Henrique Cardoso (PSDB) foi eleito no 1º turno com 54,3%, segundo levantamento da Folhapress.",
+    "data_inicio": "1994-10-03",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula tem pior percentual de votos em 1º turno desde 1998",
+        "veiculo": "Estado de Minas (Folhapress)",
+        "url": "https://www.em.com.br/politica/2026/10/7514663-lula-tem-pior-percentual-de-votos-em-1-turno-desde-1998.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 1994, Lula ficou com 27% dos votos válidos. Naquele ano, Fernando Henrique Cardoso foi eleito já no primeiro turno, com 54,3%."
+      },
+      {
+        "titulo": "Biografia do Presidente da República",
+        "veiculo": "Planalto (gov.br)",
+        "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Nas duas eleições seguintes, em 1994 e 1998, Lula voltou a se candidatar a presidente da República, sendo derrotado em ambas por Fernando Henrique Cardoso."
+      },
+      {
+        "titulo": "Aos 80 anos, Lula é candidato à Presidência pela 8ª vez",
+        "veiculo": "Poder360",
+        "url": "https://poder360.com.br/poder-eleicoes-2026/aos-80-anos-lula-e-candidato-a-presidencia-pela-8a-vez",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula foi derrotado no 1º turno em 1994 e 1998. Fernando Henrique Cardoso (PSDB) venceu nas duas ocasiões."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-eleicao-1998-derrota",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Perdeu a eleição presidencial de 1998 para FHC no 1º turno",
+    "resumo": "Em 1998, Lula obteve 31,71% dos votos válidos e ficou em segundo lugar; Fernando Henrique Cardoso (PSDB) foi reeleito no 1º turno com 53,06%, segundo levantamento da Folhapress.",
+    "data_inicio": "1998-10-04",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula tem pior percentual de votos em 1º turno desde 1998",
+        "veiculo": "Estado de Minas (Folhapress)",
+        "url": "https://www.em.com.br/politica/2026/10/7514663-lula-tem-pior-percentual-de-votos-em-1-turno-desde-1998.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na eleição de 1998, Lula teve 31,71% dos votos válidos, ficando em segundo lugar. Fernando Henrique Cardoso (PSDB) foi reeleito com 53,06% dos válidos no primeiro turno ."
+      },
+      {
+        "titulo": "Aos 80 anos, Lula é candidato à Presidência pela 8ª vez",
+        "veiculo": "Poder360",
+        "url": "https://poder360.com.br/poder-eleicoes-2026/aos-80-anos-lula-e-candidato-a-presidencia-pela-8a-vez",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula foi derrotado no 1º turno em 1994 e 1998. Fernando Henrique Cardoso (PSDB) venceu nas duas ocasiões."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-eleicao-2002-vitoria",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Eleito presidente em 2002 com 61,27% dos votos válidos no 2º turno",
+    "resumo": "Em 27 de outubro de 2002, Lula (PT), com José Alencar (PL) como vice, venceu José Serra (PSDB) no 2º turno com 61,27% dos votos válidos, cerca de 53 milhões de votos. No 1º turno havia obtido 46,44%. Foi a quarta candidatura presidencial de Lula.",
+    "data_inicio": "2002-10-27",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Biografia do Presidente da República",
+        "veiculo": "Planalto (gov.br)",
+        "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 27 de outubro de 2002, aos 57 anos de idade, Luiz Inácio Lula da Silva foi pela primeira vez eleito Presidente da República Federativa do Brasil, com quase 53 milhões de votos. O candidato a vice-presidente na chapa vitoriosa foi o empresário e senador José Alencar, do PL de Minas Gerais."
+      },
+      {
+        "titulo": "Aos 80 anos, Lula é candidato à Presidência pela 8ª vez",
+        "veiculo": "Poder360",
+        "url": "https://poder360.com.br/poder-eleicoes-2026/aos-80-anos-lula-e-candidato-a-presidencia-pela-8a-vez",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Resultado: Lula derrotou o ex-ministro da Saúde José Serra (PSDB) no 2º turno ao obter 61,27 % dos votos válidos."
+      },
+      {
+        "titulo": "Lula tem pior percentual de votos em 1º turno desde 1998",
+        "veiculo": "Estado de Minas (Folhapress)",
+        "url": "https://www.em.com.br/politica/2026/10/7514663-lula-tem-pior-percentual-de-votos-em-1-turno-desde-1998.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Quatro anos depois, em 2002, na primeira eleição presidencial que ganhou, Lula ficou com 46,44% dos votos válidos no primeiro turno. O segundo colocado, José Serra, ficou com 23,2%."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-eleicao-2006-reeleicao",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Reeleito presidente em 2006 com 60,8% dos votos válidos",
+    "resumo": "Em 29 de outubro de 2006, Lula (coligação PT-PCdoB-PRB) foi reeleito no 2º turno com mais de 58,1 milhões de votos (60,8% dos válidos), contra 37,4 milhões (39,2%) de Geraldo Alckmin (PSDB-PFL), segundo a Agência Câmara. No 1º turno, obteve 48,61%.",
+    "data_inicio": "2006-10-29",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula é reeleito, mas quase 1/4 dos eleitores não vota",
+        "veiculo": "Agência Câmara",
+        "url": "https://www.camara.leg.br/noticias/91042-lula-e-reeleito-mas-quase-1-4-dos-eleitores-nao-vota/",
+        "tipo": "primaria",
+        "data_publicacao": "2006-10-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente Luiz Inácio Lula da Silva, da coligação PT-PCdoB e PRB, foi eleito para um segundo mandato com mais de 58,1 milhões de votos (60,8% dos votos válidos) contra 37,4 milhões (39,2%) atribuídos ao ex-governador Geraldo Alckmin, da coligação PSDB-PFL."
+      },
+      {
+        "titulo": "Lula tem pior percentual de votos em 1º turno desde 1998",
+        "veiculo": "Estado de Minas (Folhapress)",
+        "url": "https://www.em.com.br/politica/2026/10/7514663-lula-tem-pior-percentual-de-votos-em-1-turno-desde-1998.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 2006, Lula terminou o primeiro turno com 48,61% dos votos válidos, seguido de Geraldo Alckmin, então do PSDB, com 41,64%."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-candidatura-2018-barrada",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "TSE rejeitou a candidatura de 2018 com base na Ficha Limpa",
+    "resumo": "Em 2018, preso após condenação em 2ª instância, Lula teve o registro de candidatura à Presidência rejeitado pelo Tribunal Superior Eleitoral (TSE) com base na Lei da Ficha Limpa. Fernando Haddad (PT), registrado como vice, assumiu a cabeça de chapa e perdeu o 2º turno para Jair Bolsonaro.",
+    "data_inicio": "2018",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Aos 80 anos, Lula é candidato à Presidência pela 8ª vez",
+        "veiculo": "Poder360",
+        "url": "https://poder360.com.br/poder-eleicoes-2026/aos-80-anos-lula-e-candidato-a-presidencia-pela-8a-vez",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula foi candidato em 1989, 1994, 1998, 2002, 2006, 2018 e 2022. Em 2018, estava preso e teve o nome barrado pelo TSE com base na Lei da Ficha Limpa."
+      },
+      {
+        "titulo": "Lula: a história do sindicalista que virou presidente do Brasil",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=1751719",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na disputa de 2018, preso no âmbito da Operação Lava Jato , chegou a lançar sua candidatura ao Palácio do Planalto, rejeitada pelo Tribunal Superior Eleitoral (TSE) com base na Lei da Ficha Limpa ."
+      },
+      {
+        "titulo": "Aos 80 anos, Lula é candidato à Presidência pela 8ª vez",
+        "veiculo": "Poder360",
+        "url": "https://poder360.com.br/poder-eleicoes-2026/aos-80-anos-lula-e-candidato-a-presidencia-pela-8a-vez",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em razão da prisão de Lula e a consequente inelegibilidade, o candidato a vice, Fernando Haddad (PT), assumiu a cabeça de chapa em 2018. Perdeu no 2º turno para Jair Bolsonaro (à época no PSL), que recebeu 55,13% dos votos válidos."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-eleicao-2022-vitoria",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Eleito presidente pela terceira vez em 2022, com 50,90% dos votos válidos",
+    "resumo": "Em 30 de outubro de 2022, Lula (PT), com Geraldo Alckmin (PSB) como vice, venceu Jair Bolsonaro (PL) no 2º turno com 60.345.999 votos (50,90% dos válidos), contra 58.206.354 (49,10%), segundo dados do TSE divulgados pela Agência Brasil. No 1º turno, obteve 48,4%.",
+    "data_inicio": "2022-10-30",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "TSE conclui totalização de votos pouco depois da meia-noite",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2022-10/tse-conclui-totalizacao-de-votos-pouco-depois-da-meia-noite",
+        "tipo": "primaria",
+        "data_publicacao": "2022-10-31",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com o fim da contagem, o ex-presidente Luiz Inácio Lula da Silva foi eleito pela terceira vez para a Palácio do Planalto. Ele recebeu 60.345.999 de votos (50,90% dos votos válidos). O presidente Jair Bolsonaro, que tentava a reeleição, recebeu 58.206.354 votos (49,10% dos vo"
+      },
+      {
+        "titulo": "Aos 80 anos, Lula é candidato à Presidência pela 8ª vez",
+        "veiculo": "Poder360",
+        "url": "https://poder360.com.br/poder-eleicoes-2026/aos-80-anos-lula-e-candidato-a-presidencia-pela-8a-vez",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula foi eleito ao obter 50,90% dos votos válidos (ou 60.345.999 votos) no 2º turno. Bolsonaro recebeu 49,10% dos votos válidos (ou 58.206.354 votos)."
+      },
+      {
+        "titulo": "Lula tem pior percentual de votos em 1º turno desde 1998",
+        "veiculo": "Estado de Minas (Folhapress)",
+        "url": "https://www.em.com.br/politica/2026/10/7514663-lula-tem-pior-percentual-de-votos-em-1-turno-desde-1998.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 2022, Lula recebeu 48,4% dos votos válidos no primeiro turno, contra 43,20% de Jair Bolsonaro (PL)."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-registro-candidatura-2026",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "eleicao_2026",
+    "tema": "instituicoes",
+    "titulo": "Registrou candidatura à reeleição em 8 de agosto de 2026",
+    "resumo": "Lula registrou candidatura à Presidência pelo PT em 8 de agosto de 2026, com o número 13 e Geraldo Alckmin (PSB) como vice. Concorre pela coligação Brasil Pronto pra Mais (PSB, PDT, Federação Brasil da Esperança e Federação Psol-Rede). O registro consta como deferido e declarou R$ 4,8 milhões em bens.",
+    "data_inicio": "2026-08-08",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula registra candidatura e declara R$ 4,8 milhões em bens ao TSE",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-eleicoes-2026/lula-registra-candidatura-e-declara-r-48-milhoes-em-bens-ao-tse/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente concorre pela coligação Brasil Pronto pra Mais, formada por PSB, PDT, Federação Brasil da Esperança (PT, PC do B e PV) e Federação Psol-Rede (Psol e Rede)."
+      },
+      {
+        "titulo": "Lula (PT) — candidato a presidente do Brasil em 2026",
+        "veiculo": "Nexo Jornal",
+        "url": "https://candidatos.nexojornal.com.br/2026/brasil/lula-280002542548/",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Número na urna 13 Partido PT Partido dos Trabalhadores Federação Federação Brasil da Esperança - Fe Brasil 13-PT/65-PC do B/43-PV Coligação Brasil Pronto Pra Mais"
+      },
+      {
+        "titulo": "Lula (PT) — candidato a presidente do Brasil em 2026",
+        "veiculo": "Nexo Jornal",
+        "url": "https://candidatos.nexojornal.com.br/2026/brasil/lula-280002542548/",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Situação do registro Deferido Plano de governo Abrir o PDF registrado no TSE (1.1 MB) Vice Vice Geraldo Alckmin PSB"
+      },
+      {
+        "titulo": "Lula é o único candidato à Presidência apoiado por outros partidos",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-eleicoes-2026/lula-e-o-unico-candidato-a-presidencia-apoiado-por-outros-partidos/",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "O petista tem como vice, mais uma vez, Geraldo Alckmin (PSB)."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-primeiro-turno-2026",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "eleicao_2026",
+    "tema": "instituicoes",
+    "titulo": "Ficou em 2º lugar no 1º turno de 2026, com 45,16%",
+    "resumo": "No 1º turno de 4 de outubro de 2026, Lula obteve 45,16% dos votos válidos (53.870.724 votos com 99,99% das urnas totalizadas) e ficou em segundo lugar, atrás de Flávio Bolsonaro (PL), com 47,03%, segundo dados do TSE divulgados pela Agência Brasil. O 2º turno foi marcado para 25 de outubro.",
+    "data_inicio": "2026-10-04",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio e Lula vão disputar 2º turno para presidente da República",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/flavio-e-lula-vao-disputar-2o-turno-para-presidente-da-republica",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio terminou a apuração em primeiro lugar, com 47,03% dos votos válidos, o equivalente a 56.103.033 votos. Lula ficou em segundo, com 45,16%, ou 53.870.724 votos. Até às 23h21, 99,99% das urnas haviam sido totalizadas."
+      },
+      {
+        "titulo": "TSE encerra apuração do 1º turno",
+        "veiculo": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/politica/tse-encerra-apuracao-do-1o-turno/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro (PL) terminou na primeira posição, com 47,03% dos votos válidos, seguido pelo presidente Lula (PT), com 45,16%. Os dois disputarão o segundo turno em 25 de outubro."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-fome-zero-pnaa-2003",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "social",
+    "titulo": "Lei 10.689/2003 criou o Programa Nacional de Acesso à Alimentação",
+    "resumo": "Em 13 de junho de 2003, Lula sancionou a Lei 10.689, conversão da MP 108/2003, que criou o Programa Nacional de Acesso à Alimentação (PNAA), uma das ações do Fome Zero. Em 2004, o PNAA foi unificado ao Bolsa Família.",
+    "data_inicio": "2003-06-13",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 10.689, de 13 de junho de 2003",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.689.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2003-06-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI N o 10.689, DE 13 DE JUNHO DE 2003. Mensagem de veto Vide texto compilado Conversão da MPv nº 108, de 2003 Cria o Programa Nacional de Acesso à Alimentação – PNAA."
+      },
+      {
+        "titulo": "Lei nº 10.836, de 9 de janeiro de 2004",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.836.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2004-01-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "do Programa Nacional de Acesso à Alimentação - PNAA, criado pela Lei n o 10.689, de 13 de junho de 2003"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-bolsa-familia-2004",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "social",
+    "titulo": "Lei 10.836/2004 criou o Programa Bolsa Família",
+    "resumo": "O Bolsa Família foi criado pela MP 132, de outubro de 2003, convertida na Lei 10.836, sancionada por Lula em 9 de janeiro de 2004. O programa unificou transferências de renda anteriores (Bolsa Escola, Bolsa Alimentação, Auxílio-Gás e PNAA). Em outubro de 2023, atendia 21,5 milhões de famílias, segundo o Poder360.",
+    "data_inicio": "2004-01-09",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 10.836, de 9 de janeiro de 2004",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.836.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2004-01-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 1º Fica criado, no âmbito da Presidência da República, o Programa Bolsa Família, destinado às ações de transferência de renda com condicionalidades."
+      },
+      {
+        "titulo": "Bolsa Família completa 20 anos; entenda o que é e como funciona",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/governo/bolsa-familia-completa-20-anos-entenda-o-que-e-e-como-funciona/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-10-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Bolsa Família, maior programa de transferência de renda na história do Brasil , completa 20 anos nesta 6ª feira (20.out.2023). Chega atualmente para 21,5 milhões de famílias . O benefício médio é R$ 687 ."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-prouni-2005",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "educacao",
+    "titulo": "Lei 11.096/2005 instituiu o ProUni",
+    "resumo": "Em 13 de janeiro de 2005, Lula sancionou a Lei 11.096, conversão da MP 213/2004, que instituiu o Programa Universidade para Todos (ProUni), de bolsas integrais e parciais em instituições privadas de ensino superior, em troca de isenções tributárias.",
+    "data_inicio": "2005-01-13",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.096, de 13 de janeiro de 2005",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11096.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2005-01-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 1º Fica instituído, sob a gestão do Ministério da Educação, o Programa Universidade para Todos - PROUNI, destinado à concessão de bolsas de estudo integrais e bolsas de estudo parciais de 50% (cinqüenta por cento) ou de 25% (vinte e cinco por cento)"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-reuni-universidades-federais",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "educacao",
+    "titulo": "Reuni e criação de 14 universidades federais nos governos Lula",
+    "resumo": "O Decreto 6.096, de 24 de abril de 2007, instituiu o Reuni, programa de apoio à expansão das universidades federais. Segundo checagem da Agência Pública, das 18 universidades federais criadas nos governos do PT até 2015, 14 foram criadas por Lula e quatro por Dilma Rousseff.",
+    "data_inicio": "2007-04-24",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 6.096, de 24 de abril de 2007",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6096.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2007-04-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "DECRETO Nº 6.096, DE 24 DE ABRIL DE 2007. Institui o Programa de Apoio a Planos de Reestruturação e Expansão das Universidades Federais - REUNI."
+      },
+      {
+        "titulo": "ProUni e novas universidades. Não é bem assim, Marcon!",
+        "veiculo": "Agência Pública",
+        "url": "https://apublica.org/checagem/2015/09/truco-prouni-e-novas-universidades-nao-e-bem-assim-marcon/",
+        "tipo": "checagem",
+        "data_publicacao": "2015-09-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dessas novas universidades, 14 foram criadas por Lula e quatro, por Dilma."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-institutos-federais-2008",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "educacao",
+    "titulo": "Lei 11.892/2008 criou os 38 institutos federais de educação",
+    "resumo": "Em 29 de dezembro de 2008, Lula sancionou a Lei 11.892, que instituiu a Rede Federal de Educação Profissional, Científica e Tecnológica e criou os institutos federais. As escolas técnicas existentes foram reorganizadas em 38 institutos; a expansão posterior ocorreu por novos campi, segundo o Aos Fatos.",
+    "data_inicio": "2008-12-29",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.892, de 29 de dezembro de 2008",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11892.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2008-12-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 11.892, DE 29 DE DEZEMBRO DE 2008. (Vide Decreto nº 7.022, de 2009) Institui a Rede Federal de Educação Profissional, Científica e Tecnológica, cria os Institutos Federais de Educa"
+      },
+      {
+        "titulo": "Com desinformações antigas, educação ganha protagonismo no discurso de Lula",
+        "veiculo": "Aos Fatos",
+        "url": "https://www.aosfatos.org/noticias/educacao-discurso-lula-desinformacao/",
+        "tipo": "checagem",
+        "data_acesso": "2026-10-07",
+        "trecho": "Quando o presidente assumiu o governo pela primeira vez, em 2003, havia 140 escolas técnicas no país, criadas entre 1909 e 2002 . Essas instituições deixaram de existir em 2008 para formar os 38 institutos federais."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-luz-para-todos-2003",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "infraestrutura",
+    "titulo": "Decreto 4.873/2003 instituiu o programa Luz para Todos",
+    "resumo": "Em 11 de novembro de 2003, Lula assinou o Decreto 4.873, que instituiu o Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica (Luz para Todos), com meta original de levar energia elétrica à população rural sem acesso até 2008, prazo depois estendido para 2010.",
+    "data_inicio": "2003-11-11",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 4.873, de 11 de novembro de 2003",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto/2003/d4873.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2003-11-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 1º Fica instituído o Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica - \"LUZ PARA TODOS\", destinado a propiciar, até o ano de 2008, o atendimento em energia elétrica à parcela da população do meio rural brasileiro que ainda não possui acesso a esse serviço público."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-pac-2007",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "infraestrutura",
+    "titulo": "Decreto 6.025/2007 instituiu o Programa de Aceleração do Crescimento",
+    "resumo": "Em 22 de janeiro de 2007, no início do segundo mandato, Lula assinou o Decreto 6.025, que instituiu o Programa de Aceleração do Crescimento (PAC), com medidas de estímulo ao investimento privado e ampliação do investimento público em infraestrutura.",
+    "data_inicio": "2007-01-22",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 6.025, de 22 de janeiro de 2007",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6025.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2007-01-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 1º Fica instituído o Programa de Aceleração do Crescimento - PAC, constituído de medidas de estímulo ao investimento privado, ampliação dos investimentos públicos em infra-estrutura e voltadas à melhoria da qualidade do gasto público"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-minha-casa-minha-vida-2009",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "infraestrutura",
+    "titulo": "Lei 11.977/2009 criou o programa Minha Casa, Minha Vida",
+    "resumo": "Em 7 de julho de 2009, Lula sancionou a Lei 11.977, conversão da MP 459/2009, que criou o Programa Minha Casa, Minha Vida (PMCMV), com subsídios para produção e aquisição de moradias por famílias de baixa renda, nas modalidades urbana e rural.",
+    "data_inicio": "2009-07-07",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 11.977, de 7 de julho de 2009",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11977.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2009-07-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 11.977, DE 7 DE JULHO DE 2009 Texto compilado Conversão da Medida Provisória nº 459, de 2009 Mensagem de veto (Regulamento) Dispõe sobre o Programa Minha Casa, Minha Vida"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-marco-pre-sal-2010",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "infraestrutura",
+    "titulo": "Lei 12.351/2010 criou o regime de partilha do pré-sal",
+    "resumo": "Em 22 de dezembro de 2010, Lula sancionou a Lei 12.351, que estabeleceu o regime de partilha de produção para petróleo e gás nas áreas do pré-sal e em áreas estratégicas e criou o Fundo Social. A regra original previa a Petrobras como operadora; a Lei 13.365/2016 alterou esse ponto.",
+    "data_inicio": "2010-12-22",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 12.351, de 22 de dezembro de 2010",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12351.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2010-12-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dispõe sobre a exploração e a produção de petróleo, de gás natural e de outros hidrocarbonetos fluidos, sob o regime de partilha de produção, em áreas do pré-sal e em áreas estratégicas; cria o Fundo Social - FS"
+      },
+      {
+        "titulo": "Lei nº 12.351, de 22 de dezembro de 2010",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12351.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2010-12-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "(Redação dada pela Lei nº 13.365, de 2016)"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-quitacao-fmi-2005",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "economia",
+    "titulo": "Governo quitou antecipadamente a dívida com o FMI em 2005",
+    "resumo": "Em dezembro de 2005, o governo Lula quitou antecipadamente US$ 15,5 bilhões, o restante da dívida com o Fundo Monetário Internacional, cujo prazo final era 2007. Com a antecipação também da linha SRF (US$ 5 bilhões, em julho), a economia de juros foi de cerca de US$ 900 milhões, segundo o Banco Central.",
+    "data_inicio": "2005-12",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Relatório de Inflação, março de 2006 — boxe sobre indicadores de sustentabilidade externa",
+        "veiculo": "Banco Central do Brasil",
+        "url": "https://www.bcb.gov.br/htms/relinf/port/2006/03/ri200603b6p.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2006-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "em dezembro, foi realizada a quitação antecipada de US$15,5 bilhões, relativa ao restante da dívida com o FMI. Essa antecipação de pagamentos possibilitou economia de juros de aproximadamente US$900 milhões."
+      },
+      {
+        "titulo": "Brazil to anticipate IMF payment",
+        "veiculo": "Agência Brasil",
+        "url": "https://memoria.ebc.com.br/agenciabrasil//noticia/2005-12-13/brazil-anticipate-imf-payment",
+        "tipo": "primaria",
+        "data_publicacao": "2005-12-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Minister of Finance, Antonio Palocci, has announced that Brazil will anticipate the payment of an International Monetary Fund loan of US$15.5 billion, which will mean an economy of around US$900 million in interest payments."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-reservas-internacionais-2002-2010",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "economia",
+    "titulo": "Reservas internacionais passaram de US$ 37,8 bi a US$ 288,6 bi",
+    "resumo": "As reservas internacionais do Brasil passaram de US$ 37,8 bilhões em dezembro de 2002 para US$ 288,6 bilhões em dezembro de 2010, segundo a série 3546 do Banco Central. O período coincidiu com alta dos preços internacionais de commodities.",
+    "data_inicio": "2002-12",
+    "data_fim": "2010-12",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "SGS — série 3546: Reservas internacionais (US$ milhões, mensal)",
+        "veiculo": "Banco Central do Brasil",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3546/dados?formato=json&dataInicial=01/12/2002&dataFinal=31/12/2010",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "[{\"data\":\"01/12/2002\",\"valor\":\"37823\"}"
+      },
+      {
+        "titulo": "SGS — série 3546: Reservas internacionais (US$ milhões, mensal)",
+        "veiculo": "Banco Central do Brasil",
+        "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.3546/dados?formato=json&dataInicial=01/12/2002&dataFinal=31/12/2010",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "{\"data\":\"01/12/2010\",\"valor\":\"288575\"}]"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-credito-consignado-2003",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "economia",
+    "titulo": "Lei 10.820/2003 criou o crédito consignado para trabalhadores CLT",
+    "resumo": "Em 17 de dezembro de 2003, Lula sancionou a Lei 10.820, conversão da MP 130/2003, que autorizou empregados regidos pela CLT a terem prestações de empréstimos descontadas em folha de pagamento, o crédito consignado.",
+    "data_inicio": "2003-12-17",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 10.820, de 17 de dezembro de 2003",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.820.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2003-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI N o 10.820, DE 17 DE DEZEMBRO DE 2003. Texto compilado Conversão da MPv nº 130, de 2003"
+      },
+      {
+        "titulo": "Lei nº 10.820, de 17 de dezembro de 2003",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.820.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2003-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 1 o Os empregados regidos pela Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei n o 5.452, de 1 o de maio de 1943, poderão autorizar, de forma irrevogável"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-mapa-da-fome-2014",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "social",
+    "titulo": "FAO apontou em 2014 a saída do Brasil do Mapa da Fome",
+    "resumo": "Relatório da FAO divulgado em 16 de setembro de 2014, no governo Dilma Rousseff, indicou que a população em subalimentação no Brasil caiu 82% de 2002 a 2013, período que inclui os dois mandatos de Lula, e ficou abaixo de 5%. O país voltou ao Mapa da Fome em relatórios posteriores.",
+    "data_inicio": "2014-09-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Brasil sai do Mapa da Fome, segundo FAO/ONU",
+        "veiculo": "Prefeitura de São Paulo",
+        "url": "https://prefeitura.sp.gov.br/web/desenvolvimento/w/noticias/180790",
+        "tipo": "secundaria",
+        "data_publicacao": "2014-09-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "De 2002 a 2013, caiu em 82% a população de brasileiros considerados em situação de subalimentação."
+      },
+      {
+        "titulo": "Revista destaca risco do Brasil voltar ao Mapa da Fome",
+        "veiculo": "Instituto Humanitas Unisinos (IHU)",
+        "url": "https://ihu.unisinos.br/576635",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-03-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Brasil saiu do mapa em 2014. Isso não significa que a fome havia acabado, mas que pela primeira vez em sua história o país teve menos de 5% de sua população subalimentada."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-mapa-da-fome-2025",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "social",
+    "titulo": "FAO anunciou em 2025 nova saída do Brasil do Mapa da Fome",
+    "resumo": "Em 28 de julho de 2025, a FAO anunciou no relatório SOFI 2025 que o Brasil, com base na média de 2022 a 2024, ficou abaixo de 2,5% da população em risco de subnutrição, deixando o Mapa da Fome pela segunda vez. O relatório SOFI 2026 manteve o país fora do mapa.",
+    "data_inicio": "2025-07-28",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Brasil sai do mapa da fome após três anos",
+        "veiculo": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/brasil/2025/07/28/brasil-sai-do-mapa-da-fome-anuncia-onu.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Brasil saiu do Mapa da Fome , conforme anúncio da Organização das Nações Unidas para a Alimentação e a Agricultura (FAO/ONU) nesta segunda-feira, 28. A média trienal 2022/2023/2024 colocou o País abaixo do patamar de 2,5% da população em risco de subnutrição"
+      },
+      {
+        "titulo": "Brasil sai do Mapa da Fome, indica relatório da ONU",
+        "veiculo": "Jornal do Brasil",
+        "url": "https://www.jb.com.br/brasil/direitos-humanos/2025/07/1056350-brasil-sai-do-mapa-da-fome-indica-relatorio-da-onu.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os dados constam do estudo O Estado da Segurança Alimentar e Nutricional no Mundo 2025 (SOFI 2025), produzido pela Organização das Nações Unidas para a Alimentação e a Agricultura (FAO/ONU)."
+      },
+      {
+        "titulo": "Brasil continua fora do Mapa da Fome, aponta relatório da ONU",
+        "veiculo": "Diário do Comércio (Agência Brasil)",
+        "url": "https://diariodocomercio.com.br/variedades/brasil-mapa-fome-onu/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 2025, pela segunda vez, o país conseguiu sair do Mapa da Fome (com base nos dados do triênio 2022-2024 do relatório SOFI)."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-prisao-2018",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Foi preso em 7 de abril de 2018 na Lava Jato",
+    "resumo": "Em 7 de abril de 2018, Lula se entregou à Polícia Federal em São Bernardo do Campo e foi levado à PF em Curitiba para cumprir pena de 12 anos e 1 mês no caso do triplex do Guarujá, confirmada em 2ª instância. A ordem foi do então juiz Sergio Moro. Fato processual; mérito na seção jurídica.",
+    "data_inicio": "2018-04-07",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Prisão de Lula em Curitiba completa 5 anos; e Lava Jato agoniza",
+        "veiculo": "SBT News",
+        "url": "https://sbtnews.sbt.com.br/noticia/brasil/244387-prisao-de-lula-em-curitiba-completa-5-anos-e-lava-jato-agoniza",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "na cela especial montada na sede da Superintendência da Polícia Federal, no Paraná, para cumprir a pena de 12 anos e 1 mês de detenção, em regime fechado."
+      },
+      {
+        "titulo": "Biografia do Presidente da República",
+        "veiculo": "Planalto (gov.br)",
+        "url": "https://www.gov.br/planalto/pt-br/conheca-a-presidencia/biografia-do-presidente",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "entregou-se à Polícia Federal, após uma missa campal que reuniu uma multidão em frente ao Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo."
+      },
+      {
+        "titulo": "Lula: a história do sindicalista que virou presidente do Brasil",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=1751719",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Foi preso por ordem do então juiz federal Sergio Moro , que o havia condenado no caso envolvendo um apartamento tríplex no Guarujá (SP)."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-soltura-2019",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Deixou a prisão em 8 de novembro de 2019 após 580 dias",
+    "resumo": "Em 7 de novembro de 2019, o STF decidiu, nas ADCs 43, 44 e 54, que a pena só pode ser executada após o trânsito em julgado. Em 8 de novembro, o juiz federal Danilo Pereira Júnior determinou a soltura de Lula, que deixou a PF em Curitiba após 580 dias preso. Fato processual.",
+    "data_inicio": "2019-11-08",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "STF decide que cumprimento da pena deve começar após esgotamento de recursos",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=429359&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2019-11-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por maioria, o Plenário do Supremo Tribunal Federal (STF) decidiu que é constitucional a regra do Código de Processo Penal (CPP) que prevê o esgotamento de todas as possibilidades de recurso (trânsito em julgado da condenação) para o início do cumprimento da pena."
+      },
+      {
+        "titulo": "Lula deixa a prisão em Curitiba",
+        "veiculo": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/314855/lula-deixa-a-prisao-em-curitiba",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-11-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Pouco antes das 18h, o ex-presidente Lula deixou o prédio da Polícia Federal em Curitiba, onde estava preso há 580 dias. Lula sai após decisão do juiz Federal Danilo Pereira Júnior, da 12ª vara de Curitiba/PR"
+      },
+      {
+        "titulo": "Lula livre: ex-presidente deixa a prisão em Curitiba",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/lula-livre-ex-presidente-deixa-a-prisao-em-curitiba/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-11-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Depois de 580 dias preso, o petista deixou o prédio da Superintendência da Polícia Federal em Curitiba (PR) às 17h43 desta 6ª feira (8.nov.2019)."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-anulacao-condenacoes-2021",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "STF anulou as condenações de Lula na 13ª Vara de Curitiba",
+    "resumo": "Em 8 de março de 2021, o ministro Edson Fachin (HC 193726) anulou as decisões da 13ª Vara Federal de Curitiba nas ações contra Lula, por falta de relação direta com a Petrobras, e enviou os casos à Justiça Federal do DF. Em 15 de abril de 2021, o Plenário do STF confirmou a decisão por 8 votos a 3.",
+    "data_inicio": "2021-03-08",
+    "data_fim": "2021-04-15",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Fachin anula condenações de Lula e manda ações penais para Justiça Federal do DF",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=461870&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Como consequência, ficam anuladas as condenações proferidas. O ministro ordenou que os casos sejam reiniciados na Justiça Federal do Distrito Federal. A decisão foi tomada no âmbito do HC 193726."
+      },
+      {
+        "titulo": "STF confirma anulação de condenações do ex-presidente Lula na Lava Jato",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=464261&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-04-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por 8 votos a 3, Plenário rejeitou recurso da PGR contra decisão do ministro Edson Fachin que julgou incompetente o juízo da 13ª Vara Federal de Curitiba."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-suspeicao-moro-2021",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "STF declarou a suspeição de Sergio Moro no caso do triplex",
+    "resumo": "Em 23 de março de 2021, a 2ª Turma do STF concedeu o HC 164493 e reconheceu, por maioria, a suspeição do ex-juiz Sergio Moro na ação do triplex do Guarujá, anulando suas decisões no caso. Em 23 de junho de 2021, o Plenário manteve o entendimento por 7 votos a 4.",
+    "data_inicio": "2021-03-23",
+    "data_fim": "2021-06-23",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "2ª Turma reconhece parcialidade de ex-juiz Sérgio Moro na condenação de Lula no caso Triplex",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=462854&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Segunda Turma do Supremo Tribunal Federal (STF), por maioria de votos, concedeu Habeas Corpus (HC 164493) para reconhecer a suspeição do ex-juiz Sérgio Moro na condução da ação penal que culminou na condenação do ex-presidente Luiz Inácio Lula da Silva"
+      },
+      {
+        "titulo": "STF confirma suspeição de Sergio Moro na ação do triplex do Guarujá",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468086&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-06-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por sete votos a quatro, o Plenário manteve entendimento da Segunda Turma de que o ex-juiz agiu com parcialidade na condução do processo."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-direitos-politicos-2021",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "carreira",
+    "tema": "instituicoes",
+    "titulo": "Recuperou a elegibilidade com a anulação das condenações em 2021",
+    "resumo": "Com a anulação das condenações da 13ª Vara Federal de Curitiba pelo STF em 2021, deixaram de existir as condenações em 2ª instância que o tornavam inelegível pela Lei da Ficha Limpa, e Lula recuperou os direitos políticos, o que permitiu a candidatura em 2022.",
+    "data_inicio": "2021-03-08",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Aos 80 anos, Lula é candidato à Presidência pela 8ª vez",
+        "veiculo": "Poder360",
+        "url": "https://poder360.com.br/poder-eleicoes-2026/aos-80-anos-lula-e-candidato-a-presidencia-pela-8a-vez",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula recuperou os direitos políticos. Em junho de 2021, o STF confirmou , por 7 votos a 4, que Moro agiu com parcialidade na ação do tríplex do Guarujá."
+      },
+      {
+        "titulo": "Lula: a história do sindicalista que virou presidente do Brasil",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=1751719",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com seus direitos políticos restituídos, Lula voltou ao jogo."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-novo-bolsa-familia-2023",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "social",
+    "titulo": "Lei 14.601/2023 recriou o Bolsa Família com piso de R$ 600",
+    "resumo": "Em 19 de junho de 2023, Lula sancionou a Lei 14.601, conversão da MP 1.164/2023, que reinstituiu o Programa Bolsa Família, em substituição ao Auxílio Brasil. A lei fixou elegibilidade para renda per capita de até R$ 218, complemento até R$ 600 por família e R$ 150 por criança de até seis anos.",
+    "data_inicio": "2023-06-19",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.601, de 19 de junho de 2023",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14601.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-06-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 14.601, DE 19 DE JUNHO DE 2023 Vigência Conversão da Medida Provisória nº 1.164, de 2023 Regulamento Institui o Programa Bolsa Família"
+      },
+      {
+        "titulo": "Lei nº 14.601, de 19 de junho de 2023",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14601.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-06-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "cuja soma dos valores relativos aos benefícios financeiros de que trata o inciso I deste parágrafo seja inferior a R$ 600,00 (seiscentos reais), calculado pela diferença entre este valor e a referida soma; III - Benefício Primeira Infância, no valor de R$ 150,00 (cento e cinquenta reais) por criança"
+      },
+      {
+        "titulo": "Bolsa Família completa 20 anos; entenda o que é e como funciona",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/governo/bolsa-familia-completa-20-anos-entenda-o-que-e-e-como-funciona/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-10-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Chega atualmente para 21,5 milhões de famílias . O benefício médio é R$ 687 . Custou R$14,6 bilhões em setembro de 2023 ao governo federal."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-salario-minimo-valorizacao-2023",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "trabalho",
+    "titulo": "Lei 14.663/2023 restabeleceu a política de valorização do salário mínimo",
+    "resumo": "Em 28 de agosto de 2023, Lula sancionou a Lei 14.663, que fixou a política de valorização permanente do salário mínimo a partir de 2024: reajuste pela inflação do INPC mais o crescimento real do PIB de dois anos antes. Política semelhante vigorou nos governos petistas anteriores.",
+    "data_inicio": "2023-08-28",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.663, de 28 de agosto de 2023",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14663.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-08-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "Define o valor do salário mínimo a partir de 1º de maio de 2023; estabelece a política de valorização permanente do salário mínimo a vigorar a partir de 1º de janeiro de 2024"
+      },
+      {
+        "titulo": "Lei nº 14.663, de 28 de agosto de 2023",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14663.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-08-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "considerado que o valor decorrerá da soma do índice de medida da inflação do ano anterior, para a preservação do poder aquisitivo, com o índice correspondente ao crescimento real do Produto Interno Bruto (PIB) de 2 (dois) anos anteriores"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-minha-casa-minha-vida-2023",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "infraestrutura",
+    "titulo": "Lei 14.620/2023 retomou o Minha Casa, Minha Vida",
+    "resumo": "Em 13 de julho de 2023, foi sancionada a Lei 14.620, conversão da MP 1.162/2023, que voltou a instituir o Programa Minha Casa, Minha Vida, substituído em 2021 pelo Casa Verde e Amarela, e alterou leis sobre desapropriação, registros públicos e FGTS.",
+    "data_inicio": "2023-07-13",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.620, de 13 de julho de 2023",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14620.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-07-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 14.620, DE 13 DE JULHO DE 2023 Mensagem de veto Conversão da Medida Provisória nº 1.162, de 2023 Dispõe sobre o Programa Minha Casa, Minha Vida"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-arcabouco-fiscal-2023",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "economia",
+    "titulo": "Lei Complementar 200/2023 instituiu o novo arcabouço fiscal",
+    "resumo": "Em 30 de agosto de 2023, Lula sancionou a Lei Complementar 200, que instituiu o regime fiscal sustentável (arcabouço fiscal) em substituição ao teto de gastos, com base no art. 6º da Emenda Constitucional 126/2022, e alterou a Lei de Responsabilidade Fiscal.",
+    "data_inicio": "2023-08-30",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei Complementar nº 200, de 30 de agosto de 2023",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-08-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023 Vigência Mensagem de veto (Promulgação partes vetadas) Institui regime fiscal sustentável para garantir a estabilidade macroeconômica do País"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-reforma-tributaria-2023-2025",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "tributacao",
+    "titulo": "Reforma tributária: EC 132/2023 e regulamentação pela LC 214/2025",
+    "resumo": "Em 20 de dezembro de 2023, o Congresso promulgou a Emenda Constitucional 132, que alterou o Sistema Tributário Nacional e criou o IBS e a CBS sobre o consumo. Em 16 de janeiro de 2025, Lula sancionou a Lei Complementar 214, que regulamentou os novos tributos e o Imposto Seletivo.",
+    "data_inicio": "2023-12-20",
+    "data_fim": "2025-01-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Emenda Constitucional nº 132, de 20 de dezembro de 2023",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-12-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "EMENDA CONSTITUCIONAL Nº 132, DE 20 DE DEZEMBRO DE 2023 Vigência Altera o Sistema Tributário Nacional. As Mesas da Câmara dos Deputados e do Senado Federal, nos termos do § 3º do art. 60 da Constituição Federal, promulgam a seguinte"
+      },
+      {
+        "titulo": "Lei Complementar nº 214, de 16 de janeiro de 2025",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2025-01-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 1º Ficam instituídos: I - o Imposto sobre Bens e Serviços (IBS), de competência compartilhada entre Estados, Municípios e Distrito Federal, de que trata o art. 156-A da Constituição Federal; e II - a Con"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-desenrola-2023",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "economia",
+    "titulo": "Desenrola Brasil renegociou dívidas de 15,5 milhões de pessoas",
+    "resumo": "O programa Desenrola Brasil, instituído pela Lei 14.690, de 3 de outubro de 2023, para renegociar dívidas de pessoas físicas inadimplentes, terminou em 20 de maio de 2024 com dívidas de 15,5 milhões de pessoas renegociadas, segundo o Poder360.",
+    "data_inicio": "2023-10-03",
+    "data_fim": "2024-05-20",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.690, de 3 de outubro de 2023",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14690.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-10-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 14.690, DE 3 DE OUTUBRO DE 2023 Vigência Institui o Programa Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes"
+      },
+      {
+        "titulo": "Desenrola Brasil renegociou dívidas de 15,5 milhões de brasileiros",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/economia/desenrola-brasil-renegociou-dividas-de-155-milhoes-de-brasileiros/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-05-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Desenrola Brasil terminou na 2ª feira (20.mai.2024) com a renegociação de dívidas de 15,5 milhões de pessoas ."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-pe-de-meia-2024",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "educacao",
+    "titulo": "Lei 14.818/2024 criou a poupança Pé-de-Meia para o ensino médio",
+    "resumo": "Em 16 de janeiro de 2024, Lula sancionou a Lei 14.818, que instituiu incentivo financeiro-educacional, na modalidade de poupança, para estudantes do ensino médio público (Pé-de-Meia). Segundo o Estado de Minas, o programa atendeu 4.071.517 estudantes em 2024 e 3.997.527 em 2025.",
+    "data_inicio": "2024-01-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 14.818, de 16 de janeiro de 2024",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14818.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2024-01-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 14.818, DE 16 DE JANEIRO DE 2024 Mensagem de veto Vigência Regulamento (Promulgação partes vetadas) Institui incentivo financeiro-educacional, na modalidade de poupança, aos estudantes matriculados no ensino mé"
+      },
+      {
+        "titulo": "Pé-de-Meia cresce R$ 14,5 bilhões em um ano, mas perdeu quase 74 mil participantes",
+        "veiculo": "Estado de Minas",
+        "url": "https://www.em.com.br/economia/2026/02/7357133-pe-de-meia-cresce-rs-145-bilhoes-em-um-ano-mas-perdeu-quase-74-mil-participantes.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "No segundo ano do programa, foram destinados R$ 116,6 bilhões a 3.997.527 estudantes, ante R$ 102,14 bilhões para 4.071.517 alunos em 2024."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-novo-pac-2023",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "infraestrutura",
+    "titulo": "Decreto 11.632/2023 instituiu o Novo PAC",
+    "resumo": "Em 11 de agosto de 2023, Lula assinou o Decreto 11.632, que instituiu o Programa de Aceleração do Crescimento – Novo PAC, com comitê gestor e grupo executivo, e revogou o decreto de 2007 que criara o PAC original.",
+    "data_inicio": "2023-08-11",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Decreto nº 11.632, de 11 de agosto de 2023",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11632.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-08-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "DECRETO Nº 11.632, DE 11 DE AGOSTO DE 2023 Institui o Programa de Aceleração do Crescimento - Novo PAC, o Comitê Gestor do Programa de Aceleração do Crescimento e o Grupo Executivo do Programa de Aceleração do"
+      },
+      {
+        "titulo": "Decreto nº 6.025, de 22 de janeiro de 2007",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6025.htm",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Revogado pelo Decreto nº 11.632, de 2023"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-isencao-ir-5-mil-2025",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "tributacao",
+    "titulo": "Lei 15.270/2025 isentou do IR rendas mensais de até R$ 5 mil",
+    "resumo": "Em 26 de novembro de 2025, Lula sancionou a Lei 15.270, que zerou o Imposto de Renda devido sobre rendimentos mensais de até R$ 5 mil a partir de 2026, reduziu o imposto até R$ 7.350 e criou tributação mínima para rendas anuais acima de R$ 600 mil. O governo estimou 15 milhões de beneficiados.",
+    "data_inicio": "2025-11-26",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 15.270, de 26 de novembro de 2025",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2025-11-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "REDUÇÃO DO IMPOSTO DE RENDA até R$ 5.000,00 até R$ 312,89 (de modo que o imposto devido seja zero)"
+      },
+      {
+        "titulo": "Lei nº 15.270, de 26 de novembro de 2025",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2025-11-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "a pessoa física cuja soma de todos os rendimentos recebidos no ano-calendário seja superior a R$ 600.000,00 (seiscentos mil reais) fica sujeita à tributação mínima do Imposto sobre a Renda das Pessoas Físicas"
+      },
+      {
+        "titulo": "Lula sanciona isenção do Imposto de Renda para salários de até R$ 5 mil",
+        "veiculo": "Exame",
+        "url": "https://exame.com/brasil/lula-sanciona-isencao-do-imposto-de-renda-para-salarios-de-ate-r-5-mil",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-11-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os cálculos do governo mostram que 10 milhões de pessoas serão beneficiadas com a isenção total e mais 5 milhões terão isenção parcial do IR."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-g20-alianca-fome-2024",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "politica_externa",
+    "titulo": "Na presidência do G20, lançou a Aliança Global contra a Fome",
+    "resumo": "Em 18 de novembro de 2024, na abertura da cúpula de líderes do G20 no Rio de Janeiro, sob presidência brasileira, Lula lançou a Aliança Global contra a Fome e a Pobreza, com 147 membros fundadores, entre eles 81 países, a União Africana e a União Europeia.",
+    "data_inicio": "2024-11-18",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "No G20, Lula lança Aliança Global contra a Fome: “Será o nosso maior legado”",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=2673006",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "A aliança conta com 147 membros fundadores, dos quais 81 países, a União Africana, a União Europeia, 24 organizações internacionais, 9 instituições financeiras internacionais e 31 organizações filantrópicas"
+      },
+      {
+        "titulo": "Lula anuncia oficialmente Aliança Global contra a Fome e Pobreza no G20: ‘Este será o nosso maior legado’",
+        "veiculo": "Jovem Pan",
+        "url": "https://jovempan.com.br/noticias/politica/lula-anuncia-oficialmente-alianca-global-contra-a-fome-e-pobreza-no-g20-este-sera-o-nosso-maior-legado.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo o presidente da República, iniciativa brasileira já conta com a adesão de 81 países, 26 organizações internacionais, 9 instituições financeiras e 31 fundações filantrópicas e organizações não-governamentais"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-cop30-belem-2025",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "ambiente",
+    "titulo": "Brasil sediou a COP30 em Belém em novembro de 2025",
+    "resumo": "A COP30, conferência do clima da ONU, foi realizada em Belém (PA) sob presidência brasileira e terminou em 22 de novembro de 2025 com acordo que prevê triplicar o financiamento para adaptação até 2035, sem consenso sobre a eliminação dos combustíveis fósseis. A presidência brasileira declarou que levaria o tema adiante.",
+    "data_inicio": "2025-11-10",
+    "data_fim": "2025-11-22",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "COP30 alcança consenso sobre aceleração da ação climática, apesar de divisões",
+        "veiculo": "ONU News",
+        "url": "https://news.un.org/pt/story/2025/11/1851607",
+        "tipo": "primaria",
+        "data_publicacao": "2025-11-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "não houve consenso sobre eliminação de combustíveis fósseis, mas Presidência brasileira declarou que vai levar tema adiante; chefe do Clima da ONU afirmou que cooperação climática está viva."
+      },
+      {
+        "titulo": "Acordo da COP30 ignora combustíveis fósseis e prevê triplicar financiamento para adaptações climáticas",
+        "veiculo": "Brasil de Fato",
+        "url": "https://www.brasildefato.com.br/2025/11/22/acordo-da-cop30-ignora-combustiveis-fosseis-e-preve-triplicar-financiamento-para-adaptacoes-climaticas/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-11-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "O texto aprovado reafirma a necessidade de acelerar a ação climática “de forma voluntária” e prevê triplicar o financiamento para adaptação até 2035, mas frustra expectativas por avanços mais concretos."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-posicao-juros-banco-central-2023",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "economia",
+    "titulo": "Criticou a manutenção da Selic em 13,75% pelo Banco Central",
+    "resumo": "Em 23 de março de 2023, após o Copom manter a Selic em 13,75%, Lula disse que não havia explicação para o nível da taxa de juros, mas afirmou que não cabia a ele discutir cada decisão do Banco Central, então presidido por Roberto Campos Neto.",
+    "data_inicio": "2023-03-23",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula diz não haver explicação para Copom manter taxa de juros",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/governo/lula-diz-nao-haver-explicacao-para-copom-manter-taxa-de-juros/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-03-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente Luiz Inácio Lula da Silva (PT) disse nesta 5ª feira (23.mar.2023) que não há explicação para que o Copom (Comitê de Política Monetária) manter a taxa de juros em 13,75% . Ele declarou, entretanto, que não cabe ao chefe do Executivo ficar “discutindo” toda decisão do BC (Banco Central)."
+      },
+      {
+        "titulo": "Lula volta a criticar juros e Campos Neto: \"Não foi eleito pelo povo\"",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/politica-brasil/lula-volta-a-criticar-juros-e-campos-neto-nao-foi-eleito-pelo-povo",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-03-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Digo todo dia que não há explicação para nenhum ser humano do planeta Terra, a taxa de juros no Brasil estar 13,75%. Não existe explicação! Não posso ficar discutindo cada relatório do Copom."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-posicao-tarifaco-eua-2025",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "politica_externa",
+    "titulo": "Disse que responderia ao tarifaço dos EUA com a Lei da Reciprocidade",
+    "resumo": "Em 9 de julho de 2025, após Donald Trump anunciar tarifa de 50% sobre produtos brasileiros, Lula afirmou em nota que o Brasil é um país soberano que não aceitaria ser tutelado e que qualquer elevação unilateral de tarifas seria respondida à luz da Lei de Reciprocidade Econômica.",
+    "data_inicio": "2025-07-09",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula diz que Brasil 'não aceitará ser tutelado' e que responderá taxação com reciprocidade",
+        "veiculo": "Band",
+        "url": "https://www.band.com.br/noticias/lula-reage-diz-que-brasil-nao-aceitara-ser-tutelado-que-respondera-taxacao-com-reciprocidade-202507092027",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Neste sentido, qualquer medida de elevação de tarifas de forma unilateral será respondida à luz da Lei brasileira de Reciprocidade Econômica."
+      },
+      {
+        "titulo": "Lula reage a Trump, reafirma soberania do Brasil e cita lei de reciprocidade",
+        "veiculo": "Bloomberg Línea",
+        "url": "https://www.bloomberglinea.com.br/brasil/lula-reage-a-trump-reafirma-soberania-do-brasil-e-cita-lei-de-reciprocidade/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Presidente da República diz que ‘o Brasil é um país soberano com instituições independentes que não aceitará ser tutelado por ninguém’, cita independência do Judiciário e que os EUA tiveram superávit de US$ 410 bilhões com o país em 15 anos"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-posicao-venezuela-eleicao-2024",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "politica_externa",
+    "titulo": "Condicionou reconhecer a eleição venezuelana de 2024 à apresentação das atas",
+    "resumo": "Em entrevista à rádio Gaúcha em 16 de agosto de 2024, Lula disse que a Venezuela vive um regime muito desagradável, com viés autoritário, mas não uma ditadura, e que só reconheceria o resultado da eleição presidencial se as atas fossem apresentadas. Disse discordar de nota do PT que tratou Maduro como reeleito.",
+    "data_inicio": "2024-08-16",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula: Venezuela vive \"regime desagradável\", mas não é ditadura",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-venezuela-vive-regime-desagradavel-mas-nao-e-ditadura/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-08-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Eu acho que a Venezuela vive um regime muito desagradável. Não acho que é uma ditadura, é diferente de uma ditadura. É um governo com viés autoritário, mas não é uma ditadura como a gente conhece tant"
+      },
+      {
+        "titulo": "Lula diz não concordar com nota do PT sobre as eleições na Venezuela",
+        "veiculo": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/mundo/2024/08/16/lula-diz-nao-concordar-com-nota-do-pt-sobre-as-eleicoes-na-venezuela.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-08-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Não concordo com a nota, não penso igual a nota, mas não sou da direção do PT\", comentou o presidente. \"O que eu estou pedindo para poder reconhecer é quero pelo menos saber se foi verdade os números. Cadê a ata?"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-posicao-gaza-genocidio-2024",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "politica_externa",
+    "titulo": "Classificou como genocídio a ação de Israel contra palestinos",
+    "resumo": "Em 23 de fevereiro de 2024, cinco dias após comparar a ação de Israel em Gaza ao Holocausto, Lula reafirmou a posição e disse que o governo israelense não fazia guerra, mas genocídio, por matar mulheres e crianças.",
+    "data_inicio": "2024-02-23",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula reforça fala contra Israel e diz que Estado faz genocídio contra palestinos",
+        "veiculo": "Diário do Nordeste",
+        "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/lula-reforca-fala-contra-israel-e-diz-que-estado-faz-genocidio-contra-palestinos-1.3482099",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-02-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "“O que o governo de Israel está fazendo contra o povo palestino não é guerra, é genocídio. Porque está matando mulheres e crianças ”, declarou."
+      },
+      {
+        "titulo": "Lula é destaque na mídia internacional ao comparar israelenses a Hitler",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/midia/lula-e-destaque-na-midia-internacional-ao-comparar-israelenses-a-hitler/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-02-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "É preciso parar de ser pequeno quando a gente tem de ser grande. O que está acontecendo na Faixa de Gaza com o povo palestino, não existe em nenhum outro momento histórico."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-posicao-ir-arte-de-governar-2025",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "tributacao",
+    "titulo": "Defendeu a isenção do IR como escolha de para quem governar",
+    "resumo": "Na cerimônia de sanção da isenção do Imposto de Renda até R$ 5 mil, em 26 de novembro de 2025, Lula agradeceu ao Congresso e disse que a arte de governar é saber para quem o governo precisa governar, citando a população pobre.",
+    "data_inicio": "2025-11-26",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula sanciona isenção do Imposto de Renda para salários de até R$ 5 mil",
+        "veiculo": "Exame",
+        "url": "https://exame.com/brasil/lula-sanciona-isencao-do-imposto-de-renda-para-salarios-de-ate-r-5-mil",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-11-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Essa é a arte de governar: é você saber para quem você precisa governar. Quem precisa do Estado?\", completou Lula."
+      },
+      {
+        "titulo": "Lei nº 15.270, de 26 de novembro de 2025",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2025-11-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 15.270, DE 26 DE NOVEMBRO DE 2025"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-posicao-fome-g20-2024",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "tema": "social",
+    "titulo": "Apresentou a Aliança Global contra a Fome como maior legado do G20",
+    "resumo": "Ao abrir a cúpula de líderes do G20 no Rio de Janeiro, em 18 de novembro de 2024, Lula lançou a Aliança Global contra a Fome e a Pobreza e afirmou que ela seria o maior legado da presidência brasileira do grupo.",
+    "data_inicio": "2024-11-18",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "No G20, Lula lança Aliança Global contra a Fome: “Será o nosso maior legado”",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=2673006",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "No G20, Lula lança Aliança Global contra a Fome: “Será o nosso maior legado”"
+      },
+      {
+        "titulo": "Lula anuncia oficialmente Aliança Global contra a Fome e Pobreza no G20: ‘Este será o nosso maior legado’",
+        "veiculo": "Jovem Pan",
+        "url": "https://jovempan.com.br/noticias/politica/lula-anuncia-oficialmente-alianca-global-contra-a-fome-e-pobreza-no-g20-este-sera-o-nosso-maior-legado.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula anuncia oficialmente Aliança Global contra a Fome e Pobreza no G20: ‘Este será o nosso maior legado’"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-controversia-israel-holocausto-2024",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "controversia",
+    "tema": "politica_externa",
+    "titulo": "Comparou Gaza ao Holocausto e foi declarado persona non grata por Israel",
+    "resumo": "Em 18 de fevereiro de 2024, em Adis Abeba, Lula comparou a situação em Gaza ao extermínio de judeus por Hitler. No dia seguinte, o chanceler israelense, Israel Katz, declarou Lula persona non grata até que se retratasse. Lula não se retratou e, em 23 de fevereiro, classificou a ação israelense como genocídio.",
+    "data_inicio": "2024-02-18",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula é destaque na mídia internacional ao comparar israelenses a Hitler",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/midia/lula-e-destaque-na-midia-internacional-ao-comparar-israelenses-a-hitler/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-02-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "Aliás, existiu quando Hitler resolveu matar os judeus ”, declarou Lula a jornalistas em Adis Abeba, na Etiópia, no domingo (18.fev.2024)."
+      },
+      {
+        "titulo": "Lula reforça fala contra Israel e diz que Estado faz genocídio contra palestinos",
+        "veiculo": "Diário do Nordeste",
+        "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/lula-reforca-fala-contra-israel-e-diz-que-estado-faz-genocidio-contra-palestinos-1.3482099",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-02-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Um dia depois, o ministro das Relações Exteriores de Israel, Israel Katz , afirmou que Lula é considerado persona non grata em Israel até que ele se desculpe pelas declarações. O anúncio foi feito no Museu do Holocausto, em Jerusalém, na presença do embaixador do Brasil em Israel, Frederico Meyer."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-controversia-venezuela-narrativa-2023",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "controversia",
+    "tema": "politica_externa",
+    "titulo": "Chamou de narrativa as acusações contra o governo Maduro",
+    "resumo": "Em 29 de maio de 2023, ao receber Nicolás Maduro em Brasília, Lula disse que se construiu contra a Venezuela uma narrativa de antidemocracia e autoritarismo. No dia seguinte, os presidentes do Uruguai, Luis Lacalle Pou, e do Chile, Gabriel Boric, criticaram a fala na cúpula sul-americana; Lula reiterou a posição.",
+    "data_inicio": "2023-05-29",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Reuters: Presidentes de Uruguai e Chile criticam Lula por chamar de \"narrativa\" acusações de violações na Venezuela",
+        "veiculo": "Reuters (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/noticia/350735",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-05-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Se eu quiser vencer uma batalha, eu preciso construir uma narrativa para destruir o meu potencial inimigo. Você sabe a narrativa que se construiu contra a Venezuela, de antidemocracia e do autoritarismo\", afirmou."
+      },
+      {
+        "titulo": "Reuters: Presidentes de Uruguai e Chile criticam Lula por chamar de \"narrativa\" acusações de violações na Venezuela",
+        "veiculo": "Reuters (via Notícias Agrícolas)",
+        "url": "https://www.noticiasagricolas.com.br/noticia/350735",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-05-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os presidentes do Uruguai, Luis Lacalle Pou, e do Chile, Gabriel Boric, reprovaram nesta terça-feira fala do presidente Luiz Inácio Lula da Silva, que na véspera chamou de \"narrativa\" as acusações de ações antidemocráticas e problemas com direitos humanos na Venezuela"
+      },
+      {
+        "titulo": "Lula sobre Chávez: 'Foi construída a narrativa de que era um demônio'",
+        "veiculo": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/politica/2023/05/5098436-lula-sobre-chavez-foi-construida-a-narrativa-de-que-era-um-demonio.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-05-31",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula foi indagado por um jornalista argentino a respeito de críticas feitas pelos presidentes do Uruguai, Luis Lacalle Pou, e do Chile, Gabriel Boric, a respeito da defesa do regime venezuelano."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-controversia-ucrania-eua-2023",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "controversia",
+    "tema": "politica_externa",
+    "titulo": "Disse que os EUA incentivavam a guerra na Ucrânia; Casa Branca reagiu",
+    "resumo": "Em abril de 2023, Lula afirmou que os Estados Unidos estavam encorajando a guerra na Ucrânia. Em 17 de abril, o porta-voz da Casa Branca John Kirby disse que Lula repetia propaganda russa e chinesa. O chanceler Mauro Vieira declarou que não concordava com a crítica.",
+    "data_inicio": "2023-04-17",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Brasil repete propaganda russa como papagaio, diz Casa Branca",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/internacional/brasil-repete-propaganda-russa-como-papagaio-diz-casa-branca/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-04-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "o porta-voz do Conselho de Segurança Nacional da Casa Branca, John Kirby, disse que Lula “repete a propaganda russa e chinesa como papagaio sem olhar para os fatos” ."
+      },
+      {
+        "titulo": "CORREÇÃO-Chanceler brasileiro diz não concordar com crítica da Casa Branca a Lula sobre guerra na Ucrânia",
+        "veiculo": "IstoÉ Dinheiro (Reuters)",
+        "url": "https://istoedinheiro.com.br/correcao-chanceler-brasileiro-diz-nao",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-04-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "“De forma alguma concordo. Não sei como nem por que ele chegou a essa conclusão, mas não concordo de forma alguma”, disse o chanceler brasileiro"
+      },
+      {
+        "titulo": "Casa Branca critica duramente falas de Lula sobre a Ucrânia",
+        "veiculo": "IstoÉ (Reuters)",
+        "url": "https://istoe.com.br/casa-branca-critica-duramente-falas-de-lula-sobre-a-ucrania",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-04-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Casa Branca criticou fortemente o presidente Luiz Inácio Lula da Silva nesta segunda-feira por acusar os Estados Unidos de incentivar a guerra na Ucrânia, dizendo que ele está “reproduzindo propaganda russa e chinesa”."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-convencao-2026",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "eleicao_2026",
+    "tema": "instituicoes",
+    "titulo": "Oficializou em 2 de agosto de 2026 a candidatura à reeleição",
+    "resumo": "Em 2 de agosto de 2026, em convenção no Expo Center Norte, em São Paulo, o PT oficializou a candidatura de Lula, aos 80 anos, à reeleição. Foi a oitava candidatura presidencial de Lula, que concorreu em 1989, 1994, 1998, 2002, 2006, 2018 (registro negado) e 2022.",
+    "data_inicio": "2026-08-02",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Aos 80 anos, Lula é candidato à Presidência pela 8ª vez",
+        "veiculo": "Poder360",
+        "url": "https://poder360.com.br/poder-eleicoes-2026/aos-80-anos-lula-e-candidato-a-presidencia-pela-8a-vez",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "O petista oficializa a entrada na disputa à reeleição neste domingo (2.ago.2026), às 10h, no Expo Center Norte, na Vila Guilherme, em São Paulo (SP)."
+      },
+      {
+        "titulo": "Lula registra candidatura e declara R$ 4,8 milhões em bens ao TSE",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-eleicoes-2026/lula-registra-candidatura-e-declara-r-48-milhoes-em-bens-ao-tse/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula tenta conquistar um 4º mandato como presidente da República. Ele governou o país de 2003 a 2010 e voltou ao Planalto em 2023."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-reacao-primeiro-turno-2026",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "eleicao_2026",
+    "tema": "instituicoes",
+    "titulo": "Após o 1º turno, disse que esperava vencer na primeira votação",
+    "resumo": "Em discurso em São Paulo na noite de 4 de outubro de 2026, Lula agradeceu os votos, reconheceu que esperava vencer no 1º turno e disse que o 2º turno seria a hora de mostrar à população quem é o melhor candidato, segundo a Agência Brasil.",
+    "data_inicio": "2026-10-04",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Flávio e Lula vão disputar 2º turno para presidente da República",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/flavio-e-lula-vao-disputar-2o-turno-para-presidente-da-republica",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula agradeceu os votos recebidos e reconheceu que esperava ganhar no primeiro turno. Disse que no segundo turno terá a possibilidade de mostrar à população quem é o melhor candidato."
+      },
+      {
+        "titulo": "Flávio e Lula vão disputar 2º turno para presidente da República",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-09/flavio-e-lula-vao-disputar-2o-turno-para-presidente-da-republica",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Nós acabamos de ter uma lição da democracia no Brasil com a votação do povo brasileiro”, afirmou Lula, logo no início de sua fala."
       }
     ],
     "verificado_em": "2026-10-07"

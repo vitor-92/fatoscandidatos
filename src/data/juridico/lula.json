@@ -1,0 +1,1856 @@
+[
+  {
+    "id": "lula-triplex-guaruja",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Triplex do Guarujá",
+    "orgao": "MPF (força-tarefa Lava Jato) / 13ª Vara Federal de Curitiba / TRF4 / STJ / STF / 12ª Vara Federal Criminal do DF",
+    "crimes_imputados": [
+      "corrupção passiva",
+      "lavagem de dinheiro"
+    ],
+    "resumo": "O MPF acusou Lula de receber da OAS vantagens por meio de um apartamento triplex no Guarujá (SP), reformas e armazenamento do acervo presidencial. Foi condenado em 1ª instância (2017), no TRF4 (2018) e no STJ (2019) e ficou preso por 580 dias. Em 2021 o STF anulou a condenação por incompetência da 13ª Vara de Curitiba e declarou a suspeição de Sergio Moro. Em 2022 a Justiça Federal do DF declarou a prescrição e arquivou a ação.",
+    "linha_do_tempo": [
+      {
+        "data": "2016-09-14",
+        "evento": "Força-tarefa Lava Jato do MPF oferece denúncia contra Lula, Marisa Letícia e outras seis pessoas.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2017-07-12",
+        "evento": "Sergio Moro (13ª Vara Federal de Curitiba) condena Lula a 9 anos e 6 meses por corrupção passiva e lavagem de dinheiro; absolve-o da acusação relativa ao armazenamento do acervo presidencial.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2018-01-24",
+        "evento": "8ª Turma do TRF4 confirma a condenação e aumenta a pena para 12 anos e 1 mês.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2018-04-07",
+        "evento": "Lula é preso na Superintendência da PF em Curitiba para cumprir a pena.",
+        "fonte_idx": 4
+      },
+      {
+        "data": "2019-04-23",
+        "evento": "5ª Turma do STJ mantém a condenação, reduz a pena para 8 anos e 10 meses e a reparação de R$ 16 milhões para R$ 2,4 milhões.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2019-11-08",
+        "evento": "Lula deixa a prisão, após 580 dias, com base na decisão do STF de 7/11/2019 contra a execução da pena após a 2ª instância.",
+        "fonte_idx": 4
+      },
+      {
+        "data": "2021-03-08",
+        "evento": "Ministro Edson Fachin (HC 193726) declara a incompetência da 13ª Vara de Curitiba e anula as condenações.",
+        "fonte_idx": 5
+      },
+      {
+        "data": "2021-03-23",
+        "evento": "2ª Turma do STF (HC 164493) declara a suspeição de Sergio Moro e anula todos os seus atos no caso, inclusive na fase pré-processual.",
+        "fonte_idx": 6
+      },
+      {
+        "data": "2021-04-15",
+        "evento": "Plenário do STF confirma a anulação por 8 votos a 3.",
+        "fonte_idx": 7
+      },
+      {
+        "data": "2021-04-22",
+        "evento": "Plenário do STF fixa a competência da Justiça Federal do DF.",
+        "fonte_idx": 8
+      },
+      {
+        "data": "2021-06-23",
+        "evento": "Plenário do STF mantém, por 7 votos a 4, a suspeição de Moro declarada pela 2ª Turma.",
+        "fonte_idx": 9
+      },
+      {
+        "data": "2021-12-07",
+        "evento": "MPF no DF reconhece a prescrição e pede o arquivamento.",
+        "fonte_idx": 10
+      },
+      {
+        "data": "2022-01-28",
+        "evento": "12ª Vara Federal Criminal do DF declara extinta a punibilidade por prescrição e arquiva a ação (notícia de 28/01/2022).",
+        "fonte_idx": 11
+      }
+    ],
+    "status": "prescrito",
+    "status_motivo": "Condenação anulada pelo STF em 2021 (incompetência da 13ª Vara Federal de Curitiba e suspeição de Sergio Moro). Na Justiça Federal do DF, a punibilidade foi declarada extinta por prescrição (réu com mais de 70 anos; marcos interruptivos anulados) e a ação foi arquivada.",
+    "status_atualizado_em": "2022-01-28",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 3700000,
+        "ano_referencia": 2016,
+        "descricao": "Valor que, segundo a acusação, foi destinado a Lula na aquisição e reforma do triplex, incluindo o armazenamento do acervo presidencial.",
+        "fonte_idx": 1
+      },
+      {
+        "tipo": "condenacao_anulada",
+        "brl_nominal": 2400000,
+        "ano_referencia": 2019,
+        "descricao": "Valor de reparação de danos fixado pelo STJ (reduzido de R$ 16 milhões); condenação depois anulada pelo STF.",
+        "fonte_idx": 3
+      }
+    ],
+    "envolvidos_relevantes": [
+      "José Adelmário Pinheiro Filho (Léo Pinheiro), ex-presidente da OAS",
+      "Paulo Okamotto, presidente do Instituto Lula",
+      "Agenor Franklin Magalhães Medeiros (OAS)",
+      "Marisa Letícia Lula da Silva (morta em 2017)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "O MPF afirmou que o triplex e as reformas eram propina da OAS destinada a Lula [fonte 1]. A defesa afirmou que Lula \"nunca teve\" a propriedade do imóvel e não o comprou [fonte 1] e, após o pedido de arquivamento, que o caso foi \"construído artificialmente\" a partir do \"conluio\" entre Moro e Deltan Dallagnol [fonte 12]. O mérito não foi rejulgado após a anulação.",
+    "fontes": [
+      {
+        "titulo": "Lava Jato: MPF denuncia Lula, Marisa Letícia e mais seis pessoas",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2016-09/lava-jato-mpf-denuncia-lula-marisa-leticia-e-mais-seis-pessoas",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-09-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ex-presidente Luiz Inácio Lula da Silva foi denunciado à Justiça pela primeira vez no âmbito da Operação Lava Jato. O anúncio foi feito hoje (14) pela força-tarefa do Ministério Público Federal (MPF) responsável pela operação."
+      },
+      {
+        "titulo": "Entenda o caso triplex em que Lula foi condenado",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2018-01/entenda-o-caso-triplex-em-que-lula-foi-condenado",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-01-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "A acusação sustentava que haviam sido destinados a Lula R$ 3,7 milhões na aquisição e reforma do triplex no Guarujá, sem que o ex-presidente pagasse a diferença pelo apartamento, de melhor qualidade, do imóvel que ele e a esposa pretendiam comprar no prédio."
+      },
+      {
+        "titulo": "Julgamento histórico no TRF4",
+        "veiculo": "MPF (Linha do Tempo PRR4)",
+        "url": "https://linhadotempo.mpf.mp.br/www/linha-do-tempo-prr4/julgamento-de-lula-no-trf4",
+        "tipo": "primaria",
+        "data_publicacao": "2018-01-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula foi condenado pelos crimes de corrupção passiva e lavagem de dinheiro, com pena de 12 anos e um mês de reclusão em regime fechado e pagamento de 280 dias-multa (com valor unitário de cinco salários mínimos)."
+      },
+      {
+        "titulo": "STJ reduz pena de Lula de 12 para 8 anos de prisão no caso do triplex",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2019-04/maioria-do-stj-decide-reduzir-pena-do-ex-presidente-lula",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os ministros reduziram ainda de R$ 16 milhões para R$ 2,4 milhões o valor dos danos que devem ser reparados por Lula em decorrência das vantagens indevidas recebidas."
+      },
+      {
+        "titulo": "Lula deixa carceragem da PF em Curitiba",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2019-11/lula-deixa-carceragem-da-pf-em-curitiba",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-11-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula estava preso desde 7 de abril do ano passado pela condenação no caso do triplex do Guarujá (SP), um dos processos da Operação Lava Jato."
+      },
+      {
+        "titulo": "Fachin anula condenações de Lula e manda ações penais para Justiça Federal do DF",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=461870&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com isso, ficam anuladas as decisões de quatro processos: 5046512-94.2016.4.04.7000/PR (Triplex do Guarujá); 5021365- 32.2017.4.04.7000/PR (Sítio de Atibaia); 5063130-17.2018.4.04.7000/PR (sede do Instituto Lula); e 5044305-83.2020.4.04.7000/PR (doações ao Instituto Lula)."
+      },
+      {
+        "titulo": "2ª Turma reconhece parcialidade de ex-juiz Sérgio Moro na condenação de Lula no caso Triplex",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=462854&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Segunda Turma do Supremo Tribunal Federal (STF), por maioria de votos, concedeu Habeas Corpus (HC 164493) para reconhecer a suspeição do ex-juiz Sérgio Moro na condução da ação penal que culminou na condenação do ex-presidente Luiz Inácio Lula da Silva"
+      },
+      {
+        "titulo": "STF confirma anulação de condenações do ex-presidente Lula na Lava Jato",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=464261&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-04-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por 8 votos a 3, Plenário rejeitou recurso da PGR contra decisão do ministro Edson Fachin que julgou incompetente o juízo da 13ª Vara Federal de Curitiba."
+      },
+      {
+        "titulo": "Plenário fixa competência da Justiça Federal do DF para julgar processos contra ex-presidente Lula",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=464566&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-04-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Supremo Tribunal Federal (STF) definiu, na tarde desta quinta-feira (22), que cabe à Justiça Federal do Distrito Federal julgar os processos contra o ex-presidente da República Luiz Inácio Lula da Silva relativos aos casos do triplex do Guarujá, do sítio de Atibaia e do Instituto Lula."
+      },
+      {
+        "titulo": "STF confirma suspeição de Sergio Moro na ação do triplex do Guarujá",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468086&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-06-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por sete votos a quatro, o Plenário manteve entendimento da Segunda Turma de que o ex-juiz agiu com parcialidade na condução do processo."
+      },
+      {
+        "titulo": "MPF reconhece prescrição e pede arquivamento de ação contra Lula",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2021-dez-07/mpf-arquivamento-acao-lula-triplex/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-12-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com esse entendimento, o Ministério Público Federal reconheceu que a pretensão punitiva estatal contra o ex-presidente Luiz Inácio Lula da Silva no caso do triplex no Gurarujá (SP) se encontra prescrita"
+      },
+      {
+        "titulo": "Justiça do DF declara prescrição e arquiva ação do tríplex do Guarujá",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2022-jan-28/justica-df-declara-prescricao-arquiva-acao-triplex-guaruja/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-01-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em razão da extinção da punibilidade pela prescrição da pretensão punitiva estatal, a 12ª Vara Federal Criminal do Distrito Federal arquivou a ação contra o ex-presidente Luiz Inácio Lula da Silva no caso do tríplex do Guarujá."
+      },
+      {
+        "titulo": "Triplex do Guarujá: MPF pede arquivamento de investigação contra Lula",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/justica/triplex-do-guaruja-mpf-pede-arquivamento-de-investigacao-contra-lula",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-12-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "“O pedido de arquivamento apresentado pelo MPF deve pôr fim a caso que foi construído artificialmente a partir do conluio do ex-juiz Sergio Moro e do ex-procurador Deltan Dallagnol para prender o ex-presidente Lula, retirá-lo das eleições de 2018"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-sitio-atibaia",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Sítio de Atibaia",
+    "orgao": "MPF (força-tarefa Lava Jato) / 13ª Vara Federal de Curitiba / TRF4 / STF / 12ª Vara Federal Criminal do DF / TRF1",
+    "crimes_imputados": [
+      "corrupção passiva",
+      "lavagem de dinheiro"
+    ],
+    "resumo": "O MPF acusou Lula de receber vantagens da Odebrecht e da OAS por meio de reformas no sítio Santa Bárbara, em Atibaia (SP). Foi condenado em 1ª instância e no TRF4 em 2019. Em 2021 o STF anulou a condenação por incompetência e estendeu ao caso a suspeição de Moro. Na Justiça Federal do DF, a denúncia ratificada foi rejeitada e, para Lula, foi reconhecida a prescrição; o TRF1 manteve a decisão em 2025.",
+    "linha_do_tempo": [
+      {
+        "data": "2017-05-22",
+        "evento": "Força-tarefa Lava Jato oferece denúncia por corrupção passiva e lavagem de dinheiro.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2019-02-06",
+        "evento": "Juíza substituta Gabriela Hardt (13ª Vara Federal de Curitiba) condena Lula a 12 anos e 11 meses.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2019-11-27",
+        "evento": "8ª Turma do TRF4 confirma a condenação e aumenta a pena para 17 anos, 1 mês e 10 dias.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2021-03-08",
+        "evento": "Ministro Edson Fachin anula as decisões da 13ª Vara de Curitiba no caso por incompetência.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2021-06-24",
+        "evento": "Ministro Gilmar Mendes estende ao caso a suspeição de Moro e anula os atos decisórios, inclusive pré-processuais.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2021-08-21",
+        "evento": "12ª Vara Federal Criminal do DF rejeita a denúncia ratificada pelo MPF, por falta de justa causa, e reconhece a prescrição para Lula e outros denunciados com mais de 70 anos.",
+        "fonte_idx": 4
+      },
+      {
+        "data": "2021-09-29",
+        "evento": "A juíza mantém a decisão e remete os autos ao TRF1 (notícia de 29/09/2021).",
+        "fonte_idx": 5
+      },
+      {
+        "data": "2025-07-30",
+        "evento": "10ª Turma do TRF1 nega, por unanimidade, recurso do MPF para reabrir a ação (notícia de 30/07/2025).",
+        "fonte_idx": 6
+      }
+    ],
+    "status": "prescrito",
+    "status_motivo": "Condenação anulada pelo STF em 2021 (incompetência e suspeição de Moro). Na Justiça Federal do DF, a denúncia ratificada foi rejeitada por falta de justa causa e, para Lula (mais de 70 anos), foi reconhecida a prescrição da pretensão punitiva; o TRF1 manteve a decisão em 2025.",
+    "status_atualizado_em": "2025-07-30",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 870000,
+        "ano_referencia": 2017,
+        "descricao": "Valor aproximado que, segundo a denúncia do MPF, Odebrecht e OAS repassaram a Lula por meio de reformas, anexos e benfeitorias no sítio.",
+        "fonte_idx": 0
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Marcelo Odebrecht",
+      "Emílio Odebrecht",
+      "Léo Pinheiro (OAS)",
+      "Fernando Bittar",
+      "José Carlos Bumlai",
+      "Roberto Teixeira (absolvido pelo TRF4)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "O MPF afirmou que as obras no sítio eram propina de Odebrecht e OAS destinada a Lula [fonte 0]. A defesa afirmou que Lula \"não é e jamais foi proprietário do sítio\" e que não houve prova de benefício com recursos ilegais [fonte 7]. O mérito não foi rejulgado após a anulação.",
+    "fontes": [
+      {
+        "titulo": "Lava Jato: MPF apresenta nova denúncia contra Lula envolvendo o sítio de Atibaia",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2017-05/lava-jato-mpf-apresenta-nova-denuncia-contra-lula-envolvendo-o-sitio-de",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-05-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Lula, afirma a força-tarefa, teriam sido repassados aproximadamente R$ 870 mil pelas duas construtoras, mediante a realização de reformas, construção de anexos e benfeitorias no sítio de Atibaia."
+      },
+      {
+        "titulo": "Segunda instância condena Lula a 17 anos de prisão em caso de sítio",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2019-11/segunda-instancia-condena-lula-17-anos-de-prisao-em-caso-de-sitio",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-11-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os três desembargadores da 8ª Turma decidiram ainda aumentar a pena de 12 anos e 11 meses para 17 anos, 1 mês e 10 dias de prisão pelos crimes de corrupção e lavagem de dinheiro."
+      },
+      {
+        "titulo": "Fachin anula condenações de Lula e manda ações penais para Justiça Federal do DF",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=461870&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com isso, ficam anuladas as decisões de quatro processos: 5046512-94.2016.4.04.7000/PR (Triplex do Guarujá); 5021365- 32.2017.4.04.7000/PR (Sítio de Atibaia); 5063130-17.2018.4.04.7000/PR (sede do Instituto Lula); e 5044305-83.2020.4.04.7000/PR (doações ao Instituto Lula)."
+      },
+      {
+        "titulo": "Ministro Gilmar Mendes estende suspeição de Moro em relação a Lula a mais duas ações penais",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468184&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-06-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "anulou todos os atos decisórios processuais e pré-processuais em outras duas ações penais em que o ex-juiz da 13ª Vara Federal de Curitiba, Sergio Moro, atuou em relação ao ex-presidente Luiz Inácio Lula da Silva: as relativas ao sítio de Atibaia (SP) e aos imóveis do Instituto Lula."
+      },
+      {
+        "titulo": "Juíza rejeita reabertura de ação contra Lula no ‘caso do sítio’",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2021-ago-22/juiza-rejeita-reabertura-acao-lula-sitio/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-08-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Para o ex-presidente Lula, o empresário Emílio Odebrecht, e ex-executivos da Odebrecht Alexandrino de Alencar e Carlos Armando Guedes Paschoal, houve prescrição do caso porque eles têm mais de 70 anos."
+      },
+      {
+        "titulo": "Juíza recusa novamente denúncia contra Lula em caso do sítio",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2021-set-29/juiza-recusa-novamente-denuncia-lula-sitio-2/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-09-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "Sem a indicação de provas válidas para sustentar a acusação, a 12ª Vara Federal Criminal do Distrito Federal manteve a decisão que negou a ratificação da denúncia contra o ex-presidente Luiz Inácio Lula da Silva pelo caso do sítio de Atibaia (SP)."
+      },
+      {
+        "titulo": "TRF-1 mantém rejeição de denúncia contra Lula por sítio de Atibaia",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2025-jul-30/trf-1-nega-pedido-para-reabrir-acao-contra-lula-por-sitio-de-atibaia/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "No caso de Lula, foi reconhecida a prescrição da pretensão acusatória porque ele tem mais de 70 anos, condição que derruba o prazo pela metade"
+      },
+      {
+        "titulo": "Nas alegações finais, Lula nega ser dono do sítio de Atibaia",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2019-01/nas-alegacoes-finais-lula-nega-ser-dono-do-sitio-de-atibaia",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-01-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "Registre-se, ainda, desde logo, que o defendente não é e jamais foi proprietário do sítio de Atibaia."
+      },
+      {
+        "titulo": "Juíza do DF rejeita denúncia contra Lula no caso do sítio de Atibaia",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/justica/juiza-do-df-rejeita-denuncia-contra-lula-no-caso-do-sitio-de-atibaia",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-08-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Pollyana também declarou, em razão da prescrição da pretensão punitiva, extinta a punibilidade dos denunciados com mais de 70 anos."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-instituto-lula-sede",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Instituto Lula: terreno da sede e apartamento em São Bernardo do Campo",
+    "orgao": "MPF (força-tarefa Lava Jato) / 13ª Vara Federal de Curitiba / STF / Justiça Federal do DF",
+    "crimes_imputados": [
+      "corrupção passiva",
+      "lavagem de dinheiro"
+    ],
+    "resumo": "O MPF acusou Lula de receber vantagens da Odebrecht por meio de um terreno destinado ao Instituto Lula em São Paulo e de um apartamento vizinho à sua cobertura em São Bernardo do Campo (SP). Não houve sentença. Em 2021 o STF anulou os atos da 13ª Vara de Curitiba e estendeu ao caso a suspeição de Moro. Em 2023 o ministro Ricardo Lewandowski trancou a ação por ausência de justa causa, por basear-se em provas consideradas ilícitas.",
+    "linha_do_tempo": [
+      {
+        "data": "2016-12-14",
+        "evento": "Força-tarefa Lava Jato oferece denúncia contra Lula, Marcelo Odebrecht, Antonio Palocci e outros.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2021-03-08",
+        "evento": "Ministro Edson Fachin anula as decisões da 13ª Vara de Curitiba no processo (sede do Instituto Lula) por incompetência.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2021-06-24",
+        "evento": "Ministro Gilmar Mendes estende a suspeição de Moro à ação sobre os imóveis do Instituto Lula.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2021-09-14",
+        "evento": "Ministro Ricardo Lewandowski suspende a tramitação da ação (Rcl 43007).",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2023-02-22",
+        "evento": "Lewandowski concede habeas corpus de ofício e tranca a ação penal, por ausência de justa causa e uso de provas do acordo de leniência da Odebrecht consideradas ilícitas.",
+        "fonte_idx": 3
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Ação penal trancada pelo STF (habeas corpus de ofício na Rcl 43007) por ausência de justa causa: as imputações se baseavam em provas do acordo de leniência da Odebrecht consideradas ilícitas. Não houve julgamento de mérito.",
+    "status_atualizado_em": "2023-02-22",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 12422000,
+        "ano_referencia": 2016,
+        "descricao": "Valor total de vantagens que, segundo a denúncia, foram empregadas na compra e manutenção do terreno para o Instituto Lula até setembro de 2012.",
+        "fonte_idx": 0
+      },
+      {
+        "tipo": "alegado",
+        "brl_nominal": 504000,
+        "ano_referencia": 2016,
+        "descricao": "Valor que, segundo a denúncia, foi usado para comprar o apartamento vizinho à cobertura de Lula em São Bernardo do Campo.",
+        "fonte_idx": 0
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Marcelo Odebrecht",
+      "Antonio Palocci",
+      "Branislav Kontic",
+      "Glaucos da Costamarques",
+      "Roberto Teixeira",
+      "Paulo Melo",
+      "Demerval Gusmão"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Força-tarefa Lava Jato denuncia Lula por corrupção e lavagem de dinheiro",
+        "veiculo": "MPF",
+        "url": "https://combateacorrupcao.mpf.mp.br/feeder_novo/lava-jato/c1f7295498643d8155ddd475891d7f36",
+        "tipo": "primaria",
+        "data_publicacao": "2016-12-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "O valor total de vantagens ilícitas empregadas na compra e manutenção do imóvel, até setembro de 2012, chegou a R$ 12.422.000,00"
+      },
+      {
+        "titulo": "Fachin anula condenações de Lula e manda ações penais para Justiça Federal do DF",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=461870&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com isso, ficam anuladas as decisões de quatro processos: 5046512-94.2016.4.04.7000/PR (Triplex do Guarujá); 5021365- 32.2017.4.04.7000/PR (Sítio de Atibaia); 5063130-17.2018.4.04.7000/PR (sede do Instituto Lula); e 5044305-83.2020.4.04.7000/PR (doações ao Instituto Lula)."
+      },
+      {
+        "titulo": "Ministro Gilmar Mendes estende suspeição de Moro em relação a Lula a mais duas ações penais",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468184&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-06-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "anulou todos os atos decisórios processuais e pré-processuais em outras duas ações penais em que o ex-juiz da 13ª Vara Federal de Curitiba, Sergio Moro, atuou em relação ao ex-presidente Luiz Inácio Lula da Silva: as relativas ao sítio de Atibaia (SP) e aos imóveis do Instituto Lula."
+      },
+      {
+        "titulo": "STF encerra três ações penais contra o presidente Lula",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/stf-encerra-tres-acoes-penais-contra-o-presidente-lula/",
+        "tipo": "primaria",
+        "data_publicacao": "2023-02-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "determinou o encerramento de três ações penais contra o presidente da República, Luiz Inácio Lula da Silva. Elas tratam da aquisição da sede e de doações ao Instituto Lula e de supostas irregularidades na aquisição de caças suecos Saab-Gripen"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-instituto-lula-doacoes",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Doações da Odebrecht ao Instituto Lula",
+    "orgao": "MPF (força-tarefa Lava Jato) / 13ª Vara Federal de Curitiba / STF / Justiça Federal do DF",
+    "crimes_imputados": [
+      "lavagem de dinheiro"
+    ],
+    "resumo": "O MPF acusou Lula, Antonio Palocci e Paulo Okamotto de lavagem de dinheiro por meio de quatro doações de R$ 1 milhão da Odebrecht ao Instituto Lula entre dezembro de 2013 e março de 2014. Lula tornou-se réu em 2020. Em 2021 o STF anulou os atos da 13ª Vara de Curitiba por incompetência. Em 2023 o ministro Ricardo Lewandowski trancou a ação por ausência de justa causa, por basear-se em provas consideradas ilícitas.",
+    "linha_do_tempo": [
+      {
+        "data": "2020-09-14",
+        "evento": "Força-tarefa Lava Jato oferece denúncia por lavagem de dinheiro.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2020-10",
+        "evento": "Juiz Luiz Antonio Bonat (13ª Vara Federal de Curitiba) recebe a denúncia; Lula torna-se réu (notícia de 24/10/2020).",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2021-03-08",
+        "evento": "Ministro Edson Fachin anula as decisões da 13ª Vara de Curitiba no processo por incompetência.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2021-09-14",
+        "evento": "Ministro Ricardo Lewandowski suspende a tramitação da ação (Rcl 43007).",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2023-02-22",
+        "evento": "Lewandowski concede habeas corpus de ofício e tranca a ação penal por ausência de justa causa.",
+        "fonte_idx": 3
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Ação penal trancada pelo STF (habeas corpus de ofício na Rcl 43007) por ausência de justa causa, com base na ilicitude das provas do acordo de leniência da Odebrecht. Não houve julgamento de mérito.",
+    "status_atualizado_em": "2023-02-22",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 4000000,
+        "ano_referencia": 2020,
+        "descricao": "Soma de quatro doações de R$ 1 milhão da Odebrecht ao Instituto Lula (dez/2013 a mar/2014) que, segundo a denúncia, dissimularam repasse de propina.",
+        "fonte_idx": 1
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Antonio Palocci",
+      "Paulo Okamotto",
+      "Marcelo Odebrecht"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "O MPF afirmou que as doações foram debitadas da \"Planilha Italiano\", subconta \"amigo\" [fonte 1]. A defesa afirmou que a denúncia foi feita \"sem qualquer materialidade\" e \"busca criminalizar 4 doações lícitas\" [fonte 0].",
+    "fontes": [
+      {
+        "titulo": "Lava Jato denuncia Lula pela 4ª vez em Curitiba",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/lava-jato/lava-jato-denuncia-lula-pela-4a-vez-em-curitiba/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-09-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "busca criminalizar 4 doações lícitas feitas pela empresa Odebrecht ao Instituto Lula entre 2013 e 2014."
+      },
+      {
+        "titulo": "Lula vira réu por lavagem de dinheiro em instituto",
+        "veiculo": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/335410/lula-vira-reu-por-lavagem-de-dinheiro-em-instituto",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-10-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Eles são acusados de lavar dinheiro por meio de doações para dissimular o repasse de R$ 4 milhões durante o período compreendido entre dezembro de 2013 e março de 2014."
+      },
+      {
+        "titulo": "Fachin anula condenações de Lula e manda ações penais para Justiça Federal do DF",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=461870&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2021-03-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com isso, ficam anuladas as decisões de quatro processos: 5046512-94.2016.4.04.7000/PR (Triplex do Guarujá); 5021365- 32.2017.4.04.7000/PR (Sítio de Atibaia); 5063130-17.2018.4.04.7000/PR (sede do Instituto Lula); e 5044305-83.2020.4.04.7000/PR (doações ao Instituto Lula)."
+      },
+      {
+        "titulo": "STF encerra três ações penais contra o presidente Lula",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/stf-encerra-tres-acoes-penais-contra-o-presidente-lula/",
+        "tipo": "primaria",
+        "data_publicacao": "2023-02-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "determinou o encerramento de três ações penais contra o presidente da República, Luiz Inácio Lula da Silva. Elas tratam da aquisição da sede e de doações ao Instituto Lula e de supostas irregularidades na aquisição de caças suecos Saab-Gripen"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-obstrucao-justica-cervero",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Obstrução de Justiça (caso Delcídio do Amaral–Nestor Cerveró)",
+    "orgao": "PGR / MPF-DF / 10ª Vara Federal Criminal do DF",
+    "crimes_imputados": [
+      "obstrução de Justiça"
+    ],
+    "resumo": "O MPF acusou Lula, o ex-senador Delcídio do Amaral, o banqueiro André Esteves, o pecuarista José Carlos Bumlai e outros de tentar impedir a delação premiada do ex-diretor da Petrobras Nestor Cerveró. O caso começou em 2015 com base em delações. O próprio MPF pediu a absolvição em 2017. Em 12 de julho de 2018, o juiz Ricardo Leite, da 10ª Vara Federal de Brasília, absolveu todos os acusados por insuficiência de provas.",
+    "linha_do_tempo": [
+      {
+        "data": "2015",
+        "evento": "PGR usa depoimentos de delação de Nestor Cerveró e de seu filho para pedir a prisão de Delcídio do Amaral, André Esteves e outros.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2017-09",
+        "evento": "O MPF pede a absolvição de Lula e de outros acusados.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2018-07-12",
+        "evento": "O juiz Ricardo Leite (10ª Vara Federal em Brasília) absolve Lula e os demais acusados por insuficiência de provas.",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "absolvido",
+    "status_motivo": "Absolvição por insuficiência de provas; a acusação se baseava em delações sem elementos de corroboração.",
+    "status_atualizado_em": "2022-03-15",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Delcídio do Amaral",
+      "André Esteves (BTG Pactual)",
+      "José Carlos Bumlai",
+      "Edson Ribeiro",
+      "Diogo Ferreira"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Juiz absolve Lula e outros acusados em caso de obstrução de Justiça",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2018-07/justica-absolve-lula-e-outros-acusados-em-caso-de-obstrucao-de-justica",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-07-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ao julgar o caso, o juiz Ricardo Leite, da 10ª Vara Federal em Brasília, entendeu que não há provas suficientes para condenar os acusados. Em setembro do ano passado, o Ministério Público Federal (MPF) também havia pedido a absolvição de Lula e de outros acusados."
+      },
+      {
+        "titulo": "Lula se livra de processos, mas teve só 3 absolvições",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/lula-se-livra-de-processos-mas-teve-so-3-absolvicoes/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-03-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula, no entanto, foi absolvido em só 3 dos 11 processos mais conhecidos: por suposta obstrução de Justiça envolvendo o silêncio de Nestor Cerveró, por organização criminosa no caso do “Quadrilhão do PT” e na operação Zelotes"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-quadrilhao-pt",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "\"Quadrilhão do PT\" (organização criminosa)",
+    "orgao": "PGR / STF / 12ª Vara Federal Criminal do DF",
+    "crimes_imputados": [
+      "organização criminosa"
+    ],
+    "resumo": "Em setembro de 2017, a PGR denunciou Lula, Dilma Rousseff, Antonio Palocci, Guido Mantega, João Vaccari Neto e outros por organização criminosa. Segundo a denúncia, os ex-presidentes participaram de esquema para coletar propinas de R$ 1,48 bilhão entre 2002 e 2016 (valor total atribuído ao grupo). O MPF pediu a absolvição sumária em outubro de 2019. Em 4 de dezembro de 2019, o juiz Marcus Vinicius Reis Bastos absolveu sumariamente os acusados.",
+    "linha_do_tempo": [
+      {
+        "data": "2017-09",
+        "evento": "O procurador-geral Rodrigo Janot apresenta denúncia ao STF.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2019-10",
+        "evento": "O MPF pede a absolvição sumária dos ex-presidentes e ex-ministros.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2019-12-04",
+        "evento": "O juiz Marcus Vinicius Reis Bastos (12ª Vara Federal do DF) absolve sumariamente Lula, Dilma, Palocci, Mantega e Vaccari; afirma que a denúncia \"traduz tentativa de criminalizar a atividade política\".",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "absolvido",
+    "status_motivo": "Absolvição sumária: segundo o juiz, a denúncia não descreveu os elementos do crime de organização criminosa. A defesa afirma que a decisão transitou em julgado.",
+    "status_atualizado_em": "2022-03-15",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Dilma Rousseff",
+      "Antonio Palocci",
+      "Guido Mantega",
+      "João Vaccari Neto",
+      "Gleisi Hoffmann",
+      "Paulo Bernardo",
+      "Edinho Silva"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Juiz absolve Lula, Dilma, Palocci e Mantega em ação do \"quadrilhão do PT\"",
+        "veiculo": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/316506/juiz-absolve-lula--dilma--palocci-e-mantega-em-acao-do--quadrilhao-do-pt",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-12-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "O juiz Federal Marcos Vinicius Reis Bastos, da 12ª vara do Distrito Federal, absolveu sumariamente os ex-presidentes Luiz Inácio Lula da Silva e Dilma Roussef, os ex-ministros Antonio Palocci Filho e Guido Mantega, e o ex-tesoureiro do PT João Vaccari Neto"
+      },
+      {
+        "titulo": "Justiça absolve Lula e Dilma em ação sobre 'quadrilhão do PT'",
+        "veiculo": "A Gazeta (Folhapress)",
+        "url": "https://www.agazeta.com.br/brasil/justica-absolve-lula-e-dilma-em-acao-sobre-quadrilhao-do-pt-1219",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-12-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "A denúncia foi apresentada em setembro de 2017 pelo então procurador-geral da República, Rodrigo Janot, ao STF (Supremo Tribunal Federal). Segundo ela, os dois ex-mandatários tiveram participação num esquema montado para coletar propinas de R$ 1,48 bilhão entre 2002 e 2016."
+      },
+      {
+        "titulo": "Lula se livra de processos, mas teve só 3 absolvições",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/lula-se-livra-de-processos-mas-teve-so-3-absolvicoes/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-03-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula, no entanto, foi absolvido em só 3 dos 11 processos mais conhecidos: por suposta obstrução de Justiça envolvendo o silêncio de Nestor Cerveró, por organização criminosa no caso do “Quadrilhão do PT” e na operação Zelotes"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-zelotes-mp-471",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Operação Zelotes: medida provisória para montadoras (MP 471)",
+    "orgao": "MPF-DF / 10ª Vara Federal Criminal do DF",
+    "crimes_imputados": [
+      "corrupção passiva"
+    ],
+    "resumo": "O MPF acusou Lula e o ex-ministro Gilberto Carvalho de aceitar promessa de R$ 6 milhões de montadoras de veículos, destinados a campanhas do PT, em troca da edição de medida provisória que prorrogou incentivos fiscais. Lula tornou-se réu em 19 de setembro de 2017. Nas alegações finais, o MPF pediu a absolvição por insuficiência de provas. Em 21 de junho de 2021, a 10ª Vara Federal do DF absolveu os réus.",
+    "linha_do_tempo": [
+      {
+        "data": "2017-09-19",
+        "evento": "O juiz Vallisney de Oliveira recebe a denúncia; Lula e Gilberto Carvalho tornam-se réus.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2021-06-21",
+        "evento": "O juiz Frederico Botelho de Barros Viana absolve Lula, seguindo o entendimento do MPF de que não havia provas para a condenação.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "absolvido",
+    "status_motivo": "Absolvição por insuficiência de provas, a pedido do próprio MPF nas alegações finais.",
+    "status_atualizado_em": "2022-03-15",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 6000000,
+        "ano_referencia": 2017,
+        "descricao": "Valor que, segundo a denúncia, montadoras prometeram a Lula e Gilberto Carvalho, destinado a campanhas do PT, em troca de benefícios ao setor.",
+        "fonte_idx": 0
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Gilberto Carvalho",
+      "Mauro Marcondes"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lula e Gilberto Carvalho se tornam réus por corrupção passiva",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2017-09/justica-federal-denuncia-lula-e-gilberto-carvalho-por-corrupcao-passiva",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-09-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "As empresas automobilísticas teriam prometido R$ 6 milhões a Lula e Carvalho em troca de benefícios para o setor, afirmam os procuradores do caso."
+      },
+      {
+        "titulo": "Por falta de provas, juiz absolve Lula na Operação Zelotes",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/por-falta-de-provas-juiz-absolve-lula-na-operacao-zelotes/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-06-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "absolveu o ex-presidente Luiz Inácio Lula da Silva (PT) nesta 2ª feira (21.jun.2021) em uma das duas ações penais contra o petista na Operação Zelotes. O magistrado seguiu entendimento do MPF (Ministério Público Federal), que apontou ausência de provas para a condenação."
+      },
+      {
+        "titulo": "Restam contra Lula três ações em tramitação na Justiça Federal",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2021-jun-21/restam-lula-tres-acoes-tramitacao-justica-federal/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-06-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula foi, de fato, alvo 15 vezes no sistema de Justiça."
+      },
+      {
+        "titulo": "Lula se livra de processos, mas teve só 3 absolvições",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/lula-se-livra-de-processos-mas-teve-so-3-absolvicoes/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-03-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula, no entanto, foi absolvido em só 3 dos 11 processos mais conhecidos: por suposta obstrução de Justiça envolvendo o silêncio de Nestor Cerveró, por organização criminosa no caso do “Quadrilhão do PT” e na operação Zelotes"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-zelotes-cacas-gripen",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Operação Zelotes: compra dos caças Gripen",
+    "orgao": "MPF-DF / 10ª Vara Federal Criminal do DF / STF",
+    "crimes_imputados": [
+      "tráfico de influência",
+      "lavagem de dinheiro",
+      "organização criminosa"
+    ],
+    "resumo": "Em dezembro de 2016, o MPF denunciou Lula e o filho Luís Cláudio por suposta venda de promessa de interferência no governo em favor de empresas, incluindo a compra de 36 caças Gripen da sueca Saab no governo Dilma Rousseff. Segundo o MPF, Luís Cláudio recebeu R$ 2,5 milhões da empresa dos consultores Mauro Marcondes e Cristina Mautoni. O STF suspendeu a ação em 2022 e a trancou em 22 de fevereiro de 2023, por ausência de justa causa.",
+    "linha_do_tempo": [
+      {
+        "data": "2016-12-09",
+        "evento": "O MPF denuncia Lula e Luís Cláudio por tráfico de influência, lavagem de dinheiro e organização criminosa.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2022-03-02",
+        "evento": "O ministro Ricardo Lewandowski suspende a ação, citando mensagens da Operação Spoofing entre procuradores da Zelotes e da Lava Jato de Curitiba.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2023-02-22",
+        "evento": "Lewandowski concede habeas corpus de ofício e tranca a ação penal.",
+        "fonte_idx": 2
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Ação penal trancada pelo STF (habeas corpus de ofício na Rcl 43007) por ausência de justa causa e uso de provas consideradas contaminadas. Não houve julgamento de mérito.",
+    "status_atualizado_em": "2023-02-22",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 2500000,
+        "ano_referencia": 2016,
+        "descricao": "Valor que, segundo o MPF, Luís Cláudio Lula da Silva (filho) recebeu da empresa Marcondes & Mautoni; a defesa afirma que foi remuneração por trabalhos realizados.",
+        "fonte_idx": 0
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Luís Cláudio Lula da Silva",
+      "Mauro Marcondes",
+      "Cristina Mautoni"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "O MPF afirmou que a promessa de interferência de Lula rendeu vantagens indevidas ao filho [fonte 0]. A defesa afirmou que nem Lula nem o filho participaram da compra dos caças e que Luís Cláudio foi remunerado por trabalhos efetivamente realizados [fonte 0].",
+    "fontes": [
+      {
+        "titulo": "MPF denuncia ex-presidente Lula e um de seus filhos na Operação Zelotes",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2016-12/mpf-denuncia-ex-presidente-lula-e-um-de-seus-filhos-na-operacao-zelotes",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-12-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo o MPF, Luís Cláudio recebeu R$ 2,5 milhões da empresa dos consultores."
+      },
+      {
+        "titulo": "Lewandowski suspende andamento de última ação penal contra Lula",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2022-03/lewandowski-suspende-andamento-de-ultima-acao-penal-contra-lula",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-03-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "concedeu hoje (2) uma liminar (decisão provisória) para suspender o andamento da última ação penal que ainda pesa contra o ex-presidente Luiz Inácio Lula da Silva na Justiça Federal de Brasília. O caso envolve a compra de 36 caças Grippen pelo Ministério da Defesa."
+      },
+      {
+        "titulo": "STF encerra três ações penais contra o presidente Lula",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/stf-encerra-tres-acoes-penais-contra-o-presidente-lula/",
+        "tipo": "primaria",
+        "data_publicacao": "2023-02-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "determinou o encerramento de três ações penais contra o presidente da República, Luiz Inácio Lula da Silva. Elas tratam da aquisição da sede e de doações ao Instituto Lula e de supostas irregularidades na aquisição de caças suecos Saab-Gripen"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-operacao-janus-angola",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Operação Janus: Odebrecht em Angola e Taiguara Rodrigues dos Santos",
+    "orgao": "MPF-DF / 10ª Vara Federal Criminal do DF / TRF1",
+    "crimes_imputados": [
+      "corrupção passiva",
+      "lavagem de dinheiro",
+      "tráfico de influência",
+      "organização criminosa"
+    ],
+    "resumo": "O MPF acusou Lula de atuar junto ao BNDES em favor de obras da Odebrecht em Angola e de receber vantagens por meio da empresa Exergia, de Taiguara Rodrigues dos Santos, e de palestras. Segundo a denúncia, a Odebrecht distribuiu valores que chegariam a R$ 30 milhões aos envolvidos (total do caso). Em 2019 Lula foi absolvido sumariamente da acusação de organização criminosa. Em 1º de setembro de 2020, o TRF1 trancou a ação contra ele por insuficiência probatória.",
+    "linha_do_tempo": [
+      {
+        "data": "2016-10-10",
+        "evento": "O MPF-DF denuncia Lula, Marcelo Odebrecht, Taiguara Rodrigues dos Santos e outras oito pessoas.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2019-07-24",
+        "evento": "O juiz Vallisney de Souza Oliveira absolve Lula da acusação de organização criminosa; o restante da ação prossegue.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2020-09-01",
+        "evento": "A 4ª Turma do TRF1 tranca, por unanimidade, a ação penal em relação a Lula, por insuficiência probatória.",
+        "fonte_idx": 2
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Ação penal trancada pelo TRF1 em habeas corpus, por insuficiência probatória (falta de justa causa). Não houve julgamento de mérito sobre corrupção e lavagem.",
+    "status_atualizado_em": "2020-09-01",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Taiguara Rodrigues dos Santos",
+      "Marcelo Odebrecht"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "O MPF afirmou que Lula supervisionou a captação de contratos por Taiguara junto à Odebrecht [fonte 0]. A defesa afirmou que a acusação era \"precária, sem qualquer suporte probatório mínimo\" e que as palestras foram \"comprovadamente realizadas\" [fonte 2].",
+    "fontes": [
+      {
+        "titulo": "Lula e Marcelo Odebrecht são denunciados por suspeitas em obras em Angola",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2016-10/ex-presidente-lula-e-denunciado-pelo-ministerio-publico-federal",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-10-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ex-presidente Luiz Inácio Lula da Silva e outras dez pessoas - entre elas, o empresário Marcelo Odebrecht - foram denunciadas nesta segunda-feira (10) pelo Ministério Público Federal no Distrito Federal (MPF/DF)."
+      },
+      {
+        "titulo": "Ex-President Lula acquitted in Odebrecht case in Angola",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/en/justica/noticia/2019-07/ex-president-lula-acquitted-odebrecht-case-angola",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-07-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Brasília Federal Judge Vallisney de Souza Oliveira Wednesday (Jul 24) decided to acquit former President Luiz Inácio Lula da Silva of criminal organization and money embezzlement charges in one of the cases regarding the construction giant Odebrecht"
+      },
+      {
+        "titulo": "Por insuficiência probatória, TRF-1 tranca ação penal contra Lula",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2020-set-01/insuficiencia-probatoria-trf-tranca-acao-penal-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-09-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por unanimidade, o juízo da 4ª Turma do Tribunal Regional Federal da 1ª Região decidiu trancar ação penal movida pelo Ministério Público Federal que acusava o ex-presidente Lula de atuar junto ao BNDES para favorecer a Odebrecht em empréstimos para obras em Angola."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-bndes-linha-credito-angola",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Linha de crédito do BNDES para Angola (delações da Odebrecht)",
+    "orgao": "PGR / STF / 10ª Vara Federal Criminal do DF",
+    "crimes_imputados": [
+      "corrupção passiva",
+      "lavagem de dinheiro"
+    ],
+    "resumo": "Em abril de 2018, a PGR denunciou Lula, Antonio Palocci, Paulo Bernardo, Gleisi Hoffmann e Marcelo Odebrecht com base em delações da Odebrecht. Segundo a denúncia, a empreiteira prometeu a Lula doação de US$ 40 milhões em troca do aumento de uma linha de crédito do BNDES para Angola em 2010. Lula tornou-se réu em junho de 2019. Em setembro de 2021, a 10ª Vara Federal do DF trancou a ação por falta de justa causa.",
+    "linha_do_tempo": [
+      {
+        "data": "2018-04-30",
+        "evento": "A PGR denuncia Lula, Palocci, Gleisi Hoffmann, Paulo Bernardo e Marcelo Odebrecht ao STF.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2019-06-05",
+        "evento": "O juiz Vallisney de Souza Oliveira (10ª Vara Federal do DF) recebe a denúncia; Lula, Palocci, Paulo Bernardo e Marcelo Odebrecht tornam-se réus.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2021-09-06",
+        "evento": "O juiz Frederico Botelho de Barros Viana tranca a ação penal: material da Lava Jato do Paraná não pode ser usado e a denúncia se apoiava em processo no qual Lula foi absolvido (notícia de 06/09/2021).",
+        "fonte_idx": 2
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Ação penal trancada pela 10ª Vara Federal Criminal do DF por falta de justa causa: provas derivadas de atos anulados e denúncia apoiada no caso \"quadrilhão\", em que Lula foi absolvido.",
+    "status_atualizado_em": "2021-09-06",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Antonio Palocci",
+      "Paulo Bernardo",
+      "Gleisi Hoffmann",
+      "Marcelo Odebrecht"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "A PGR afirmou que a Odebrecht prometeu a Lula doação de US$ 40 milhões em troca de decisões políticas [fonte 0]. A defesa afirmou que Lula \"jamais solicitou ou recebeu qualquer vantagem indevida\" e que a linha de crédito foi decidida por órgãos de governo [fonte 1].",
+    "fontes": [
+      {
+        "titulo": "PGR denuncia Lula, Palocci e Gleisi por propina da Odebrecht",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2018-04/pgr-denuncia-lula-palocci-e-gleisi-por-propina-da-odebrecht",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-04-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo a denúncia, a Odebrecht prometeu a Lula doação de US$ 40 milhões em troca de decisões políticas para beneficiar a empresa."
+      },
+      {
+        "titulo": "Lula, Palocci e Paulo Bernardo vão responder por suspeita de corrupção",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2019-06/lula-palocci-e-paulo-bernardo-vao-responder-por-suspeita-de-corrupcao",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-06-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ex-presidente Luiz Inácio Lula da Silva se tornou réu em mais uma ação penal por corrupção."
+      },
+      {
+        "titulo": "Justiça do DF tranca mais uma ação penal contra ex-presidente Lula",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2021-set-06/justica-df-tranca-acao-penal-ex-presidente-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-09-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "acolheu pedido da defesa do ex-presidente Luiz Inácio Lula da Silva e trancou uma ação penal que tratava de uma linha de crédito do BNDES obtida pela Odebrecht para exportação de bens e serviços para Angola."
+      },
+      {
+        "titulo": "Fatos Primeiro: livre para disputar a eleição, Lula não foi inocentado de todas as acusações",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/fatos-primeiro-livre-para-disputar-a-eleicao-lula-nao-foi-inocentado-de-todas-as-acusacoes/",
+        "tipo": "checagem",
+        "data_publicacao": "2022",
+        "data_acesso": "2026-10-07",
+        "trecho": "O juiz Frederico Botelho de Barros Viana, da 10ª Vara Federal Criminal do Distrito Federal, trancou uma ação penal na qual Lula era acusado de fazer lobby a favor da Odebrecht por meio do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) para investimentos em Angola."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-guine-equatorial-arg",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Guiné Equatorial e grupo ARG (doação ao Instituto Lula)",
+    "orgao": "MPF-SP (força-tarefa Lava Jato em São Paulo) / 2ª Vara Federal de São Paulo / TRF3",
+    "crimes_imputados": [
+      "lavagem de dinheiro",
+      "tráfico de influência em transação comercial internacional (prescrito para Lula)"
+    ],
+    "resumo": "O MPF em São Paulo acusou Lula de receber R$ 1 milhão, dissimulado como doação do grupo ARG ao Instituto Lula entre 2011 e 2012, em troca de influir junto ao presidente da Guiné Equatorial. O tráfico de influência já estava prescrito para Lula. Ele tornou-se réu por lavagem em 14 de dezembro de 2018. Em 9 de agosto de 2021, a 5ª Turma do TRF3 trancou a ação, porque as provas derivavam de buscas ordenadas por Sergio Moro.",
+    "linha_do_tempo": [
+      {
+        "data": "2018-11",
+        "evento": "A força-tarefa da Lava Jato em São Paulo oferece denúncia.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2018-12-14",
+        "evento": "A Justiça Federal recebe a denúncia; Lula torna-se réu por lavagem de dinheiro.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2021-08-09",
+        "evento": "A 5ª Turma do TRF3 tranca a ação: as provas vinham de e-mails apreendidos por ordem de Sergio Moro, declarado suspeito.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Ação penal trancada pelo TRF3 por invalidade das provas, derivadas de atos de Sergio Moro após a declaração de suspeição. Não houve julgamento de mérito.",
+    "status_atualizado_em": "2021-08-09",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 1000000,
+        "ano_referencia": 2018,
+        "descricao": "Valor que, segundo o MPF, Lula recebeu dissimulado como doação do grupo ARG ao Instituto Lula (set/2011 a jun/2012).",
+        "fonte_idx": 0
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Rodolfo Giannetti Geo (grupo ARG)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "O MPF afirmou que a doação foi pagamento por influência sobre o presidente da Guiné Equatorial [fonte 0]. A defesa afirmou que a doação foi lícita, dirigida ao Instituto Lula, e que a denúncia não aponta ato concreto de Lula [fonte 0].",
+    "fontes": [
+      {
+        "titulo": "Lula vira réu por lavagem de dinheiro em negócio na Guiné Equatorial",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/lula-vira-reu-por-lavagem-de-dinheiro-em-negocio-na-guine-equatorial/",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-12-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "A denúncia foi apresentada em novembro pela Força Tarefa da Operação Lava Jato em São Paulo e recebida pela Justiça Federal nesta 6ª feira (14.dez.2018)."
+      },
+      {
+        "titulo": "TRF-3 tranca ação contra Lula por suposta lavagem de dinheiro",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/trf-3-tranca-acao-contra-lula-por-suposta-lavagem-de-dinheiro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-08-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "De acordo com o MPF (Ministério Público Federal), o Instituto Lula teria recebido R$ 1 milhão para intermediar discussões entre o governo de Guiné Equatorial e o grupo brasileiro ARG."
+      },
+      {
+        "titulo": "Fatos Primeiro: livre para disputar a eleição, Lula não foi inocentado de todas as acusações",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/fatos-primeiro-livre-para-disputar-a-eleicao-lula-nao-foi-inocentado-de-todas-as-acusacoes/",
+        "tipo": "checagem",
+        "data_publicacao": "2022",
+        "data_acesso": "2026-10-07",
+        "trecho": "A 5ª Turma do Tribunal Regional Federal da 3ª Região (TRF-3) suspendeu , em julho de 2021, uma ação que investigava Lula por lavagem de dinheiro ."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-frei-chico-odebrecht",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "\"Mesadas\" da Odebrecht a Frei Chico",
+    "orgao": "MPF-SP (força-tarefa Lava Jato em São Paulo) / 7ª Vara Federal Criminal de São Paulo / TRF3",
+    "crimes_imputados": [
+      "corrupção passiva"
+    ],
+    "resumo": "O MPF em São Paulo acusou Lula e o irmão José Ferreira da Silva, o Frei Chico, de corrupção passiva: segundo a denúncia, Frei Chico recebeu da Odebrecht \"mesadas\" que somaram R$ 1,13 milhão entre 2003 e 2015, como parte de vantagens oferecidas a Lula. Em 16 de setembro de 2019, o juiz Ali Mazloum rejeitou a denúncia por inépcia e falta de justa causa. O TRF3 manteve a rejeição por unanimidade em 2020.",
+    "linha_do_tempo": [
+      {
+        "data": "2019-09",
+        "evento": "A força-tarefa da Lava Jato em São Paulo oferece denúncia.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2019-09-16",
+        "evento": "O juiz Ali Mazloum (7ª Vara Federal Criminal de São Paulo) rejeita a denúncia; aponta também que os crimes estariam prescritos para os denunciados com mais de 70 anos.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2020-05-18",
+        "evento": "O TRF3 mantém, por unanimidade, a rejeição da denúncia (notícia de 18/05/2020).",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Denúncia rejeitada por inépcia e falta de justa causa, decisão mantida pelo TRF3; o juiz também apontou prescrição para os maiores de 70 anos.",
+    "status_atualizado_em": "2020-05-18",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 1131333.12,
+        "ano_referencia": 2019,
+        "descricao": "Total que, segundo o MPF, Frei Chico (irmão de Lula) recebeu da Odebrecht em \"mesadas\" de 2003 a 2015, como parte de vantagens oferecidas a Lula.",
+        "fonte_idx": 0
+      }
+    ],
+    "envolvidos_relevantes": [
+      "José Ferreira da Silva (Frei Chico)",
+      "executivos da Odebrecht"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Justiça rejeita denúncia contra Lula e Frei Chico na Lava Jato",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/lava-jato/justica-rejeita-denuncia-contra-lula-e-frei-chico-na-lava-jato/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-09-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "O juiz Ali Mazloum, da 7ª Vara Federal Criminal de São Paulo, rejeitou nesta 2ª feira (16.set.2019) a denúncia oferecida pelo MPF (Ministério Público Federal) contra o ex-presidente Luiz Inácio Lula da Silva e seu irmão Frei Chico."
+      },
+      {
+        "titulo": "Por unanimidade, TRF-3 rejeita denúncia da Lava Jato contra Lula e Frei Chico",
+        "veiculo": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/por-unanimidade-trf-3-rejeita-denuncia-da-lava-jato-contra-lula-e-frei-chico/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-05-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Tribunal Regional Federal da 3ª Região (TRF-3) rejeitou denúncia da Lava Jato apresentada contra o ex-presidente Lula e seu irmão, Frei Chico, no caso das “mesadas” da Odebrecht."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-invasao-triplex-2018",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Ocupação do triplex do Guarujá pelo MTST (2018)",
+    "orgao": "MPF / 6ª Vara Federal de Santos",
+    "crimes_imputados": [
+      "art. 346 do Código Penal (tirar, suprimir ou danificar coisa própria em poder de terceiro por determinação judicial), em concurso de pessoas"
+    ],
+    "resumo": "O MPF acusou Lula, Guilherme Boulos e outras três pessoas pela ocupação do triplex do Guarujá pelo MTST em 16 de abril de 2018, com base em fala de Lula de 24 de janeiro de 2018. Em fevereiro de 2020, a juíza Lisa Taubemblatt, da 6ª Vara Federal de Santos, rejeitou a denúncia por não individualizar a conduta do acusado.",
+    "linha_do_tempo": [
+      {
+        "data": "2018-04-16",
+        "evento": "Integrantes do MTST ocupam o triplex do Guarujá.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2020-02-03",
+        "evento": "A 6ª Vara Federal de Santos rejeita a denúncia contra Lula (notícia de 03/02/2020).",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Denúncia rejeitada por não atender aos requisitos do art. 41 do CPP (conduta não individualizada).",
+    "status_atualizado_em": "2020-09-01",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Guilherme Boulos"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Juíza rejeita denúncia contra Lula em caso de invasão de tríplex",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2020-fev-03/juiza-rejeita-denuncia-lula-invasao-triplex2/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-02-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "A juíza Lisa Taubemblatt, da 6ª Vara Federal de Santos, rejeitou denúncia do Ministério Público Federal contra o ex-presidente Lula. O petista foi acusado de instigar a ocupação do tríplex do Guarujá."
+      },
+      {
+        "titulo": "Por insuficiência probatória, TRF-1 tranca ação penal contra Lula",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2020-set-01/insuficiencia-probatoria-trf-tranca-acao-penal-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-09-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Por unanimidade, o juízo da 4ª Turma do Tribunal Regional Federal da 1ª Região decidiu trancar ação penal movida pelo Ministério Público Federal que acusava o ex-presidente Lula de atuar junto ao BNDES para favorecer a Odebrecht em empréstimos para obras em Angola."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-palestras-inquerito",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Inquérito sobre palestras de Lula",
+    "orgao": "Justiça Federal do Paraná (Inquérito 5054533-93.2015.4.04.7000)",
+    "crimes_imputados": [],
+    "resumo": "Lula foi investigado na Justiça Federal do Paraná em inquérito sobre pagamentos por palestras. Segundo levantamento do Consultor Jurídico de junho de 2021, o inquérito foi arquivado por inexistência de ilicitude. Não foi localizada a decisão nem a data do arquivamento.",
+    "linha_do_tempo": [
+      {
+        "data": "2021-06-21",
+        "evento": "Levantamento do Consultor Jurídico lista o inquérito das palestras como arquivado (\"inexistência de ilicitude\").",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Inquérito arquivado por inexistência de ilicitude, segundo o Consultor Jurídico. Data da decisão não localizada.",
+    "status_atualizado_em": "2021-06-21",
+    "valores": [],
+    "envolvidos_relevantes": [],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Restam contra Lula três ações em tramitação na Justiça Federal",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2021-jun-21/restam-lula-tres-acoes-tramitacao-justica-federal/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-06-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Inquérito 5054533-93.2015.4.04.7000 – Palestras de Lula (inexistência de ilicitude)"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-inquerito-portugal-telecom",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "nome": "Inquérito sobre repasse da Portugal Telecom ao PT (depoimento de Marcos Valério)",
+    "orgao": "Procuradoria da República no DF / Polícia Federal / 10ª Vara Federal Criminal do DF",
+    "crimes_imputados": [],
+    "resumo": "Em 2013 foi aberto inquérito com base em depoimento de Marcos Valério, condenado no mensalão, segundo o qual R$ 7 milhões da Portugal Telecom teriam pago dívidas de campanha do PT, em negociação com Lula e Antonio Palocci. Em setembro de 2015 o MPF pediu o arquivamento por não conseguir comprovar os repasses. A 10ª Vara Federal discordou e, em 2017, o MPF desarquivou o inquérito. Não foi localizada decisão posterior.",
+    "linha_do_tempo": [
+      {
+        "data": "2013",
+        "evento": "Inquérito é aberto a partir de depoimento de Marcos Valério.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2014-12",
+        "evento": "Lula presta depoimento em Brasília e nega os repasses.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2015-09-03",
+        "evento": "A Procuradoria da República no DF pede o arquivamento: \"As investigações não conseguiram comprovar o desembolso de valores\".",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2016",
+        "evento": "A 10ª Vara Federal de Brasília discorda do arquivamento e pede nova análise do MPF.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2017-06-29",
+        "evento": "A Câmara de Combate à Corrupção do MPF decide desarquivar o inquérito.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "investigado",
+    "status_motivo": "Último status localizado: inquérito desarquivado em 2017. Não foi encontrada fonte sobre arquivamento, denúncia ou outra decisão posterior; requer revisão.",
+    "status_atualizado_em": "2017-08-10",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Antonio Palocci",
+      "Marcos Valério",
+      "Miguel Horta (Portugal Telecom)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "Marcos Valério afirmou que o repasse foi acertado no Palácio do Planalto na presença de Lula e Palocci [fonte 0]. Lula e Miguel Horta negaram os repasses em depoimento [fonte 0]. A Procuradoria afirmou em 2015 que as investigações não comprovaram os desembolsos [fonte 0].",
+    "fontes": [
+      {
+        "titulo": "MPF arquiva último inquérito sobre Lula no Mensalão",
+        "veiculo": "Jornal do Brasil",
+        "url": "https://www.jb.com.br/pais/noticias/2015/09/26/amp/mpf-arquiva-ultimo-inquerito-sobre-lula-no-mensalao.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2015-09-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Procuradoria da República no Distrito Federal pediu o arquivamento de um inquérito instaurado para investigar um suposto repasse de US$ 7 milhões da Portugal Telecom para o PT."
+      },
+      {
+        "titulo": "MPF desarquiva inquérito contra Lula ligado ao mensalão",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2017-08/mpf-desarquiva-inquerito-contra-lula-ligado-ao-mensalao",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-08-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Câmara de Combate à Corrupção do Ministério Público Federal (MPF) decidiu desarquivar inquérito contra o ex-presidente Luiz Inácio Lula da Silva, relacionado ao mensalão, que tem como base depoimento dado no final de 2012 pelo publicitário Marcos Valério."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-governo-mensalao-ap470",
+    "candidato": "lula",
+    "escopo": "governo",
+    "nome": "Mensalão (Ação Penal 470)",
+    "orgao": "PGR / STF",
+    "crimes_imputados": [
+      "corrupção ativa",
+      "formação de quadrilha (absolvição em embargos em 2014)"
+    ],
+    "resumo": "A Ação Penal 470 julgou no STF esquema de pagamentos a parlamentares no primeiro governo Lula (2003–2005). Foram condenados, entre outros, o ex-ministro da Casa Civil José Dirceu, o ex-presidente do PT José Genoino, o ex-tesoureiro Delúbio Soares e o publicitário Marcos Valério. Em 2014 o STF absolveu oito réus do crime de quadrilha. Lula não foi réu na ação; depois do julgamento, foi investigado em inquérito separado, com base em depoimento de Valério.",
+    "linha_do_tempo": [
+      {
+        "data": "2012-11-12",
+        "evento": "O Plenário do STF fixa as penas de José Dirceu: 7 anos e 11 meses por corrupção ativa e 2 anos e 11 meses por formação de quadrilha.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2012-09",
+        "evento": "O procurador-geral Roberto Gurgel diz que eventual pedido de investigação sobre Lula seria enviado à primeira instância, pois ele não tinha mais foro.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2014-02-27",
+        "evento": "Em embargos infringentes, a maioria do STF absolve oito réus do crime de quadrilha, entre eles Dirceu, Genoino, Delúbio e Marcos Valério.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2015-03-04",
+        "evento": "O STF extingue a pena de José Genoino com base no indulto natalino.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2015-09",
+        "evento": "O MPF pede o arquivamento da \"última investigação em curso\" sobre eventual envolvimento de Lula em crimes ligados ao mensalão (caso Portugal Telecom).",
+        "fonte_idx": 4
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Lula não foi denunciado na Ação Penal 470. A investigação posterior baseada em depoimento de Marcos Valério está registrada como caso pessoal separado.",
+    "status_atualizado_em": "2015-09-26",
+    "status_envolvidos": "José Dirceu: condenado_transito_em_julgado (7 anos e 11 meses por corrupção ativa; absolvido de quadrilha em 27/02/2014). José Genoino: condenado_transito_em_julgado (4 anos e 8 meses); pena extinta por indulto em 04/03/2015. Delúbio Soares: condenado_transito_em_julgado (6 anos e 8 meses). Marcos Valério: condenado_transito_em_julgado (40 anos, segundo a Agência Brasil em 2014).",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "José Dirceu",
+      "José Genoino",
+      "Delúbio Soares",
+      "Marcos Valério",
+      "Ramon Hollerbach",
+      "Cristiano Paz"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "AP 470: Plenário fixa penas de José Dirceu",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/ap-470-plenario-fixa-penas-de-jose-dirceu/",
+        "tipo": "primaria",
+        "data_publicacao": "2012-11-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "fixou, nesta segunda-feira (12), em 2 anos e 11 meses de reclusão, a pena imposta ao ex-ministro-chefe da Casa Civil José Dirceu pelo crime de formação de quadrilha"
+      },
+      {
+        "titulo": "Maioria do STF absolve condenados no mensalão do crime de quadrilha",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2014-02/maioria-do-stf-absolve-condenados-no-mensalao-de-quadrilha",
+        "tipo": "secundaria",
+        "data_publicacao": "2014-02-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ex-ministro da Casa Civil José Dirceu cumpre pena de sete anos e onze meses de prisão em regime semiaberto, o ex-deputado José Genoino cumpre quatro anos e oito meses e o ex-tesoureiro do PT Delúbio Soares, seis anos e oito meses."
+      },
+      {
+        "titulo": "Supremo extingue pena do ex-deputado José Genoino",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2015-03/supremo-extingue-pena-do-ex-deputado-jose-genoino",
+        "tipo": "secundaria",
+        "data_publicacao": "2015-03-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Condenado a quatro anos e oito meses de prisão no regime semiaberto na Ação Penal 470, o processo do mensalão, o ex-deputado José Genoino teve hoje (4) a pena extinta, em decisão unânime do Supremo Tribunal Federal (STF)."
+      },
+      {
+        "titulo": "Gurgel diz que encaminhará caso de Lula à primeira instância",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/vida-publica/gurgel-diz-que-encaminhara-caso-de-lula-a-primeira-instancia-3rm4r9vqnucb8z4gqe3d68nke/",
+        "tipo": "secundaria",
+        "data_publicacao": "2012-09-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "O procurador-geral da república, Roberto Gurgel , disse nesta terça-feira (18) que, se o Ministério Público Federal for acionado por partidos de oposição para investigar a suposta participação do ex-presidente Lula no mensalão, vai encaminhar o pedido para a primeira instância."
+      },
+      {
+        "titulo": "MPF arquiva último inquérito sobre Lula no Mensalão",
+        "veiculo": "Jornal do Brasil",
+        "url": "https://www.jb.com.br/pais/noticias/2015/09/26/amp/mpf-arquiva-ultimo-inquerito-sobre-lula-no-mensalao.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2015-09-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "Essa era a última investigação em curso sobre eventual envolvimento de Lula em crimes correlatos ao \"Mensalão\"."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-governo-petrolao-lava-jato",
+    "candidato": "lula",
+    "escopo": "governo",
+    "nome": "Petrolão / Operação Lava Jato (desvios na Petrobras)",
+    "orgao": "MPF / PF / 13ª Vara Federal de Curitiba / TRF4 / STJ / STF",
+    "crimes_imputados": [
+      "corrupção ativa",
+      "corrupção passiva",
+      "lavagem de dinheiro",
+      "organização criminosa",
+      "cartel"
+    ],
+    "resumo": "A Lava Jato investigou desvios em contratos da Petrobras com empreiteiras. Em 2015 a Petrobras reconheceu perda de R$ 6,2 bilhões, calculada como 3% de contratos com 27 empresas do cartel entre 2004 e 2012. Acordos de leniência no Paraná devolveram mais de R$ 6 bilhões até 2021. Desde 2021, o STF anulou condenações de José Dirceu, Antonio Palocci e João Vaccari Neto, entre outras.",
+    "linha_do_tempo": [
+      {
+        "data": "2015-04-22",
+        "evento": "A Petrobras divulga balanço de 2014 com perda de R$ 6,2 bilhões atribuída aos desvios investigados.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2021",
+        "evento": "O MPF informa que acordos de leniência da Lava Jato no Paraná devolveram R$ 6.067.115.175,27 aos cofres públicos, de cerca de R$ 12,5 bilhões garantidos em 17 acordos.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2023-09-06",
+        "evento": "O ministro Dias Toffoli (Rcl 43007) declara imprestáveis, com efeitos para todos, as provas dos sistemas da Odebrecht obtidas no acordo de leniência.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2023-12-19",
+        "evento": "O ministro Edson Fachin anula a condenação de 24 anos de João Vaccari Neto por incompetência da 13ª Vara de Curitiba e envia o caso à Justiça Eleitoral do DF.",
+        "fonte_idx": 4
+      },
+      {
+        "data": "2024-02-01",
+        "evento": "Toffoli suspende o pagamento de multas de R$ 8,5 bilhões do acordo de leniência da Odebrecht (Novonor) e autoriza sua reavaliação.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2024-10-28",
+        "evento": "O ministro Gilmar Mendes anula todos os processos em que José Dirceu foi condenado por Sergio Moro.",
+        "fonte_idx": 5
+      },
+      {
+        "data": "2024-12-17",
+        "evento": "A 5ª Turma do STJ declara prescritas as acusações e encerra dois processos da Lava Jato contra Dirceu.",
+        "fonte_idx": 6
+      },
+      {
+        "data": "2025-08-15",
+        "evento": "A 2ª Turma do STF mantém, por 3 a 2, a decisão de Toffoli que anulou os processos contra Antonio Palocci; a delação dele foi mantida.",
+        "fonte_idx": 7
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Registro de contexto do esquema e dos envolvidos. As ações em que Lula foi pessoalmente réu (triplex, sítio, Instituto Lula, doações e outras) estão em casos próprios.",
+    "status_atualizado_em": "2025-08-15",
+    "status_envolvidos": "José Dirceu: condenacao_anulada em 28/10/2024 (suspeição de Moro); processos encerrados por prescrição no STJ em 17/12/2024. Antonio Palocci: condenacao_anulada (decisão de Toffoli mantida pela 2ª Turma em 15/08/2025); acordo de delação mantido. João Vaccari Neto: condenacao_anulada em 19/12/2023 no processo de 24 anos (incompetência; remetido à Justiça Eleitoral do DF).",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 6200000000,
+        "ano_referencia": 2014,
+        "descricao": "Perda com desvios reconhecida pela Petrobras no balanço de 2014 (3% de contratos com 27 empresas do cartel entre 2004 e 2012, por metodologia baseada nas investigações do MPF). Valor total do esquema; não atribuído a nenhuma pessoa.",
+        "fonte_idx": 0
+      },
+      {
+        "tipo": "recuperado",
+        "brl_nominal": 6067115175.27,
+        "ano_referencia": 2021,
+        "descricao": "Montante efetivamente devolvido aos cofres públicos por acordos de leniência da Lava Jato no Paraná, segundo o MPF.",
+        "fonte_idx": 1
+      }
+    ],
+    "envolvidos_relevantes": [
+      "José Dirceu",
+      "Antonio Palocci",
+      "João Vaccari Neto",
+      "Marcelo Odebrecht",
+      "Paulo Roberto Costa",
+      "Renato Duque"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Petrobras perde R$ 6,2 bi com corrupção e prejuízo soma R$ 21,6 bi em 2014",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2015-04/petrobras-teve-prejuizo-de-r-216-bilhoes-no-ano-passado",
+        "tipo": "secundaria",
+        "data_publicacao": "2015-04-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Usando metodologia baseada no conteúdo da investigações do Ministério Público Federal, os valores referentes à Lava Jato referem-se a 3% do valor de contratos com 27 empresas membros do cartel entre 2004 e 2012."
+      },
+      {
+        "titulo": "Acordos de leniência celebrados pelo MPF no âmbito da Lava Jato já devolveram mais de R$ 6 bilhões para os cofres públicos",
+        "veiculo": "MPF",
+        "url": "https://combateacorrupcao.mpf.mp.br/feeder_novo/lava-jato/162a5909e38b736bd1447dbce405480e",
+        "tipo": "primaria",
+        "data_publicacao": "2021",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com esse valor, o montante efetivamente devolvido aos cofres públicos chega a R$ 6.067.115.175,27, sendo destinados a entidades lesadas, entre elas Petrobras, União e estado do Paraná."
+      },
+      {
+        "titulo": "STF anula todas as provas obtidas em sistemas da Odebrecht em todas as esferas e para todas as ações",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=513517&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2023-09-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), deferiu medida que torna nulas todas e quaisquer provas obtidas dos sistemas Drousys e My Web Day B utilizadas a partir do acordo de leniência celebrado pela Odebrecht, no âmbito da Operação Lava Jato."
+      },
+      {
+        "titulo": "STF suspende multas de R$ 8,5 bilhões da antiga Odebrecht e autoriza a reavaliação do acordo de leniência da Operação Lava-Jato",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=525940&ori=1",
+        "tipo": "primaria",
+        "data_publicacao": "2024-02-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "acolheu pedido da Companhia Novonor S.A (nova denominação do então Grupo Odebrecht) e suspendeu o pagamento de multas de R$ 8,5 bilhões impostas à empresa, referente ao acordo de leniência firmado com o Ministério Público Federal (MPF)"
+      },
+      {
+        "titulo": "Fachin anula condenação de ex-tesoureiro do PT na Lava Jato",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/lava-jato/fachin-anula-condenacao-de-ex-tesoureiro-do-pt-na-lava-jato/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-01-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ministro Edson Fachin, do STF (Supremo Tribunal Federal), decidiu anular o processo que condenou o ex-tesoureiro do PT João Vaccari Neto a 24 anos de prisão na operação Lava Jato. A decisão foi assinada pelo ministro em 19 de dezembro de 2023"
+      },
+      {
+        "titulo": "Gilmar Mendes anula condenações de Dirceu na Lava Jato",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2024-10/gilmar-mendes-anula-condenacoes-de-dirceu-na-lava-jato",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-10-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), acatou o pedido da defesa do ex-ministro José Dirceu e anulou, nesta segunda-feira (28), todos os processos nos quais o petista foi condenado pelo ex-juiz federal e atual senador Sergio Moro (União-PR)."
+      },
+      {
+        "titulo": "STJ encerra processos da Lava Jato contra ex-ministro José Dirceu",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2024-12/stj-encerra-processos-da-lava-jato-contra-ex-ministro-jose-dirceu",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-12-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na sessão de hoje, os ministros da Quinta Turma do tribunal entenderam que as acusações contra Dirceu prescreveram e os processos devem ser encerrados."
+      },
+      {
+        "titulo": "STF mantém decisão que anulou processo contra Palocci na Lava Jato",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-08/stf-mantem-decisao-que-anulou-processo-contra-palocci-na-lava-jato",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-08-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com a decisão, todos os procedimentos assinados por Moro contra Palocci foram anulados. Apesar da anulação, o acordo de delação assinado por Palocci ficou mantido."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-governo-inss-descontos-associativos",
+    "candidato": "lula",
+    "escopo": "governo",
+    "nome": "Descontos associativos não autorizados no INSS (Operação Sem Desconto)",
+    "orgao": "PF / CGU / Justiça Federal / STF",
+    "crimes_imputados": [
+      "corrupção ativa",
+      "corrupção passiva",
+      "violação de sigilo funcional",
+      "falsificação de documento",
+      "organização criminosa",
+      "lavagem de capitais"
+    ],
+    "resumo": "Em 23 de abril de 2025, PF e CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em aposentadorias e pensões. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024; nem todo o valor é necessariamente ilegal, segundo a CGU. Os descontos totais passaram de R$ 604 milhões em 2019 (governo Bolsonaro) para R$ 2,8 bilhões em 2024 (governo Lula). O presidente do INSS foi afastado e o ministro Carlos Lupi deixou o cargo.",
+    "linha_do_tempo": [
+      {
+        "data": "2023",
+        "evento": "A CGU inicia auditorias após identificar aumento de entidades e de valores descontados.",
+        "fonte_idx": 4
+      },
+      {
+        "data": "2025-04-23",
+        "evento": "PF e CGU deflagram a Operação Sem Desconto: 211 mandados de busca, sequestro de bens de mais de R$ 1 bilhão e seis prisões temporárias; seis servidores afastados.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2025-04-23",
+        "evento": "O governo suspende todos os acordos de cooperação do INSS com entidades associativas; o ministro da CGU apresenta os valores descontados por ano de 2016 a 2024.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2025-05-02",
+        "evento": "Carlos Lupi deixa o Ministério da Previdência; o presidente do INSS, Alessandro Stefanutto, já havia sido afastado.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2026-03-17",
+        "evento": "PF e CGU deflagram nova fase da operação.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2026-06-20",
+        "evento": "Termina o prazo geral para contestação e adesão ao ressarcimento; segundo o INSS, cerca de R$ 2,83 bilhões em devoluções tiveram saque confirmado.",
+        "fonte_idx": 4
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Lula não figura como investigado nas fontes consultadas. As irregularidades começaram em 2019 (governo Bolsonaro) e prosseguiram no governo Lula III, segundo a investigação citada pela Agência Brasil.",
+    "status_atualizado_em": "2026-09-18",
+    "status_envolvidos": "Entidades associativas, dirigentes e servidores do INSS: investigados (seis servidores afastados em 23/04/2025). Alessandro Stefanutto (ex-presidente do INSS): afastado do cargo em abril de 2025. Carlos Lupi: deixou o ministério em 02/05/2025 e declarou não ter sido citado nas investigações. Fábio Luís Lula da Silva: ver caso próprio (escopo família e entorno).",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 6300000000,
+        "ano_referencia": 2024,
+        "descricao": "Total descontado por entidades investigadas de aposentados e pensionistas entre 2019 e 2024, segundo PF e CGU; inclui descontos possivelmente autorizados.",
+        "fonte_idx": 0
+      },
+      {
+        "tipo": "bloqueado",
+        "brl_nominal": 1000000000,
+        "ano_referencia": 2025,
+        "descricao": "Ordens de sequestro de bens de \"mais de R$ 1 bilhão\" na deflagração da operação.",
+        "fonte_idx": 0
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Antônio Carlos Camilo Antunes (\"Careca do INSS\")",
+      "Alessandro Stefanutto",
+      "Carlos Lupi"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Operação da PF investiga descontos irregulares em benefícios do INSS",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/operacao-da-pf-investiga-descontos-irregulares-em-beneficios-do-inss",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Até o momento, as entidades cobraram de aposentados e pensionistas o valor estimado de R$ 6,3 bilhões, no período entre 2019 e 2024”, destacou a corporação."
+      },
+      {
+        "titulo": "Desconto ilegal terá que ser restituído a aposentados, dizem ministros",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/desconto-ilegal-tera-que-ser-restituido-aposentados-dizem-ministros",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "em 2019, R$ 604 milhões. Em 2020, em meio à pandemia da covid-19, o valor caiu para R$ 510 milhões. Em 2021 foram descontados R$ 536 milhões. Em 2022, R$ 706 milhões. Em 2023, R$ 1,2 bilhão. E, no ano passado, R$ 2,8 bilhões”, detalhou Carvalho ."
+      },
+      {
+        "titulo": "Após fraude no INSS, Lupi pede demissão do Ministério da Previdência",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2025-05/apos-fraude-no-inss-lupi-pede-demissao-do-ministerio-da-previdencia",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-05-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "A investigação aponta que as irregularidades começaram em 2019, durante a gestão de Jair Bolsonaro, e prosseguiram nos últimos anos."
+      },
+      {
+        "titulo": "PF e CGU deflagram nova fase da Operação Sem Desconto",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-03/pf-e-cgu-deflagram-nova-fase-da-operacao-sem-desconto",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "A estimativa é que entidades investigadas tenham descontado de aposentados e pensionistas cerca de R$ 6,3 bilhões entre 2019 e 2024."
+      },
+      {
+        "titulo": "Entenda a Operação Sem Desconto e quem são os alvos da PF",
+        "veiculo": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/aqui/2026/09/18/entenda-a-operacao-sem-desconto-e-quem-sao-os-alvos-da-pf/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "enquanto mais de 4,1 milhões de devoluções, equivalentes a aproximadamente R$ 2,83 bilhões, tiveram confirmação de saque."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-familia-lulinha-inqueritos-2026",
+    "candidato": "lula",
+    "escopo": "familia_entorno",
+    "nome": "Inquéritos sobre Fábio Luís Lula da Silva (Lulinha) – 2026",
+    "orgao": "PF / STF (relatores André Mendonça e Flávio Dino) / PGR",
+    "crimes_imputados": [
+      "tráfico de influência",
+      "corrupção (suspeitas em apuração)"
+    ],
+    "resumo": "Fábio Luís Lula da Silva, filho mais velho de Lula, é investigado pela PF em três inquéritos no STF, abertos entre 30 de julho e 4 de agosto de 2026, por suspeita de tráfico de influência em favor de empresas junto ao Ministério da Saúde e à Dataprev. As apurações derivam da Operação Sem Desconto e de sua relação com o lobista Antônio Carlos Camilo Antunes. A PGR pediu o envio dos casos à 1ª instância. A defesa nega irregularidades.",
+    "linha_do_tempo": [
+      {
+        "data": "2026-01",
+        "evento": "O ministro André Mendonça autoriza a quebra de sigilo de Lulinha no inquérito do INSS.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-07-30",
+        "evento": "Mendonça autoriza o 1º inquérito (Ministério da Saúde e cannabis medicinal).",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-07-31",
+        "evento": "Mendonça autoriza o 2º inquérito (contratos com a Dataprev).",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-08-04",
+        "evento": "O ministro Flávio Dino autoriza o 3º inquérito, que inclui o ex-chefe de gabinete de Lula Marco Aurélio Santana Ribeiro.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-08-21",
+        "evento": "A PGR pede que os inquéritos sejam enviados à 1ª instância; afirma não ver materialidade em uma das apurações.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "O presidente Lula não é investigado nesses inquéritos; os investigados são o filho e pessoas próximas.",
+    "status_atualizado_em": "2026-08-21",
+    "status_envolvidos": "Fábio Luís Lula da Silva: investigado (três inquéritos no STF, 2026). Marco Aurélio Santana Ribeiro (ex-chefe de gabinete de Lula, deixou o cargo em 21/07/2026): alvo do 3º inquérito. Relatório da CPMI do INSS que pedia o indiciamento de Lulinha foi rejeitado pela comissão em 2026.",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Fábio Luís Lula da Silva",
+      "Roberta Luchsinger",
+      "Antônio Carlos Camilo Antunes (\"Careca do INSS\")",
+      "Marco Aurélio Santana Ribeiro"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "A PF apura se Lulinha atuou em favor de empresas do \"Careca do INSS\" e de outras junto ao governo [fonte 0]. A defesa afirma que ele conheceu Antunes em 2024 e nega ter conhecimento do esquema do INSS [fonte 0]. A PGR afirmou não haver materialidade em um dos casos, pois não houve contratos [fonte 1].",
+    "fontes": [
+      {
+        "titulo": "Entenda os três inquéritos em que Lulinha é investigado",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/entenda-os-tres-inqueritos-em-que-lulinha-e-investigado/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "A PF (Polícia Federal) investiga Fábio Luís Lula da Silva, o Lulinha , filho mais velho do presidente Luiz Inácio Lula da Silva (PT), em três inquéritos. As apurações miram o suposto tráfico de influência e corrupção em prol de empresas junto ao governo federal."
+      },
+      {
+        "titulo": "PGR e STF divergem sobre destino das investigações contra Lulinha",
+        "veiculo": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/politica/2026/08/7484225-pgr-e-stf-divergem-sobre-destino-das-investigacoes-contra-lulinha.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "A PGR pediu ao ministro André Mendonça, do STF, que inquéritos envolvendo Lulinha sejam encaminhados à primeira instância da Justiça."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-governo-juscelino-filho",
+    "candidato": "lula",
+    "escopo": "governo",
+    "nome": "Denúncia contra o ex-ministro Juscelino Filho (emendas da Codevasf)",
+    "orgao": "PF / PGR / STF (relator Flávio Dino)",
+    "crimes_imputados": [
+      "corrupção passiva",
+      "lavagem de dinheiro",
+      "organização criminosa"
+    ],
+    "resumo": "Em 8 de abril de 2025, a PGR denunciou ao STF o então ministro das Comunicações do governo Lula, Juscelino Filho (União Brasil), por suposto desvio de emendas parlamentares destinadas, quando ele era deputado federal, a obras de pavimentação em Vitorino Freire (MA), via Codevasf. Ele já havia sido indiciado pela PF em 2024 e deixou o ministério após a denúncia. A defesa afirma confiar na rejeição da denúncia.",
+    "linha_do_tempo": [
+      {
+        "data": "2024",
+        "evento": "A Polícia Federal indicia Juscelino Filho.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2025-04-08",
+        "evento": "A PGR apresenta denúncia ao STF; Juscelino Filho pede demissão do Ministério das Comunicações.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2025-04",
+        "evento": "Segundo a CNN, a denúncia deveria ser julgada pelo STF até junho de 2025.",
+        "fonte_idx": 2
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Lula não é parte. Os fatos imputados são anteriores à nomeação de Juscelino Filho como ministro, do período em que era deputado federal.",
+    "status_atualizado_em": "2025-04-08",
+    "status_envolvidos": "Juscelino Filho: denunciado em 08/04/2025 (fatos do mandato de deputado). Não foi localizada nesta pesquisa decisão do STF sobre o recebimento da denúncia.",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Juscelino Filho",
+      "Luanna Rezende (prefeita de Vitorino Freire à época)"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Saiba os crimes pelos quais Juscelino Filho é denunciado",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/saiba-os-crimes-pelos-quais-juscelino-filho-e-denunciado/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Juscelino já havia sido indiciado pela Polícia Federal no ano passado. A denúncia foi apresentada ao Supremo Tribunal Federal (STF) e alocada sob relatoria do ministro Flávio Dino ."
+      },
+      {
+        "titulo": "PGR denuncia Juscelino Filho; defesa acredita em rejeição pelo STF",
+        "veiculo": "Teletime",
+        "url": "https://teletime.com.br/08/04/2025/pgr-denuncia-juscelino-filho-defesa-acredita-em-rejeicao-pelo-stf/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "a PGR apresentou a denúncia por fatos que aconteceram antes da nomeação de Juscelino Filho ao posto de ministro das Comunicações, ou quando ele ainda era deputado federal"
+      },
+      {
+        "titulo": "Denúncia contra Juscelino Filho deve ser julgada pelo STF até junho",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/blogs/luisa-martins/politica/denuncia-contra-juscelino-filho-deve-ser-julgada-pelo-stf-ate-junho/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo as investigações, Juscelino, quando era deputado federal, teria destinado emendas ao município de Vitorino Freire (MA), cuja prefeita, à época, era sua irmã."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  }
+]

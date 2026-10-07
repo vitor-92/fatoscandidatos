@@ -197,7 +197,7 @@
         "veiculo": "Câmara dos Deputados",
         "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PLP&numero=12&ano=2024",
         "tipo": "primaria",
-        "tipo_evidencia": "ato_de_governo",
+        "tipo_evidencia": "proposicao",
         "data_publicacao": "2024-03-05",
         "data_acesso": "2026-10-07",
         "trecho": "Dispõe sobre a relação de trabalho intermediado por empresas operadoras de aplicativos de transporte remunerado privado individual de passageiros em veículos automotores de quatro rodas e estabelece mecanismos de inclusão previdenciária"
@@ -227,7 +227,7 @@
     "tema_id": "seguranca-armas",
     "tema": "Segurança pública e armas",
     "candidato": "lula",
-    "posicao_resumo": "Editou em 2023 o Decreto 11.615, com novas regras para aquisição, posse e porte de armas, após revogar decretos do governo anterior. O plano propõe manter o controle de armas, criar o Ministério da Segurança Pública após a PEC da Segurança e fortalecer o combate ao crime organizado.",
+    "posicao_resumo": "Editou em 2023 o Decreto 11.615, com regras mais restritivas para armas, e enviou ao Congresso em 2025 a PEC 18/2025 sobre competências na segurança pública. O plano propõe manter o controle de armas, criar o Ministério da Segurança Pública e fortalecer o combate ao crime organizado.",
     "evidencias": [
       {
         "titulo": "Decreto nº 11.615, de 21 de julho de 2023 (armas de fogo)",
@@ -256,6 +256,26 @@
         "tipo_evidencia": "plano_de_governo",
         "data_acesso": "2026-10-07",
         "trecho": "Uma vez aprovada a PEC da Segurança Pública proposta pelo Executivo, criaremos o Ministério da Segurança Pública"
+      },
+      {
+        "titulo": "PEC 18/2025 (segurança pública) — dados da proposição na Câmara dos Deputados",
+        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PEC&numero=18&ano=2025",
+        "tipo": "primaria",
+        "data_publicacao": "2025-04-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"ementa\":\"Altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública.\",\"dataApresentacao\":\"2025-04-24T08:51\"",
+        "tipo_evidencia": "proposicao"
+      },
+      {
+        "titulo": "PEC 18/2025 — autores (Câmara dos Deputados, Dados Abertos)",
+        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500080/autores",
+        "tipo": "primaria",
+        "data_publicacao": "2025-04-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"nome\":\"Poder Executivo\",\"codTipo\":30000,\"tipo\":\"Órgão do Poder Executivo\"",
+        "tipo_evidencia": "proposicao"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -468,7 +488,7 @@
     "tema_id": "politica-externa",
     "tema": "Política externa (EUA, China, Venezuela, Israel e Oriente Médio, Mercosul)",
     "candidato": "lula",
-    "posicao_resumo": "Sancionou em 2025 a Lei da Reciprocidade e editou a MP do Plano Brasil Soberano em resposta a tarifas dos EUA. O plano propõe aprofundar o Mercosul, manter política \"universalista\", aproximação com BRICS e Sul Global e reforma do Conselho de Segurança da ONU.",
+    "posicao_resumo": "Sancionou a Lei da Reciprocidade e editou a MP Brasil Soberano contra tarifas dos EUA (2025). Condenou o ataque dos EUA à Venezuela (2026) e chamou de genocídio a ação de Israel em Gaza (2025). O plano propõe aprofundar o Mercosul e aproximação com o BRICS.",
     "evidencias": [
       {
         "titulo": "Lei nº 15.122, de 11 de abril de 2025 (Lei da Reciprocidade)",
@@ -507,6 +527,56 @@
         "tipo_evidencia": "plano_de_governo",
         "data_acesso": "2026-10-07",
         "trecho": "Aprofundaremos a aproximação geopolítica com o BRICS e com o Sul Global, bem como com o G20"
+      },
+      {
+        "titulo": "Lula diz que ataque dos EUA à Venezuela é inaceitável e fala em 'precedente perigoso'",
+        "veiculo": "g1",
+        "url": "https://g1.globo.com/politica/noticia/2026/01/03/lula-condena-ataque-a-venezuela-inaceitavel.ghtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Os bombardeios em território venezuelano e a captura do seu presidente ultrapassam uma linha inaceitável. Esses atos representam uma afronta gravíssima à soberania da Venezuela e mais um precedente extremamente perigoso para toda a comunidade internacional.\"",
+        "tipo_evidencia": "declaracao"
+      },
+      {
+        "titulo": "Lula acusa Israel de 'vitimismo' e volta a chamar guerra em Gaza de 'genocídio'",
+        "veiculo": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/c4g2xk2lzm1o",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-06-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula disse que não se trata de uma \"guerra normal\", mas de \"um exército matando mulheres e crianças\". \"E vem dizer que é antissemitismo? Precisa parar com esse vitimismo.",
+        "tipo_evidencia": "declaracao"
+      },
+      {
+        "titulo": "Brazil joins South Africa’s ‘genocide’ case against Israel at ICJ",
+        "veiculo": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2025/9/20/brazil-joins-south-africas-genocide-case-against-israel-at-icj",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-09-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Brazil has formally joined the case launched by South Africa at the International Court of Justice (ICJ) that alleges Israel is committing “genocide” in the Gaza Strip.",
+        "tipo_evidencia": "ato_de_governo"
+      },
+      {
+        "titulo": "‘Don’t meddle’: Lula calls on Trump to stay out of Brazil’s elections",
+        "veiculo": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/17/dont-meddle-lula-calls-on-trump-to-stay-out-of-brazils-elections",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Now, don’t meddle in the Brazilian elections, because the Brazilian elections are a Brazilian problem, just as American elections are their business, not mine,” Lula continued. “All I want is the same respect for Brazil that I have for the United States. That’s it.”",
+        "tipo_evidencia": "declaracao"
+      },
+      {
+        "titulo": "Lula fala em autonomia e diz que ‘ninguém vai proibir que o Brasil aprimore suas relações’ com China",
+        "veiculo": "Estadão",
+        "url": "https://www.estadao.com.br/politica/lula-fala-em-autonomia-e-diz-que-ninguem-vai-proibir-que-o-brasil-aprimore-suas-relacoes-com-china/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-04-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente Luiz Inácio Lula da Silva afirmou, nesta sexta-feira, 14, em reunião fechada com o presidente da China, Xi Jinping, que “ninguém vai proibir que o Brasil aprimore suas relações” com o país asiático.",
+        "tipo_evidencia": "declaracao"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -543,14 +613,14 @@
     "tema_id": "anistia-8-de-janeiro",
     "tema": "Anistia a condenados pelo 8 de janeiro",
     "candidato": "lula",
-    "posicao_resumo": "Vetou integralmente, em 8 de janeiro de 2026, o PL da Dosimetria, que reduzia penas de condenados pelo 8 de janeiro. O plano descreve o 8 de janeiro como \"tentativa golpista\" e não traz proposta sobre anistia.",
+    "posicao_resumo": "Vetou integralmente, em 8 de janeiro de 2026, o PL da Dosimetria, que reduzia penas de condenados pelo 8 de janeiro; o Congresso derrubou o veto e a lei foi promulgada em maio de 2026. O plano descreve o 8 de janeiro como \"tentativa golpista\" e não trata de anistia.",
     "evidencias": [
       {
         "titulo": "Lula veta PL da Dosimetria de forma integral",
         "veiculo": "CNN Brasil",
         "url": "https://www.cnnbrasil.com.br/politica/lula-veta-pl-da-dosimetria/",
         "tipo": "secundaria",
-        "tipo_evidencia": "declaracao",
+        "tipo_evidencia": "ato_de_governo",
         "data_publicacao": "2026-01-08",
         "data_acesso": "2026-10-07",
         "trecho": "O presidente Luiz Inácio Lula da Silva (PT) vetou na manhã desta quinta-feira (8) o texto do PL (projeto de lei) da Dosimetria, que promovia a redução de penas dos condenados por participarem dos atos criminosos do 8 de Janeiro."
@@ -563,6 +633,26 @@
         "tipo_evidencia": "plano_de_governo",
         "data_acesso": "2026-10-07",
         "trecho": "O governo Lula III começou com a tentativa golpista de 8 de janeiro de 2023, mobilizações violentas contra a democracia e um Estado profundamente desmontado e fiscalmente desequilibrado."
+      },
+      {
+        "titulo": "Em evento sobre o 8 de Janeiro, Lula veta integralmente PL que reduz penas de Bolsonaro e condenados por atos golpistas",
+        "veiculo": "g1",
+        "url": "https://g1.globo.com/politica/noticia/2026/01/08/lula-veta-pl-que-reduz-penas-de-condenados-por-atos-golpistas-durante-evento-em-alusao-ao-8-de-janeiro.ghtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula vetou integralmente, nesta quinta-feira (8), o projeto de lei que reduz as penas do ex-presidente Jair Bolsonaro e de outros condenados por atos golpistas, inclusive pelos episódios de vandalismo de 8 de janeiro de 2023.",
+        "tipo_evidencia": "ato_de_governo"
+      },
+      {
+        "titulo": "Prazo de Lula acaba e Congresso promulga nova lei sobre dosimetria de penas",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/prazo-vence-hoje-e-alcolumbre-deve-promulgar-dosimetria/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "A nova legislação foi assinada depois de o Congresso derrubar, na semana passada, o veto presidencial ao projeto.",
+        "tipo_evidencia": "ato_de_governo"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -571,7 +661,7 @@
     "tema_id": "reforma-politica-voto",
     "tema": "Reforma política e voto",
     "candidato": "lula",
-    "posicao_resumo": "O plano defende reforma política e eleitoral para aproximar a representação da composição da sociedade e propõe debater com a sociedade o sistema de emendas parlamentares. Não foram encontrados atos de governo ou declarações recentes específicas nesta coleta.",
+    "posicao_resumo": "Sancionou em 2009 a Lei 12.034 (minirreforma eleitoral), que previa voto impresso a partir de 2014, dispositivo questionado no STF (ADI 4543). O plano de 2026 defende reforma política e eleitoral e propõe debater com a sociedade o sistema de emendas parlamentares.",
     "evidencias": [
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 15",
@@ -590,6 +680,16 @@
         "tipo_evidencia": "plano_de_governo",
         "data_acesso": "2026-10-07",
         "trecho": "É preciso que o tema das emendas parlamentares seja debatido com a sociedade."
+      },
+      {
+        "titulo": "Lei nº 12.034, de 29 de setembro de 2009",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12034.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2009-09-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 5 o Fica criado, a partir das eleições de 2014, inclusive, o voto impresso conferido pelo eleitor, garantido o total sigilo do voto e observadas as seguintes regras: (Vide ADIN 4543)",
+        "tipo_evidencia": "ato_de_governo"
       }
     ],
     "verificado_em": "2026-10-07"

@@ -384,7 +384,7 @@
     "categoria": "carreira",
     "tema": "instituicoes",
     "titulo": "Perdeu a eleição presidencial de 1989 para Collor no 2º turno",
-    "resumo": "Na primeira eleição direta para presidente após 29 anos, Lula (PT) chegou ao 2º turno e foi derrotado por Fernando Collor de Mello (PRN), que obteve 53,03% dos votos válidos, segundo o Poder360.",
+    "resumo": "Na primeira eleição direta para presidente após 29 anos, Lula (PT) chegou ao 2º turno, em 17 de dezembro de 1989, e foi derrotado por Fernando Collor (PRN). Somados os votos por UF do arquivo oficial do TSE, Lula teve 31.075.803 votos (46,97% dos válidos) e Collor, 35.090.206 (53,03%).",
     "data_inicio": "1989-12-17",
     "contestado": false,
     "fontes": [
@@ -412,9 +412,18 @@
         "tipo": "secundaria",
         "data_acesso": "2026-10-07",
         "trecho": "Perdeu para Fernando Collor no segundo turno em 1989, e para Fernando Henrique Cardoso (PSDB) em 1994 e 1998, ambas as vezes no primeiro turno."
+      },
+      {
+        "titulo": "Votação nominal por UF — Eleições 1989 (arquivo votacao_candidato_uf_1989)",
+        "veiculo": "TSE — Portal de Dados Abertos",
+        "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_uf/votacao_candidato_uf_1989.zip",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"1989\";\"2\";\"ELEIÇÕES 1989\";\"SP\";\"BR\";\"1\";\"13\";\"-3\";\"LUIZ INACIO LULA DA SILVA\";\"LULA\";\"PRESIDENTE\""
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "detalhes": "O total de Lula e o percentual foram calculados pela soma das 28 linhas por UF (inclui exterior, \"ZZ\") do 2º turno no arquivo `VOTACAO_CANDIDATO_UF_1989.txt` do TSE. O percentual de Collor (53,03%) coincide com o informado pelo Poder360."
   },
   {
     "id": "lula-eleicao-1994-derrota",
@@ -695,10 +704,28 @@
     "categoria": "eleicao_2026",
     "tema": "instituicoes",
     "titulo": "Ficou em 2º lugar no 1º turno de 2026, com 45,16%",
-    "resumo": "No 1º turno de 4 de outubro de 2026, Lula obteve 45,16% dos votos válidos (53.870.724 votos com 99,99% das urnas totalizadas) e ficou em segundo lugar, atrás de Flávio Bolsonaro (PL), com 47,03%, segundo dados do TSE divulgados pela Agência Brasil. O 2º turno foi marcado para 25 de outubro.",
+    "resumo": "No 1º turno de 4 de outubro de 2026, Lula obteve 53.879.538 votos (45,16% dos válidos), com 100% das seções totalizadas, segundo o arquivo oficial de resultados do TSE, e ficou em segundo lugar, atrás de Flávio Bolsonaro (PL), com 47,03%. A Agência Brasil havia divulgado 53.870.724 votos com 99,99% das urnas. O 2º turno é em 25 de outubro.",
     "data_inicio": "2026-10-04",
     "contestado": false,
     "fontes": [
+      {
+        "titulo": "Resultado oficial do 1º turno — Presidente (arquivo de divulgação br-c0001-e006257-u.json, eleição 6257)",
+        "veiculo": "TSE",
+        "url": "https://resultados.tse.jus.br/oficial/ele2026/6257/dados/br/br-c0001-e006257-u.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"nm\" : \"LUIZ INÁCIO LULA DA SILVA\", \"nmu\" : \"LULA\", \"dt\" : \"06/10/1945\", \"dvt\" : \"Válido\", \"seq\" : \"2\", \"e\" : \"s\", \"st\" : \"2º turno\", \"vap\" : \"53879538\", \"pvap\" : \"45,16\""
+      },
+      {
+        "titulo": "Resultado oficial do 1º turno — seções totalizadas",
+        "veiculo": "TSE",
+        "url": "https://resultados.tse.jus.br/oficial/ele2026/6257/dados/br/br-c0001-e006257-u.json",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"ts\" : \"499248\", \"st\" : \"499248\", \"pst\" : \"100,00\""
+      },
       {
         "titulo": "Flávio e Lula vão disputar 2º turno para presidente da República",
         "veiculo": "Agência Brasil",
@@ -715,7 +742,7 @@
         "tipo": "secundaria",
         "data_publicacao": "2026-10-05",
         "data_acesso": "2026-10-07",
-        "trecho": "Flávio Bolsonaro (PL) terminou na primeira posição, com 47,03% dos votos válidos, seguido pelo presidente Lula (PT), com 45,16%. Os dois disputarão o segundo turno em 25 de outubro."
+        "trecho": "Flávio Bolsonaro (PL) – 47,03% (56.104.503 votos) Lula (PT) – 45,16% (53.879.538 votos)"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -791,7 +818,7 @@
     "categoria": "realizacao",
     "tema": "educacao",
     "titulo": "Lei 11.096/2005 instituiu o ProUni",
-    "resumo": "Em 13 de janeiro de 2005, Lula sancionou a Lei 11.096, conversão da MP 213/2004, que instituiu o Programa Universidade para Todos (ProUni), de bolsas integrais e parciais em instituições privadas de ensino superior, em troca de isenções tributárias.",
+    "resumo": "Em 13 de janeiro de 2005, Lula sancionou a Lei 11.096, que instituiu o ProUni, de bolsas integrais e parciais em instituições privadas de ensino superior em troca de isenções tributárias. Segundo dados do MEC citados pela ABMES em 2014, o programa beneficiou 1,49 milhão de alunos em dez anos (2005–2014, governos Lula e Dilma).",
     "data_inicio": "2005-01-13",
     "contestado": false,
     "fontes": [
@@ -803,6 +830,15 @@
         "data_publicacao": "2005-01-13",
         "data_acesso": "2026-10-07",
         "trecho": "Art. 1º Fica instituído, sob a gestão do Ministério da Educação, o Programa Universidade para Todos - PROUNI, destinado à concessão de bolsas de estudo integrais e bolsas de estudo parciais de 50% (cinqüenta por cento) ou de 25% (vinte e cinco por cento)"
+      },
+      {
+        "titulo": "Em seminário da ABMES, especialistas debatem os 10 anos do ProUni e as perspectivas para os próximos anos",
+        "veiculo": "ABMES",
+        "url": "https://abmes.org.br/noticias/detalhe/1169/em-seminario-da-abmes-especialistas-debatem-os-10-anos-do-prouni-e-as-perspectivas-para-os-proximos-anos",
+        "tipo": "secundaria",
+        "data_publicacao": "2014-11-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "De acordo com dados do Ministério da Educação (MEC), ao longo de uma década, o ProUni já beneficiou 1,49 milhão de alunos brasileiros em cursos de graduação e sequenciais de formação específica."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -877,7 +913,7 @@
     "categoria": "realizacao",
     "tema": "infraestrutura",
     "titulo": "Decreto 4.873/2003 instituiu o programa Luz para Todos",
-    "resumo": "Em 11 de novembro de 2003, Lula assinou o Decreto 4.873, que instituiu o Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica (Luz para Todos), com meta original de levar energia elétrica à população rural sem acesso até 2008, prazo depois estendido para 2010.",
+    "resumo": "Em 11 de novembro de 2003, Lula assinou o Decreto 4.873, que instituiu o programa Luz para Todos, com meta original de levar energia elétrica à população rural sem acesso até 2008, prazo depois estendido para 2010. Segundo o MME, com base no Censo 2000, havia dois milhões de domicílios rurais (cerca de dez milhões de pessoas) sem energia.",
     "data_inicio": "2003-11-11",
     "contestado": false,
     "fontes": [
@@ -889,6 +925,14 @@
         "data_publicacao": "2003-11-11",
         "data_acesso": "2026-10-07",
         "trecho": "Art. 1º Fica instituído o Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica - \"LUZ PARA TODOS\", destinado a propiciar, até o ano de 2008, o atendimento em energia elétrica à parcela da população do meio rural brasileiro que ainda não possui acesso a esse serviço público."
+      },
+      {
+        "titulo": "Sobre o Programa — Programa Luz para Todos",
+        "veiculo": "Ministério de Minas e Energia",
+        "url": "https://www.gov.br/mme/pt-br/destaques/Programa%20Luz%20para%20Todos/sobre-o-programa",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "no ano 2000 existiam dois milhões de domicílios rurais não atendidos pela prestação dos serviços de energia elétrica. Portanto, aproximadamente dez milhões de brasileiros viviam, no meio rural, sem acesso a esse serviço público"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -900,7 +944,7 @@
     "categoria": "realizacao",
     "tema": "infraestrutura",
     "titulo": "Decreto 6.025/2007 instituiu o Programa de Aceleração do Crescimento",
-    "resumo": "Em 22 de janeiro de 2007, no início do segundo mandato, Lula assinou o Decreto 6.025, que instituiu o Programa de Aceleração do Crescimento (PAC), com medidas de estímulo ao investimento privado e ampliação do investimento público em infraestrutura.",
+    "resumo": "Em 22 de janeiro de 2007, Lula assinou o Decreto 6.025, que instituiu o PAC, com estímulo ao investimento privado e ampliação do investimento público em infraestrutura. Segundo a coordenadora do programa, Miriam Belchior (dez/2010), 82% das ações previstas para terminar em 2010 foram concluídas (R$ 444 bilhões); 18% (R$ 97,8 bilhões) ficaram para os anos seguintes.",
     "data_inicio": "2007-01-22",
     "contestado": false,
     "fontes": [
@@ -912,6 +956,15 @@
         "data_publicacao": "2007-01-22",
         "data_acesso": "2026-10-07",
         "trecho": "Art. 1º Fica instituído o Programa de Aceleração do Crescimento - PAC, constituído de medidas de estímulo ao investimento privado, ampliação dos investimentos públicos em infra-estrutura e voltadas à melhoria da qualidade do gasto público"
+      },
+      {
+        "titulo": "Governo admite atraso em obras do programa",
+        "veiculo": "Diário Online (DOL)",
+        "url": "https://dol.com.br/noticias/brasil/noticia-124097-governo-admite-atraso-em-obras-do-programa.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2010-12-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "De acordo com ela, 18% dos projetos previstos para serem entregues em 2010 ficarão para os próximos anos, o que representa um total de R$ 97,8 bilhões - os 82% finalizados somaram R$ 444 bilhões."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -923,7 +976,7 @@
     "categoria": "realizacao",
     "tema": "infraestrutura",
     "titulo": "Lei 11.977/2009 criou o programa Minha Casa, Minha Vida",
-    "resumo": "Em 7 de julho de 2009, Lula sancionou a Lei 11.977, conversão da MP 459/2009, que criou o Programa Minha Casa, Minha Vida (PMCMV), com subsídios para produção e aquisição de moradias por famílias de baixa renda, nas modalidades urbana e rural.",
+    "resumo": "Em 7 de julho de 2009, Lula sancionou a Lei 11.977, conversão da MP 459/2009, que criou o Minha Casa, Minha Vida, com subsídios para moradias de famílias de baixa renda. Segundo a Caixa (Agência Estado, fev/2011), o programa contratou 1 milhão de unidades de 2009 até o início de 2011, com R$ 51,31 bilhões em operações.",
     "data_inicio": "2009-07-07",
     "contestado": false,
     "fontes": [
@@ -935,6 +988,15 @@
         "data_publicacao": "2009-07-07",
         "data_acesso": "2026-10-07",
         "trecho": "LEI Nº 11.977, DE 7 DE JULHO DE 2009 Texto compilado Conversão da Medida Provisória nº 459, de 2009 Mensagem de veto (Regulamento) Dispõe sobre o Programa Minha Casa, Minha Vida"
+      },
+      {
+        "titulo": "Caixa financia 1 milhão de unidades no \"Minha Casa\"",
+        "veiculo": "Gazeta do Povo (Agência Estado)",
+        "url": "https://www.gazetadopovo.com.br/economia/caixa-financia-1-milhao-de-unidades-no-minha-casa-dbqaucjbyglsmdo95tse91utq",
+        "tipo": "secundaria",
+        "data_publicacao": "2011-02-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "O total de operações dentro do programa habitacional \"Minha Casa Minha Vida\" atingiu R$ 51,31 bilhões desde o seu lançamento, em 2009. O valor é referente à contratação de 1 milhão de unidad"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2038,5 +2100,327 @@
       }
     ],
     "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-fies-mudancas-2010",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "educacao",
+    "titulo": "Lei 12.202/2010 alterou as regras do Fies",
+    "resumo": "Em 14 de janeiro de 2010, Lula sancionou a Lei 12.202, que alterou a lei do Fies (criado em 2001). A lei permitiu abater o saldo devedor de professores da rede pública e de médicos de programas de saúde da família. Resultados medidos (contratos, inadimplência) não foram localizados em fonte aberta.",
+    "data_inicio": "2010-01-14",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Lei nº 12.202, de 14 de janeiro de 2010",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12202.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2010-01-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "Altera a Lei n o 10.260, de 12 de julho de 2001, que dispõe sobre o Fundo de Financiamento ao Estudante do Ensino Superior - FIES (permite abatimento de saldo devedor do FIES aos profissionais do magistério público e médicos dos programas de saúde da família"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-brics-presidencia-2025",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "politica_externa",
+    "titulo": "Brasil presidiu o BRICS em 2025 e sediou a cúpula no Rio",
+    "resumo": "O Brasil assumiu a presidência rotativa do BRICS em 1º de janeiro de 2025 e sediou a cúpula do grupo no Rio de Janeiro, iniciada em 6 de julho de 2025. Os presidentes da China, Xi Jinping, e da Rússia, Vladimir Putin, não compareceram, segundo o The Guardian.",
+    "data_inicio": "2025-01-01",
+    "data_fim": "2025-07-07",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Brasil assume a presidência rotativa dos Brics em 2025",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/internacional/brasil-assume-a-presidencia-rotativa-dos-brics-em-2025/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-01-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Cúpula dos Brics deste ano está programada para julho, no Rio de Janeiro."
+      },
+      {
+        "titulo": "Leaders of Russia and China snub Brics summit in sign group’s value may be waning",
+        "veiculo": "The Guardian",
+        "url": "https://www.theguardian.com/business/2025/jul/05/leaders-of-russia-and-china-snub-brics-summit-in-sign-groups-value-may-be-waning",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "Xi Jinping and Vladimir Putin in Moscow in May. Neither leader will be attending the Brics summit starting in Brazil on Sunday."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "lula-acordo-mercosul-ue-2026",
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "realizacao",
+    "tema": "politica_externa",
+    "titulo": "Acordo Mercosul–União Europeia foi assinado e entrou em vigor provisório",
+    "resumo": "O acordo comercial entre Mercosul e União Europeia, negociado desde 1999, foi assinado em 17 de janeiro de 2026 e passou a ter aplicação provisória em 1º de maio de 2026. Lula assinou decreto validando o acordo no Brasil. O Parlamento Europeu enviou o texto para revisão do tribunal da UE.",
+    "data_inicio": "2026-01-17",
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "EU-Mercosur trade deal takes provisional effect, boosting hopes and concerns for millions",
+        "veiculo": "The Hill (Associated Press)",
+        "url": "https://thehill.com/homenews/ap/ap-international/ap-eu-mercosur-trade-deal-takes-provisional-effect-boosting-hopes-and-concerns-for-millions/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "The trade deal was signed Jan. 17 at a meeting of the South American group."
+      },
+      {
+        "titulo": "EU-Mercosur trade deal takes provisional effect (trecho sobre Lula)",
+        "veiculo": "The Hill (Associated Press)",
+        "url": "https://thehill.com/homenews/ap/ap-international/ap-eu-mercosur-trade-deal-takes-provisional-effect-boosting-hopes-and-concerns-for-millions/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Earlier this week, Brazil’s President Luiz Inácio Lula da Silva, one of the key supporters of the agreement, signed a decree validating the deal in his country."
+      },
+      {
+        "titulo": "EU-Mercosur deal takes effect — but the fight over it goes on",
+        "veiculo": "Politico Europe",
+        "url": "https://www.politico.eu/article/eu-mercosur-deal-takes-effect-but-the-fight-goes-on/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Final ratification of the agreement will take a while longer, however, after the European Parliament voted to send it for legal review to the EU’s highest court."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-posicao-venezuela-ataque-eua-2026",
+    "tema": "politica_externa",
+    "titulo": "Condenou o ataque dos EUA à Venezuela e a captura de Maduro",
+    "resumo": "Em 3 de janeiro de 2026, Lula condenou o ataque dos Estados Unidos à Venezuela. Disse que os bombardeios e a captura de Nicolás Maduro \"ultrapassam uma linha inaceitável\" e representam \"afronta gravíssima à soberania da Venezuela\" e \"precedente extremamente perigoso\", segundo o g1.",
+    "data_inicio": "2026-01-03",
+    "fontes": [
+      {
+        "titulo": "Lula diz que ataque dos EUA à Venezuela é inaceitável e fala em 'precedente perigoso'",
+        "veiculo": "g1",
+        "url": "https://g1.globo.com/politica/noticia/2026/01/03/lula-condena-ataque-a-venezuela-inaceitavel.ghtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Os bombardeios em território venezuelano e a captura do seu presidente ultrapassam uma linha inaceitável. Esses atos representam uma afronta gravíssima à soberania da Venezuela e mais um precedente extremamente perigoso para toda a comunidade internacional.\""
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-posicao-eleicoes-interferencia-eua-2026",
+    "tema": "politica_externa",
+    "titulo": "Pediu que Trump não interfira na eleição brasileira de 2026",
+    "resumo": "Em 17 de junho de 2026, após a cúpula do G7 na França, Lula disse que Donald Trump pode continuar gostando da família Bolsonaro, mas não deve interferir na eleição brasileira, porque ela é assunto do Brasil, segundo a Al Jazeera, que publicou a fala em inglês (\"don't meddle in the Brazilian elections\").",
+    "data_inicio": "2026-06-17",
+    "fontes": [
+      {
+        "titulo": "‘Don’t meddle’: Lula calls on Trump to stay out of Brazil’s elections",
+        "veiculo": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/6/17/dont-meddle-lula-calls-on-trump-to-stay-out-of-brazils-elections",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Now, don’t meddle in the Brazilian elections, because the Brazilian elections are a Brazilian problem, just as American elections are their business, not mine,” Lula continued. “All I want is the same respect for Brazil that I have for the United States. That’s it.”"
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-posicao-gaza-genocidio-2025",
+    "tema": "politica_externa",
+    "titulo": "Voltou a chamar de genocídio a guerra de Israel em Gaza",
+    "resumo": "Em 3 de junho de 2025, em entrevista no Palácio do Planalto, Lula disse que em Gaza não há \"guerra normal\", mas \"um exército matando mulheres e crianças\", chamou a ação de Israel de \"genocídio\" e disse que o país \"precisa parar com esse vitimismo\", segundo a BBC News Brasil.",
+    "data_inicio": "2025-06-03",
+    "fontes": [
+      {
+        "titulo": "Lula acusa Israel de 'vitimismo' e volta a chamar guerra em Gaza de 'genocídio'",
+        "veiculo": "BBC News Brasil",
+        "url": "https://www.bbc.com/portuguese/articles/c4g2xk2lzm1o",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-06-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula disse que não se trata de uma \"guerra normal\", mas de \"um exército matando mulheres e crianças\". \"E vem dizer que é antissemitismo? Precisa parar com esse vitimismo."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-posicao-china-relacoes-2023",
+    "tema": "politica_externa",
+    "titulo": "Disse a Xi Jinping que ninguém proibirá relações Brasil–China",
+    "resumo": "Em 14 de abril de 2023, em reunião com Xi Jinping em Pequim, Lula afirmou que \"ninguém vai proibir que o Brasil aprimore suas relações\" com a China. Segundo o Estadão, ele disse ainda que a visita à Huawei mostrava que o Brasil \"não tem preconceito\" nas relações comerciais.",
+    "data_inicio": "2023-04-14",
+    "fontes": [
+      {
+        "titulo": "Lula fala em autonomia e diz que ‘ninguém vai proibir que o Brasil aprimore suas relações’ com China",
+        "veiculo": "Estadão",
+        "url": "https://www.estadao.com.br/politica/lula-fala-em-autonomia-e-diz-que-ninguem-vai-proibir-que-o-brasil-aprimore-suas-relacoes-com-china/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-04-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente Luiz Inácio Lula da Silva afirmou, nesta sexta-feira, 14, em reunião fechada com o presidente da China, Xi Jinping, que “ninguém vai proibir que o Brasil aprimore suas relações” com o país asiático."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-posicao-veto-dosimetria-2026",
+    "tema": "instituicoes",
+    "titulo": "Vetou o PL da Dosimetria, que reduzia penas do 8 de Janeiro",
+    "resumo": "Em 8 de janeiro de 2026, em cerimônia sobre os três anos dos ataques às sedes dos Três Poderes, Lula vetou integralmente o projeto que reduzia penas de condenados por atos golpistas, incluindo Jair Bolsonaro. O Congresso derrubou o veto, e a lei foi promulgada pelo presidente do Senado em 8 de maio de 2026.",
+    "data_inicio": "2026-01-08",
+    "fontes": [
+      {
+        "titulo": "Em evento sobre o 8 de Janeiro, Lula veta integralmente PL que reduz penas de Bolsonaro e condenados por atos golpistas",
+        "veiculo": "g1",
+        "url": "https://g1.globo.com/politica/noticia/2026/01/08/lula-veta-pl-que-reduz-penas-de-condenados-por-atos-golpistas-durante-evento-em-alusao-ao-8-de-janeiro.ghtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula vetou integralmente, nesta quinta-feira (8), o projeto de lei que reduz as penas do ex-presidente Jair Bolsonaro e de outros condenados por atos golpistas, inclusive pelos episódios de vandalismo de 8 de janeiro de 2023."
+      },
+      {
+        "titulo": "Prazo de Lula acaba e Congresso promulga nova lei sobre dosimetria de penas",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/prazo-vence-hoje-e-alcolumbre-deve-promulgar-dosimetria/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "A nova legislação foi assinada depois de o Congresso derrubar, na semana passada, o veto presidencial ao projeto."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-posicao-drogas-stf-2024",
+    "tema": "costumes",
+    "titulo": "Criticou decisão do STF sobre porte de maconha",
+    "resumo": "Em junho de 2024, após o STF decidir sobre o porte de maconha para uso pessoal, Lula disse que a Corte \"não tem que se meter em tudo\" e que o tema deveria ser tratado pela ciência e como questão de saúde pública, segundo a CNN Brasil.",
+    "data_inicio": "2024-06-26",
+    "fontes": [
+      {
+        "titulo": "\"Supremo não tem que se meter em tudo\", diz Lula sobre decisão do STF sobre maconha",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/supremo-nao-tem-que-se-meter-em-tudo-diz-lula-sobre-decisao-do-stf-sobre-maconha/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-06-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Eu acho que deveria ser da ciência. Cadê a comunidade psiquiátrica desse país que não se manifesta? E que não é ouvida”, questionou."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-posicao-aborto-2024",
+    "tema": "costumes",
+    "titulo": "Declarou ser contra o aborto, mas defendeu tratá-lo como saúde pública",
+    "resumo": "Em 15 de junho de 2024, na cúpula do G7 na Itália, Lula chamou de \"insanidade\" o projeto que equipara o aborto após 22 semanas a homicídio. Disse ser contra o aborto, mas que, \"como aborto é realidade\", deve ser tratado como questão de saúde pública, segundo o Diário do Nordeste.",
+    "data_inicio": "2024-06-15",
+    "fontes": [
+      {
+        "titulo": "Lula diz ser 'insanidade' projeto de lei que equipara aborto a homicídio",
+        "veiculo": "Diário do Nordeste",
+        "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/lula-diz-ser-insanidade-projeto-de-lei-que-equipara-aborto-a-homicidio-1.3523878",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-06-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Eu sou contra aborto, entretanto, como aborto é realidade, a gente precisa tratar aborto como questão de saúde pública"
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-posicao-autonomia-banco-central-2023",
+    "tema": "economia",
+    "titulo": "Disse que reavaliaria a autonomia do Banco Central pelos resultados",
+    "resumo": "Em entrevista à CNN Brasil divulgada em 16 de fevereiro de 2023, Lula disse que a autonomia do Banco Central \"nunca foi uma coisa de princípio\" para ele e que, se a economia não melhorar, \"vamos ter que mudar\", segundo o Poder360.",
+    "data_inicio": "2023-02-16",
+    "fontes": [
+      {
+        "titulo": "Lula fala em rever autonomia do BC se economia não melhorar",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/governo/lula-fala-em-rever-autonomia-do-bc-se-economia-nao-melhorar/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-02-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "O que eu quero saber é o resultado. Um Banco Central autônomo vai ser melhor? Vai melhorar a economia? Ótimo. Mas se não melhorar, vamos ter que mudar"
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "escopo": "pessoal",
+    "categoria": "posicao",
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-posicao-pec-seguranca-publica-2025",
+    "tema": "seguranca",
+    "titulo": "Enviou ao Congresso a PEC da Segurança Pública (PEC 18/2025)",
+    "resumo": "Em 24 de abril de 2025, o Poder Executivo apresentou à Câmara a PEC 18/2025, que altera artigos da Constituição sobre competências da União, estados, DF e municípios na segurança pública. Segundo os dados da Câmara, a proposta aguardava apreciação do Senado em março de 2026.",
+    "data_inicio": "2025-04-24",
+    "fontes": [
+      {
+        "titulo": "PEC 18/2025 (segurança pública) — dados da proposição na Câmara dos Deputados",
+        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PEC&numero=18&ano=2025",
+        "tipo": "primaria",
+        "data_publicacao": "2025-04-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"ementa\":\"Altera os art. 21, art. 22, art. 23, art. 24 e art. 144 da Constituição, para dispor sobre competências da União, dos Estados, do Distrito Federal e dos Municípios relativas à segurança pública.\",\"dataApresentacao\":\"2025-04-24T08:51\""
+      },
+      {
+        "titulo": "PEC 18/2025 — autores (Câmara dos Deputados, Dados Abertos)",
+        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500080/autores",
+        "tipo": "primaria",
+        "data_publicacao": "2025-04-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"nome\":\"Poder Executivo\",\"codTipo\":30000,\"tipo\":\"Órgão do Poder Executivo\""
+      }
+    ]
   }
 ]

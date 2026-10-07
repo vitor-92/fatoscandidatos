@@ -597,12 +597,22 @@
     "crimes_imputados": [
       "obstrução de Justiça"
     ],
-    "resumo": "O MPF acusou Lula, o ex-senador Delcídio do Amaral, o banqueiro André Esteves, o pecuarista José Carlos Bumlai e outros de tentar impedir a delação premiada do ex-diretor da Petrobras Nestor Cerveró. O caso começou em 2015 com base em delações. O próprio MPF pediu a absolvição em 2017. Em 12 de julho de 2018, o juiz Ricardo Leite, da 10ª Vara Federal de Brasília, absolveu todos os acusados por insuficiência de provas.",
+    "resumo": "O MPF acusou Lula, o ex-senador Delcídio do Amaral, o banqueiro André Esteves, o pecuarista José Carlos Bumlai e outros de tentar impedir a delação premiada do ex-diretor da Petrobras Nestor Cerveró. A denúncia foi recebida em 29 de julho de 2016. O próprio MPF pediu a absolvição em 2017. Em 12 de julho de 2018, o juiz Ricardo Leite, da 10ª Vara Federal de Brasília, absolveu todos os acusados por insuficiência de provas.",
     "linha_do_tempo": [
       {
         "data": "2015",
         "evento": "PGR usa depoimentos de delação de Nestor Cerveró e de seu filho para pedir a prisão de Delcídio do Amaral, André Esteves e outros.",
         "fonte_idx": 0
+      },
+      {
+        "data": "2016-07-21",
+        "evento": "O MPF em Brasília oferece denúncia contra Lula, Delcídio do Amaral, André Esteves, José Carlos Bumlai e mais três pessoas.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2016-07-29",
+        "evento": "A Justiça Federal no DF recebe a denúncia; Lula e outros seis acusados tornam-se réus. Segundo a Folha, foi a primeira denúncia recebida contra Lula.",
+        "fonte_idx": 3
       },
       {
         "data": "2017-09",
@@ -645,6 +655,24 @@
         "data_publicacao": "2022-03-15",
         "data_acesso": "2026-10-07",
         "trecho": "Lula, no entanto, foi absolvido em só 3 dos 11 processos mais conhecidos: por suposta obstrução de Justiça envolvendo o silêncio de Nestor Cerveró, por organização criminosa no caso do “Quadrilhão do PT” e na operação Zelotes"
+      },
+      {
+        "titulo": "MPF de Brasília denuncia Lula, Delcídio, André Esteves por obstrução à Justiça",
+        "veiculo": "Estadão",
+        "url": "http://politica.estadao.com.br/blogs/coluna-do-estadao/mpf-de-brasilia-denuncia-lula-delcidio-andre-esteves-por-obstrucao-a-justica/",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-07-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Ministério Público Federal em Brasília ofereceu, nesta quinta-feira, à Justiça denúncia contra o ex-presidente Luiz Inácio Lula da Silva, o ex-senador Delcídio Amaral, o banqueiro André Esteves e o pecuarista José Carlos Bumlai e mais três pessoas"
+      },
+      {
+        "titulo": "Lula, Delcídio e mais 5 viram réus sob acusação de obstruir Lava Jato",
+        "veiculo": "Folha de S.Paulo",
+        "url": "http://www1.folha.uol.com.br/poder/2016/07/1796793-justica-de-brasilia-transforma-lula-e-delcidio-em-reus-por-obstruir-lava-jato.shtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-07-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Justiça Federal no Distrito Federal recebeu denúncia e transformou em réus o ex-presidente Luiz Inácio Lula da Silva, o ex-senador Delcídio do Amaral e mais cinco pessoas por tentativa de obstrução da Lava Jato."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1213,13 +1241,13 @@
         "trecho": "A juíza Lisa Taubemblatt, da 6ª Vara Federal de Santos, rejeitou denúncia do Ministério Público Federal contra o ex-presidente Lula. O petista foi acusado de instigar a ocupação do tríplex do Guarujá."
       },
       {
-        "titulo": "Por insuficiência probatória, TRF-1 tranca ação penal contra Lula",
+        "titulo": "Por insuficiência probatória, TRF-1 tranca ação penal contra Lula (nota da defesa reproduzida)",
         "veiculo": "Consultor Jurídico",
         "url": "https://www.conjur.com.br/2020-set-01/insuficiencia-probatoria-trf-tranca-acao-penal-lula/",
         "tipo": "secundaria",
         "data_publicacao": "2020-09-01",
         "data_acesso": "2026-10-07",
-        "trecho": "Por unanimidade, o juízo da 4ª Turma do Tribunal Regional Federal da 1ª Região decidiu trancar ação penal movida pelo Ministério Público Federal que acusava o ex-presidente Lula de atuar junto ao BNDES para favorecer a Odebrecht em empréstimos para obras em Angola."
+        "trecho": "4) Caso “Invasão do Tríplex”: 6ª Vara Criminal Federal de Santos – Inquérito n.º 50002161-75.2020.4.03.6104 – denúncia sumariamente rejeitada em relação ao ex-presidente Lula."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1265,7 +1293,7 @@
     "nome": "Inquérito sobre repasse da Portugal Telecom ao PT (depoimento de Marcos Valério)",
     "orgao": "Procuradoria da República no DF / Polícia Federal / 10ª Vara Federal Criminal do DF",
     "crimes_imputados": [],
-    "resumo": "Em 2013 foi aberto inquérito com base em depoimento de Marcos Valério, condenado no mensalão, segundo o qual R$ 7 milhões da Portugal Telecom teriam pago dívidas de campanha do PT, em negociação com Lula e Antonio Palocci. Em setembro de 2015 o MPF pediu o arquivamento por não conseguir comprovar os repasses. A 10ª Vara Federal discordou e, em 2017, o MPF desarquivou o inquérito. Não foi localizada decisão posterior.",
+    "resumo": "Em 2013 foi aberto inquérito com base em depoimento de Marcos Valério, condenado no mensalão, segundo o qual R$ 7 milhões (US$ 7 milhões, segundo o JB) da Portugal Telecom teriam pago dívidas de campanha do PT, em negociação com Lula e Antonio Palocci. Em setembro de 2015 o MPF pediu o arquivamento por não conseguir comprovar os repasses. A 10ª Vara Federal discordou e, em 2017, o MPF desarquivou o inquérito. Não foi localizada decisão posterior.",
     "linha_do_tempo": [
       {
         "data": "2013",
@@ -1336,17 +1364,27 @@
       "corrupção ativa",
       "formação de quadrilha (absolvição em embargos em 2014)"
     ],
-    "resumo": "A Ação Penal 470 julgou no STF esquema de pagamentos a parlamentares no primeiro governo Lula (2003–2005). Foram condenados, entre outros, o ex-ministro da Casa Civil José Dirceu, o ex-presidente do PT José Genoino, o ex-tesoureiro Delúbio Soares e o publicitário Marcos Valério. Em 2014 o STF absolveu oito réus do crime de quadrilha. Lula não foi réu na ação; depois do julgamento, foi investigado em inquérito separado, com base em depoimento de Valério.",
+    "resumo": "A Ação Penal 470 julgou no STF esquema de pagamentos a parlamentares no primeiro governo Lula (2003–2005). Em 2007 o STF recebeu denúncia contra 40 pessoas; foram condenados, entre outros, José Dirceu, José Genoino, Delúbio Soares e Marcos Valério. Lula não foi denunciado: segundo o g1 (2012), a PGR não encontrou evidência de seu envolvimento, e o STF negou três pedidos para incluí-lo como réu.",
     "linha_do_tempo": [
       {
-        "data": "2012-11-12",
-        "evento": "O Plenário do STF fixa as penas de José Dirceu: 7 anos e 11 meses por corrupção ativa e 2 anos e 11 meses por formação de quadrilha.",
-        "fonte_idx": 0
+        "data": "2007-09-04",
+        "evento": "A BBC registra que o STF recebeu a denúncia contra 40 pessoas, entre elas um ex-auxiliar próximo de Lula, e que Lula não foi implicado pessoalmente.",
+        "fonte_idx": 5
+      },
+      {
+        "data": "2012-08-15",
+        "evento": "O STF rejeita, pela terceira vez (após 2008 e 2010), pedido da defesa de Roberto Jefferson para incluir Lula como réu; segundo o g1, a PGR não incluiu Lula na denúncia por não ter encontrado evidência de seu envolvimento.",
+        "fonte_idx": 8
       },
       {
         "data": "2012-09",
         "evento": "O procurador-geral Roberto Gurgel diz que eventual pedido de investigação sobre Lula seria enviado à primeira instância, pois ele não tinha mais foro.",
         "fonte_idx": 3
+      },
+      {
+        "data": "2012-11-12",
+        "evento": "O Plenário do STF fixa as penas de José Dirceu: 7 anos e 11 meses por corrupção ativa e 2 anos e 11 meses por formação de quadrilha.",
+        "fonte_idx": 0
       },
       {
         "data": "2014-02-27",
@@ -1365,7 +1403,7 @@
       }
     ],
     "status": "sem_envolvimento_pessoal",
-    "status_motivo": "Lula não foi denunciado na Ação Penal 470. A investigação posterior baseada em depoimento de Marcos Valério está registrada como caso pessoal separado.",
+    "status_motivo": "Lula não foi denunciado na Ação Penal 470. Segundo o g1 (15/08/2012), a PGR informou que não o incluiu na denúncia por não ter encontrado evidência de envolvimento, e o STF negou pedidos da defesa de Roberto Jefferson para incluí-lo como réu (2008, 2010 e 2012). A investigação posterior baseada em depoimento de Marcos Valério está registrada como caso pessoal separado.",
     "status_atualizado_em": "2015-09-26",
     "status_envolvidos": "José Dirceu: condenado_transito_em_julgado (7 anos e 11 meses por corrupção ativa; absolvido de quadrilha em 27/02/2014). José Genoino: condenado_transito_em_julgado (4 anos e 8 meses); pena extinta por indulto em 04/03/2015. Delúbio Soares: condenado_transito_em_julgado (6 anos e 8 meses). Marcos Valério: condenado_transito_em_julgado (40 anos, segundo a Agência Brasil em 2014).",
     "valores": [],
@@ -1423,6 +1461,42 @@
         "data_publicacao": "2015-09-26",
         "data_acesso": "2026-10-07",
         "trecho": "Essa era a última investigação em curso sobre eventual envolvimento de Lula em crimes correlatos ao \"Mensalão\"."
+      },
+      {
+        "titulo": "Q&A: Brazil corruption scandal",
+        "veiculo": "BBC News",
+        "url": "http://news.bbc.co.uk/2/hi/americas/4676435.stm",
+        "tipo": "secundaria",
+        "data_publicacao": "2007-09-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Brazil's Supreme Court has indicted 40 people, including a former close aide to President Luiz Inacio Lula da Silva, for their alleged role in one of the country's biggest corruption scandals in recent years."
+      },
+      {
+        "titulo": "Brazil Mensalao trial: Former chief of staff jailed",
+        "veiculo": "BBC News",
+        "url": "https://www.bbc.com/news/world-latin-america-24967116",
+        "tipo": "secundaria",
+        "data_publicacao": "2013-11-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "The \"Mensalao\" was a scheme that used public funds to pay coalition parties for political support. Lula was not implicated in the case."
+      },
+      {
+        "titulo": "Q&A: Brazil corruption scandal (trecho sobre Lula)",
+        "veiculo": "BBC News",
+        "url": "http://news.bbc.co.uk/2/hi/americas/4676435.stm",
+        "tipo": "secundaria",
+        "data_publicacao": "2007-09-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula has not been personally implicated in the scandal"
+      },
+      {
+        "titulo": "STF volta a rejeitar inclusão de Lula como réu no processo do mensalão",
+        "veiculo": "g1",
+        "url": "https://g1.globo.com/politica/mensalao/noticia/2012/08/stf-volta-rejeitar-inclusao-de-lula-como-reu-no-processo-do-mensalao.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2012-08-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Procuradoria-Geral da República informou desde o princípio do caso que não incluiu Lula na denúncia porque não encontrou evidência do envolvimento dele no mensalão. A defesa de Jefferson pediu em 2008 e em 2010 a inclusão do ex-presidente como réu no processo."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1602,7 +1676,7 @@
       "organização criminosa",
       "lavagem de capitais"
     ],
-    "resumo": "Em 23 de abril de 2025, PF e CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em aposentadorias e pensões. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024; nem todo o valor é necessariamente ilegal, segundo a CGU. Os descontos totais passaram de R$ 604 milhões em 2019 (governo Bolsonaro) para R$ 2,8 bilhões em 2024 (governo Lula). O presidente do INSS foi afastado e o ministro Carlos Lupi deixou o cargo.",
+    "resumo": "Em 23 de abril de 2025, PF e CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em aposentadorias e pensões. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III; nem todo o valor é ilegal, segundo a CGU. Os descontos anuais passaram de R$ 604 milhões (2019) para R$ 2,8 bilhões (2024).",
     "linha_do_tempo": [
       {
         "data": "2023",
@@ -1640,13 +1714,6 @@
     "status_atualizado_em": "2026-09-18",
     "status_envolvidos": "Entidades associativas, dirigentes e servidores do INSS: investigados (seis servidores afastados em 23/04/2025). Alessandro Stefanutto (ex-presidente do INSS): afastado do cargo em abril de 2025. Carlos Lupi: deixou o ministério em 02/05/2025 e declarou não ter sido citado nas investigações. Fábio Luís Lula da Silva: ver caso próprio (escopo família e entorno).",
     "valores": [
-      {
-        "tipo": "alegado",
-        "brl_nominal": 6300000000,
-        "ano_referencia": 2024,
-        "descricao": "Total descontado por entidades investigadas de aposentados e pensionistas entre 2019 e 2024, segundo PF e CGU; inclui descontos possivelmente autorizados.",
-        "fonte_idx": 0
-      },
       {
         "tipo": "bloqueado",
         "brl_nominal": 1000000000,

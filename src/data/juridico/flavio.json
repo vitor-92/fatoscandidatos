@@ -268,7 +268,7 @@
       "Mario Frias (alvo da investigação conexa sobre emendas)"
     ],
     "contestado": true,
-    "versoes_conflitantes": "A PF afirma que Flávio participou da \"viabilização e cobrança dos aportes\" de Vorcaro e que cerca de US$ 12 milhões foram transferidos em 2025 a um fundo nos EUA ligado a Eduardo Bolsonaro [fonte 1]. Flávio afirma que se tratou de \"patrocínio privado\" a um filme privado, sem dinheiro público e sem contrapartida [fontes 0 e 1]; Eduardo Bolsonaro nega que fosse propina [fonte 1].",
+    "versoes_conflitantes": "A PF afirma que Flávio participou da \"viabilização e cobrança dos aportes\" de Vorcaro e que cerca de US$ 12 milhões foram transferidos em 2025 a um fundo nos EUA ligado a Eduardo Bolsonaro [fonte 1]. Flávio afirma que a relação com o filme foi privada, um \"patrocínio privado\" [fontes 0 e 1], e que não houve dinheiro público no financiamento [fonte 2]; Eduardo Bolsonaro nega que fosse propina [fonte 1].",
     "fontes": [
       {
         "titulo": "Flávio Bolsonaro é investigado por lavagem de dinheiro, evasão de divisas e corrupção no caso 'Dark Horse'; Mendonça mantém inquérito sob sigilo",
@@ -353,7 +353,7 @@
     "crimes_imputados": [
       "incitação ao crime"
     ],
-    "resumo": "O relatório final da CPI da Covid (2021) pediu o indiciamento de Flávio Bolsonaro, de seu pai e de outras dezenas de pessoas. A petição sobre suposta incitação ao crime durante a pandemia ficou sem andamento até 17 de setembro de 2025, quando o ministro Flávio Dino, a pedido da PF, determinou a abertura de inquérito contra Jair Bolsonaro, seus três filhos mais velhos e outros 20 investigados. Em agosto de 2026 o inquérito seguia em andamento, sob sigilo.",
+    "resumo": "O relatório final da CPI da Covid (2021) pediu o indiciamento de Flávio Bolsonaro, de seu pai e de outras dezenas de pessoas. A petição sobre suposta incitação ao crime chegou ao STF em novembro de 2021 e não havia resultado em inquérito até 17 de setembro de 2025, quando o ministro Flávio Dino, a pedido da PF, determinou a abertura de inquérito contra Jair Bolsonaro, seus três filhos mais velhos e outros 20 investigados. Em agosto de 2026 o inquérito seguia em andamento, sob sigilo.",
     "linha_do_tempo": [
       {
         "data": "2021-10",
@@ -362,8 +362,8 @@
       },
       {
         "data": "2021-11-26",
-        "evento": "A petição originada do relatório, sobre suspeita de incitação ao crime, é distribuída no STF ao ministro Luís Roberto Barroso; a PGR, sob Augusto Aras, apontou deficiências no relatório.",
-        "fonte_idx": 1
+        "evento": "A petição originada do relatório, sobre suspeita de incitação ao crime, é distribuída no STF ao ministro Luís Roberto Barroso; em pareceres assinados pela vice-procuradora-geral Lindôra Araújo, a PGR afirmou que o relatório tinha deficiências.",
+        "fonte_idx": 0
       },
       {
         "data": "2024-02-22",
@@ -840,7 +840,7 @@
     "crimes_imputados": [
       "coação no curso do processo"
     ],
-    "resumo": "Eduardo Bolsonaro, irmão de Flávio, foi denunciado pela PGR em novembro de 2025 sob acusação de buscar, a partir dos Estados Unidos, constranger autoridades brasileiras para interferir na ação penal contra o pai. A 1ª Turma do STF o condenou por unanimidade em 16 de junho de 2026 a 4 anos e 2 meses de prisão em regime semiaberto, com inelegibilidade. Os embargos foram rejeitados em 18 de setembro de 2026. Flávio Bolsonaro não é parte.",
+    "resumo": "Eduardo Bolsonaro, irmão de Flávio, foi denunciado pela PGR em novembro de 2025 sob acusação de buscar constranger autoridades brasileiras e criar mecanismos de pressão internacional para interferir nas ações penais contra o pai. A 1ª Turma do STF o condenou por unanimidade em 16 de junho de 2026 a 4 anos e 2 meses de prisão em regime semiaberto, com inelegibilidade. Os embargos foram rejeitados em 18 de setembro de 2026. Flávio Bolsonaro não é parte.",
     "linha_do_tempo": [
       {
         "data": "2025-11",
@@ -899,11 +899,11 @@
     "crimes_imputados": [
       "apropriação indébita (segundo a investigação do MP-RJ)"
     ],
-    "resumo": "O MP-RJ investigou suspeita de devolução de salários no gabinete de Carlos Bolsonaro, irmão de Flávio, na Câmara do Rio entre 2005 e 2021. Em 2024, sete funcionários e ex-funcionários foram denunciados e o caso contra Carlos foi arquivado por falta de indícios suficientes. Em fevereiro de 2026, a Procuradoria-Geral de Justiça rejeitou o arquivamento como prematuro e o MP-RJ reabriu a investigação. Flávio Bolsonaro não é parte.",
+    "resumo": "O MP-RJ investigou suspeita de devolução de salários no gabinete de Carlos Bolsonaro, irmão de Flávio, na Câmara do Rio entre 2005 e 2021. Sete funcionários e ex-funcionários foram denunciados; em 2024, o caso contra Carlos foi arquivado por falta de indícios suficientes. Em fevereiro de 2026, a Procuradoria-Geral de Justiça rejeitou o arquivamento como prematuro e o MP-RJ reabriu a investigação. Flávio Bolsonaro não é parte.",
     "linha_do_tempo": [
       {
         "data": "2024",
-        "evento": "O MP-RJ denuncia sete funcionários e ex-funcionários do gabinete e arquiva o caso em relação a Carlos Bolsonaro por não encontrar provas suficientes.",
+        "evento": "O MP-RJ arquiva o caso em relação a Carlos Bolsonaro por não encontrar provas suficientes; sete funcionários e ex-funcionários do gabinete são denunciados (as fontes não informam a data da denúncia).",
         "fonte_idx": 1
       },
       {
@@ -919,7 +919,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não é investigado neste caso.",
-    "status_envolvidos": "Carlos Bolsonaro: investigado (investigação reaberta em fevereiro de 2026). Sete funcionários e ex-funcionários: denunciados em 2024.",
+    "status_envolvidos": "Carlos Bolsonaro: investigado (investigação reaberta em fevereiro de 2026). Sete funcionários e ex-funcionários: denunciados (data não informada nas fontes).",
     "status_atualizado_em": "2026-02-25",
     "valores": [],
     "envolvidos_relevantes": [
@@ -965,7 +965,7 @@
     "linha_do_tempo": [
       {
         "data": "2024-07-11",
-        "evento": "Na 4ª fase da Operação Última Milha, a PF aponta como alvo monitorado o auditor Christiano Paes Leme Botelho, exonerado da Corregedoria da Receita no Rio após a defesa de Flávio Bolsonaro questionar acesso a seus dados fiscais.",
+        "evento": "Na 4ª fase da Operação Última Milha, a PF aponta como alvo monitorado o auditor Christiano Paes Leme Botelho, exonerado da Corregedoria da Receita no Rio após a defesa de Flávio Bolsonaro questionar acesso a seus dados fiscais; segundo a reportagem, Flávio nega qualquer interferência no órgão.",
         "fonte_idx": 3
       },
       {
@@ -1139,12 +1139,17 @@
         "data": "2022-04-22",
         "evento": "Na decisão, a ministra recebe o agravo regimental da PGR como nova promoção de arquivamento e a defere (Inq 4875, em que a PF havia requisitado os processos de contratação da Covaxin).",
         "fonte_idx": 1
+      },
+      {
+        "data": "2026-05-29",
+        "evento": "Após decisões sob segredo de justiça do relator Flávio Dino (2024 e 2026), os andamentos públicos do Inq 4875 registram nova baixa ao arquivo do STF.",
+        "fonte_idx": 1
       }
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi investigado neste inquérito.",
     "status_envolvidos": "Jair Bolsonaro: arquivado em 2022-04-22 (a pedido da PGR, por ausência de justa causa).",
-    "status_atualizado_em": "2022-04-22",
+    "status_atualizado_em": "2026-05-29",
     "valores": [],
     "envolvidos_relevantes": [
       "Jair Bolsonaro",
@@ -1195,7 +1200,7 @@
       "contrabando",
       "organização criminosa"
     ],
-    "resumo": "A Operação Akuanduba da PF, de maio de 2021, apurou suspeita de que servidores do Ministério do Meio Ambiente e do Ibama facilitaram a exportação de madeira sem licença na gestão do ministro Ricardo Salles. O ex-ministro e outras 20 pessoas foram acusados. Em 4 de setembro de 2025, o ministro Alexandre de Moraes aceitou manifestação da PGR e Salles tornou-se réu no STF. A ação estava em fase de instrução em dezembro de 2025. Flávio Bolsonaro não é parte.",
+    "resumo": "A Operação Akuanduba da PF, de maio de 2021, apurou suspeita de que servidores do Ministério do Meio Ambiente e do Ibama facilitaram a exportação de madeira sem licença na gestão do ministro Ricardo Salles. O ex-ministro e servidores do governo foram acusados de crimes como corrupção passiva, prevaricação, advocacia administrativa, contrabando e organização criminosa. Em 4 de setembro de 2025, o ministro Alexandre de Moraes aceitou manifestação da PGR e Salles tornou-se réu no STF. A ação estava em fase de instrução em dezembro de 2025. Flávio Bolsonaro não é parte.",
     "linha_do_tempo": [
       {
         "data": "2021-05",

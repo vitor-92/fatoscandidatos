@@ -24,9 +24,16 @@ export function mandatosParaGrafico(mandatos: Mandato[]): ChartMandato[] {
 /** Choques exibidos como linhas nos gráficos (os demais aparecem só no texto de contexto). */
 export const CHOQUES_GRAFICO = ['crise-financeira-global', 'recessao-2014-2016', 'pandemia-covid-19', 'guerra-ucrania'];
 
+const ROTULO_CURTO_CHOQUE: Record<string, string> = {
+  'crise-financeira-global': 'Crise 2008',
+  'recessao-2014-2016': 'Recessão',
+  'pandemia-covid-19': 'Covid',
+  'guerra-ucrania': 'Ucrânia',
+};
+
 export function choquesParaGrafico(choques: Choque[]): ChartChoque[] {
   return choques.filter((c) => CHOQUES_GRAFICO.includes(c.id)).map((c) => ({
-    rotulo: c.rotulo,
+    rotulo: ROTULO_CURTO_CHOQUE[c.id] ?? c.rotulo,
     inicio: /^\d{4}$/.test(c.inicio) ? Number(c.inicio) : anoFrac(c.inicio.length === 7 ? `${c.inicio}-01` : c.inicio),
     fim: c.fim ? (/^\d{4}$/.test(c.fim) ? Number(c.fim) + 1 : anoFrac(c.fim.length === 7 ? `${c.fim}-28` : c.fim)) : undefined,
   }));

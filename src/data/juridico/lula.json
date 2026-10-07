@@ -4,13 +4,24 @@
     "candidato": "lula",
     "escopo": "pessoal",
     "nome": "Triplex do Guarujá",
-    "orgao": "MPF (força-tarefa Lava Jato) / 13ª Vara Federal de Curitiba / TRF4 / STJ / STF / 12ª Vara Federal Criminal do DF",
+    "orgao": "MP-SP / 4ª Vara Criminal de São Paulo / MPF (força-tarefa Lava Jato) / 13ª Vara Federal de Curitiba / TRF4 / STJ / STF / 12ª Vara Federal Criminal do DF",
     "crimes_imputados": [
       "corrupção passiva",
-      "lavagem de dinheiro"
+      "lavagem de dinheiro",
+      "falsidade ideológica (denúncia do MP-SP, 2016)"
     ],
     "resumo": "O MPF acusou Lula de receber da OAS vantagens por meio de um apartamento triplex no Guarujá (SP), reformas e armazenamento do acervo presidencial. Foi condenado em 1ª instância (2017), no TRF4 (2018) e no STJ (2019) e ficou preso por 580 dias. Em 2021 o STF anulou a condenação por incompetência da 13ª Vara de Curitiba e declarou a suspeição de Sergio Moro. Em 2022 a Justiça Federal do DF declarou a prescrição e arquivou a ação.",
     "linha_do_tempo": [
+      {
+        "data": "2016-03-09",
+        "evento": "O Ministério Público de São Paulo denuncia Lula, Marisa Letícia e outras 14 pessoas por lavagem de dinheiro e falsidade ideológica, por ocultação do triplex (caso Bancoop).",
+        "fonte_idx": 13
+      },
+      {
+        "data": "2016-03-14",
+        "evento": "A juíza Maria Priscilla Veiga de Oliveira (4ª Vara Criminal de São Paulo) determina o envio da denúncia do MP-SP à 13ª Vara Federal de Curitiba, que já apurava os mesmos fatos.",
+        "fonte_idx": 14
+      },
       {
         "data": "2016-09-14",
         "evento": "Força-tarefa Lava Jato do MPF oferece denúncia contra Lula, Marisa Letícia e outras seis pessoas.",
@@ -221,6 +232,24 @@
         "data_publicacao": "2021-12-07",
         "data_acesso": "2026-10-07",
         "trecho": "“O pedido de arquivamento apresentado pelo MPF deve pôr fim a caso que foi construído artificialmente a partir do conluio do ex-juiz Sergio Moro e do ex-procurador Deltan Dallagnol para prender o ex-presidente Lula, retirá-lo das eleições de 2018"
+      },
+      {
+        "titulo": "MP-SP denuncia Lula por lavagem de dinheiro e ocultação de bens",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2016-mar-09/mp-denuncia-lula-lavagem-irregularidades-triplex/",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-03-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ex-presidente Luiz Inácio Lula da Silva, a ex-primeira-dama Marisa Letícia e outras 14 pessoas foram denunciados, nesta quarta-feira (9/3), pelo Ministério Público de São Paulo, por crimes envolvendo lavagem de dinheiro e falsidade ideológica ao ocultar bens"
+      },
+      {
+        "titulo": "Justiça de SP envia processo do caso tríplex para Moro",
+        "veiculo": "Meon (Conteúdo Estadão)",
+        "url": "https://www.meon.com.br/noticias/justica-de-sp-envia-processo-do-caso-triplex-para-moro",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-05-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "A medida cumpre determinação da juíza Maria Priscilla Veiga de Oliveira, da 4ª Vara Criminal, de 14 de março deste ano. Os autos foram encaminhados para reunião com os da Operação Lava Jato."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -721,6 +750,11 @@
         "data": "2019-12-04",
         "evento": "O juiz Marcus Vinicius Reis Bastos (12ª Vara Federal do DF) absolve sumariamente Lula, Dilma, Palocci, Mantega e Vaccari; afirma que a denúncia \"traduz tentativa de criminalizar a atividade política\".",
         "fonte_idx": 0
+      },
+      {
+        "data": "2020-11-20",
+        "evento": "O mesmo juiz rejeita outra denúncia contra Lula, Dilma, Palocci e Mantega por organização criminosa, porque eles já haviam sido absolvidos da mesma acusação em decisão transitada em julgado.",
+        "fonte_idx": 3
       }
     ],
     "status": "absolvido",
@@ -764,6 +798,15 @@
         "data_publicacao": "2022-03-15",
         "data_acesso": "2026-10-07",
         "trecho": "Lula, no entanto, foi absolvido em só 3 dos 11 processos mais conhecidos: por suposta obstrução de Justiça envolvendo o silêncio de Nestor Cerveró, por organização criminosa no caso do “Quadrilhão do PT” e na operação Zelotes"
+      },
+      {
+        "titulo": "Juiz rejeita denúncia contra Lula, Dilma e ex-ministros petistas",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/juiz-rejeita-denuncia-contra-lula-dilma-e-ex-ministros-petistas/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-11-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "O juiz Marcus Vinícius Reis Bastos, da 12ª Vara Federal do Distrito Federal, entendeu que os envolvidos já haviam sido absolvidos da mesma acusação em outro processo, que transitou em julgado."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -969,6 +1012,11 @@
     "resumo": "O MPF acusou Lula de atuar junto ao BNDES em favor de obras da Odebrecht em Angola e de receber vantagens por meio da empresa Exergia, de Taiguara Rodrigues dos Santos, e de palestras. Segundo o MPF, a Odebrecht repassou aos envolvidos valores que, atualizados, passam de R$ 30 milhões; a fonte não informa a parcela atribuída a Lula. Em 2019, Lula foi absolvido sumariamente da acusação de organização criminosa. Em 1º de setembro de 2020, o TRF1 trancou a ação contra ele por insuficiência probatória.",
     "linha_do_tempo": [
       {
+        "data": "2015-07",
+        "evento": "O MPF no DF instaura procedimento investigatório criminal sobre suposto tráfico de influência de Lula em favor da Odebrecht no exterior; segundo o MPF, a investigação deu origem a esta ação.",
+        "fonte_idx": 4
+      },
+      {
         "data": "2016-10-10",
         "evento": "O MPF-DF denuncia Lula, Marcelo Odebrecht, Taiguara Rodrigues dos Santos e outras oito pessoas.",
         "fonte_idx": 0
@@ -1030,6 +1078,15 @@
         "data_publicacao": "2016-10-10",
         "data_acesso": "2026-10-07",
         "trecho": "repassou aos envolvidos, de forma dissimulada, valores que, atualizados, passam de R$ 30 milhões"
+      },
+      {
+        "titulo": "MPF/DF denuncia ex-presidente Lula, Marcelo Odebrecht e outras nove pessoas por cinco crimes",
+        "veiculo": "Jusbrasil (reprodução de nota do MPF-DF)",
+        "url": "https://www.jusbrasil.com.br/noticias/mpf-df-denuncia-ex-presidente-lula-marcelo-odebrecht-e-outras-nove-pessoas-por-cinco-crimes/393196357",
+        "tipo": "secundaria",
+        "data_publicacao": "2016-10-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "As investigações começaram em julho de 2015, quando o Ministério Público Federal instaurou um Procedimento Investigatório Criminal (PIC) para apurar suposta destinação de vantagens econômicas por parte da Odebrecht ao ex-presidente Lula"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1274,7 +1331,7 @@
     "crimes_imputados": [
       "art. 346 do Código Penal (tirar, suprimir ou danificar coisa própria em poder de terceiro por determinação judicial), em concurso de pessoas"
     ],
-    "resumo": "O MPF acusou Lula, Guilherme Boulos e outras três pessoas pela ocupação do triplex do Guarujá pelo MTST em 16 de abril de 2018, com base em fala de Lula de 24 de janeiro de 2018. Em fevereiro de 2020, a juíza Lisa Taubemblatt, da 6ª Vara Federal de Santos, rejeitou a denúncia por não individualizar a conduta do acusado.",
+    "resumo": "O MPF acusou Lula, Guilherme Boulos e outras três pessoas pela ocupação do triplex do Guarujá pelo MTST em 16 de abril de 2018, com base em fala de Lula de 24 de janeiro de 2018. Em 3 de fevereiro de 2020, a juíza Lisa Taubemblatt, da 6ª Vara Federal de Santos, rejeitou a denúncia contra Lula por não individualizar a conduta do acusado.",
     "linha_do_tempo": [
       {
         "data": "2018-04-16",
@@ -1283,13 +1340,13 @@
       },
       {
         "data": "2020-02-03",
-        "evento": "A 6ª Vara Federal de Santos rejeita a denúncia contra Lula (notícia de 03/02/2020).",
-        "fonte_idx": 0
+        "evento": "A juíza Lisa Taubemblatt (6ª Vara Federal de Santos) rejeita a denúncia contra Lula e abre caminho para transação penal em relação a Guilherme Boulos e outros três militantes.",
+        "fonte_idx": 4
       }
     ],
     "status": "arquivado",
     "status_motivo": "Denúncia rejeitada por não atender aos requisitos do art. 41 do CPP (conduta não individualizada).",
-    "status_atualizado_em": "2020-09-01",
+    "status_atualizado_em": "2020-02-03",
     "valores": [],
     "envolvidos_relevantes": [
       "Guilherme Boulos"
@@ -1322,20 +1379,48 @@
         "data_publicacao": "2020-02-03",
         "data_acesso": "2026-10-07",
         "trecho": "“Desde o primeiro momento identificamos que a denúncia não reunia condições mínimas para ser recebida e processada e isso foi reconhecido na decisão proferida hoje pela Justiça Federal de Santos em relação ao ex-presidente”"
+      },
+      {
+        "titulo": "Juíza nega ação contra Lula por invasão do triplex",
+        "veiculo": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/juiza-nega-acao-contra-lula-por-invasao-do-triplex/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-02-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Portanto, a mera invocação da condição de líder carismático, sem a correspondente e objetiva descrição explícita de determinado comportamento típico que vincule o acusado ao resultado criminoso, não constitui fator suficientemente apto a legitimar o recebimento da peça acusatória"
+      },
+      {
+        "titulo": "Juíza nega ação contra Lula por invasão do triplex",
+        "veiculo": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/juiza-nega-acao-contra-lula-por-invasao-do-triplex/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-02-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na mesma decisão, a magistrada abriu caminho para uma transação penal em relação ao líder do MTST, Guilherme Boulos, e outros três militantes."
       }
     ],
     "verificado_em": "2026-10-07",
-    "versoes_conflitantes": "O MPF acusou Lula de instigar a ocupação do triplex [fonte 0]. A defesa, pelo advogado Cristiano Zanin, afirmou que a denúncia \"não reunia condições mínimas para ser recebida e processada\" [fonte 2]."
+    "versoes_conflitantes": "O MPF acusou Lula de instigar a ocupação do triplex [fonte 0]. A juíza entendeu que a \"mera invocação da condição de líder carismático\" não bastava para receber a denúncia [fonte 3]. A defesa, pelo advogado Cristiano Zanin, afirmou que a denúncia \"não reunia condições mínimas para ser recebida e processada\" [fonte 2]."
   },
   {
     "id": "lula-palestras-inquerito",
     "candidato": "lula",
     "escopo": "pessoal",
     "nome": "Inquérito sobre palestras de Lula",
-    "orgao": "Justiça Federal do Paraná (Inquérito 5054533-93.2015.4.04.7000)",
+    "orgao": "13ª Vara Federal de Curitiba (Inquérito 5054533-93.2015.4.04.7000)",
     "crimes_imputados": [],
-    "resumo": "Lula foi investigado na Justiça Federal do Paraná em inquérito sobre pagamentos por palestras. Segundo o Consultor Jurídico (junho de 2021), a investigação foi arquivada por inexistência de ilicitude. O status não foi confirmado em fonte primária: não foram localizadas a decisão de arquivamento, a data nem uma segunda fonte independente.",
+    "resumo": "Lula foi investigado na Justiça Federal do Paraná, desde 2015, por pagamentos de empreiteiras investigadas na Lava Jato por palestras. A PF não encontrou prova de crime, e o MPF promoveu o arquivamento. Em sentença de 24 de setembro de 2020, a juíza Gabriela Hardt, da 13ª Vara Federal de Curitiba, registrou o arquivamento e mandou desbloquear parte dos bens.",
     "linha_do_tempo": [
+      {
+        "data": "2020-09-24",
+        "evento": "Em sentença de embargos de terceiro, a juíza Gabriela Hardt registra que o MPF, na linha do relatório final da PF, promoveu o arquivamento quanto às palestras e determina o desbloqueio de parte dos bens.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2020-10-03",
+        "evento": "A Jovem Pan noticia o arquivamento da investigação sobre as palestras.",
+        "fonte_idx": 3
+      },
       {
         "data": "2021-06-21",
         "evento": "Levantamento do Consultor Jurídico lista o inquérito das palestras como arquivado (\"inexistência de ilicitude\").",
@@ -1343,7 +1428,7 @@
       }
     ],
     "status": "arquivado",
-    "status_motivo": "Status não confirmado em fonte primária. Segundo o Consultor Jurídico, o inquérito foi arquivado por inexistência de ilicitude; a data da decisão não foi localizada.",
+    "status_motivo": "Arquivado a pedido do MPF, que seguiu o relatório final da PF: não houve prova suficiente para acusação. O arquivamento foi registrado em sentença da 13ª Vara Federal de Curitiba de 24 de setembro de 2020.",
     "status_atualizado_em": "2021-06-21",
     "valores": [],
     "envolvidos_relevantes": [],
@@ -1366,6 +1451,24 @@
         "data_publicacao": "2021-06-21",
         "data_acesso": "2026-10-07",
         "trecho": "Também nas investigações conhecidas como \"caso Carta Capital\" e nas que perquiriam ilegalidades no dinheiro recebido pelo ex-presidente por dar palestras através do Instituto Lula."
+      },
+      {
+        "titulo": "Hardt reconhece que não houve ilegalidades em palestras de Lula",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2020-out-02/hardt-reconhece-nao-houve-ilegalidades-palestras-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-10-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "o MPF, na linha do relatório final apresentado pela PF, verificou a ausência de prova suficiente para embasar o oferecimento de acusação, promovendo o arquivamento em relação a referidos fatos"
+      },
+      {
+        "titulo": "Juíza arquiva investigação sobre palestras de Lula e manda desbloquear bens",
+        "veiculo": "Jovem Pan",
+        "url": "https://jovempan.com.br/noticias/juiza-arquiva-investigacao-sobre-palestras-de-lula-e-manda-desbloquear-bens/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-10-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "A juíza Gabriela Hardt , da 13ª Vara Federal de Curitiba, decidiu pelo arquivamento da investigação sobre palestras do ex-presidente Lula a empreiteiras investigadas na Operação Lava Jato ."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1446,6 +1549,895 @@
       }
     ],
     "verificado_em": "2026-10-07"
+  },
+  {
+    "candidato": "lula",
+    "valores": [
+      {
+        "tipo": "alegado",
+        "brl_nominal": 9500000,
+        "ano_referencia": 2004,
+        "descricao": "Segundo a ação de improbidade do MPF-DF, valor gasto pelo governo federal com o envio das cartas em 2004, cujo ressarcimento foi pedido a Lula e Amir Lando.",
+        "fonte_idx": 0
+      }
+    ],
+    "envolvidos_relevantes": [
+      "Amir Lando"
+    ],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-improbidade-cartas-inss-2004",
+    "escopo": "pessoal",
+    "nome": "Ação de improbidade sobre cartas do INSS a aposentados (2004)",
+    "orgao": "MPF-DF / 13ª Vara Federal do DF / TRF1",
+    "crimes_imputados": [
+      "improbidade administrativa (violação do princípio da impessoalidade)"
+    ],
+    "resumo": "Em janeiro de 2011, o MPF no Distrito Federal moveu ação de improbidade contra Lula e o ex-ministro da Previdência Amir Lando pelo envio, em 2004, de 10,6 milhões de cartas a segurados do INSS sobre crédito consignado. Segundo a ação, as cartas promoviam os signatários e favoreciam o Banco BMG. A 13ª Vara Federal do DF extinguiu a ação em 2012, e o TRF1 manteve a decisão em 2017.",
+    "linha_do_tempo": [
+      {
+        "data": "2011-01-31",
+        "evento": "O MPF apresenta a ação de improbidade sobre as cartas enviadas em setembro de 2004.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2011-02-22",
+        "evento": "A ação é divulgada; o MPF pede o ressarcimento do valor gasto com as cartas e a suspensão dos direitos políticos.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2012",
+        "evento": "O juiz Paulo Cesar Lopes (13ª Vara Federal do DF) extingue a ação: entende que o ato de presidente da República é crime de responsabilidade, não improbidade, e aponta prescrição.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2017-09-14",
+        "evento": "A 4ª Turma do TRF1 publica acórdão que rejeita a acusação contra Lula e Amir Lando.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Ação extinta sem julgamento de mérito: a 13ª Vara Federal do DF (2012) e a 4ª Turma do TRF1 (acórdão publicado em 14 de setembro de 2017) entenderam que atos de presidente da República no mandato só podem ser punidos pela Lei dos Crimes de Responsabilidade. A sentença também apontou prescrição.",
+    "status_atualizado_em": "2017-09-14",
+    "fontes": [
+      {
+        "titulo": "Lula e Amir Lando são denunciados por improbidade administrativa pelo MPF",
+        "veiculo": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/app/noticia/politica/2011/02/22/interna_politica,239217/lula-e-amir-lando-sao-denunciados-por-improbidade-administrativa-pelo-mpf.shtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2011-02-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Caso condenados, Lula e Lando deverão ressarcir o valor gasto com as cartas, cerca de R$ 9,5 milhões, e terão os direitos políticos suspensos, entre outras punições."
+      },
+      {
+        "titulo": "Lula não responde por improbidade por atos quando era presidente",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2017-set-14/lula-nao-responde-improbidade-atos-quando-presidente/",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-09-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "Assim entendeu a 4ª Turma do Tribunal Regional Federal da 1ª Região ao rejeitar acusação contra o ex-presidente Luiz Inácio Lula da Silva e o ex-ministro Amir Lando, conforme acórdão publicado nesta quinta-feira (14/9)."
+      },
+      {
+        "titulo": "Lula e Amir Lando são denunciados por improbidade administrativa pelo MPF",
+        "veiculo": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/app/noticia/politica/2011/02/22/interna_politica,239217/lula-e-amir-lando-sao-denunciados-por-improbidade-administrativa-pelo-mpf.shtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2011-02-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Eles são acusados de enviar 10,6 milhões de cartas aos segurados do Instituto Nacional do Seguro Social (INSS), em 2004, com conteúdo propagandístico e destoante do interesse público."
+      },
+      {
+        "titulo": "Lula não responde por improbidade por atos quando era presidente",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2017-set-14/lula-nao-responde-improbidade-atos-quando-presidente/",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-09-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "A sentença diz ainda que, mesmo se fosse admitido o caso, a irregularidade estaria prescrita porque o MPF apresentou a ação em 31 de janeiro de 2011, sobre fatos ocorridos em setembro de 2004."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Dilma Rousseff",
+      "Aloizio Mercadante"
+    ],
+    "contestado": true,
+    "verificado_em": "2026-10-07",
+    "id": "lula-obstrucao-nomeacao-casa-civil",
+    "escopo": "pessoal",
+    "nome": "Nomeação para a Casa Civil (2016): denúncia por obstrução de Justiça",
+    "orgao": "PGR / STF / 10ª Vara Federal Criminal do DF",
+    "crimes_imputados": [
+      "obstrução de Justiça"
+    ],
+    "resumo": "Em setembro de 2017, a PGR denunciou Lula e Dilma Rousseff por obstrução de Justiça, relacionada à tentativa de nomear Lula ministro-chefe da Casa Civil em março de 2016, quando ele já era alvo da Lava Jato. A mesma denúncia acusou Aloizio Mercadante. Em 11 de agosto de 2022, a 10ª Vara Federal do DF reconheceu a prescrição em relação a Lula e Dilma, a pedido do MPF, sem julgar o mérito.",
+    "linha_do_tempo": [
+      {
+        "data": "2017-09-06",
+        "evento": "O procurador-geral Rodrigo Janot apresenta a denúncia ao STF.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2017-09",
+        "evento": "O ministro Edson Fachin envia a denúncia à Justiça Federal de Brasília, porque nenhum dos denunciados tinha foro no STF.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2022-04",
+        "evento": "O MPF pede o arquivamento do caso.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2022-08-11",
+        "evento": "O juiz Ricardo Augusto Soares Leite (10ª Vara Federal do DF) reconhece a prescrição das acusações contra Lula e Dilma e rejeita a denúncia contra Mercadante por falta de provas.",
+        "fonte_idx": 2
+      }
+    ],
+    "status": "prescrito",
+    "status_motivo": "Punibilidade extinta por prescrição, reconhecida pela 10ª Vara Federal Criminal do DF a pedido do MPF; não houve julgamento de mérito.",
+    "status_atualizado_em": "2022-08-11",
+    "versoes_conflitantes": "Segundo a denúncia, a nomeação teria o propósito de dar a Lula foro no STF [fonte 2]. Em texto reproduzido no site do PT, a defesa de Lula afirmou que a acusação se apoiava na tese de organização criminosa já afastada no caso \"quadrilhão\" [fonte 5].",
+    "fontes": [
+      {
+        "titulo": "Janot denuncia Lula e Dilma por obstrução de Justiça",
+        "veiculo": "Meon (Conteúdo Estadão)",
+        "url": "https://www.meon.com.br/noticias/janot-denuncia-lula-e-dilma-por-obstrucao-de-justica",
+        "tipo": "secundaria",
+        "data_publicacao": "2017-09-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ele entregou ao Supremo Tribunal Federal (STF) denúncia contra os ex-presidentes Luiz Inácio Lula da Silva e Dilma Rousseff por obstrução de Justiça. A acusação de Janot é relativa à tentativa de nomear Lula ministro-chefe da Casa Civil de Dilma, em março de 2016"
+      },
+      {
+        "titulo": "A ficha corrida de Lula: 2 condenações, 7 ações judiciais, 1 indiciamento (e somando)",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/lula-ficha-corrida/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-01-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em setembro de 2017, o relator da Lava Jato no STF, ministro Luiz Edson Fachin, mandou a denúncia para a Justiça Federal de Brasília, em primeira instância. Fachin alegou que nenhum dos denunciados tem prerrogativa de foro atualmente."
+      },
+      {
+        "titulo": "Justiça arquiva denúncia contra Lula, Dilma e Mercadante por suposta obstrução da Lava Jato",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/breves/justica-arquiva-denuncia-lula-dilma-mercadante-suposta-obstrucao-lava-jato/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-08-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "considerou que não havia provas de irregularidades no caso de Mercadante e reconheceu a prescrição das acusações contra Lula e Dilma. O juiz acatou a manifestação do Ministério Público Federal (MPF), que pediu o arquivamento do caso em abril"
+      },
+      {
+        "titulo": "Juiz arquiva denúncia de Janot contra Mercadante, Lula e Dilma",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2022-ago-12/juiz-arquiva-denuncia-janot-mercadante-lula-dilma",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-08-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "No que diz respeito aos ex-presidentes, o magistrado apontou a prescrição e não julgou o mérito da denúncia."
+      },
+      {
+        "titulo": "Juiz arquiva denúncia contra Lula, Dilma e Mercadante por obstrução da Lava Jato",
+        "veiculo": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/politica/2022/08/5028966-juiz-arquiva-denuncia-contra-lula-dilma-e-mercadante-por-obstrucao-da-lava-jato.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-08-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Justiça Federal decidiu arquivar a denúncia oferecida pelo Ministério Público Federal (MPF) contra os ex-presidentes petistas Luiz Inácio Lula da Silva e Dilma Rousseff por obstrução de Justiça"
+      },
+      {
+        "titulo": "26ª vitória judicial de Lula: após seis anos, Justiça arquiva processo do “Ministrão”",
+        "veiculo": "Partido dos Trabalhadores (site oficial)",
+        "url": "https://pt.org.br/26a-vitoria-judicial-de-lula-apos-seis-anos-justica-arquiva-processo-do-ministrao/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-08-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "A premissa da acusação por obstrução de Justiça relacionada à nomeação de Lula como ministro da Casa Civil baseava-se em farsa criada pela Lava Jato, já afastada pela Justiça por meio da absolvição de Lula no caso conhecido como Quadrilhão."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-inquerito-lsn-2019",
+    "escopo": "pessoal",
+    "nome": "Inquérito sobre declaração a respeito de Jair Bolsonaro (Lei de Segurança Nacional, 2019–2020)",
+    "orgao": "PF / MPF / 15ª Vara Federal Criminal do DF",
+    "crimes_imputados": [
+      "crime previsto no art. 26 da Lei de Segurança Nacional (Lei 7.170/1983)"
+    ],
+    "resumo": "A PF abriu inquérito, a pedido do então ministro da Justiça Sergio Moro, depois que Lula disse não ser possível que o Brasil tivesse \"no governo um miliciano\" responsável \"pela morte da Marielle\". Em fevereiro de 2020, a PF concluiu que não houve crime previsto na Lei de Segurança Nacional. Em maio de 2020, a 15ª Vara Federal Criminal do DF arquivou o inquérito, a pedido do MPF.",
+    "linha_do_tempo": [
+      {
+        "data": "2019",
+        "evento": "O inquérito é aberto a pedido de Sergio Moro, então ministro da Justiça.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2020-02-18",
+        "evento": "A PF informa ter concluído que Lula não cometeu crime previsto na Lei de Segurança Nacional.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2020-05-21",
+        "evento": "O juiz Francisco Codevila arquiva o inquérito (data segundo o Consultor Jurídico; a CNN Brasil informa 22 de maio).",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Inquérito arquivado pela 15ª Vara Federal Criminal do DF, a pedido do MPF: a fala não ameaçou a segurança nacional nem expôs o presidente da República a lesão.",
+    "status_atualizado_em": "2020-05-21",
+    "fontes": [
+      {
+        "titulo": "Juiz arquiva inquérito que enquadrava Lula na lei de segurança",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2020-mai-22/juiz-arquiva-inquerito-enquadrava-lula-lei-seguranca/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-05-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "O inquérito foi aberto por Sergio Moro, que comandava o Ministério da Justiça, depois de Lula afirmar não ser possível “que um país do tamanho do Brasil tenha o desprazer de ter no governo um miliciano” responsável “pela morte da Marielle” e pela “violência contra o povo pobre”."
+      },
+      {
+        "titulo": "Juiz arquiva inquérito que colocava Lula na Lei de Segurança Nacional",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/juiz-arquiva-inquerito-que-colocava-lula-na-lei-de-seguranca-nacional/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-05-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "O juiz Francisco Codevila, da 15ª Vara Criminal Federal do Distrito Federal, arquivou nesta sexta-feira (22) um inquérito que pedia que o ex-presidente Lula fosse investigado com base na Lei de Segurança Nacional (Lei 7.170/83)."
+      },
+      {
+        "titulo": "PF diz que Lula não será enquadrado na Lei de Segurança Nacional",
+        "veiculo": "Meon",
+        "url": "https://www.meon.com.br/noticias/brasil/pf-diz-que-lula-nao-sera-enquadrado-na-lei-de-seguranca-nacional",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-02-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Resta demonstrado a inexistência de qualquer conduta praticada, por parte do investigado, que configure crime previsto na Lei de Segurança Nacional\", diz a nota oficial do departamento."
+      },
+      {
+        "titulo": "Juiz arquiva inquérito que enquadrava Lula na lei de segurança",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2020-mai-22/juiz-arquiva-inquerito-enquadrava-lula-lei-seguranca/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-05-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ao pedir o arquivamento, o MPF também se posicionou no sentido de que a fala de Lula não ameaça a integridade nacional, a soberania, a democracia nem o presidente, crimes previstos no citado artigo 26 da Lei de Segurança Nacional."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Luís Cláudio Lula da Silva",
+      "Emílio Odebrecht",
+      "Alexandrino Alencar"
+    ],
+    "contestado": true,
+    "verificado_em": "2026-10-07",
+    "id": "lula-odebrecht-touchdown",
+    "escopo": "pessoal",
+    "nome": "Odebrecht e a empresa Touchdown, de Luís Cláudio Lula da Silva (inquérito em São Paulo)",
+    "orgao": "PF / MPF / 6ª Vara Federal Criminal de São Paulo",
+    "crimes_imputados": [
+      "lavagem de dinheiro",
+      "tráfico de influência"
+    ],
+    "resumo": "Com base nas delações de Emílio Odebrecht e Alexandrino Alencar, a PF investigou se Lula pediu à Odebrecht, em 2011, que investisse na Touchdown, empresa de eventos esportivos do filho Luís Cláudio. Em março de 2019, a PF indiciou os dois por lavagem de dinheiro e tráfico de influência. Em dezembro de 2020, a 6ª Vara Federal Criminal de São Paulo arquivou o inquérito, a pedido do MPF, por considerar os fatos atípicos.",
+    "linha_do_tempo": [
+      {
+        "data": "2019-03",
+        "evento": "A PF indicia Lula e Luís Cláudio por lavagem de dinheiro e tráfico de influência.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2020-12-07",
+        "evento": "O juiz Diego Paes Moreira arquiva o inquérito, acolhendo manifestação do MPF.",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Inquérito arquivado a pedido do MPF por atipicidade: Lula não era mais agente público em 2011, e a PF não indicou ato de ofício que teria sido objeto de influência.",
+    "status_atualizado_em": "2020-12-07",
+    "versoes_conflitantes": "Segundo a PF, com base nas delações, a Odebrecht investiria nos projetos de Luís Cláudio em troca de influência no governo [fonte 0]. A defesa afirmou que o MPF reconheceu \"que não houve qualquer crime praticado por Lula ou por seu filho\" [fonte 1].",
+    "fontes": [
+      {
+        "titulo": "Justiça arquiva ação contra Lula por tráfico de influência e lavagem",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/justica-arquiva-acao-contra-lula-por-trafico-de-influencia-e-lavagem-de-dinheiro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-12-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ex-presidente e Luís Cláudio foram indiciados em março de 2019 por lavagem de dinheiro e tráfico de influência por supostos pagamentos, em 2011, da Odebrecht à Touchdown, empresa esportiva do filho de Lula."
+      },
+      {
+        "titulo": "Juiz arquiva investigação contra Lula em caso envolvendo a Odebrecht",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2020-dez-11/juiz-arquiva-investigacao-lula-envolvendo-odebrecht/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-12-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Neste caso, o próprio MPF de São Paulo reconheceu que não houve qualquer crime praticado por Lula ou por seu filho, pois na época dos fatos o ex-presidente não exercia qualquer cargo público e, portanto, não poderia cometer crime de corrupção passiva."
+      },
+      {
+        "titulo": "Juiz arquiva investigação contra Lula em caso envolvendo a Odebrecht",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2020-dez-11/juiz-arquiva-investigacao-lula-envolvendo-odebrecht/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-12-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "As investigações começaram depois que o ex-executivo da Odebrecht Alexandrino Alencar disse que o petista pediu a ajuda de Emílio Odebrecht para lançar a carreira de Luís Cláudio, filho de Lula, como empresário."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Léo Pinheiro",
+      "Paulo Okamotto",
+      "Augusto Uzeda"
+    ],
+    "contestado": true,
+    "verificado_em": "2026-10-07",
+    "id": "lula-costa-rica-oas",
+    "escopo": "pessoal",
+    "nome": "Inquérito sobre palestra na Costa Rica contratada pela OAS (delação de Léo Pinheiro)",
+    "orgao": "PF / MPF / 9ª Vara Federal Criminal de São Paulo",
+    "crimes_imputados": [
+      "tráfico de influência"
+    ],
+    "resumo": "A partir da delação de Léo Pinheiro, ex-presidente da OAS, a PF investigou se Lula foi contratado em 2011 para uma palestra na Costa Rica com o objetivo de influenciar autoridades do país a fazer negócios com a construtora. Em setembro de 2021, a juíza Maria Carolina Akel Ayoub arquivou o inquérito, a pedido do MPF e da defesa, por falta de justa causa e prescrição.",
+    "linha_do_tempo": [
+      {
+        "data": "2021-09-10",
+        "evento": "A 9ª Vara Federal Criminal de São Paulo arquiva o inquérito e estende a decisão aos demais investigados.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Inquérito arquivado por ausência de justa causa (\"parcos indícios\") e prescrição dos supostos crimes, que seriam de 2011.",
+    "status_atualizado_em": "2021-09-10",
+    "versoes_conflitantes": "Léo Pinheiro afirmou em delação ter contratado Lula para influenciar autoridades da Costa Rica, mas em outro depoimento negou pagamento de vantagem indevida [fonte 0, fonte 2]. A defesa afirmou que Lula \"foi vítima de lawfare\" [fonte 3].",
+    "fontes": [
+      {
+        "titulo": "Juíza arquiva inquérito contra Lula por tráfico de influência na Costa Rica",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/juiza-arquiva-inquerito-contra-lula-por-trafico-de-influencia-na-costa-rica/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-09-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "A investigação foi iniciada a partir da delação de Léo Pinheiro, ex-presidente da OAS, que afirmou ter contratado Lula para influenciar as autoridades da Costa Rica."
+      },
+      {
+        "titulo": "Justiça Federal arquiva investigação contra Lula por tráfico de influência para OAS",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/justica-federal-arquiva-investigacao-contra-lula-por-trafico-de-influencia-para-oas/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-09-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Decorridos mais de seis anos entre a data dos fatos (2011) e o presente momento, constata-se a prescrição da pretensão punitiva estatal de todos os delitos aqui investigados em relação a Luiz Inácio Lula da Silva\", decide a juíza."
+      },
+      {
+        "titulo": "Juíza arquiva inquérito contra Lula por tráfico de influência na Costa Rica",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/justica/juiza-arquiva-inquerito-contra-lula-por-trafico-de-influencia-na-costa-rica/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-09-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em outro depoimento, porém, Léo Pinheiro negou qualquer tipo de pagamento de vantagem indevida a Lula."
+      },
+      {
+        "titulo": "Justiça Federal arquiva investigação contra Lula por tráfico de influência para OAS",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/justica-federal-arquiva-investigacao-contra-lula-por-trafico-de-influencia-para-oas/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-09-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "confirma que o ex-presidente foi vítima de lawfare, como sempre afirmamos."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-sonegacao-reformas-triplex-sitio",
+    "escopo": "pessoal",
+    "nome": "Inquérito sobre impostos relativos às reformas do triplex e do sítio de Atibaia",
+    "orgao": "PF / MPF / 1ª Vara Federal de São Bernardo do Campo",
+    "crimes_imputados": [
+      "sonegação fiscal"
+    ],
+    "resumo": "Lula foi investigado em inquérito policial por não ter pago impostos sobre reformas feitas no sítio de Atibaia e no triplex do Guarujá, imóveis que ele nega serem seus. Em 18 de outubro de 2021, o juiz Sócrates Leão Vieira, da 1ª Vara Federal de São Bernardo do Campo, arquivou o inquérito, acolhendo parecer do MPF.",
+    "linha_do_tempo": [
+      {
+        "data": "2021-10-18",
+        "evento": "A 1ª Vara Federal de São Bernardo do Campo arquiva o inquérito, acolhendo parecer do MPF.",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Inquérito arquivado a pedido do MPF, que acolheu o argumento da defesa de que as provas vinham da Lava Jato de Curitiba e foram declaradas nulas pelo STF.",
+    "status_atualizado_em": "2021-10-18",
+    "fontes": [
+      {
+        "titulo": "Justiça de SP arquiva denúncia contra Lula por sonegação de impostos",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/justica/justica-de-sp-arquiva-denuncia-contra-lula-por-sonegacao-de-impostos",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-10-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "O juiz Sócrates Leão Vieira, da 1ª Vara Federal de São Bernardo do Campo, decidiu arquivar, nesta segunda-feira (18/10), um inquérito contra o ex-presidente Luiz Inácio Lula da Silva no âmbito da Lava Jato . Ele era acusado de sonegar impostos."
+      },
+      {
+        "titulo": "Justiça arquiva ação contra Lula sobre sonegação de impostos de sítio e tríplex",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/breves/justica-arquiva-acao-contra-lula-sonegacao-de-impostos-sitio-triplex/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-10-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "O petista era acusado de não ter pago impostos devidos por reformas realizadas no sítio de Atibaia e no tríplex do Guarujá. O ex-presidente nega ser dono dos imóveis."
+      },
+      {
+        "titulo": "Justiça arquiva ação contra Lula sobre sonegação de impostos de sítio e tríplex",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/republica/breves/justica-arquiva-acao-contra-lula-sonegacao-de-impostos-sitio-triplex/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-10-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "A defesa de Lula pediu o arquivamento baseado na decisão do Supremo Tribunal Federal (STF), que declarou as provas obtidas pela Lava Jato de Curitiba nulas. O Ministério Público Federal (MPF) acatou a tese dos advogados do ex-presidente."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-stf-pet3651-garanhuns-2006",
+    "escopo": "pessoal",
+    "nome": "Petição no STF sobre suposto crime eleitoral em Garanhuns (Pet 3651, 2006)",
+    "orgao": "PGR / STF (relator Eros Grau)",
+    "crimes_imputados": [
+      "crime eleitoral (propaganda eleitoral antecipada, segundo a petição)"
+    ],
+    "resumo": "A partir de petição do deputado Luiz Carlos Hauly (PSDB-PR), foi instaurada no STF investigação sobre suposto crime eleitoral de Lula, que teria se apresentado como candidato à reeleição em uma inauguração em Garanhuns (PE), fora do período permitido. Em setembro de 2006, o STF arquivou a Petição 3651, a pedido da PGR.",
+    "linha_do_tempo": [
+      {
+        "data": "2006-09-15",
+        "evento": "O STF arquiva a Pet 3651 com base em parecer da PGR (notícia de 15/09/2006).",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Arquivamento a pedido da PGR, que não viu propaganda eleitoral antecipada no discurso.",
+    "status_atualizado_em": "2006-09-15",
+    "fontes": [
+      {
+        "titulo": "Arquivada ação contra o presidente Lula por suposto crime eleitoral",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/arquivada-acao-contra-o-presidente-lula-por-suposto-crime-eleitoral/",
+        "tipo": "primaria",
+        "data_publicacao": "2006-09-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "A investigação foi instaurada para apurar suposto crime eleitoral praticado pelo presidente que, em visita à cidade de Garanhuns (PE), para uma inauguração, teria se apresentado como candidato à reeleição fora do período previsto pela legislação eleitoral."
+      },
+      {
+        "titulo": "Arquivada ação contra o presidente Lula por suposto crime eleitoral",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/arquivada-acao-contra-o-presidente-lula-por-suposto-crime-eleitoral/",
+        "tipo": "primaria",
+        "data_publicacao": "2006-09-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "O arquivamento da ação teve como base parecer da Procuradoria Geral da República (PGR). Nele, a PGR afirma que não houve, nos temas abordados no discurso do presidente, a alegada propaganda eleitoral antecipada."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Rogério Marinho (autor)",
+      "Nikolas Ferreira (autor)"
+    ],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-stf-noticias-crime-moro-2023",
+    "escopo": "pessoal",
+    "nome": "Notícias-crime no STF sobre declaração a respeito do plano do PCC contra Sergio Moro (2023)",
+    "orgao": "STF (relator Alexandre de Moraes)",
+    "crimes_imputados": [
+      "incitação ao crime e ataque às instituições, segundo as notícias-crime"
+    ],
+    "resumo": "Em março de 2023, o senador Rogério Marinho (PL-RN) e o deputado Nikolas Ferreira (PL-MG) apresentaram ao STF notícias-crime contra Lula, que havia dito que o plano do PCC para sequestrar o senador Sergio Moro era uma \"armação\" do ex-juiz. O ministro Alexandre de Moraes determinou o arquivamento imediato das duas petições, sem ouvir a PGR, por ausência de indícios mínimos de crime.",
+    "linha_do_tempo": [
+      {
+        "data": "2023-03-24",
+        "evento": "As notícias-crime são protocoladas no STF.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2023-03",
+        "evento": "Moraes determina o arquivamento das duas petições (decisões datadas de 28 de março, segundo a Revista Oeste; noticiadas em 31 de março, segundo o SBT News).",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Arquivamento imediato determinado pelo relator por \"ausência de indícios mínimos da ocorrência de ilícito penal\", sem parecer da PGR.",
+    "status_atualizado_em": "2023-03-31",
+    "fontes": [
+      {
+        "titulo": "Moraes arquiva pedidos para investigar Lula por declaração sobre Moro",
+        "veiculo": "Revista Oeste",
+        "url": "https://www.revistaoeste.com/politica/moraes-arquiva-pedidos-para-investigar-lula-por-declaracao-sobre-moro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-03-31",
+        "data_acesso": "2026-10-07",
+        "trecho": "As petições foram protocoladas no dia 24, e as decisões, com data de terça-feira 28, foram disponibilizadas parcialmente na quinta-feira 30, mas ainda não estão publicadas na íntegra."
+      },
+      {
+        "titulo": "Moraes rejeita pedidos de Nikolas e Marinho para investigar Lula",
+        "veiculo": "SBT News",
+        "url": "https://sbtnews.sbt.com.br/noticia/congresso/243718-moraes-rejeita-pedidos-de-nikolas-e-marinho-para-investigar-lula",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-03-31",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na decisão, o ministro chamou a atenção para a \"ausência de indícios mínimos da ocorrência do ilícito penal\" e determinou o \"arquivamento imediato\" das ações, dispensando, assim, o parecer da Procuradoria-Geral da República (PGR)."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Gleisi Hoffmann",
+      "Jair Bolsonaro (autor)"
+    ],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-stf-representacao-honra-bolsonaro-2026",
+    "escopo": "pessoal",
+    "nome": "Representação de Jair Bolsonaro no STF por crimes contra a honra (falas da campanha de 2022)",
+    "orgao": "PGR / STF (relator Nunes Marques)",
+    "crimes_imputados": [
+      "crimes contra a honra, segundo a representação"
+    ],
+    "resumo": "Jair Bolsonaro pediu ao STF a abertura de ação penal contra Lula e a deputada Gleisi Hoffmann por declarações da campanha de 2022 que o associavam a milícias e ao assassinato de Marielle Franco e o chamavam de \"genocida\". Em 7 de maio de 2026, o ministro Nunes Marques arquivou o caso, seguindo parecer da PGR, por entender que as falas ocorreram no contexto da disputa eleitoral.",
+    "linha_do_tempo": [
+      {
+        "data": "2026-05-07",
+        "evento": "Nunes Marques arquiva a representação, seguindo parecer da PGR.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Arquivamento a pedido da PGR: as declarações foram consideradas crítica política no contexto da disputa eleitoral; não houve denúncia nem inquérito.",
+    "status_atualizado_em": "2026-05-07",
+    "fontes": [
+      {
+        "titulo": "Nunes Marques arquiva ação de Bolsonaro contra Lula e Gleisi no STF por crimes contra a honra",
+        "veiculo": "Jornal de Brasília (Estadão Conteúdo)",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/nunes-marques-arquiva-acao-de-bolsonaro-contra-lula-e-gleisi-no-stf-por-crimes-contra-a-honra/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Bolsonaro alegou que Lula e Gleisi cometeram crimes ao associá-lo a milícias e ao assassinato da vereadora Marielle Franco, ao chamá-lo de \"genocida\" e sua atuação em meio à pandemia de covid-19 de \"demoníaca\" em manifestações públicas feitas no período eleitoral."
+      },
+      {
+        "titulo": "STF arquiva ação de Bolsonaro contra Lula e Gleisi por crime contra a honra",
+        "veiculo": "Brasil de Fato",
+        "url": "https://www.brasildefato.com.br/2026/05/07/stf-arquiva-acao-de-bolsonaro-contra-lula-e-gleisi/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-07",
+        "data_acesso": "2026-10-07",
+        "trecho": "Nunes Marques acolheu parecer da Procuradoria-Geral da República (PGR), que sustentou que as declarações ocorreram no contexto da disputa eleitoral e não configuram infrações penais."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Márcio Thomaz Bastos",
+      "Ricardo Berzoini",
+      "Freud Godoy",
+      "Gedimar Passos",
+      "Valdebran Padilha"
+    ],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-tse-dossie-2006",
+    "escopo": "pessoal",
+    "nome": "Investigação judicial eleitoral sobre o dossiê contra candidatos do PSDB (eleição de 2006)",
+    "orgao": "TSE (Representação 1176, relator César Asfor Rocha)",
+    "crimes_imputados": [
+      "abuso de poder político e econômico (investigação judicial eleitoral)"
+    ],
+    "resumo": "Em 2006, a coligação de PSDB e PFL pediu ao TSE investigação judicial eleitoral contra Lula, o ministro da Justiça Márcio Thomaz Bastos, o presidente do PT Ricardo Berzoini e outros, por suposto abuso de poder na tentativa de compra de um dossiê contra políticos do PSDB. A investigação foi aberta em setembro de 2006. Em 24 de abril de 2007, o TSE rejeitou a representação por unanimidade.",
+    "linha_do_tempo": [
+      {
+        "data": "2006-09-19",
+        "evento": "O corregedor-geral eleitoral, ministro César Asfor Rocha, dá prosseguimento à investigação judicial contra Lula e as demais partes.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2007-04-24",
+        "evento": "O TSE rejeita a representação por unanimidade, por falta de provas.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "improcedente",
+    "status_motivo": "Representação julgada improcedente pelo TSE por unanimidade: segundo o relator, não houve demonstração de envolvimento de Lula nem prova da origem dos valores apreendidos.",
+    "status_atualizado_em": "2007-04-24",
+    "fontes": [
+      {
+        "titulo": "TSE determina abertura de investigação contra Lula",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/92528/tse-determina-abertura-de-investigacao-contra-lula",
+        "tipo": "secundaria",
+        "data_publicacao": "2006-09-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com isso, a investigação judicial contra o presidente Lula e as demais partes terá regular prosseguimento."
+      },
+      {
+        "titulo": "TSE rejeita representação contra Lula no caso do dossiê",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2007-abr-24/tse_rejeita_representacao_lula_dossie/",
+        "tipo": "secundaria",
+        "data_publicacao": "2007-04-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Para o corregedor-geral da Justiça Eleitoral e relator da representação, ministro César Asfor Rocha, não há qualquer envolvimento do presidente Lula no caso."
+      },
+      {
+        "titulo": "Dossiê: TSE arquiva representação contra Lula",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/85937/dossie-tse-arquiva-representacao-contra-lula",
+        "tipo": "secundaria",
+        "data_publicacao": "2007-04-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os ministros do Tribunal Superior Eleitoral (TSE) decidiram na noite de hoje (24), por unanimidade, arquivar a representação da coligação Por um Brasil Decente (PSDB e DEM)."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Geraldo Alckmin",
+      "Jair Bolsonaro e coligação Pelo Bem do Brasil (autores)"
+    ],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-tse-aijes-2022",
+    "escopo": "pessoal",
+    "nome": "Ações de investigação judicial eleitoral da coligação de Jair Bolsonaro contra Lula e Alckmin (eleição de 2022)",
+    "orgao": "TSE (relator Benedito Gonçalves)",
+    "crimes_imputados": [
+      "abuso de poder econômico e uso indevido dos meios de comunicação (ações de investigação judicial eleitoral)"
+    ],
+    "resumo": "A coligação de Jair Bolsonaro moveu ações de investigação judicial eleitoral contra Lula e Geraldo Alckmin: uma sobre anúncios pagos no Google (Aije 0601312-84) e outra sobre entrevista transmitida no dia do 1º turno (Aije 0601382-04). Em 19 de outubro de 2023, o TSE julgou as duas improcedentes. Em junho de 2026, foi publicado acórdão que negou recurso da coligação na ação sobre a entrevista.",
+    "linha_do_tempo": [
+      {
+        "data": "2023-10-19",
+        "evento": "O TSE julga improcedente a Aije 0601312-84 (impulsionamento de anúncios no Google).",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2023-10-19",
+        "evento": "O TSE julga improcedente, por unanimidade, a Aije 0601382-04 (cobertura da imprensa no dia do 1º turno).",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2026-06",
+        "evento": "É publicado acórdão do TSE que nega recurso da coligação de Bolsonaro na ação sobre a entrevista (notícia de 22/06/2026).",
+        "fonte_idx": 3
+      }
+    ],
+    "status": "improcedente",
+    "status_motivo": "Ações julgadas improcedentes pelo TSE: os ministros não viram abuso de poder nem uso indevido dos meios de comunicação; a Procuradoria-Geral Eleitoral também opinou pela improcedência.",
+    "status_atualizado_em": "2026-06-22",
+    "fontes": [
+      {
+        "titulo": "TSE decide que não houve impulsionamento irregular de propaganda por Lula nas Eleições 2022",
+        "veiculo": "TSE",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2023/Outubro/tse-decide-que-nao-houve-impulsionamento-irregular-de-propaganda-por-lula-nas-eleicoes-2022",
+        "tipo": "primaria",
+        "data_publicacao": "2023-10-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na sessão desta quinta-feira (19), o Tribunal Superior Eleitoral (TSE) julgou improcedente a ação (Aije 0601312-84) que pedia a inelegibilidade dos então candidatos a presidente e vice-presidente da República nas Eleições de 2022, Luiz Inácio Lula da Silva e Geraldo Alckmin."
+      },
+      {
+        "titulo": "Lula não foi favorecido por cobertura de veículos da mídia nas Eleições de 2022, afirma TSE",
+        "veiculo": "TSE",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2023/Outubro/lula-nao-foi-favorecido-por-cobertura-de-veiculos-da-midia-nas-eleicoes-de-2022-afirma-tse",
+        "tipo": "primaria",
+        "data_publicacao": "2023-10-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Plenário do Tribunal Superior Eleitoral (TSE) decidiu pela improcedência da ação (Aije 0601382-04) contra os candidatos a presidente e vice-presidente Luiz Inácio Lula da Silva e Geraldo Alckmin por suposta prática de uso indevido dos meios de comunicação na campanha de 2022."
+      },
+      {
+        "titulo": "TSE rejeita duas ações sobre supostos ilícitos de Lula nas eleições",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2023-10/tse-rejeita-duas-acoes-sobre-supostos-ilicitos-de-lula-nas-eleicoes",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-10-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em ambos os casos, o vice-procurador-geral Eleitoral, Paulo Gonet, opinou pela improcedência das ações, por não ver irregularidades ou gravidade nas condutas questionadas."
+      },
+      {
+        "titulo": "TSE rejeita recurso de Bolsonaro contra Lula e Alckmin por entrevista de 2022",
+        "veiculo": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/tse-rejeita-recurso-de-bolsonaro-contra-lula-e-alckmin-por-entrevista-de-2022/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Tribunal Superior Eleitoral (TSE) negou um recurso apresentado pela coligação do ex-presidente Jair Bolsonaro e manteve uma decisão que afastou acusações de abuso de poder e uso indevido dos meios de comunicação contra o presidente Luiz Inácio Lula da Silva"
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Geraldo Alckmin",
+      "Partido Novo (autor)"
+    ],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-tse-aije-2026-desfile-carnaval",
+    "escopo": "pessoal",
+    "nome": "Ação de investigação judicial eleitoral sobre o desfile da Acadêmicos de Niterói (eleição de 2026)",
+    "orgao": "TSE (corregedor-geral Antonio Carlos Ferreira)",
+    "crimes_imputados": [
+      "abuso de poder e uso indevido dos meios de comunicação (ação de investigação judicial eleitoral)"
+    ],
+    "resumo": "O partido Novo moveu ação de investigação judicial eleitoral contra Lula e Geraldo Alckmin, candidatos à reeleição, por suposto abuso de poder e uso indevido dos meios de comunicação no desfile da escola de samba Acadêmicos de Niterói, no Carnaval de 2026, cujo enredo tratava da trajetória de Lula. Em agosto de 2026, o corregedor-geral eleitoral admitiu a ação. O Novo pede a cassação do registro e a inelegibilidade.",
+    "linha_do_tempo": [
+      {
+        "data": "2026-08-17",
+        "evento": "O corregedor-geral da Justiça Eleitoral admite o processamento da ação (notícia de 17/08/2026).",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "investigado",
+    "status_motivo": "Ação de investigação judicial eleitoral admitida e em tramitação no TSE; sem julgamento até a data da fonte mais recente.",
+    "status_atualizado_em": "2026-08-26",
+    "fontes": [
+      {
+        "titulo": "TSE admite ação que pede inelegibilidade de Lula e Alckmin por desfile de Carnaval",
+        "veiculo": "Gazeta do Povo",
+        "url": "https://www.gazetadopovo.com.br/eleicoes/2026/tse-admite-acao-que-pede-inelegibilidade-de-lula-e-alckmin-por-desfile-de-carnaval/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "O corregedor-geral da Justiça Eleitoral, ministro Antonio Carlos Ferreira, admitiu o processamento de uma Ação de Investigação Judicial Eleitoral (Aije) apresentada pelo partido Novo contra o presidente Luiz Inácio Lula da Silva (PT) e o vice-presidente Geraldo Alckmin (PSB), candidatos à reeleição."
+      },
+      {
+        "titulo": "TSE vai julgar pedido de inelegibilidade de Lula por desfile de carnaval",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2026-ago-26/tse-admite-acao-de-inelegibilidade-de-lula-por-desfile-de-carnaval/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Tribunal Superior Eleitoral admitiu uma ação ajuizada pelo partido Novo para apontar abuso de poder político e uso indevido dos meios de comunicação pelo presidente Luiz Inácio Lula da Silva nos desfiles de carnaval do Rio de Janeiro em 2026."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Geraldo Alckmin",
+      "Flávio Bolsonaro e coligação (autores)"
+    ],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-tse-aije-2026-estrutura-governo",
+    "escopo": "pessoal",
+    "nome": "Ação de investigação judicial eleitoral sobre uso da estrutura do governo federal (eleição de 2026)",
+    "orgao": "TSE (Aije 0602230-49.2026.6.00.0000; corregedor-geral em exercício Ricardo Villas Bôas Cueva)",
+    "crimes_imputados": [
+      "abuso de poder político e de autoridade (ação de investigação judicial eleitoral)"
+    ],
+    "resumo": "A coligação de Flávio Bolsonaro moveu ação de investigação judicial eleitoral contra Lula e Geraldo Alckmin por suposto uso reiterado da estrutura do governo federal em benefício da campanha, citando pronunciamentos, inaugurações e conteúdos divulgados por canais oficiais. Em 28 de setembro de 2026, o corregedor-geral eleitoral em exercício recebeu a ação e deu cinco dias para a defesa.",
+    "linha_do_tempo": [
+      {
+        "data": "2026-09-28",
+        "evento": "O ministro Ricardo Villas Bôas Cueva admite a ação e pede informações complementares antes de analisar os pedidos liminares.",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "investigado",
+    "status_motivo": "Ação de investigação judicial eleitoral recebida e em tramitação no TSE; sem julgamento até a data da fonte mais recente.",
+    "status_atualizado_em": "2026-09-28",
+    "fontes": [
+      {
+        "titulo": "TSE pede informações complementares antes de analisar ação de Flávio Bolsonaro contra Lula e Alckmin",
+        "veiculo": "TSE",
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Setembro/tse-pede-informacoes-complementares-antes-de-analisar-acao-de-flavio-bolsonaro-contra-lula-e-alckmin",
+        "tipo": "primaria",
+        "data_publicacao": "2026-09-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na decisão, Villas Bôas Cueva afirmou que os pedidos não especificam quais matérias devem ser retiradas ou quais conteúdos devem ser preservados."
+      },
+      {
+        "titulo": "TSE recebe ação por abuso de poder de Lula via estrutura do governo federal",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://conjur.com.br/2026-set-28/tse-recebe-acao-por-abuso-de-poder-de-lula-via-estrutura-do-governo-federal/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Aije foi ajuizada pela coligação de Flávio Bolsonaro (PL), seu adversário nas urnas. A alegação é de utilização reiterada da estrutura administrativa e institucional do governo federal e outros órgãos públicos em benefício político-eleitoral."
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-lsn-greve-abc-1980",
+    "escopo": "pessoal",
+    "nome": "Lei de Segurança Nacional: greve dos metalúrgicos do ABC (1980–1982)",
+    "orgao": "2ª Auditoria da 2ª Circunscrição Judiciária Militar (São Paulo) / Superior Tribunal Militar",
+    "crimes_imputados": [
+      "incitação à desobediência coletiva (Lei de Segurança Nacional)"
+    ],
+    "resumo": "Depois da greve dos metalúrgicos do ABC de 1980, Lula e outros dez dirigentes sindicais foram processados com base na Lei de Segurança Nacional. Em 25 de fevereiro de 1981, a Justiça Militar em São Paulo os condenou a três anos e meio de prisão. Em 16 de abril de 1982, o Superior Tribunal Militar decidiu, por 9 votos a 3, enviar o processo à Justiça Federal. Segundo o Diário do Grande ABC, a ação prescreveu antes de novo julgamento.",
+    "linha_do_tempo": [
+      {
+        "data": "1981-02-25",
+        "evento": "A 2ª Auditoria da 2ª Circunscrição Judiciária Militar condena Lula e outros dez metalúrgicos a três anos e meio de prisão.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "1982-04-16",
+        "evento": "O Superior Tribunal Militar decide, por 9 a 3, levar o processo à Justiça Federal; o processo na Justiça Militar é anulado.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "prescrito",
+    "status_motivo": "O STM anulou o processo na Justiça Militar e o remeteu à Justiça Federal, para análise sob a Lei de Greve; segundo o Diário do Grande ABC, a ação prescreveu antes dessa etapa.",
+    "status_atualizado_em": "2018-01-25",
+    "fontes": [
+      {
+        "titulo": "Em 1981, petista foi condenado por tribunal militar; ação prescreveu",
+        "veiculo": "Diário do Grande ABC",
+        "url": "https://www.dgabc.com.br/Noticia/2824269/em-1981-petista-foi-condenado-por-tribunal-militar-acao-prescreveu",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-01-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "A primeira condenação, de 25 de fevereiro de 1981, partiu da 2ª Auditoria da 2ª Circunscrição Judiciária Militar, em São Paulo. Ele e outros dez metalúrgicos foram sentenciados a três anos e meio de prisão."
+      },
+      {
+        "titulo": "Em 1981, petista foi condenado por tribunal militar; ação prescreveu",
+        "veiculo": "Diário do Grande ABC",
+        "url": "https://www.dgabc.com.br/Noticia/2824269/em-1981-petista-foi-condenado-por-tribunal-militar-acao-prescreveu",
+        "tipo": "secundaria",
+        "data_publicacao": "2018-01-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "No dia 16 daquele mês, a maioria da Corte – nove votos a três – decidiu levar o processo à Justiça Federal para ser analisado sob a Lei de Greve. A ação prescreveu antes de cumprir essa etapa"
+      },
+      {
+        "titulo": "Lula: a história do sindicalista que virou presidente do Brasil",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=1751719",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em 1981, Lula foi condenado à revelia pela Justiça Militar a três anos e seis meses de prisão, mas o processo foi posteriormente anulado pelo Superior Tribunal Militar (STM)."
+      }
+    ]
   },
   {
     "id": "lula-governo-mensalao-ap470",
@@ -1648,12 +2640,17 @@
         "data": "2025-08-15",
         "evento": "A 2ª Turma do STF mantém, por 3 a 2, a decisão de Toffoli que anulou os processos contra Antonio Palocci; a delação dele foi mantida.",
         "fonte_idx": 7
+      },
+      {
+        "data": "2025-08-15",
+        "evento": "O ministro Dias Toffoli anula todos os procedimentos da Lava Jato contra João Vaccari Neto (a Agência Brasil data a decisão em 15 de agosto; o Consultor Jurídico, em 14 de agosto).",
+        "fonte_idx": 8
       }
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Registro de contexto do esquema e dos envolvidos. As ações em que Lula foi pessoalmente réu (triplex, sítio, Instituto Lula, doações e outras) estão em casos próprios.",
     "status_atualizado_em": "2025-08-15",
-    "status_envolvidos": "José Dirceu: a condenação foi anulada em 28 de outubro de 2024 (suspeição de Sergio Moro), e o STJ encerrou os processos por prescrição em 17 de dezembro de 2024. Antonio Palocci: a condenação foi anulada (decisão de Dias Toffoli mantida pela 2ª Turma do STF em 15 de agosto de 2025); o acordo de delação foi mantido. João Vaccari Neto: a condenação de 24 anos foi anulada em 19 de dezembro de 2023, por incompetência da 13ª Vara de Curitiba, e o caso foi remetido à Justiça Eleitoral do DF.",
+    "status_envolvidos": "José Dirceu: a condenação foi anulada em 28 de outubro de 2024 (suspeição de Sergio Moro), e o STJ encerrou os processos por prescrição em 17 de dezembro de 2024. Antonio Palocci: a condenação foi anulada (decisão de Dias Toffoli mantida pela 2ª Turma do STF em 15 de agosto de 2025); o acordo de delação foi mantido. João Vaccari Neto: a condenação de 24 anos foi anulada em 19 de dezembro de 2023, por incompetência da 13ª Vara de Curitiba; em agosto de 2025, o ministro Dias Toffoli anulou todos os atos da Lava Jato contra ele no Paraná, inclusive sentenças e denúncias.",
     "valores": [
       {
         "tipo": "recuperado",
@@ -1744,6 +2741,24 @@
         "data_publicacao": "2025-08-15",
         "data_acesso": "2026-10-07",
         "trecho": "Com a decisão, todos os procedimentos assinados por Moro contra Palocci foram anulados. Apesar da anulação, o acordo de delação assinado por Palocci ficou mantido."
+      },
+      {
+        "titulo": "Toffoli anula atos de Moro contra Vaccari Neto na Lava Jato",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2025-08/toffoli-anula-atos-de-moro-contra-vaccari-neto-na-lava-jato",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-08-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), decidiu nesta sexta-feira (15) anular todos os procedimentos contra o ex-tesoureiro do PT João Vaccari Neto na Operação Lava Jato ."
+      },
+      {
+        "titulo": "Toffoli anula todos os atos da 'lava jato' contra João Vaccari Neto",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2025-ago-15/toffoli-anula-todos-os-atos-da-lava-jato-contra-joao-vaccari-neto/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-08-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com a decisão, ficam invalidadas todas as sentenças, as denúncias e os atos de investigação praticados contra o petista no Paraná."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1762,7 +2777,7 @@
       "organização criminosa",
       "lavagem de capitais"
     ],
-    "resumo": "Em 23 de abril de 2025, PF e CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em aposentadorias e pensões. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III; segundo os investigadores, parte desse montante pode ter sido descontada ilegalmente, ou seja, nem todo o valor é irregular. Os descontos anuais passaram de R$ 604 milhões (2019) para R$ 2,8 bilhões (2024).",
+    "resumo": "Em 23 de abril de 2025, PF e CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em aposentadorias e pensões. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III; segundo a investigação, parte desse valor pode ter sido descontada ilegalmente; o ministro da CGU, Vinicius de Carvalho, afirmou que seria precipitado considerar ilegal todo o montante. Os descontos anuais passaram de R$ 604 milhões (2019) para R$ 2,8 bilhões (2024).",
     "linha_do_tempo": [
       {
         "data": "2023",
@@ -1860,6 +2875,15 @@
         "data_publicacao": "2025-04-23",
         "data_acesso": "2026-10-07",
         "trecho": "Parte deste montante pode ter sido deduzida ilegalmente dos benefícios pagos a aposentados e pensionistas por um grupo de ao menos 11 entidades que são alvo da operação deflagrada pela manhã."
+      },
+      {
+        "titulo": "Desconto ilegal terá que ser restituído a aposentados, dizem ministros",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/desconto-ilegal-tera-que-ser-restituido-aposentados-dizem-ministros",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "Mas seria precipitado dizer que todo este montante é ilegal; que 100% dos aposentados [que pagam o desconto associativo] tiveram seus consentimentos fraudados”, completou o ministro da CGU."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1900,12 +2924,17 @@
         "data": "2026-08-21",
         "evento": "A PGR pede que os inquéritos sejam enviados à 1ª instância e afirma não ver materialidade em uma das apurações (notícia de 21/08/2026; o pedido é anterior).",
         "fonte_idx": 1
+      },
+      {
+        "data": "2026-09-09",
+        "evento": "Segundo o Poder360, Mendonça sinaliza que ainda não vai decidir o pedido da PGR de envio dos inquéritos sob sua relatoria à 1ª instância.",
+        "fonte_idx": 2
       }
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "O presidente Lula não é investigado nesses inquéritos; os investigados são o filho e pessoas próximas.",
-    "status_atualizado_em": "2026-08-21",
-    "status_envolvidos": "Fábio Luís Lula da Silva: investigado (três inquéritos no STF, 2026). Marco Aurélio Santana Ribeiro (ex-chefe de gabinete de Lula, deixou o cargo em 21 de julho de 2026): alvo do 3º inquérito. Relatório da CPMI do INSS que pedia o indiciamento de Lulinha foi rejeitado pela comissão em 2026.",
+    "status_atualizado_em": "2026-09-09",
+    "status_envolvidos": "Fábio Luís Lula da Silva: investigado em inquéritos no STF abertos em 2026; até 9 de setembro de 2026, o relator André Mendonça não havia decidido o pedido da PGR de envio dos casos à 1ª instância. Marco Aurélio Santana Ribeiro (ex-chefe de gabinete de Lula, deixou o cargo em 21 de julho de 2026): também investigado. O relatório da CPMI do INSS que pedia o indiciamento de Lulinha foi rejeitado pela comissão em 2026.",
     "valores": [],
     "envolvidos_relevantes": [
       "Fábio Luís Lula da Silva",
@@ -1933,9 +2962,153 @@
         "data_publicacao": "2026-08-21",
         "data_acesso": "2026-10-07",
         "trecho": "A PGR pediu ao ministro André Mendonça, do STF, que inquéritos envolvendo Lulinha sejam encaminhados à primeira instância da Justiça."
+      },
+      {
+        "titulo": "Impasse entre Mendonça e PGR trava investigações contra Lulinha",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-justica/impasse-entre-mendonca-e-pgr-trava-investigacoes-contra-lulinha/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "O ministro André Mendonça, do Supremo Tribunal Federal, sinalizou que não vai julgar ainda o pedido da Procuradoria Geral da República para levar os 2 inquéritos contra Fábio Luís Lula da Silva, o Lulinha , para a 1ª instância."
       }
     ],
     "verificado_em": "2026-10-07"
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Fábio Luís Lula da Silva",
+      "Fernando Bittar",
+      "Kalil Bittar",
+      "Jonas Suassuna"
+    ],
+    "contestado": true,
+    "verificado_em": "2026-10-07",
+    "id": "lula-familia-lulinha-mapa-da-mina",
+    "escopo": "familia_entorno",
+    "nome": "Fábio Luís Lula da Silva: inquérito sobre pagamentos da Oi/Telemar ao grupo Gamecorp/Gol (Operação Mapa da Mina)",
+    "orgao": "PF / MPF / 13ª Vara Federal de Curitiba / 10ª Vara Criminal Federal de São Paulo",
+    "crimes_imputados": [
+      "corrupção",
+      "lavagem de dinheiro (suspeitas em apuração)"
+    ],
+    "resumo": "Em dezembro de 2019, a PF deflagrou a Operação Mapa da Mina, 69ª fase da Lava Jato, sobre pagamentos superiores a R$ 132 milhões, entre 2004 e 2016, da Oi/Telemar a empresas do grupo Gamecorp/Gol, de Fábio Luís Lula da Silva e sócios. Segundo a PF, a Oi foi beneficiada por atos do governo federal. Em 17 de janeiro de 2022, a Justiça Federal em São Paulo arquivou o inquérito, a pedido do MPF.",
+    "linha_do_tempo": [
+      {
+        "data": "2019-12-10",
+        "evento": "A PF cumpre 47 mandados de busca e apreensão na Operação Mapa da Mina, expedidos pela 13ª Vara Federal de Curitiba.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2022-01-17",
+        "evento": "A juíza Fabiana Alves Rodrigues (10ª Vara Criminal Federal de São Paulo) arquiva o inquérito, acolhendo manifestação do MPF.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "As fontes não registram Lula como investigado neste inquérito; os investigados eram o filho e outras oito pessoas. A PF citou, entre os atos que teriam beneficiado a Oi, um decreto de 2008 assinado por Lula.",
+    "status_atualizado_em": "2022-01-17",
+    "status_envolvidos": "Fábio Luís Lula da Silva: inquérito arquivado em 17 de janeiro de 2022, a pedido do MPF, porque as provas derivavam de medidas da Lava Jato anuladas pelo STF.",
+    "versoes_conflitantes": "Segundo a PF, os pagamentos foram feitos \"sem justificativa econômica plausível\" [fonte 0]. A defesa de Lula afirmou que o tema já havia sido investigado pela PF em São Paulo, com relatório de arquivamento em 16 de abril de 2012 [fonte 4].",
+    "fontes": [
+      {
+        "titulo": "PF deflagra 69ª fase da Lava Jato, que investiga repasses de Oi e Vivo a empresas de filho de Lula",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=1372329",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-12-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "As apurações indicam que tais pagamentos, realizados entre 2004 e 2016, e superiores a R$ 132 milhões, foram realizados sem justificativa econômica plausível, ao tempo em que o grupo Oi/Telemar foi beneficiado por diversos atos praticados pelo Governo Federal, informa a nota da PF."
+      },
+      {
+        "titulo": "Juíza determina arquivamento de ação contra filho de Lula",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2022-jan-17/juiza-determina-arquivamento-acao-filho-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-01-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "A juíza Fabiana Alves Rodrigues, da 10ª Vara Criminal Federal de São Paulo, determinou o arquivamento de inquérito contra o empresário Fábio Luis Lula da Silva, filho do ex-presidente Lula. Segundo a magistrada, as provas que justificaram a instauração dos procedimentos são ilícitas por derivação."
+      },
+      {
+        "titulo": "Justiça arquiva processo da Lava Jato contra Lulinha no caso Gamecorp",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/guilherme-amado/justica-arquiva-processo-da-lava-jato-contra-lulinha-no-caso-gamecorp",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-01-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "A suspeita inicial do MPF era que o grupo Oi/Telemar transferira mais de R$ 132 milhões ao conglomerado Gamecorp/Gol, gerido por Fábio."
+      },
+      {
+        "titulo": "Juíza determina arquivamento de ação contra filho de Lula",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2022-jan-17/juiza-determina-arquivamento-acao-filho-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-01-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "No caso, além do filho de Lula, outras oito pessoas eram investigadas por suspeitas de recebimento de propina da Oi/Telemar em troca de supostos atos favoráveis do governo."
+      },
+      {
+        "titulo": "PF deflagra 69ª fase da Lava Jato, que investiga repasses de Oi e Vivo a empresas de filho de Lula",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=1372329",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-12-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "já foi objeto de ampla investigação realizada pela Polícia Federal de São Paulo, que foi concluída em 16 de abril de 2012, com a elaboração de relatório de arquivamento"
+      }
+    ]
+  },
+  {
+    "candidato": "lula",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Fábio Luís Lula da Silva",
+      "Marcos Cláudio Lula da Silva",
+      "Sandro Luís Lula da Silva"
+    ],
+    "contestado": false,
+    "verificado_em": "2026-10-07",
+    "id": "lula-familia-filhos-sonegacao-g4-flexbr",
+    "escopo": "familia_entorno",
+    "nome": "Fábio Luís, Marcos Cláudio e Sandro Luís Lula da Silva: inquérito sobre sonegação fiscal (empresas G4 e FlexBR)",
+    "orgao": "PF / MPF / 5ª Vara Federal Criminal de São Paulo",
+    "crimes_imputados": [
+      "sonegação fiscal"
+    ],
+    "resumo": "A partir de representação fiscal da Receita Federal, foi aberto inquérito sobre pagamentos sem causa da G4, empresa de Fábio Luís Lula da Silva, à FlexBR, de Marcos Cláudio e Sandro Luís Lula da Silva, filhos de Lula. Em novembro de 2021, a juíza Maria Isabel do Prado arquivou o inquérito, a pedido do MPF, porque a prova fiscal se baseava em material declarado ilícito pelo STF.",
+    "linha_do_tempo": [
+      {
+        "data": "2021-11-18",
+        "evento": "A 5ª Vara Federal Criminal de São Paulo arquiva o inquérito, acolhendo pedido do MPF (notícia de 18/11/2021).",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "sem_envolvimento_pessoal",
+    "status_motivo": "Lula não era investigado neste inquérito; os investigados eram três de seus filhos.",
+    "status_atualizado_em": "2021-11-18",
+    "status_envolvidos": "Fábio Luís, Marcos Cláudio e Sandro Luís Lula da Silva: inquérito arquivado em novembro de 2021, a pedido do MPF, por nulidade da prova derivada de material da Lava Jato.",
+    "fontes": [
+      {
+        "titulo": "Juíza arquiva inquérito que investigava filhos de Lula por sonegação",
+        "veiculo": "Consultor Jurídico",
+        "url": "https://www.conjur.com.br/2021-nov-18/juiza-arquiva-inquerito-investigava-filhos-lula-sonegacao/",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "A juíza Maria Isabel do Prado, da 5ª Vara Federal de São Paulo, acolheu pedido do Ministério Público Federal e determinou o arquivamento de inquérito que investigava os três filhos do ex-presidente Lula por sonegação fiscal."
+      },
+      {
+        "titulo": "Juíza arquiva inquérito que acusava filhos de Lula de sonegação",
+        "veiculo": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/355172/juiza-arquiva-inquerito-que-acusava-filhos-de-lula-de-sonegacao",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-11-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "noticiando que a empresa G4, que tem como sócio Fabio Luis Lula da Silva, teria efetuado pagamentos sem causa para a empresa FLEXBR, que tem como sócios Marcos Claudio Lula da Silva e Sandro Luis Lula da Silva, todos irmãos."
+      }
+    ]
   },
   {
     "id": "lula-governo-juscelino-filho",

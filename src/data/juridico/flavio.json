@@ -72,11 +72,16 @@
         "data": "2025-09",
         "evento": "A 2ª Câmara de Direito Público do TJ-RJ rejeita recurso do MP-RJ por nova quebra de sigilo do senador, pedida junto com ação de improbidade contra oito ex-assessores, entre eles Queiroz.",
         "fonte_idx": 9
+      },
+      {
+        "data": "2026-10-03",
+        "evento": "Reportagem registra que a denúncia não chegou a ser julgada no mérito e que a defesa considera o caso encerrado; não há notícia de reabertura.",
+        "fonte_idx": 13
       }
     ],
     "status": "arquivado",
     "status_motivo": "Denúncia rejeitada por falta de justa causa pelo Órgão Especial do TJ-RJ em 16 de maio de 2022, a pedido do MP-RJ, após o STJ e o STF anularem as quebras de sigilo e os relatórios do Coaf que a embasavam. Recursos do MP-RJ negados pelo STF em 26 de fevereiro de 2025. Na esfera cível, o procedimento contra Flávio foi arquivado pelo Conselho Superior do MP-RJ por prescrição.",
-    "status_atualizado_em": "2026-03-06",
+    "status_atualizado_em": "2026-10-03",
     "valores": [
       {
         "tipo": "alegado",
@@ -209,6 +214,15 @@
         "data_publicacao": "2020-11-17",
         "data_acesso": "2026-10-07",
         "trecho": "No documento de 50 páginas, a Promotoria acusa Flávio Bolsonaro de liderar uma organização criminosa que teria desviado R$ 6 milhões da Assembleia Legislativa do Rio de Janeiro"
+      },
+      {
+        "titulo": "Flávio Bolsonaro chega ao primeiro turno investigado pela PF, com relações com Vorcaro expostas e vice suspeito de estupro",
+        "veiculo": "Brasil de Fato",
+        "url": "https://www.brasildefato.com.br/2026/10/03/flavio-bolsonaro-chega-ao-primeiro-turno-investigado-pela-pf-com-relacoes-com-vorcaro-expostas-e-vice-suspeito-de-estupro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "A denúncia não chegou a ser julgada no mérito. Em 2022, o Tribunal de Justiça do Rio rejeitou a acusação após decisões do Superior Tribunal de Justiça e do STF anularem provas utilizadas pelo Ministério Público."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -270,11 +284,16 @@
         "data": "2026-09-29",
         "evento": "Após manifestação da PGR em 28 de setembro, o inquérito vai concluso ao relator; os andamentos públicos não registram denúncia nem arquivamento.",
         "fonte_idx": 6
+      },
+      {
+        "data": "2026-10-03",
+        "evento": "Na véspera do 1º turno, a investigação segue em curso no STF, sem denúncia.",
+        "fonte_idx": 10
       }
     ],
     "status": "investigado",
-    "status_motivo": "Inquérito 5070 em curso no STF, sob sigilo, sem denúncia; última movimentação pública em 29 de setembro de 2026 (andamentos consultados em 7 de outubro de 2026).",
-    "status_atualizado_em": "2026-10-02",
+    "status_motivo": "Inquérito 5070 em curso no STF, sob sigilo, sem denúncia. A última movimentação pública é de 29 de setembro de 2026 (andamentos consultados em 7 de outubro de 2026).",
+    "status_atualizado_em": "2026-10-03",
     "valores": [],
     "envolvidos_relevantes": [
       "Daniel Vorcaro (ex-controlador do Banco Master, preso)",
@@ -372,6 +391,15 @@
         "data_publicacao": "2026-09-12",
         "data_acesso": "2026-10-07",
         "trecho": "De acordo com a PF, Flávio pediu R$ 131 milhões de reais a Vorcaro para a produção do filme."
+      },
+      {
+        "titulo": "Flávio Bolsonaro chega ao primeiro turno investigado pela PF, com relações com Vorcaro expostas e vice suspeito de estupro",
+        "veiculo": "Brasil de Fato",
+        "url": "https://www.brasildefato.com.br/2026/10/03/flavio-bolsonaro-chega-ao-primeiro-turno-investigado-pela-pf-com-relacoes-com-vorcaro-expostas-e-vice-suspeito-de-estupro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio Bolsonaro (PL) chega ao primeiro turno da eleição presidencial sob investigação no Supremo Tribunal Federal (STF) , conduzida pela Polícia Federal (PF), por suspeitas de lavagem de dinheiro, corrupção e evasão de divisas"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -404,13 +432,18 @@
       },
       {
         "data": "2025-09-17",
-        "evento": "Atendendo pedido da Polícia Federal, Dino determina a abertura de inquérito policial contra Jair Bolsonaro, Flávio, Eduardo e Carlos Bolsonaro e outros investigados, com prazo inicial de 60 dias.",
-        "fonte_idx": 1
+        "evento": "Atendendo pedido da Polícia Federal formulado na Pet 10064, Dino determina a abertura de inquérito, com prazo inicial de 60 dias, para apurar fatos do relatório da CPI; segundo o STF, o relatório apontou condutas supostamente criminosas do senador Flávio Bolsonaro e de outros agentes públicos.",
+        "fonte_idx": 4
       },
       {
         "data": "2025-09-19",
         "evento": "Os andamentos públicos da Pet 10.064 (relator Flávio Dino), autuada em novembro de 2021 a partir do relatório da CPI, registram \"Processo findo\"; o inquérito derivado tramita sob sigilo.",
         "fonte_idx": 3
+      },
+      {
+        "data": "2026-01-13",
+        "evento": "A PF pede a Dino, em processo sigiloso, mais prazo para as investigações.",
+        "fonte_idx": 5
       },
       {
         "data": "2026-08-06",
@@ -419,7 +452,7 @@
       }
     ],
     "status": "investigado",
-    "status_motivo": "Inquérito em curso no STF, sob sigilo, sem denúncia até a data da última fonte.",
+    "status_motivo": "Inquérito em curso no STF, sob sigilo, sem denúncia; o número do inquérito não foi divulgado. Em 6 de agosto de 2026, segundo checagem do Aos Fatos, seguia em andamento.",
     "status_atualizado_em": "2026-08-06",
     "valores": [],
     "envolvidos_relevantes": [
@@ -468,6 +501,730 @@
         "data_publicacao": "2025-09-19",
         "data_acesso": "2026-10-07",
         "trecho": "19/09/2025 Processo findo"
+      },
+      {
+        "titulo": "A pedido da PF, STF determina abertura de inquérito para investigar resultados da CPI da Pandemia",
+        "veiculo": "STF",
+        "url": "https://noticias.stf.jus.br/postsnoticias/a-pedido-da-pf-stf-determina-abertura-de-inquerito-para-investigar-resultados-da-cpi-da-pandemia/",
+        "tipo": "primaria",
+        "data_publicacao": "2025-09-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "O documento também apontou condutas supostamente criminosas de outros agentes públicos, entre eles o senador Flávio Bolsonaro (PL-RJ)"
+      },
+      {
+        "titulo": "PF pede mais tempo para investigações em inquérito sobre Bolsonaro na pandemia",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/pf-pede-mais-tempo-para-abrir-inquerito-sobre-bolsonaro-na-pandemia",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "A corporação, no entanto, solicitou dentro de processo sigiloso, mais tempo. O pedido ainda precisa ser analisado ."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-inquerito-eleitoral-declaracao-bens",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Inquérito eleitoral sobre declarações de bens à Justiça Eleitoral (2014 e 2016)",
+    "orgao": "Procuradoria Regional Eleitoral do RJ / Polícia Federal / 204ª Zona Eleitoral do Rio / TRE-RJ",
+    "crimes_imputados": [
+      "falsidade ideológica eleitoral",
+      "lavagem de dinheiro"
+    ],
+    "resumo": "Inquérito eleitoral aberto em 2018, após notícia-crime de um advogado, apurou se Flávio Bolsonaro declarou à Justiça Eleitoral valores diferentes para o mesmo apartamento em Laranjeiras (Rio) nas eleições de 2014 e 2016 e se houve lavagem de dinheiro em negócios imobiliários. A Polícia Federal concluiu em 2020 que não havia indícios de crime. Em 23 de maio de 2023, o Tribunal Regional Eleitoral do Rio (TRE-RJ) arquivou o inquérito por excesso de prazo.",
+    "linha_do_tempo": [
+      {
+        "data": "2018",
+        "evento": "O inquérito eleitoral é aberto após notícia-crime do advogado Eliezer Gomes da Silva, baseada em reportagem da Folha de S.Paulo de janeiro de 2018 sobre a evolução patrimonial da família Bolsonaro; o caso tramitava desde março de 2018 na Procuradoria Regional Eleitoral do Rio (PRE-RJ).",
+        "fonte_idx": 9
+      },
+      {
+        "data": "2018-11",
+        "evento": "A PRE-RJ envia a investigação à Polícia Federal para diligências, entre elas a oitiva de Flávio Bolsonaro.",
+        "fonte_idx": 6
+      },
+      {
+        "data": "2019-02-05",
+        "evento": "A PGR recebe da PF o inquérito, que apura suspeita de lavagem de dinheiro e falsidade ideológica eleitoral, para avaliar se o caso cabe ao STF ou à Justiça Eleitoral de 1ª instância.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2020-03",
+        "evento": "O relatório final da PF defende o arquivamento por não ver indícios de crime.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2020-05",
+        "evento": "O promotor eleitoral inicialmente mantém a investigação e pede apoio do Gaecc do MP-RJ; no fim de maio, pede o arquivamento.",
+        "fonte_idx": 5
+      },
+      {
+        "data": "2020-06-03",
+        "evento": "O juiz Flávio Itabaiana, da 204ª Zona Eleitoral, discorda do pedido de arquivamento e envia o caso à 2ª Câmara de Coordenação e Revisão do MPF.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2020-08",
+        "evento": "A 2ª Câmara do MPF determina o prosseguimento do inquérito; a defesa recorre ao Conselho Institucional do MPF.",
+        "fonte_idx": 4
+      },
+      {
+        "data": "2023-05-23",
+        "evento": "O TRE-RJ concede habeas corpus e determina, por unanimidade, o arquivamento do inquérito, por excesso de prazo e constrangimento ilegal.",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "arquivado",
+    "status_motivo": "Arquivado pelo TRE-RJ em 23 de maio de 2023, por unanimidade, em habeas corpus da defesa: o tribunal reconheceu excesso de prazo e constrangimento ilegal. A PF e o Ministério Público Eleitoral já haviam defendido o arquivamento por falta de indícios de crime.",
+    "status_atualizado_em": "2023-05-23",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Eliezer Gomes da Silva (advogado autor da notícia-crime)",
+      "Flávio Itabaiana (juiz da 204ª Zona Eleitoral)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "A notícia-crime apontou que Flávio declarou o mesmo apartamento por R$ 565 mil em 2014 e por R$ 423 mil em 2016 [fonte 8]. Segundo o Estado de Minas, o valor de 2014 era o total pago pelo casal até 2013, e o de 2016 só a metade paga por Flávio [fonte 1]. A assessoria de Flávio afirmou em 2019 que a denúncia \"é desprovida de fundamentação\" e foi feita por um advogado ligado ao PT [fonte 7].",
+    "fontes": [
+      {
+        "titulo": "TRE-RJ determina o arquivamento de inquérito contra Flávio Bolsonaro",
+        "veiculo": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/politica/tre-rj-determina-o-arquivamento-de-inquerito-contra-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-05-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Tribunal Regional Eleitoral do Rio de Janeiro determinou, nesta terça-feira 23, o arquivamento do inquérito policial que apurava suposto crime de falsidade ideológica eleitoral por parte do senador Flávio Bolsonaro (PL-RJ) quando foi candidato a deputado estadual no pleito de 2014."
+      },
+      {
+        "titulo": "Flávio Bolsonaro: tribunal arquiva investigação eleitoral contra senador",
+        "veiculo": "Estado de Minas (Folhapress)",
+        "url": "https://www.em.com.br/app/noticia/politica/2023/05/23/interna_politica,1497726/flavio-bolsonaro-tribunal-arquiva-investigacao-eleitoral-contra-senador.shtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-05-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "O valor apresentado em 2014 se refere ao total pago pelo casal até dezembro de 2013, último exercício fiscal antes do ano eleitoral. Já em 2016, Flávio incluiu em sua declaração eleitoral apenas à sua metade paga em parcelas pelo imóvel até o final de 2015."
+      },
+      {
+        "titulo": "Flávio Bolsonaro é investigado por crime eleitoral. PGR analisa se caso deve subir para o STF",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/justica/flavio-bolsonaro-e-investigado-por-crime-eleitoral-pgr-analisa-se-caso-deve-subir-para-o-stf/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-02-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Procuradoria-Geral da República (PGR) recebeu da Polícia Federal (PF), na última terça-feira (5), um inquérito que investiga o senador Flávio Bolsonaro (PSL-RJ) por suspeita de lavagem de dinheiro e falsidade ideológica eleitoral"
+      },
+      {
+        "titulo": "MPF assume inquérito que investiga lavagem de dinheiro de Flávio Bolsonaro",
+        "veiculo": "Exame",
+        "url": "https://exame.com/brasil/mpf-assume-inquerito-que-investiga-lavagem-de-dinheiro-de-flavio-bolsonaro",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-06-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em março, a Polícia Federal, que participou das investigações, enviou à Justiça um relatório defendendo o arquivamento do caso."
+      },
+      {
+        "titulo": "Defesa de Flávio Bolsonaro tenta manter arquivamento de investigação eleitoral",
+        "veiculo": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/politica-e-poder/defesa-de-flavio-bolsonaro-tenta-manter-arquivamento-de-investigacao-eleitoral/",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-08-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "A defesa do senador quer que essa investigação permaneça arquivada e, para isso, entrou com recurso no Conselho Institucional do Ministério Público Federal (MPF), contra a decisão da 2ª Câmara de Coordenação e Revisão que determinou o prosseguimento do inquérito eleitoral."
+      },
+      {
+        "titulo": "MP mantém inquérito sobre bens de Flávio Bolsonaro",
+        "veiculo": "Notícias Agrícolas (Estadão Conteúdo)",
+        "url": "https://www.noticiasagricolas.com.br/noticia/259838",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-05-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Embora a Polícia Federal (PF) do Rio de Janeiro tenha pedido o arquivamento de um inquérito que apura se o senador Flávio Bolsonaro (Republicanos-RJ) mentiu ao declarar imóveis nas últimas eleições, o Ministério Público Eleitoral decidiu que vai continuar com a investigação"
+      },
+      {
+        "titulo": "Flávio Bolsonaro é investigado por suposto crime eleitoral vinculado a imóveis",
+        "veiculo": "Jornal de Brasília (Estadão Conteúdo)",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/flavio-bolsonaro-e-investigado-por-suposto-crime-eleitoral-vinculado-a-imoveis/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-02-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "O caso tramitava desde março de 2018 na Procuradoria Regional Eleitoral do Rio de Janeiro (PRE-RJ) e apurava suposto crime eleitoral praticado por Flávio Bolsonaro ao declarar imóveis comprados por meio de “negociações relâmpago” ao Tribunal Superior Eleitoral (TSE)"
+      },
+      {
+        "titulo": "Flávio Bolsonaro é investigado por crime eleitoral. PGR analisa se caso deve subir para o STF",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/justica/flavio-bolsonaro-e-investigado-por-crime-eleitoral-pgr-analisa-se-caso-deve-subir-para-o-stf/",
+        "tipo": "secundaria",
+        "data_publicacao": "2019-02-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "A assessoria de Flávio alegou, em nota, que a denúncia \"é desprovida de fundamentação\" e que \"foi feita por um advogado ligado ao PT com o único intuito de provocar desgaste político a seus adversários\"."
+      },
+      {
+        "titulo": "MPF assume inquérito que investiga lavagem de dinheiro de Flávio Bolsonaro",
+        "veiculo": "Exame",
+        "url": "https://exame.com/brasil/mpf-assume-inquerito-que-investiga-lavagem-de-dinheiro-de-flavio-bolsonaro",
+        "tipo": "secundaria",
+        "data_publicacao": "2020-06-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ao disputar a reeleição na Alerj, em 2014, Flávio declarou o imóvel com valor de R$ 565 mil, mas quando disputou a prefeitura carioca em 2016 ele declarou R$ 423 mil — metade do patrimônio, que no total teria R$ 846 mil."
+      },
+      {
+        "titulo": "Flávio Bolsonaro: tribunal arquiva investigação eleitoral contra senador",
+        "veiculo": "Estado de Minas (Folhapress)",
+        "url": "https://www.em.com.br/app/noticia/politica/2023/05/23/interna_politica,1497726/flavio-bolsonaro-tribunal-arquiva-investigacao-eleitoral-contra-senador.shtml",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-05-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "O inquérito eleitoral foi aberto em fevereiro de 2018 após denúncia-crime do advogado Eliezer Gomes da Silva com base em reportagem da Folha de S.Paulo de janeiro daquele ano."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-acao-popular-financiamento-brb",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Financiamento do BRB para compra de casa em Brasília (ação popular de 2021)",
+    "orgao": "1ª Vara Cível de Brasília / 4ª Turma Cível do TJDFT / MPDFT / Polícia Federal",
+    "crimes_imputados": [],
+    "resumo": "Em 2021, a deputada Erika Kokay (PT-DF) moveu ação popular contra Flávio Bolsonaro, a mulher dele e o Banco de Brasília (BRB), alegando que o financiamento de R$ 3,1 milhões para a compra de uma casa em Brasília desrespeitou normas do banco. A ação foi julgada improcedente em julho de 2025, decisão mantida pelo TJDFT em novembro. Em outubro de 2026, a PF passou a analisar o financiamento no inquérito sobre BRB e Banco Master; as fontes não apontam Flávio como investigado.",
+    "linha_do_tempo": [
+      {
+        "data": "2021",
+        "evento": "A Promotoria de Defesa do Patrimônio Público do MPDFT abre apuração sobre o empréstimo após representação e a arquiva no mesmo ano, quando a deputada Erika Kokay move ação popular pedindo a suspensão do contrato.",
+        "fonte_idx": 4
+      },
+      {
+        "data": "2023-11-22",
+        "evento": "A 4ª Turma Cível do TJDFT cassa a sentença de 1ª instância que havia arquivado a ação popular e manda requisitar os documentos usados por Flávio para comprovar renda.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2025-07-01",
+        "evento": "O juiz Leonardo Maciel Foster, da 1ª Vara Cível de Brasília, julga a ação improcedente: não vê violação à legalidade ou à moralidade nem lesão ao patrimônio público.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2025-11-03",
+        "evento": "A 4ª Turma Cível do TJDFT mantém por unanimidade a improcedência da ação.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2026-10-02",
+        "evento": "Segundo a imprensa, a PF analisa as condições do financiamento no inquérito sobre a relação entre o BRB e o Banco Master (Operação Compliance Zero); as fontes não dizem que Flávio foi incluído como investigado.",
+        "fonte_idx": 5
+      }
+    ],
+    "status": "improcedente",
+    "status_motivo": "Ação popular julgada improcedente pela 1ª Vara Cível de Brasília em 1º de julho de 2025, decisão mantida pela 4ª Turma Cível do TJDFT em 3 de novembro de 2025. A análise do financiamento pela PF, noticiada em outubro de 2026, não tem Flávio como investigado formal nas fontes consultadas.",
+    "status_atualizado_em": "2025-11-03",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Erika Kokay (deputada federal, autora da ação popular)",
+      "Fernanda Bolsonaro (corré na ação)",
+      "Banco de Brasília (BRB)",
+      "Paulo Henrique Costa (presidente do BRB à época do financiamento)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "Erika Kokay sustentou que a renda do casal (R$ 36,9 mil) era inferior aos R$ 46,8 mil exigidos pelo simulador do BRB [fonte 8]. O BRB informou no processo renda líquida de R$ 65,4 mil [fonte 9], e Flávio disse que atuava também \"como advogado, empresário e empreendedor\" [fonte 7]. A Justiça considerou o empréstimo regular [fontes 0 e 1].",
+    "fontes": [
+      {
+        "titulo": "Juiz considera regular empréstimo de Flávio Bolsonaro no BRB para comprar mansão",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/grande-angular/juiz-do-df-considera-regular-emprestimo-de-flavio-bolsonaro-no-brb",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em sentença expedida nesta terça-feira (1º/7), o juiz de direito substituto Leonardo Maciel Foster afirmou que não encontrou “existência de qualquer violação aos princípios da legalidade e da moralidade ou lesão ao patrimônio público”."
+      },
+      {
+        "titulo": "Flávio Bolsonaro vence ação judicial contra deputada petista",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/paulo-cappelli/flavio-bolsonaro-vence-acao-judicial-contra-deputada-petista",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-11-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "A 4ª Turma Cível do Tribunal de Justiça do Distrito Federal e dos Territórios ( TJDFT ) manteve por unanimidade a decisão que rejeitou uma ação popular movida pela deputada federal Erika Kokay (PT) contra o senador Flávio Bolsonaro (PL), sua esposa, Fernanda Antunes Figueira Bolsonaro"
+      },
+      {
+        "titulo": "Justiça rejeita ação de Erika Kokay contra Flávio Bolsonaro",
+        "veiculo": "Revista Oeste",
+        "url": "https://revistaoeste.com/politica/justica-rejeita-acao-de-erika-kokay-contra-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-11-04",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Corte não identificou desvio de finalidade nem qualquer afronta aos princípios da impessoalidade ou da moralidade administrativa. Com isso, os desembargadores rejeitaram o recurso e mantiveram a decisão de improcedência da ação."
+      },
+      {
+        "titulo": "TJ derruba decisão que livrou Flávio Bolsonaro no caso da mansão de R$ 6 milhões",
+        "veiculo": "O Tempo",
+        "url": "https://www.otempo.com.br/politica/judiciario/tj-derruba-decisao-que-livrou-flavio-bolsonaro-no-caso-da-mansao-de-r-6-milhoes-1.3283212",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-11-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "Além de anular a decisão da primeira instância, os desembargadores da 4ª Turma Cível do TJDFT determinaram que a Justiça peça ao filho 01 de Jair Bolsonaro os documentos usados por ele para comprovar a renda ao obter o empréstimo."
+      },
+      {
+        "titulo": "Investigação sobre compra de mansão por Flávio Bolsonaro empaca no MP",
+        "veiculo": "Crusoé",
+        "url": "https://crusoe.com.br/diario/investigacao-sobre-compra-de-mansao-por-flavio-bolsonaro-empaca-no-mp/",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-01-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "O procedimento, porém, acabou arquivado no mesmo ano, logo depois que a deputada Erika Kokay, do PT, ingressou com uma ação popular em que pedia a suspensão do empréstimo."
+      },
+      {
+        "titulo": "PF investiga financiamento do BRB a Flávio Bolsonaro para compra de mansão de R$ 6 milhões",
+        "veiculo": "CartaCapital",
+        "url": "https://www.cartacapital.com.br/politica/pf-investiga-financiamento-do-brb-a-flavio-bolsonaro-para-compra-de-mansao-de-r-6-milhoes/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Polícia Federal investiga as condições de um financiamento de 3,1 milhões de reais concedido pelo Banco de Brasília (BRB) ao senador e candidato à Presidência Flávio Bolsonaro (PL) para a compra de uma mansão de 6 milhões de reais em Brasília."
+      },
+      {
+        "titulo": "PF apura condições de financiamento do BRB a Flávio Bolsonaro para mansão de R$ 6 milhões",
+        "veiculo": "Diario de Pernambuco (Estadão Conteúdo)",
+        "url": "https://www.diariodepernambuco.com.br/politica/2026/10/11725606-pf-apura-condicoes-de-financiamento-do-brb-a-flavio-bolsonaro-para-mansao-de-rs-6-milhoes.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "Nesta primeira fase do inquerito, a PF deve pedir o indiciamento de Vorcaro, do ex-presidente do BRB, Paulo Henrique Costa, e de servidores do Banco Central suspeitos de repassar informações privilegiadas."
+      },
+      {
+        "titulo": "TJ derruba decisão que livrou Flávio Bolsonaro no caso da mansão de R$ 6 milhões",
+        "veiculo": "O Tempo",
+        "url": "https://www.otempo.com.br/politica/judiciario/tj-derruba-decisao-que-livrou-flavio-bolsonaro-no-caso-da-mansao-de-r-6-milhoes-1.3283212",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-11-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "Em resposta, Flávio disse que sua renda não consistia apenas no salário de R$ 24 mil líquidos como congressista, uma vez que atuava também “como advogado, empresário e empreendedor, por muitos anos”."
+      },
+      {
+        "titulo": "Juiz considera regular empréstimo de Flávio Bolsonaro no BRB para comprar mansão",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/grande-angular/juiz-do-df-considera-regular-emprestimo-de-flavio-bolsonaro-no-brb",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "A parlamentar afirmou que a renda de Flávio Bolsonaro e da esposa, Fernanda Bolsonaro, somava R$ 36,9 mil, mas deveria ser de pelo menos R$ 46,8 mil para o valor do empréstimo, conforme simular do próprio BRB."
+      },
+      {
+        "titulo": "Juiz considera regular empréstimo de Flávio Bolsonaro no BRB para comprar mansão",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/grande-angular/juiz-do-df-considera-regular-emprestimo-de-flavio-bolsonaro-no-brb",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "No processo, o BRB informou que, na verdade, a renda líquida do casal era de R$ 65,4 mil, dos quais R$ 56,8 mil são de Flávio Bolsonaro e R$ 8,6 mil de Fernanda."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-inquerito-calunia-lula-inq5045",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Inquérito sobre suposta calúnia contra o presidente Lula (Inq 5045)",
+    "orgao": "STF (relator Alexandre de Moraes) / Polícia Federal / PGR",
+    "crimes_imputados": [
+      "calúnia"
+    ],
+    "resumo": "A pedido da PF, a partir de solicitação do Ministério da Justiça, o ministro Alexandre de Moraes (STF) abriu em abril de 2026 inquérito sobre postagem de Flávio Bolsonaro de 3 de janeiro de 2026 que dizia que Lula \"será delatado\" e listava crimes. Em junho, a PF concluiu que houve calúnia. A pedido da PGR, Flávio foi chamado a depor e entregou esclarecimentos por escrito. Não há denúncia.",
+    "linha_do_tempo": [
+      {
+        "data": "2026-01-03",
+        "evento": "Flávio publica no X, no dia da captura de Nicolás Maduro pelos Estados Unidos: \"Lula será delatado. É o fim do Foro de São Paulo: tráfico internacional de drogas e armas, lavagem de dinheiro, suporte a terroristas e ditaduras, eleições fraudadas\".",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-04",
+        "evento": "A pedido da PF, com origem em solicitação do Ministério da Justiça, Moraes abre inquérito e dá 60 dias para diligências.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2026-04-22",
+        "evento": "A Pet 15648 é reautuada como Inquérito 5045, com Flávio Nantes Bolsonaro como investigado.",
+        "fonte_idx": 5
+      },
+      {
+        "data": "2026-06-15",
+        "evento": "Moraes rejeita pedidos de diligências apresentados pela defesa de Flávio.",
+        "fonte_idx": 7
+      },
+      {
+        "data": "2026-06-26",
+        "evento": "O relatório final da PF conclui que Flávio cometeu calúnia ao imputar falsamente crimes ao presidente.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-07-06",
+        "evento": "O procurador-geral Paulo Gonet pede que Flávio seja ouvido antes de decidir entre denúncia e arquivamento e cita a possibilidade de retratação, que isentaria de pena.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2026-07-28",
+        "evento": "A defesa entrega esclarecimentos por escrito à PF, e o depoimento presencial é cancelado; Moraes devolve os autos à PGR para manifestação em 15 dias.",
+        "fonte_idx": 4
+      }
+    ],
+    "status": "investigado",
+    "status_motivo": "Inquérito 5045 com vista à PGR desde 28 de julho de 2026; os andamentos públicos, consultados em 7 de outubro de 2026, não registram denúncia nem arquivamento (última movimentação em 29 de julho de 2026).",
+    "status_atualizado_em": "2026-07-29",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Luiz Inácio Lula da Silva (apontado como ofendido)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "Segundo a PF, Flávio imputou falsamente ao presidente crimes como tráfico internacional de drogas e de armas e lavagem de dinheiro [fonte 0]. A defesa afirma que não houve crime, que a postagem se insere no debate político e que o pedido de investigação partiu de terceiros, não do presidente [fontes 3 e 6].",
+    "fontes": [
+      {
+        "titulo": "PF conclui que Flávio Bolsonaro cometeu calúnia contra Lula nas redes",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-06/pf-conclui-que-flavio-bolsonaro-cometeu-calunia-contra-lula-nas-redes",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Polícia Federal (PF) concluiu nesta sexta-feira (26) que o senador Flávio Bolsonaro (PL-RJ) cometeu o crime de calúnia contra o presidente da República, Luiz Inácio Lula da Silva, em postagem nas redes sociais."
+      },
+      {
+        "titulo": "Moraes abre inquérito para apurar suposta calúnia de Flávio Bolsonaro contra Lula",
+        "veiculo": "Diário do Grande ABC (Estadão Conteúdo)",
+        "url": "https://www.dgabc.com.br/Noticia/4294808/moraes-abre-inquerito-para-apurar-suposta-calunia-de-flavio-bolsonaro-contra-lula",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-04-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo a representação enviada ao Supremo, o caso teve origem em um pedido do Ministério da Justiça e Segurança Pública para apuração de uma postagem feita por Flávio em 3 de janeiro de 2026 no X (antigo Twitter)."
+      },
+      {
+        "titulo": "PGR pede que Flávio Bolsonaro seja ouvido em inquérito",
+        "veiculo": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/pgr-pede-que-flavio-bolsonaro-seja-ouvido-em-inquerito/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "O procurador-geral da República, Paulo Gonet, defendeu nesta segunda-feira (6) que o senador Flávio Bolsonaro (PL-RJ) seja ouvido no inquérito em que é investigado por calúnia contra o presidente Luiz Inácio Lula da Silva."
+      },
+      {
+        "titulo": "Flávio depõe à PF por escrito em inquérito sobre suposta calúnia a Lula",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/flavio-depoe-a-pf-por-escrito-em-inquerito-sobre-suposta-calunia-a-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "A defesa do senador Flávio Bolsonaro protocolou hoje, na Polícia Federal, no Inquérito nº 5.045/DF, esclarecimentos por escrito que demonstram não haver crime algum na publicação investigada."
+      },
+      {
+        "titulo": "Inq 5045 — andamentos",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=7569870",
+        "tipo": "primaria",
+        "data_publicacao": "2026-07-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "demonstrada a intenção de FLÁVIO NANTES BOLSONARO em não comparecer à Polícia Federal para prestar depoimento, conforme solicitado pela Procuradoria-Geral da República, DETERMINO o retorno dos autos ao Ministério Público para manifestação, no prazo de 15 (quinze) dias."
+      },
+      {
+        "titulo": "Inq 5045 — andamentos",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=7569870",
+        "tipo": "primaria",
+        "data_publicacao": "2026-04-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Reautuação do processo: Pet / 15648"
+      },
+      {
+        "titulo": "Flávio depõe à PF por escrito em inquérito sobre suposta calúnia a Lula",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/flavio-depoe-a-pf-por-escrito-em-inquerito-sobre-suposta-calunia-a-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os advogados sustentam que as manifestações atribuídas ao senador se inserem no contexto do debate político e dizem respeito a posicionamentos públicos e afinidades políticas amplamente discutidos no cenário nacional e internacional."
+      },
+      {
+        "titulo": "Inq 5045 — andamentos",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=7569870",
+        "tipo": "primaria",
+        "data_publicacao": "2026-06-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "não se revela cabível, na presente fase investigatória, o acolhimento dos requerimentos formulados por FLÁVIO NANTES BOLSONARO"
+      },
+      {
+        "titulo": "Inq 5045 — partes",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaPartes.asp?incidente=7569870",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "INVEST.(A/S) FLÁVIO NANTES BOLSONARO"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-aije-2022-ecossistema-desinformacao",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Ação de investigação judicial eleitoral de 2022 sobre suposto \"ecossistema de desinformação\" (TSE)",
+    "orgao": "TSE (Corregedoria-Geral da Justiça Eleitoral)",
+    "crimes_imputados": [
+      "abuso de poder político e econômico (ilícito eleitoral)",
+      "uso indevido dos meios de comunicação (ilícito eleitoral)"
+    ],
+    "resumo": "Em 16 de outubro de 2022, a campanha de Lula apresentou ao Tribunal Superior Eleitoral (TSE) uma ação de investigação judicial eleitoral (AIJE) contra 81 alvos, entre eles Flávio Bolsonaro, por suposto \"ecossistema de desinformação\" nas redes. A ação pede cassação e inelegibilidade. As postagens de Flávio citadas são de 2022 e falam em ligação de integrantes do PT com o PCC. Em julho de 2026, a ação seguia sem julgamento.",
+    "linha_do_tempo": [
+      {
+        "data": "2022-10-16",
+        "evento": "A campanha de Lula protocola a AIJE no TSE contra 81 alvos, entre eles Jair, Flávio, Eduardo e Carlos Bolsonaro.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2022",
+        "evento": "Segundo a ação, Flávio publicou durante a campanha tuítes que falavam em \"evidência de envolvimento de integrantes do PT com o PCC\".",
+        "fonte_idx": 4
+      },
+      {
+        "data": "2025",
+        "evento": "Segundo o TSE, o processo permaneceu ao longo de 2025 na fase de identificação e citação dos representados.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2026-05-10",
+        "evento": "Reportagem registra que a ação ainda não foi julgada.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2026-07-27",
+        "evento": "Reportagem informa que o último despacho, de maio de 2026, apontava três representados ainda não notificados; o caso passaria ao corregedor Ricardo Villas Bôas Cueva em setembro.",
+        "fonte_idx": 0
+      }
+    ],
+    "status": "investigado",
+    "status_motivo": "Ação de investigação judicial eleitoral sem julgamento; em julho de 2026 ainda estava na fase de citação dos representados, segundo o TSE citado pela imprensa.",
+    "status_atualizado_em": "2026-07-27",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Jair Bolsonaro",
+      "Eduardo Bolsonaro",
+      "Carlos Bolsonaro",
+      "Bia Kicis",
+      "Nikolas Ferreira",
+      "Mario Frias"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "Ação que pode levar à inelegibilidade do senador Flávio Bolsonaro está parada no Tribunal Superior Eleitoral há quase quatro anos",
+        "veiculo": "O Sul (com informações de O Globo)",
+        "url": "https://www.osul.com.br/uma-acao-que-pode-levar-a-inelegibilidade-do-senador-flavio-bolsonaro-esta-parada-no-tribunal-superior-eleitoral-ha-quase-quatro-anos/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "Flávio é um dos 81 alvos do processo que gira em torno de um “ecossistema bolsonarista de desinformação” e também mira Jair, Eduardo e Carlos Bolsonaro"
+      },
+      {
+        "titulo": "PT prepara estratégia contra desinformação eleitoral, mas IA e composição do TSE preocupam",
+        "veiculo": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/pt-prepara-estrategia-contra-desinformacao-eleitoral-mas-ia-e-composicao-do-tse-preocupam/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "A principal ação sobre desinformação do partido, entretanto, não foi julgada. Trata-se da Aije (Ação de Investigação Judicial Eleitoral) apresentada ao fim da campanha de 2022 como forma de concentrar as denúncias de desinformação."
+      },
+      {
+        "titulo": "Ação que pode levar à inelegibilidade do senador Flávio Bolsonaro está parada no Tribunal Superior Eleitoral há quase quatro anos",
+        "veiculo": "O Sul (com informações de O Globo)",
+        "url": "https://www.osul.com.br/uma-acao-que-pode-levar-a-inelegibilidade-do-senador-flavio-bolsonaro-esta-parada-no-tribunal-superior-eleitoral-ha-quase-quatro-anos/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "No processo, protocolado em 16 de outubro de 2022, o time jurídico da campanha de Lula aponta a existência de uma artilharia bolsonarista nas redes sociais"
+      },
+      {
+        "titulo": "Ação que pode levar à inelegibilidade do senador Flávio Bolsonaro está parada no Tribunal Superior Eleitoral há quase quatro anos",
+        "veiculo": "O Sul (com informações de O Globo)",
+        "url": "https://www.osul.com.br/uma-acao-que-pode-levar-a-inelegibilidade-do-senador-flavio-bolsonaro-esta-parada-no-tribunal-superior-eleitoral-ha-quase-quatro-anos/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Ao longo de 2025, o processo permaneceu na etapa de identificação e citação, que ainda não se encerrou para todos os representados”, informou o tribunal."
+      },
+      {
+        "titulo": "Ação que pode levar à inelegibilidade do senador Flávio Bolsonaro está parada no Tribunal Superior Eleitoral há quase quatro anos",
+        "veiculo": "O Sul (com informações de O Globo)",
+        "url": "https://www.osul.com.br/uma-acao-que-pode-levar-a-inelegibilidade-do-senador-flavio-bolsonaro-esta-parada-no-tribunal-superior-eleitoral-ha-quase-quatro-anos/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-27",
+        "data_acesso": "2026-10-07",
+        "trecho": "Já as postagens de Flávio Bolsonaro que o fizeram entrar no rol de investigados são tuítes publicados em 2022, durante a campanha eleitoral, em que o senador fala em “evidência de envolvimento de integrantes do PT com o PCC”."
+      },
+      {
+        "titulo": "PT prepara estratégia contra desinformação eleitoral, mas IA e composição do TSE preocupam",
+        "veiculo": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/pt-prepara-estrategia-contra-desinformacao-eleitoral-mas-ia-e-composicao-do-tse-preocupam/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-10",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Aije argumentou que esse ecossistema contava com a participação de ao menos 81 perfis na internet, incluindo os filhos de Bolsonaro"
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-aije-2026-barretos",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Ação de investigação judicial eleitoral sobre discurso na Festa do Peão de Barretos (TSE, 2026)",
+    "orgao": "TSE (Corregedoria-Geral da Justiça Eleitoral)",
+    "crimes_imputados": [
+      "abuso de poder econômico (ilícito eleitoral)"
+    ],
+    "resumo": "A coligação de Lula acusa Flávio Bolsonaro e o candidato a vice, Alfredo Gaspar, de abuso de poder econômico por discurso no palco principal da 71ª Festa do Peão de Barretos (SP), em 22 de agosto de 2026, com estrutura que seria custeada por empresas privadas. Em 7 de setembro de 2026, o corregedor-geral eleitoral, Antonio Carlos Ferreira, admitiu a ação e abriu prazo de defesa. Não há julgamento.",
+    "linha_do_tempo": [
+      {
+        "data": "2026-08-22",
+        "evento": "Flávio discursa no palco principal da 71ª Festa do Peão de Barretos, diante de público estimado em 60 mil pessoas, segundo a coligação autora.",
+        "fonte_idx": 2
+      },
+      {
+        "data": "2026-09-07",
+        "evento": "O corregedor-geral eleitoral, Antonio Carlos Ferreira, admite a ação; Flávio e Alfredo Gaspar são citados para apresentar defesa em cinco dias.",
+        "fonte_idx": 1
+      },
+      {
+        "data": "2026-09-09",
+        "evento": "O TSE ressalta que a decisão é apenas de admissibilidade; a coligação pede a cassação dos registros e a inelegibilidade por oito anos.",
+        "fonte_idx": 3
+      }
+    ],
+    "status": "investigado",
+    "status_motivo": "Ação de investigação judicial eleitoral admitida em 7 de setembro de 2026, sem julgamento; a decisão foi apenas de admissibilidade.",
+    "status_atualizado_em": "2026-09-09",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Alfredo Gaspar de Mendonça Neto (candidato a vice)",
+      "Coligação Brasil Pronto pra Mais (autora)"
+    ],
+    "contestado": false,
+    "fontes": [
+      {
+        "titulo": "TSE abre investigação sobre suposto abuso de poder econômico em ato de Flávio em Barretos",
+        "veiculo": "O Povo (Agência Estado)",
+        "url": "https://www.opovo.com.br/noticias/politica/2026/09/09/tse-abre-investigacao-sobre-suposto-abuso-de-poder-economico-em-ato-de-flavio-em-barretos.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Tribunal Superior Eleitoral (TSE) determinou o prosseguimento de uma Ação de Investigação Judicial Eleitoral (AIJE) contra Flávio Bolsonaro, candidato à Presidência da República, e Alfredo Gaspar de Mendonça Neto, candidato a vice-presidente"
+      },
+      {
+        "titulo": "TSE aceita a ação do PT contra Flávio Bolsonaro pela participação na Festa de Barretos",
+        "veiculo": "Banda B",
+        "url": "https://www.bandab.com.br/politica/eleicoes-2026/tse-aceita-a-acao-do-pt-contra-flavio-bolsonaro-pela-participacao-na-festa-de-barretos/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "A ação foi admitida pelo ministro Antonio Carlos Ferreira , que atua como corregedor-geral da Justiça Eleitoral. A decisão foi assinada nesta segunda-feira (7)"
+      },
+      {
+        "titulo": "TSE abre investigação sobre suposto abuso de poder econômico em ato de Flávio em Barretos",
+        "veiculo": "O Povo (Agência Estado)",
+        "url": "https://www.opovo.com.br/noticias/politica/2026/09/09/tse-abre-investigacao-sobre-suposto-abuso-de-poder-economico-em-ato-de-flavio-em-barretos.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo a coligação, o candidato teria utilizado o palco principal de shows, cuja estrutura seria custeada por empresas privadas, para fazer um discurso de caráter eleitoral diante de um público estimado em 60 mil pessoas."
+      },
+      {
+        "titulo": "TSE abre investigação sobre suposto abuso de poder econômico em ato de Flávio em Barretos",
+        "veiculo": "O Povo (Agência Estado)",
+        "url": "https://www.opovo.com.br/noticias/politica/2026/09/09/tse-abre-investigacao-sobre-suposto-abuso-de-poder-economico-em-ato-de-flavio-em-barretos.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "O tribunal ressaltou, porém, que a análise nesta etapa é apenas de admissibilidade."
+      }
+    ],
+    "verificado_em": "2026-10-07"
+  },
+  {
+    "id": "flavio-aije-2026-collabs-instagram",
+    "candidato": "flavio",
+    "escopo": "pessoal",
+    "nome": "Ação de investigação judicial eleitoral sobre rede de publicações conjuntas no Instagram (TSE, 2026)",
+    "orgao": "TSE (Corregedoria-Geral da Justiça Eleitoral)",
+    "crimes_imputados": [
+      "abuso de poder político e econômico (ilícito eleitoral)",
+      "uso indevido dos meios de comunicação (ilícito eleitoral)"
+    ],
+    "resumo": "Em 22 de setembro de 2026, o corregedor em exercício do TSE, Ricardo Villas Bôas Cueva, admitiu ação da coligação de Lula contra Flávio Bolsonaro, Alfredo Gaspar e Mario Frias por suposto abuso de poder e uso indevido dos meios de comunicação em uma rede coordenada de publicações conjuntas (\"collabs\") no Instagram. Ele mandou suspender links de venda e preservar dados. A defesa nega irregularidade. Não há julgamento.",
+    "linha_do_tempo": [
+      {
+        "data": "2026-09-20",
+        "evento": "A coligação Brasil Pronto pra Mais apresenta a ação, apontando rede coordenada de perfis, uso de inteligência artificial sem rotulagem e venda de produtos de campanha.",
+        "fonte_idx": 0
+      },
+      {
+        "data": "2026-09-22",
+        "evento": "O ministro Ricardo Villas Bôas Cueva admite a ação, manda a Meta suspender links de venda e preservar registros e dá cinco dias para as defesas; a competência do TSE sobre Mario Frias será reanalisada.",
+        "fonte_idx": 1
+      }
+    ],
+    "status": "investigado",
+    "status_motivo": "Ação de investigação judicial eleitoral admitida em 22 de setembro de 2026, sem julgamento.",
+    "status_atualizado_em": "2026-09-22",
+    "valores": [],
+    "envolvidos_relevantes": [
+      "Alfredo Gaspar de Mendonça Neto (candidato a vice)",
+      "Mario Frias (deputado federal)",
+      "Coligação Brasil Pronto pra Mais (autora)"
+    ],
+    "contestado": true,
+    "versoes_conflitantes": "A coligação de Lula afirma haver rede coordenada no Instagram para impulsionamento ilícito [fonte 0] e pede cassação e inelegibilidade [fonte 4]. A defesa de Flávio afirma que \"postar em collabs não é ilícito\" e que a campanha não controla as publicações de apoiadores [fonte 2].",
+    "fontes": [
+      {
+        "titulo": "TSE investiga rede no Instagram suspeita de impulsionar Flávio Bolsonaro",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-eleicoes-2026/tse-investiga-rede-no-instagram-suspeita-de-impulsionar-flavio-bolsonaro/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Tribunal Superior Eleitoral abriu nesta 3ª feira (22.set.2026) uma investigação sobre uma rede de perfis no Instagram suspeita de publicar conteúdo eleitoral irregular para beneficiar a campanha de Flávio Bolsonaro (PL)."
+      },
+      {
+        "titulo": "TSE abre investigação contra Flávio Bolsonaro, Alfredo Gaspar e Mario Frias",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/matheus-leitao/tse-abre-investigacao-contra-flavio-bolsonaro-alfredo-gaspar-e-mario-frias",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "Cueva determinou que a empresa responsável pelo Instagram suspenda, em 48 horas, os links de venda indicados e preserve os registros da rede, inclusive de contas que já ficaram indisponíveis."
+      },
+      {
+        "titulo": "TSE investiga rede de “collabs” na campanha de Flávio",
+        "veiculo": "SBT News",
+        "url": "https://sbtnews.sbt.com.br/noticia/politica/tse-investiga-rede-de-collabs-na-campanha-de-flavio",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Postar em collabs não é ilícito. Se dois ou mais perfis expressamente concordam com a publicação conjunta de um mesmo conteúdo, trata-se de iniciativa voluntária e orgânica de cada qual, competindo a eles e somente a eles responderem pela legalidade do que estão compartilhando”"
+      },
+      {
+        "titulo": "TSE investiga Flávio por suposto impulsionamento \"coordenado\" nas redes",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/eleicoes/tse-acata-pedido-de-campanha-de-lula-e-abre-acao-contra-flavio-entenda/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Justiça entendeu que, por ele ser candidato a deputado federal, a competência originária do TSE sobre ele será reanalisada após a apresentação da defesa."
+      },
+      {
+        "titulo": "TSE abre investigação contra Flávio Bolsonaro, Alfredo Gaspar e Mario Frias",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/colunas/matheus-leitao/tse-abre-investigacao-contra-flavio-bolsonaro-alfredo-gaspar-e-mario-frias",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-22",
+        "data_acesso": "2026-10-07",
+        "trecho": "A coligação pede a cassação dos registros de candidatura e a inelegibilidade dos investigados por oito anos, medidas que ainda dependem do julgamento da ação."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -648,7 +1405,7 @@
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi investigado neste inquérito.",
-    "status_envolvidos": "Jair Bolsonaro: investigado (indiciado pela PF em julho de 2024; a PGR pediu o arquivamento em 5 de março de 2026; até 28 de setembro de 2026, os andamentos públicos da Pet 11.645 no STF não registram decisão sobre o pedido).",
+    "status_envolvidos": "Jair Bolsonaro: investigado (indiciado pela PF em julho de 2024; a PGR pediu o arquivamento em 5 de março de 2026). Os andamentos públicos da Pet 11.645, consultados em 7 de outubro de 2026, não registram decisão sobre o pedido; a última movimentação é de 28 de setembro de 2026.",
     "status_atualizado_em": "2026-09-28",
     "valores": [
       {
@@ -888,18 +1645,23 @@
         "data": "2026-09-18",
         "evento": "A 1ª Turma rejeita por unanimidade os embargos de declaração e mantém a condenação.",
         "fonte_idx": 1
+      },
+      {
+        "data": "2026-10-05",
+        "evento": "O STF certifica o trânsito em julgado da condenação.",
+        "fonte_idx": 2
       }
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi denunciado nesta ação penal.",
-    "status_envolvidos": "Eduardo Bolsonaro: condenado pela 1ª Turma do STF em 16 de junho de 2026 (4 anos e 2 meses, regime semiaberto); embargos rejeitados em 18 de setembro de 2026; trânsito em julgado não confirmado nas fontes.",
-    "status_atualizado_em": "2026-09-19",
+    "status_envolvidos": "Eduardo Bolsonaro: condenado com trânsito em julgado em 5 de outubro de 2026 (4 anos e 2 meses de reclusão, regime inicial semiaberto).",
+    "status_atualizado_em": "2026-10-05",
     "valores": [],
     "envolvidos_relevantes": [
       "Eduardo Bolsonaro",
       "Paulo Figueiredo"
     ],
-    "contestado": false,
+    "contestado": true,
     "fontes": [
       {
         "titulo": "STF condena Eduardo Bolsonaro por coação no curso do processo sobre tentativa de golpe",
@@ -918,9 +1680,28 @@
         "data_publicacao": "2026-09-19",
         "data_acesso": "2026-10-07",
         "trecho": "De acordo com denúncia apresentada pela Procuradoria-Geral da República em novembro de 2025, acolhida pelo colegiado, o ex-deputado buscou constranger autoridades brasileiras e criar mecanismos de pressão internacional para interferir no andamento das ações penais que envolviam seu pai"
+      },
+      {
+        "titulo": "AP 2782 — andamentos",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=7505277",
+        "tipo": "primaria",
+        "data_publicacao": "2026-10-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "05/10/2026 Transitado(a) em julgado Processo com decisão definitiva, sem a possibilidade de recurso. Certidão de trânsito em julgado"
+      },
+      {
+        "titulo": "1ª Turma julga recurso de Eduardo contra condenação por lobby nos EUA",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/122155/1-turma-julga-recurso-de-eduardo-contra-condenacao-por-lobby-nos-eua",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-09-11",
+        "data_acesso": "2026-10-07",
+        "trecho": "Durante o julgamento, a DPU sustentou que não houve grave ameaça suficiente para configurar o crime e argumentou que a atuação de Eduardo no exterior estava protegida pela liberdade de expressão e pela imunidade parlamentar."
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "versoes_conflitantes": "A PGR acusou Eduardo de articular nos Estados Unidos sanções a autoridades brasileiras para interferir na ação penal contra o pai [fonte 1]. A Defensoria Pública da União, que fez a defesa porque Eduardo não constituiu advogado, sustentou que não houve grave ameaça e que a atuação estava protegida pela liberdade de expressão e pela imunidade parlamentar [fonte 3]."
   },
   {
     "id": "flavio-familia-carlos-rachadinha-camara-rio",
@@ -993,7 +1774,7 @@
       "tentativa de abolição violenta do Estado Democrático de Direito",
       "crimes contra a administração pública"
     ],
-    "resumo": "Segundo o relatório final da Polícia Federal, de junho de 2025, a Agência Brasileira de Inteligência (Abin) foi usada no governo Bolsonaro para monitorar autoridades, jornalistas e adversários. A PF indiciou 36 pessoas, entre elas Carlos Bolsonaro e Alexandre Ramagem. Entre os alvos monitorados estava um auditor da Receita ligado ao relatório que embasou a investigação da \"rachadinha\" de Flávio Bolsonaro. Flávio não foi indiciado. Em junho de 2026 a PGR pediu o envio dos fatos remanescentes à 1ª instância.",
+    "resumo": "Segundo o relatório final da Polícia Federal, de junho de 2025, a Agência Brasileira de Inteligência (Abin) foi usada no governo Bolsonaro para monitorar autoridades, jornalistas e adversários. A PF indiciou 36 pessoas, entre elas Carlos Bolsonaro e Alexandre Ramagem. Um dos alvos foi um auditor da Receita ligado ao caso da \"rachadinha\" de Flávio Bolsonaro, que não foi indiciado. Em julho de 2026, Moraes arquivou o caso para Jair Bolsonaro e Ramagem e enviou o restante à Justiça Federal de 1ª instância.",
     "linha_do_tempo": [
       {
         "data": "2024-07-11",
@@ -1014,12 +1795,17 @@
         "data": "2026-06-18",
         "evento": "A PGR pede que a investigação sobre fatos ainda não denunciados seja enviada à 1ª instância, por não haver mais investigado com foro no STF.",
         "fonte_idx": 2
+      },
+      {
+        "data": "2026-07-20",
+        "evento": "Moraes acolhe parecer da PGR e arquiva a investigação em relação a Jair Bolsonaro e Alexandre Ramagem, cujas condutas já haviam sido julgadas na ação da tentativa de golpe; os fatos sobre os demais investigados, entre eles Carlos Bolsonaro, vão à Justiça Federal de 1ª instância.",
+        "fonte_idx": 4
       }
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não foi indiciado nem denunciado neste caso.",
-    "status_envolvidos": "Carlos Bolsonaro: investigado (indiciado pela PF em 18 de junho de 2025; sem denúncia até 19 de junho de 2026). Alexandre Ramagem: condenado na ação penal da tentativa de golpe de Estado (AP 2668). Pedido da PGR de remessa à 1ª instância pendente em 19 de junho de 2026.",
-    "status_atualizado_em": "2026-06-19",
+    "status_envolvidos": "Carlos Bolsonaro: investigado (indiciado pela PF em 18 de junho de 2025; investigação enviada à Justiça Federal de 1ª instância em 20 de julho de 2026). Jair Bolsonaro e Alexandre Ramagem: investigação arquivada em 20 de julho de 2026, porque os fatos já haviam sido julgados na ação penal da tentativa de golpe de Estado (AP 2668).",
+    "status_atualizado_em": "2026-07-20",
     "valores": [],
     "envolvidos_relevantes": [
       "Carlos Bolsonaro",
@@ -1064,6 +1850,24 @@
         "data_publicacao": "2024-07-11",
         "data_acesso": "2026-10-07",
         "trecho": "o servidor Christiano Paes Leme Botelho é um dos alvos monitorados pela Agência Brasileira de Inteligência (Abin) paralela."
+      },
+      {
+        "titulo": "STF envia investigação sobre Carlos Bolsonaro e outros envolvidos na 'Abin Paralela' à Justiça",
+        "veiculo": "Rádio Itatiaia",
+        "url": "https://www.itatiaia.com.br/politica/moraes-arquiva-investigacao-contra-jair-bolsonaro-no-inquerito-da-abin-paralela/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Na mesma decisão, Moraes acolheu o parecer da Procuradoria-Geral da República (PGR) e arquivou a investigação contra o ex-presidente Jair Bolsonaro (PL) e contra o ex-diretor da Abin Alexandre Ramagem ."
+      },
+      {
+        "titulo": "“Abin paralela”: Moraes arquiva processo para Bolsonaro; outros seguem",
+        "veiculo": "IstoÉ",
+        "url": "https://istoe.com.br/arquivamento-abin-paralela-bolsonaro-ramagem-stf",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-07-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Entre os nomes que seguem investigados está o ex-vereador Carlos Bolsonaro (Republicanos-RJ), apontado pela Polícia Federal como articulador do núcleo de comunicação da “Abin Paralela”, além de assessores e outros integrantes da estrutura."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1101,12 +1905,22 @@
         "data": "2022-07-05",
         "evento": "A defesa de Ribeiro pede ao STF a anulação e o arquivamento das investigações, alegando uso de gravações clandestinas ilegais.",
         "fonte_idx": 2
+      },
+      {
+        "data": "2024-08-21",
+        "evento": "O MPF pede à Justiça a retomada urgente da investigação; ficam pendentes o pedido da PGR de arquivamento em relação a Jair Bolsonaro e o pedido da defesa de Ribeiro de anular a operação.",
+        "fonte_idx": 3
+      },
+      {
+        "data": "2025-08-15",
+        "evento": "Segundo o Estadão Verifica, o inquérito sobre o \"gabinete paralelo\" no MEC segue aberto na Justiça Federal, em fase de instrução.",
+        "fonte_idx": 4
       }
     ],
     "status": "sem_envolvimento_pessoal",
     "status_motivo": "Flávio Bolsonaro não é investigado neste caso.",
-    "status_envolvidos": "Milton Ribeiro: investigado. Não foi localizada informação pública sobre a situação processual posterior a 5 de julho de 2022.",
-    "status_atualizado_em": "2022-07-05",
+    "status_envolvidos": "Milton Ribeiro: investigado. Em 15 de agosto de 2025, segundo o Estadão Verifica, o inquérito seguia aberto na Justiça Federal do Distrito Federal, sem denúncia.",
+    "status_atualizado_em": "2025-08-15",
     "valores": [],
     "envolvidos_relevantes": [
       "Milton Ribeiro",
@@ -1142,6 +1956,24 @@
         "data_publicacao": "2022-07-05",
         "data_acesso": "2026-10-07",
         "trecho": "Segundo a defesa, foram usadas, no início das investigações, gravações clandestinas ilegais."
+      },
+      {
+        "titulo": "MPF quer retomada de investigação contra Bolsonaro e Milton Ribeiro",
+        "veiculo": "Correio Braziliense",
+        "url": "https://www.correiobraziliense.com.br/politica/2024/08/6925062-mpf-quer-retomada-de-investigacao-contra-bolsonaro-e-milton-ribeiro.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-08-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Agora, cabe ao novo juiz decidir sobre o pedido da Procuradoria-Geral da República (PGR) para arquivar as acusações contra Bolsonaro e também sobre a solicitação da defesa de Milton Ribeiro para anular a operação que resultou em sua detenção."
+      },
+      {
+        "titulo": "MPF arquivou um caso de suspeita de corrupção durante governo Bolsonaro; há outros três em aberto",
+        "veiculo": "Terra (Estadão Verifica)",
+        "url": "https://www.terra.com.br/noticias/checamos/mpf-arquivou-um-caso-de-suspeita-de-corrupcao-durante-governo-bolsonaro-ha-outros-tres-em-aberto,66d2caac8e7c405f728a81f5eccb6e48hzsxwt4w.html",
+        "tipo": "checagem",
+        "data_publicacao": "2025-08-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Assim como o processo dos blindados, este também está em fase de instrução. Em agosto de 2024, o MPF pediu celeridade à Justiça Federal do Distrito Federal na investigação sobre o caso."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1358,7 +2190,7 @@
       "organização criminosa",
       "lavagem de capitais"
     ],
-    "resumo": "A Operação Sem Desconto, de PF e CGU (23 de abril de 2025), apura descontos associativos não autorizados em aposentadorias e pensões. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024; segundo os investigadores, só parte desse valor pode ter sido descontada ilegalmente. Segundo a investigação, as irregularidades começaram em 2019, no governo Jair Bolsonaro. A CGU informou descontos associativos totais de R$ 604 milhões (2019), R$ 510 milhões (2020), R$ 536 milhões (2021) e R$ 706 milhões (2022). Flávio Bolsonaro não é parte.",
+    "resumo": "A Operação Sem Desconto, de PF e CGU (23 de abril de 2025), apura descontos associativos não autorizados em aposentadorias e pensões. Entidades investigadas descontaram cerca de R$ 6,3 bilhões entre 2019 e 2024; segundo a investigação, parte desse valor pode ter sido descontada ilegalmente; o ministro da CGU, Vinicius de Carvalho, afirmou que seria precipitado considerar ilegal todo o montante. Segundo a investigação, as irregularidades começaram em 2019, no governo Jair Bolsonaro. A CGU informou descontos associativos totais de R$ 604 milhões (2019), R$ 510 milhões (2020), R$ 536 milhões (2021) e R$ 706 milhões (2022). Flávio Bolsonaro não é parte.",
     "linha_do_tempo": [
       {
         "data": "2019",
@@ -1444,6 +2276,15 @@
         "data_publicacao": "2025-04-23",
         "data_acesso": "2026-10-07",
         "trecho": "Parte deste montante pode ter sido deduzida ilegalmente dos benefícios pagos a aposentados e pensionistas"
+      },
+      {
+        "titulo": "Desconto ilegal terá que ser restituído a aposentados, dizem ministros",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-04/desconto-ilegal-tera-que-ser-restituido-aposentados-dizem-ministros",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Mas seria precipitado dizer que todo este montante é ilegal; que 100% dos aposentados [que pagam o desconto associativo] tiveram seus consentimentos fraudados”, completou o ministro da CGU."
       }
     ],
     "verificado_em": "2026-10-07"

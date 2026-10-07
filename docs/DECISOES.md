@@ -14,3 +14,27 @@ Formato: `AAAA-MM-DD · decisão · motivo`
 - 2026-10-07 · railway.json com builder DOCKERFILE · schema oficial marca RAILPACK como experimental; Dockerfile multi-stage dá build reprodutível com Node 22.
 - 2026-10-07 · INSS (Operação Sem Desconto): totais anuais de descontos associativos (CGU) ficam só no texto, sem entrar nas somatórias, nos dois lados · são totais de descontos (autorizados ou não), não valor fraudado; o lado do governo Bolsonaro também não tem valor do período; mantido só o bloqueio de R$ 1 bi (ato de 2025).
 - 2026-10-07 · Assimetria aceita na categoria 'posicao' dos fatos (Flávio ~40, Lula ~15) · Flávio tem votos nominais registrados um a um no Senado; Lula, como presidente, não vota — suas posições vêm de atos de governo (em posicoes/lula.json) e declarações. As 20 pautas de /posicoes têm evidências para os dois lados.
+- 2026-10-07 · Fotos dos candidatos reduzidas para 448 px de largura (exibidas a até 112 px) · desempenho; licenças e créditos inalterados.
+
+## Auditoria de simetria (F2.4) — 2026-10-07
+
+| Categoria | Flávio: fatos / fontes primárias | Lula: fatos / fontes primárias | Diferença de fatos |
+|---|---|---|---|
+| biografia | 9 / 12 | 5 / 6 | 44% |
+| carreira | 14 / 24 | 18 / 21 | 22% |
+| realizacao | 10 / 23 | 28 / 34 | 64% |
+| posicao | 40 / 71 | 15 / 3 | 62% |
+| controversia | 6 / 3 | 3 / 0 | 50% |
+| eleicao_2026 | 5 / 7 | 4 / 5 | 20% |
+| jurídico (pessoal) | 3 | 15 | — |
+| jurídico (governo) | 6 | 4 | — |
+| jurídico (partido) | 0 | 0 | — |
+| jurídico (familia_entorno) | 6 | 1 | — |
+| pautas com evidência (de 20) | 20 (61 evidências) | 20 (64 evidências) | — |
+| governos (itens) | Bolsonaro 29 | Lula I 18 · Lula II 21 · Lula III 31 | — |
+
+Justificativas para diferenças acima de 30%:
+- **realizacao**: Lula exerceu três mandatos presidenciais (leis, programas); Flávio foi parlamentar — nenhum projeto de sua autoria como primeiro autor virou lei (Senado, dados abertos); entram relatorias que viraram lei. A atuação equivalente do lado Flávio aparece em votos (categoria posicao) e cargos (carreira).
+- **posicao**: Flávio tem votos nominais registrados um a um no Senado; Lula, como presidente, não vota. As 20 pautas de /posicoes têm evidências para os dois lados.
+- **jurídico pessoal**: Lula foi alvo de mais investigações e ações (Lava Jato e desdobramentos); todos os casos pessoais encontrados nas fontes estão listados para os dois. Casos de contexto (governo, família) existem para os dois lados com o mesmo critério.
+- **biografia/controvérsia**: diferenças pequenas em números absolutos.

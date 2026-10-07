@@ -6,3 +6,16 @@ Formato: `- [área] descrição · tentativa · data`
 
 ## Revisão humana obrigatória
 - [sobre] RESPONSAVEL e CONTATO não preenchidos no briefing (Lei 9.504/97 art. 57-D veda anonimato). Preencher antes de publicar.
+
+## Pesquisa (consolidado em 2026-10-07)
+- [busca] A cota de buscas na web da sessão (WebSearch, ~200) esgotou durante as trilhas T1–T8; rodadas de lacunas e revisões seguiram só com navegação direta (WebFetch/curl), APIs oficiais e referências. Itens abaixo podem ser fechados com nova rodada de busca.
+- [jurídico/Lula] Destino do inquérito Portugal Telecom/Marcos Valério após 2017 (status "investigado" pode estar desatualizado). Ver research/G-lula-lacunas.md.
+- [jurídico/Lula] Valores do Mensalão segundo STF/PGR; recebimento da denúncia contra Juscelino Filho; decisão de Toffoli (2025) sobre Vaccari; segunda fonte para "palestras" e "invasão do triplex" (só Conjur).
+- [jurídico/Lula] Família e entorno: só 1 caso (inquéritos de 2026 sobre Fábio Luís "Lulinha"); verificar outros casos de familiares (ex.: Operação Mapa da Mina, 2019) para simetria com o lado Flávio (6 casos de família).
+- [jurídico/Flávio] Inquérito derivado da CPI da Covid: número não identificado; o Inq 5014 (Dino) transitou em julgado em 20/07/2026 — se for o mesmo, o status "investigado" está desatualizado. Revisão humana prioritária.
+- [jurídico/Flávio] Adriano da Nóbrega e vazamento da Furna da Onça: sem fonte de investigação formal de Flávio (não criados como casos). Mansão/BRB tratada como controvérsia.
+- [jurídico/família] Decisão do STF sobre pedido de arquivamento das joias (Pet 11.645) pendente em 28/09/2026.
+- [governos] Taxa PRODES 2022 consolidada não encontrada (usado Imazon); Luz para Todos sem total até 2010; críticas de Lula I em menor proporção (33%) que os demais governos.
+- [séries] Matrículas no ensino superior (Censo da Educação Superior) não coletadas; cobertura vacinal só até 2022; carga tributária bruta total sem API (usado governo central/Banco Mundial); EMBI+ só até 2024.
+- [eleição] Data de diplomação não confirmada (tse.jus.br 403); glossário sem "pontos percentuais" e "DivulgaCandContas".
+- [fontes únicas] Itens com uma só fonte secundária listados em research/T1..T8 e G-*.md (seção "fonte única").

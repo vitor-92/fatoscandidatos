@@ -27,6 +27,6 @@ const lista = ORDEM_ECONOMIA.map((id) => series.find((s) => s.id === id)).filter
     </nav>
   </PageHeader>
   <div class="container-site space-y-6">
-    {lista.map((s) => <IndicatorBlock serie={s} />)}
+    {lista.map((s) => <IndicatorBlock serie={s} nivel="h2" />)}
   </div>
 </BaseLayout>

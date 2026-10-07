@@ -82,8 +82,8 @@ const decadas = [...new Set(eventos.map((e) => `${e.data.slice(0, 3)}0`))];
             <p class="text-xs text-ink-2">
               <time datetime={e.data} class="font-semibold tabular-nums text-ink-1">{dataCurta(e.data)}</time> · {NOME_CANDIDATO[e.candidato]} · {e.rotuloCat}
             </p>
-            <p class="mt-0.5 text-sm"><a href={e.href} class="text-ink-1">{e.titulo}</a></p>
-            <p class="text-xs text-ink-2">Fonte: <a href={e.fonte.url} rel="noopener nofollow" target="_blank">{e.fonte.veiculo}</a></p>
+            <p class="mt-0.5 text-sm"><a href={e.href} class="inline-block py-1 text-ink-1">{e.titulo}</a></p>
+            <p class="text-xs text-ink-2">Fonte: <a href={e.fonte.url} rel="noopener nofollow" target="_blank" class="inline-block py-1.5">{e.fonte.veiculo}</a></p>
           </li>
         );
       })}

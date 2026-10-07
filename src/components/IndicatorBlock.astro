@@ -5,8 +5,8 @@ import { analisar, choquesParaGrafico, leitura, mandatosParaGrafico, rotuloAgreg
 import { dataCurta, numero } from '@/lib/format';
 import type { SerieIndicador } from '@/lib/schemas';
 
-interface Props { serie: SerieIndicador }
-const { serie: s } = Astro.props;
+interface Props { serie: SerieIndicador; nivel?: 'h2' | 'h3' }
+const { serie: s, nivel: H = 'h3' } = Astro.props;
 const { anual, linhas, ultimoAno, primeiroAno } = analisar(s, mandatos);
 const l = leitura(s, linhas, choques, ultimoAno);
 const zero = s.agregacao_mandato !== 'media' || /índice|Gini|anos|US\$|R\$|bilh|milh|mil |pontos|km/.test(s.unidade) ? false : undefined;
@@ -16,7 +16,7 @@ const titulo = s.nome;
 ---
 <section class="indicator card p-4 md:p-6" id={`ind-${s.id}`} aria-labelledby={`ind-${s.id}-t`}>
   <div class="flex flex-wrap items-baseline justify-between gap-2">
-    <h3 id={`ind-${s.id}-t`} class="text-lg font-semibold md:text-xl">{titulo}</h3>
+    <H id={`ind-${s.id}-t`} class="text-lg font-semibold md:text-xl">{titulo}</H>
     <p class="text-sm text-ink-2">{s.unidade} · {primeiroAno}–{ultimoAno}</p>
   </div>
 

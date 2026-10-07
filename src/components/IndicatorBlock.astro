@@ -1,0 +1,99 @@
+---
+import TermShadedChart from './TermShadedChart';
+import { mandatos, choques } from '@/lib/data';
+import { analisar, choquesParaGrafico, leitura, mandatosParaGrafico, rotuloAgregacao } from '@/lib/indicador';
+import { dataCurta, numero } from '@/lib/format';
+import type { SerieIndicador } from '@/lib/schemas';
+
+interface Props { serie: SerieIndicador }
+const { serie: s } = Astro.props;
+const { anual, linhas, ultimoAno, primeiroAno } = analisar(s, mandatos);
+const l = leitura(s, linhas, choques, ultimoAno);
+const zero = s.agregacao_mandato !== 'media' || /índice|Gini|anos|US\$|R\$|bilh|milh|mil |pontos|km/.test(s.unidade) ? false : undefined;
+const dadosGrafico = anual.map((p) => ({ ano: Number(p.periodo), valor: p.valor }));
+const destaqueCls = { lula: 'row-lula', flavio: 'row-flavio', neutro: '' } as const;
+const titulo = s.nome;
+---
+<section class="indicator card p-4 md:p-6" id={`ind-${s.id}`} aria-labelledby={`ind-${s.id}-t`}>
+  <div class="flex flex-wrap items-baseline justify-between gap-2">
+    <h3 id={`ind-${s.id}-t`} class="text-lg font-semibold md:text-xl">{titulo}</h3>
+    <p class="text-sm text-ink-2">{s.unidade} · {primeiroAno}–{ultimoAno}</p>
+  </div>
+
+  <div class="mt-4">
+    <TermShadedChart
+      client:visible
+      titulo={titulo}
+      dados={dadosGrafico}
+      mandatos={mandatosParaGrafico(mandatos)}
+      choques={choquesParaGrafico(choques)}
+      unidade={s.unidade}
+      casas={s.casas_decimais}
+      zeroBaseline={zero}
+    />
+    <p class="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-ink-2">
+      <span class="inline-flex items-center gap-1.5"><span class="legend-swatch" style="background: var(--c-lula-wash); border-color: var(--c-lula)"></span>Governos Lula</span>
+      <span class="inline-flex items-center gap-1.5"><span class="legend-swatch" style="background: var(--c-flavio-wash); border-color: var(--c-flavio)"></span>Governo Jair Bolsonaro</span>
+      <span class="inline-flex items-center gap-1.5"><span class="legend-swatch" style="background: var(--c-neutral-wash); border-color: var(--axis)"></span>Outros governos</span>
+      <span class="inline-flex items-center gap-1.5"><span class="legend-line" aria-hidden="true"></span>Choques e crises</span>
+    </p>
+  </div>
+
+  <div class="table-wrap mt-5" role="region" aria-label={`Tabela por mandato: ${titulo}`} tabindex="0">
+    <table class="data-table">
+      <caption class="sr-only">{titulo} por mandato presidencial ({s.unidade})</caption>
+      <thead>
+        <tr>
+          <th scope="col">Mandato</th>
+          <th scope="col">Anos com dado</th>
+          <th scope="col">{rotuloAgregacao(s).replace(/^./, (c) => c.toUpperCase())}</th>
+          {s.id === 'ipca_anual' && <th scope="col">Acumulado no mandato</th>}
+          <th scope="col" title="Último ano do mandato comparado ao último ano do mandato anterior">Ponta a ponta</th>
+        </tr>
+      </thead>
+      <tbody>
+        {linhas.map((r) => (
+          <tr class={destaqueCls[r.destaque]}>
+            <th scope="row">{r.rotulo}{r.parcial && r.mandato === 'lula_3' ? ' (parcial)' : ''}</th>
+            <td>{r.anosComDado[0]}–{r.anosComDado.at(-1)}</td>
+            <td>{numero(r.principal, s.casas_decimais)}</td>
+            {s.id === 'ipca_anual' && <td>{numero(r.acumulado, 1)}%</td>}
+            <td>{r.pontaFmt}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <details class="mt-3 text-sm">
+    <summary class="cursor-pointer font-semibold text-link">Ver todos os valores anuais</summary>
+    <div class="table-wrap mt-2" role="region" aria-label={`Valores anuais: ${titulo}`} tabindex="0">
+      <table class="data-table">
+        <caption class="sr-only">{titulo}: valores anuais</caption>
+        <thead><tr><th scope="col">Ano</th><th scope="col">Valor ({s.unidade})</th></tr></thead>
+        <tbody>
+          {anual.map((p) => (<tr><th scope="row">{p.periodo}</th><td>{numero(p.valor, s.casas_decimais)}</td></tr>))}
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <div class="prose-site mt-4 space-y-2 text-sm">
+    <p><span class="font-semibold">Números:</span> {l.fato}</p>
+    {l.contexto && <p><span class="font-semibold">Contexto:</span> {l.contexto}</p>}
+    <p><span class="font-semibold">Ressalva:</span> {l.ressalva}</p>
+    {s.observacoes && <p class="text-ink-2"><span class="font-semibold">Método:</span> {s.observacoes}</p>}
+  </div>
+
+  <p class="mt-4 border-t border-line pt-2 text-xs text-ink-2">
+    Fonte: {s.fonte.orgao} — {s.fonte.serie_id}. <a href={s.fonte.url_humana} rel="noopener nofollow" target="_blank">Página da série</a> ·
+    <a href={s.fonte.url_api} rel="noopener nofollow" target="_blank">dados (API)</a> · coletado em {dataCurta(s.fonte.coletado_em)}.
+  </p>
+</section>
+<style>
+  .legend-swatch { display: inline-block; width: 14px; height: 10px; border-radius: 2px; border: 1px solid; }
+  .legend-line { display: inline-block; width: 0; height: 12px; border-left: 1px dashed var(--ink-3); }
+  :global(.row-lula) th:first-child { box-shadow: inset 3px 0 0 var(--c-lula); }
+  :global(.row-flavio) th:first-child { box-shadow: inset 3px 0 0 var(--c-flavio); }
+  :global(.row-lula), :global(.row-flavio) { font-weight: 600; }
+</style>

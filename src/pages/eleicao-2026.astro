@@ -1,0 +1,91 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import CandidateHeader from '@/components/CandidateHeader.astro';
+import SourceFootnotes from '@/components/SourceFootnotes.astro';
+import Cites from '@/components/Cites.astro';
+import { eleicao, dataAtualizacao } from '@/lib/data';
+import { dataExtenso, inteiro, numero } from '@/lib/format';
+const e = eleicao;
+const idp = 'eleicao';
+const r1 = e?.primeiro_turno;
+const resultados = r1 ? [...r1.resultados].sort((a, b) => b.votos - a.votos) : [];
+---
+<BaseLayout
+  title="Eleição 2026: calendário, chapas e 1º turno"
+  description="Calendário oficial da eleição presidencial de 2026, chapas de Flávio Bolsonaro e de Lula no 2º turno e resultado do 1º turno segundo o TSE."
+  crumbs={[{ label: 'Eleição 2026' }]}
+  updatedAt={dataAtualizacao}
+>
+  <PageHeader eyebrow="Eleição presidencial" title="Eleição 2026" lead="Datas oficiais, chapas que disputam o 2º turno em 25 de outubro de 2026 e o resultado do 1º turno." />
+  <div class="container-site space-y-10">
+    {!e && <p class="text-ink-2">Dados da eleição ainda não disponíveis.</p>}
+    {e && (
+      <>
+        <section aria-labelledby="h-chapas">
+          <h2 id="h-chapas" class="text-2xl font-bold">Chapas no 2º turno</h2>
+          <div class="mt-4 grid gap-4 md:grid-cols-2">
+            {e.chapas.map((c) => (
+              <div class="card p-4">
+                <CandidateHeader candidato={c.candidato} compact headingLevel="h3" />
+                <dl class="mt-3 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm">
+                  <dt class="text-ink-2">Nome completo</dt><dd>{c.nome_completo}</dd>
+                  <dt class="text-ink-2">Número</dt><dd class="tabular-nums">{c.numero}</dd>
+                  <dt class="text-ink-2">Partido</dt><dd>{c.partido}</dd>
+                  {c.coligacao && (<><dt class="text-ink-2">Coligação</dt><dd>{c.coligacao}</dd></>)}
+                  <dt class="text-ink-2">Vice</dt><dd>{c.vice}{c.vice_partido ? ` (${c.vice_partido})` : ''}<Cites n={0} idPrefix={idp} indices={[c.fonte_idx]} /></dd>
+                </dl>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {r1 && (
+          <section aria-labelledby="h-r1">
+            <h2 id="h-r1" class="text-2xl font-bold">Resultado do 1º turno ({dataExtenso(r1.data)})<Cites n={0} idPrefix={idp} indices={[r1.fonte_idx]} /></h2>
+            <div class="table-wrap mt-3" role="region" aria-label="Resultado do 1º turno" tabindex="0">
+              <table class="data-table">
+                <caption class="sr-only">Votos por candidato a presidente no 1º turno de 2026</caption>
+                <thead><tr><th scope="col">Candidato</th><th scope="col">Partido</th><th scope="col">Votos</th><th scope="col">% dos válidos</th></tr></thead>
+                <tbody>
+                  {resultados.map((x) => (
+                    <tr class={x.candidato === 'lula' ? 'row-lula' : x.candidato === 'flavio' ? 'row-flavio' : ''}>
+                      <th scope="row">{x.nome_urna}</th><td>{x.partido}</td><td>{inteiro(x.votos)}</td><td>{numero(x.percentual_validos, 2)}%</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <dl class="mt-3 grid gap-x-6 gap-y-1 text-sm sm:grid-cols-2">
+              {r1.comparecimento !== undefined && (<div><dt class="inline text-ink-2">Comparecimento: </dt><dd class="inline tabular-nums">{inteiro(r1.comparecimento)}</dd></div>)}
+              {r1.abstencao !== undefined && (<div><dt class="inline text-ink-2">Abstenção: </dt><dd class="inline tabular-nums">{inteiro(r1.abstencao)}</dd></div>)}
+              {r1.votos_brancos !== undefined && (<div><dt class="inline text-ink-2">Votos em branco: </dt><dd class="inline tabular-nums">{inteiro(r1.votos_brancos)}</dd></div>)}
+              {r1.votos_nulos !== undefined && (<div><dt class="inline text-ink-2">Votos nulos: </dt><dd class="inline tabular-nums">{inteiro(r1.votos_nulos)}</dd></div>)}
+            </dl>
+          </section>
+        )}
+
+        <section aria-labelledby="h-cal">
+          <h2 id="h-cal" class="text-2xl font-bold">Calendário</h2>
+          <ol class="mt-3 divide-y divide-line rounded-lg border border-line bg-surface-1">
+            {e.calendario.map((c) => (
+              <li class="flex flex-col gap-1 p-3 text-sm sm:flex-row sm:gap-4">
+                <time datetime={c.data} class="w-44 shrink-0 font-semibold">{dataExtenso(c.data)}</time>
+                <span>{c.evento}<Cites n={0} idPrefix={idp} indices={[c.fonte_idx]} /></span>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section aria-labelledby="h-fontes-el">
+          <h2 id="h-fontes-el" class="text-xl font-bold">Fontes</h2>
+          <SourceFootnotes fontes={e.fontes} idPrefix={idp} compact={false} />
+        </section>
+      </>
+    )}
+  </div>
+</BaseLayout>
+<style>
+  :global(.row-lula) th:first-child { box-shadow: inset 3px 0 0 var(--c-lula); }
+  :global(.row-flavio) th:first-child { box-shadow: inset 3px 0 0 var(--c-flavio); }
+</style>

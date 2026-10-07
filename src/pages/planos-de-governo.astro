@@ -1,0 +1,81 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import CandidateLabel from '@/components/CandidateLabel.astro';
+import { planos, dataAtualizacao } from '@/lib/data';
+import { TEMAS_POSICAO } from '@/lib/schemas';
+import type { Candidato } from '@/lib/schemas';
+const cands: Candidato[] = ['flavio', 'lula'];
+const ordemBase = TEMAS_POSICAO.map(([id]) => id as string);
+const todosTemas = new Map<string, string>();
+for (const c of cands) for (const t of planos[c]?.temas ?? []) if (!todosTemas.has(t.tema_id)) todosTemas.set(t.tema_id, t.tema);
+const ordem = [...todosTemas.keys()].sort((a, b) => {
+  const ia = ordemBase.indexOf(a);
+  const ib = ordemBase.indexOf(b);
+  return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+});
+---
+<BaseLayout
+  title="Planos de governo 2026 comparados"
+  description="Comparação, tema a tema, dos planos de governo registrados no TSE por Flávio Bolsonaro e por Lula para 2027–2030, com citações literais e número de página."
+  crumbs={[{ label: 'Planos de governo' }]}
+  updatedAt={dataAtualizacao}
+>
+  <PageHeader
+    eyebrow="Propostas registradas no TSE"
+    title="Planos de governo"
+    lead="Trechos literais das propostas de governo que cada candidatura registrou no Tribunal Superior Eleitoral, organizados por tema, com a página do documento. A seleção dos trechos busca o mesmo número de propostas por tema para os dois; quando um lado aparece vazio, nenhum trecho sobre o tema foi identificado naquele plano."
+  />
+  <div class="container-site">
+    <div class="grid gap-4 md:grid-cols-2">
+      {cands.map((c) => {
+        const p = planos[c];
+        return (
+          <div class="card p-4 text-sm">
+            <CandidateLabel candidato={c} as="h2" class="text-lg" />
+            {p ? (
+              <>
+                <p class="mt-2">“{p.titulo_documento}” · {p.paginas} páginas.</p>
+                <p class="mt-1 text-ink-2">
+                  <a href={p.url_pdf_tse} rel="noopener nofollow">Arquivo oficial no TSE</a>
+                  {p.url_pagina_tse && <> · <a href={p.url_pagina_tse} rel="noopener nofollow">dados abertos</a></>}
+                </p>
+              </>
+            ) : <p class="mt-2 text-ink-2">Plano não localizado.</p>}
+          </div>
+        );
+      })}
+    </div>
+
+    <nav aria-label="Temas" class="mt-6">
+      <ul class="flex flex-wrap gap-2 text-sm">
+        {ordem.map((id) => (<li><a href={`#plano-${id}`} class="inline-block rounded border border-line bg-surface-1 px-2 py-1 text-ink-1 no-underline hover:border-axis">{todosTemas.get(id)}</a></li>))}
+      </ul>
+    </nav>
+
+    <div class="mt-8 space-y-8">
+      {ordem.map((id) => (
+        <section id={`plano-${id}`} aria-labelledby={`h-plano-${id}`} class="scroll-mt-4">
+          <h2 id={`h-plano-${id}`} class="text-xl font-bold md:text-2xl">{todosTemas.get(id)}</h2>
+          <div class="mt-3 grid gap-4 md:grid-cols-2">
+            {cands.map((c) => {
+              const t = planos[c]?.temas.find((x) => x.tema_id === id);
+              return (
+                <article class="card p-4">
+                  <CandidateLabel candidato={c} as="h3" />
+                  {t ? (
+                    <ul class="mt-2 space-y-2 text-sm">
+                      {t.propostas.map((pr) => (
+                        <li><blockquote class="border-l-2 border-line pl-3">“{pr.texto}” <span class="text-ink-2">(p. {pr.pagina})</span></blockquote></li>
+                      ))}
+                    </ul>
+                  ) : <p class="mt-2 text-sm text-ink-2">Nenhum trecho do plano sobre este tema foi identificado na extração.</p>}
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,142 @@
+---
+import CandidateHeader from './CandidateHeader.astro';
+import FactCard from './FactCard.astro';
+import StatusBadge from './StatusBadge.astro';
+import { fatos, casos, planos, posicoes } from '@/lib/data';
+import { NOME_CANDIDATO, ROTULO_TEMA } from '@/lib/format';
+import type { Candidato, Fato } from '@/lib/schemas';
+
+interface Props { candidato: Candidato }
+const { candidato } = Astro.props;
+const nome = NOME_CANDIDATO[candidato];
+const porData = (a: Fato, b: Fato) => (a.data_inicio ?? '').localeCompare(b.data_inicio ?? '');
+const lista = [...fatos[candidato]].sort(porData);
+const por = (c: Fato['categoria']) => lista.filter((f) => f.categoria === c);
+const bio = [...por('biografia'), ...por('carreira')].sort(porData);
+const realizacoes = por('realizacao');
+const temasReal = [...new Set(realizacoes.map((f) => f.tema ?? 'outros'))];
+const posicoesF = por('posicao').sort((a, b) => porData(b, a));
+const controversias = por('controversia');
+const eleicaoF = por('eleicao_2026');
+const pessoais = casos[candidato].filter((c) => c.escopo === 'pessoal');
+const plano = planos[candidato];
+const nPos = posicoes[candidato].length;
+const nFontes = new Set([
+  ...fatos[candidato].flatMap((f) => f.fontes.map((x) => x.url)),
+  ...casos[candidato].flatMap((c) => c.fontes.map((x) => x.url)),
+]).size;
+const secoes = [
+  { id: 'trajetoria', label: 'Trajetória', n: bio.length },
+  { id: 'realizacoes', label: candidato === 'lula' ? 'Realizações' : 'Atuação parlamentar', n: realizacoes.length },
+  { id: 'posicoes', label: 'Votos e declarações', n: posicoesF.length },
+  { id: 'controversias', label: 'Controvérsias', n: controversias.length },
+  { id: 'justica', label: 'Situação na Justiça', n: pessoais.length },
+  { id: 'plano', label: 'Plano de governo', n: plano ? 1 : 0 },
+  { id: 'eleicao', label: 'Eleição 2026', n: eleicaoF.length },
+].filter((s) => s.n > 0);
+---
+<div class="container-site pt-6">
+  <CandidateHeader candidato={candidato} headingLevel="h1" />
+  <p class="mt-4 text-sm text-ink-2">
+    {fatos[candidato].length} fatos verificados · {casos[candidato].length} casos na Justiça (pessoais e de contexto) · {nPos} pautas com posição documentada · {nFontes} fontes distintas.
+  </p>
+  <nav aria-label={`Seções do perfil de ${nome}`} class="mt-4">
+    <ul class="flex flex-wrap gap-2 text-sm">
+      {secoes.map((s) => (
+        <li><a href={`#${s.id}`} class="inline-block rounded border border-line bg-surface-1 px-2 py-1 text-ink-1 no-underline hover:border-axis">{s.label}</a></li>
+      ))}
+    </ul>
+  </nav>
+</div>
+
+<div class="container-site mt-8 space-y-12">
+  {bio.length > 0 && (
+    <section id="trajetoria" aria-labelledby="h-trajetoria">
+      <h2 id="h-trajetoria" class="text-2xl font-bold">Trajetória</h2>
+      <p class="mt-1 text-sm text-ink-2">Biografia e carreira em ordem cronológica.</p>
+      <div class="mt-4 grid gap-4 md:grid-cols-2">{bio.map((f) => <FactCard fato={f} />)}</div>
+    </section>
+  )}
+
+  {realizacoes.length > 0 && (
+    <section id="realizacoes" aria-labelledby="h-realizacoes">
+      <h2 id="h-realizacoes" class="text-2xl font-bold">{candidato === 'lula' ? 'Realizações' : 'Atuação parlamentar'}</h2>
+      <p class="mt-1 text-sm text-ink-2">
+        {candidato === 'lula'
+          ? 'Leis, programas e políticas dos governos de Lula, por área, com resultado medido quando a fonte informa. A comparação com o governo de Jair Bolsonaro está em Comparar e em Economia.'
+          : 'Leis e projetos de autoria, relatorias e cargos no Senado e na Assembleia Legislativa do Rio de Janeiro.'}
+      </p>
+      {temasReal.map((t) => (
+        <div class="mt-6">
+          <h3 class="text-lg font-semibold">{ROTULO_TEMA[t] ?? 'Outros'}</h3>
+          <div class="mt-3 grid gap-4 md:grid-cols-2">
+            {realizacoes.filter((f) => (f.tema ?? 'outros') === t).map((f) => <FactCard fato={f} headingLevel="h4" />)}
+          </div>
+        </div>
+      ))}
+    </section>
+  )}
+
+  {posicoesF.length > 0 && (
+    <section id="posicoes" aria-labelledby="h-posicoes">
+      <h2 id="h-posicoes" class="text-2xl font-bold">Votos e declarações</h2>
+      <p class="mt-1 text-sm text-ink-2">Mais recentes primeiro. A comparação pauta a pauta está em <a href="/posicoes">Posições</a>.</p>
+      <div class="mt-4 grid gap-4 md:grid-cols-2">{posicoesF.map((f) => <FactCard fato={f} />)}</div>
+    </section>
+  )}
+
+  {controversias.length > 0 && (
+    <section id="controversias" aria-labelledby="h-controversias">
+      <h2 id="h-controversias" class="text-2xl font-bold">Controvérsias</h2>
+      <p class="mt-1 text-sm text-ink-2">Episódios públicos fora da esfera judicial, com a versão do candidato quando publicada. Processos e investigações estão em <a href="/justica">Justiça</a>.</p>
+      <div class="mt-4 grid gap-4 md:grid-cols-2">{controversias.map((f) => <FactCard fato={f} />)}</div>
+    </section>
+  )}
+
+  {pessoais.length > 0 && (
+    <section id="justica" aria-labelledby="h-justica">
+      <h2 id="h-justica" class="text-2xl font-bold">Situação na Justiça</h2>
+      <p class="mt-1 text-sm text-ink-2">
+        Casos em que {nome} foi pessoalmente investigado, denunciado ou réu. Linha do tempo, valores e casos de contexto (governo, partido, família) em <a href={`/justica#${candidato}`}>Justiça</a>.
+      </p>
+      <ul class="mt-4 divide-y divide-line rounded-lg border border-line bg-surface-1">
+        {pessoais.map((c) => (
+          <li class="flex flex-col gap-2 p-4 md:flex-row md:items-center md:justify-between">
+            <a href={`/justica#caso-${c.id}`} class="font-medium">{c.nome}</a>
+            <StatusBadge status={c.status} data={c.status_atualizado_em} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {plano && (
+    <section id="plano" aria-labelledby="h-plano">
+      <h2 id="h-plano" class="text-2xl font-bold">Plano de governo</h2>
+      <p class="mt-1 text-sm text-ink-2">
+        “{plano.titulo_documento}”, registrado no TSE ({plano.paginas} páginas). Trechos literais por tema; comparação completa em <a href="/planos-de-governo">Planos de governo</a>.
+      </p>
+      <ul class="mt-4 grid gap-3 md:grid-cols-2">
+        {plano.temas.slice(0, 10).map((t) => (
+          <li class="card p-4 text-sm">
+            <p class="font-semibold">{t.tema}</p>
+            <blockquote class="mt-1 border-l-2 border-line pl-3">“{t.propostas[0]!.texto}” <span class="text-ink-2">(p. {t.propostas[0]!.pagina})</span></blockquote>
+          </li>
+        ))}
+      </ul>
+      <p class="mt-2 text-xs text-ink-2">
+        Fonte: proposta de governo registrada no TSE — <a href={plano.url_pdf_tse} rel="noopener nofollow">arquivo oficial</a>
+        {plano.url_pagina_tse && <> · <a href={plano.url_pagina_tse} rel="noopener nofollow">página de dados abertos</a></>}.
+      </p>
+    </section>
+  )}
+
+  {eleicaoF.length > 0 && (
+    <section id="eleicao" aria-labelledby="h-eleicao">
+      <h2 id="h-eleicao" class="text-2xl font-bold">Eleição 2026</h2>
+      <div class="mt-4 grid gap-4 md:grid-cols-2">{eleicaoF.map((f) => <FactCard fato={f} />)}</div>
+    </section>
+  )}
+
+  <p class="text-sm text-ink-2">As fontes estão listadas junto a cada item e reunidas em <a href={`/fontes#${candidato}`}>Fontes</a>.</p>
+</div>

@@ -1,0 +1,7 @@
+---
+// Chamadas [1][2] para as fontes de um card.
+interface Props { n: number; idPrefix: string; indices?: number[] }
+const { n, idPrefix, indices } = Astro.props;
+const lista = indices ?? Array.from({ length: n }, (_, i) => i);
+---
+{lista.map((i) => <a class="cite" href={`#${idPrefix}-f${i + 1}`} aria-label={`fonte ${i + 1}`}>[{i + 1}]</a>)}

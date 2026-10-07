@@ -516,18 +516,5 @@ export const SPECS: Spec[] = [
     observacoes: 'A queda em 2020–2021 reflete a mortalidade da pandemia de Covid-19.',
   },
 
-  // ───────────── Grupo D — Segurança ─────────────
-  {
-    id: 'homicidios',
-    nome: 'Taxa de homicídios',
-    grupo: 'D',
-    unidade: 'por 100 mil habitantes',
-    orgao: 'Atlas da Violência (Ipea/FBSP), com dados do SIM/DataSUS',
-    serie_id: 'Ipeadata AVIOL12_THOMIC',
-    url_humana: ipeaMeta('AVIOL12_THOMIC'),
-    srcs: [{ kind: 'ipea', code: 'AVIOL12_THOMIC', freq: 'anual' }],
-    transform: ([p]) => p!,
-    maior_melhor: false,
-    observacoes: 'Homicídios registrados no Sistema de Informações sobre Mortalidade (SIM) do Ministério da Saúde, com defasagem de cerca de dois anos.',
-  },
+  // Grupo C e D (e IDEB, IDH etc.): séries sem API simples ficam em scripts/series-manual.ts (trilha T6).
 ];

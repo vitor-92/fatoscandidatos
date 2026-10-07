@@ -1,0 +1,46 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import { gruposDeFontes } from '@/lib/fontes';
+import { dataAtualizacao } from '@/lib/data';
+import { dataCurta } from '@/lib/format';
+const grupos = gruposDeFontes();
+const total = new Set(grupos.flatMap((g) => g.fontes.map((f) => f.url))).size;
+const primarias = new Set(grupos.flatMap((g) => g.fontes.filter((f) => f.tipo === 'primaria' || f.tipo === 'dados').map((f) => f.url))).size;
+const tipo = { primaria: 'primária', secundaria: 'secundária', checagem: 'checagem', dados: 'dados oficiais' } as const;
+---
+<BaseLayout
+  title="Fontes: bibliografia completa"
+  description="Todas as fontes usadas no Fatos Candidatos — documentos oficiais, decisões judiciais, dados estatísticos e reportagens —, com data de publicação, data de acesso e onde cada uma é usada."
+  crumbs={[{ label: 'Fontes' }]}
+  updatedAt={dataAtualizacao}
+>
+  <PageHeader
+    eyebrow="Transparência"
+    title="Fontes"
+    lead={`${total} endereços distintos, dos quais ${primarias} são documentos oficiais, decisões, dados estatísticos ou páginas de órgãos públicos. Cada fonte foi aberta durante a apuração; a data de acesso está indicada.`}
+  >
+    <nav aria-label="Grupos de fontes" class="mt-4"><ul class="flex flex-wrap gap-2 text-sm">
+      {grupos.map((g) => (<li><a href={`#${g.id}`} class="inline-block rounded border border-line bg-surface-1 px-2 py-1 text-ink-1 no-underline hover:border-axis">{g.nome} ({g.fontes.length})</a></li>))}
+    </ul></nav>
+  </PageHeader>
+  <div class="container-site space-y-10">
+    {grupos.map((g) => (
+      <section id={g.id} aria-labelledby={`h-${g.id}`} class="scroll-mt-4">
+        <h2 id={`h-${g.id}`} class="text-2xl font-bold">{g.nome}</h2>
+        <ol class="mt-3 space-y-3 text-sm">
+          {g.fontes.map((f) => (
+            <li class="border-b border-line pb-3">
+              <p><span class="font-semibold">{f.veiculo}</span> · <a href={f.url} rel="noopener nofollow" target="_blank">{f.titulo}</a></p>
+              <p class="text-xs text-ink-2">
+                {tipo[f.tipo]}{f.data_publicacao && <> · publicado em {dataCurta(f.data_publicacao)}</>} · acesso em {dataCurta(f.data_acesso)}
+                {f.arquivo_url && <> · <a href={f.arquivo_url} rel="noopener nofollow" target="_blank">cópia arquivada</a></>}
+              </p>
+              <p class="text-xs text-ink-2">Usada em: {f.usos.slice(0, 6).map((u, i) => <>{i > 0 && '; '}<a href={u.href}>{u.rotulo}</a></>)}{f.usos.length > 6 && ` e mais ${f.usos.length - 6}`}.</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

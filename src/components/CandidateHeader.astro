@@ -1,0 +1,31 @@
+---
+import { imagens, eleicao } from '@/lib/data';
+import { NOME_CANDIDATO, NOME_COMPLETO } from '@/lib/format';
+import type { Candidato } from '@/lib/schemas';
+interface Props { candidato: Candidato; compact?: boolean; headingLevel?: 'h1' | 'h2' | 'h3' }
+const { candidato, compact = false, headingLevel: H = 'h2' } = Astro.props;
+const img = imagens.find((i) => i.candidato === candidato);
+const chapa = eleicao?.chapas.find((c) => c.candidato === candidato);
+const iniciais = candidato === 'flavio' ? 'FB' : 'L';
+const size = compact ? 'h-16 w-16' : 'h-24 w-24 md:h-28 md:w-28';
+---
+<div class:list={['flex items-center gap-4', compact ? '' : 'md:gap-6']}>
+  {img ? (
+    <img src={img.arquivo} alt={img.descricao} width="224" height="224" loading={compact ? 'lazy' : 'eager'} decoding="async"
+      class:list={[size, 'shrink-0 rounded-full object-cover ring-4', candidato === 'flavio' ? 'ring-flavio' : 'ring-lula']} />
+  ) : (
+    <div class:list={[size, 'flex shrink-0 items-center justify-center rounded-full text-xl font-bold text-white', candidato === 'flavio' ? 'bg-flavio' : 'bg-lula']} aria-hidden="true">{iniciais}</div>
+  )}
+  <div class="min-w-0">
+    <H class:list={[compact ? 'text-xl' : 'text-3xl md:text-4xl', 'font-bold tracking-tight']}>{NOME_CANDIDATO[candidato]}</H>
+    <p class="text-sm text-ink-2">{NOME_COMPLETO[candidato]}</p>
+    {chapa && (
+      <p class="mt-1 text-sm text-ink-1">
+        <span class="font-semibold">{chapa.partido}</span> · número <span class="font-semibold tabular-nums">{chapa.numero}</span> · vice: {chapa.vice}{chapa.vice_partido ? ` (${chapa.vice_partido})` : ''}
+      </p>
+    )}
+  </div>
+</div>
+{img && !compact && (
+  <p class="mt-2 text-xs text-ink-2">Foto: {img.autor} — <a href={img.url_licenca} rel="license noopener nofollow" target="_blank">{img.licenca}</a> (<a href={img.url_origem} rel="noopener nofollow" target="_blank">origem</a>).</p>
+)}

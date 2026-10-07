@@ -1,0 +1,110 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import CaseCard from '@/components/CaseCard.astro';
+import SumPanel from '@/components/SumPanel.astro';
+import StatusBadge from '@/components/StatusBadge.astro';
+import CandidateLabel from '@/components/CandidateLabel.astro';
+import { casos, serie, dataAtualizacao } from '@/lib/data';
+import { agregar } from '@/lib/agregados';
+import { NOME_CANDIDATO, ROTULO_ESCOPO, ROTULO_STATUS, DEFINICAO_STATUS } from '@/lib/format';
+import type { Candidato, Escopo, StatusJuridico } from '@/lib/schemas';
+
+const ipca = serie('ipca_anual');
+const cands: Candidato[] = ['flavio', 'lula'];
+const dados = cands.map((c) => {
+  const lista = [...casos[c]].sort((a, b) => (a.linha_do_tempo[0]?.data ?? '').localeCompare(b.linha_do_tempo[0]?.data ?? ''));
+  const pessoais = lista.filter((x) => x.escopo === 'pessoal');
+  const contexto = (['governo', 'partido', 'familia_entorno'] as Escopo[])
+    .map((e) => ({ e, itens: lista.filter((x) => x.escopo === e) }))
+    .filter((g) => g.itens.length);
+  return { c, pessoais, contexto, ...agregar(lista, ipca) };
+});
+const statusUsados = [...new Set(cands.flatMap((c) => casos[c].map((x) => x.status)))] as StatusJuridico[];
+const resumoStatus = (c: Candidato) => {
+  const m = new Map<StatusJuridico, number>();
+  casos[c].filter((x) => x.escopo === 'pessoal').forEach((x) => m.set(x.status, (m.get(x.status) ?? 0) + 1));
+  return m;
+};
+const todosStatus = [...new Set(cands.flatMap((c) => [...resumoStatus(c).keys()]))];
+---
+<BaseLayout
+  title="Corrupção e Justiça: processos e investigações"
+  description="Todos os processos, inquéritos e acusações envolvendo Flávio Bolsonaro e Lula, com status jurídico datado, linha do tempo, valores por tipo e casos de governo, partido e família separados."
+  crumbs={[{ label: 'Justiça' }]}
+  updatedAt={dataAtualizacao}
+>
+  <PageHeader
+    eyebrow="Corrupção e Justiça"
+    title="Processos, investigações e valores"
+    lead="Casos em que cada candidato foi investigado, denunciado ou réu, com a situação atual e a data da checagem. Casos de governos, partidos e familiares aparecem separados, como contexto, sem atribuição ao candidato."
+  />
+
+  <div class="container-site space-y-10">
+    <section aria-labelledby="h-como" class="prose-site rounded-lg border border-line bg-surface-1 p-4 text-sm">
+      <h2 id="h-como" class="text-base font-semibold">Como ler esta página</h2>
+      <ul class="mt-2 list-disc space-y-1 pl-5">
+        <li><strong>Investigação não é condenação.</strong> Cada caso traz a fase exata: investigado, denunciado, réu, condenado (por instância), condenação anulada, absolvido, arquivado ou prescrito.</li>
+        <li><strong>Escopo.</strong> “Pessoal” reúne só os casos em que o candidato foi parte. “Governo”, “Partido” e “Família e entorno” trazem casos de outras pessoas, para contexto.</li>
+        <li><strong>Valores.</strong> Os totais separam valor alegado pela acusação, valor de condenação vigente, valor de condenação anulada, valor recuperado e valor bloqueado. Esses tipos não se somam.</li>
+        <li>Definições de cada situação na <a href="#taxonomia">tabela ao fim da página</a> e critérios na <a href="/metodologia">metodologia</a>.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="h-resumo">
+      <h2 id="h-resumo" class="text-2xl font-bold">Resumo: casos pessoais por situação</h2>
+      <div class="table-wrap mt-3" role="region" aria-label="Casos pessoais por situação" tabindex="0">
+        <table class="data-table">
+          <caption class="sr-only">Número de casos em que cada candidato foi pessoalmente parte, por situação atual</caption>
+          <thead><tr><th scope="col">Situação atual</th>{cands.map((c) => <th scope="col">{NOME_CANDIDATO[c]}</th>)}</tr></thead>
+          <tbody>
+            {todosStatus.map((s) => (
+              <tr><th scope="row">{ROTULO_STATUS[s]}</th>{cands.map((c) => <td>{resumoStatus(c).get(s) ?? 0}</td>)}</tr>
+            ))}
+            <tr><th scope="row">Total de casos pessoais</th>{dados.map((d) => <td class="font-semibold">{d.pessoais.length}</td>)}</tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {dados.map((d) => (
+      <section id={d.c} aria-labelledby={`h-${d.c}`} class="scroll-mt-4">
+        <CandidateLabel candidato={d.c} as="h2" class="text-2xl" />
+        <h3 id={`h-${d.c}`} class="mt-6 text-xl font-semibold">Casos pessoais ({d.pessoais.length})</h3>
+        {d.pessoais.length === 0 && <p class="mt-2 text-sm text-ink-2">Nenhum caso pessoal encontrado nas fontes consultadas.</p>}
+        <div class="mt-3 grid gap-4 lg:grid-cols-2">{d.pessoais.map((x) => <CaseCard caso={x} />)}</div>
+
+        <h3 class="mt-8 text-xl font-semibold">Somatória dos valores citados</h3>
+        <div class="mt-3"><SumPanel agregados={d.agregados} anoRef={d.anoRef} idPrefix={`sum-${d.c}`} /></div>
+
+        {d.contexto.map((g) => (
+          <div class="mt-8">
+            <h3 class="text-xl font-semibold">Contexto — {ROTULO_ESCOPO[g.e]} ({g.itens.length})</h3>
+            <p class="mt-1 text-sm text-ink-2">
+              {g.e === 'governo'
+                ? d.c === 'lula'
+                  ? 'Casos ocorridos em governos do PT, com as pessoas condenadas ou investigadas e a situação de cada uma.'
+                  : 'Casos ocorridos no governo de Jair Bolsonaro (2019–2022), com as pessoas condenadas ou investigadas e a situação de cada uma.'
+                : g.e === 'familia_entorno'
+                  ? 'Casos de familiares e pessoas próximas. O candidato não é parte, salvo indicação.'
+                  : 'Casos envolvendo o partido.'}
+            </p>
+            <div class="mt-3 grid gap-4 lg:grid-cols-2">{g.itens.map((x) => <CaseCard caso={x} />)}</div>
+          </div>
+        ))}
+      </section>
+    ))}
+
+    <section id="taxonomia" aria-labelledby="h-tax">
+      <h2 id="h-tax" class="text-2xl font-bold">O que significa cada situação</h2>
+      <dl class="mt-3 grid gap-3 md:grid-cols-2">
+        {statusUsados.map((s) => (
+          <div class="card p-3 text-sm">
+            <dt><StatusBadge status={s} /></dt>
+            <dd class="mt-1">{DEFINICAO_STATUS[s]}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  </div>
+</BaseLayout>

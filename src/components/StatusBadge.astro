@@ -1,0 +1,37 @@
+---
+import { ROTULO_STATUS, DEFINICAO_STATUS, dataCurta } from '@/lib/format';
+import type { StatusJuridico } from '@/lib/schemas';
+interface Props { status: StatusJuridico; data?: string }
+const { status, data } = Astro.props;
+const tom: Record<StatusJuridico, 'critical' | 'warning' | 'good' | 'neutral'> = {
+  investigado: 'neutral',
+  denunciado: 'neutral',
+  reu: 'warning',
+  condenado_1a_instancia: 'critical',
+  condenado_2a_instancia: 'critical',
+  condenado_transito_em_julgado: 'critical',
+  condenacao_anulada: 'warning',
+  absolvido: 'good',
+  arquivado: 'good',
+  prescrito: 'neutral',
+  acordo: 'neutral',
+  improcedente: 'good',
+  sem_envolvimento_pessoal: 'neutral',
+};
+const icone: Record<string, string> = {
+  critical: 'M12 2 1 21h22L12 2zm0 6 1 7h-2l1-7zm0 9.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z',
+  warning: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1 5h2v6h-2V7zm0 8h2v2h-2v-2z',
+  good: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.5 14.5-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4-7 7z',
+  neutral: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-5 9h10v2H7v-2z',
+};
+const t = tom[status];
+---
+<span
+  class="status-badge inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs font-semibold"
+  style={`background: var(--st-${t}-bg); color: var(--st-${t}-ink);`}
+  title={DEFINICAO_STATUS[status]}
+>
+  <svg viewBox="0 0 24 24" class="h-3.5 w-3.5 shrink-0" fill="currentColor" aria-hidden="true"><path d={icone[t]}></path></svg>
+  <span>{ROTULO_STATUS[status]}</span>
+  {data && <span class="font-normal opacity-90">· atualizado em {dataCurta(data)}</span>}
+</span>

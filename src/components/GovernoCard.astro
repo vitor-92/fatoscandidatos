@@ -1,0 +1,24 @@
+---
+import SourceFootnotes from './SourceFootnotes.astro';
+import Cites from './Cites.astro';
+import { ROTULO_TEMA, dataExtenso } from '@/lib/format';
+import type { GovernoFato } from '@/lib/schemas';
+interface Props { item: GovernoFato }
+const { item } = Astro.props;
+const idp = `gov-${item.id}`;
+const tipo = { lei: 'Lei', programa: 'Programa', politica: 'Política', ato: 'Ato', evento: 'Evento', crise: 'Crise' } as const;
+---
+<article class="card p-4" id={idp}>
+  <p class="text-xs text-ink-2">
+    <span class="font-semibold uppercase tracking-wide">{tipo[item.tipo]}</span> · {ROTULO_TEMA[item.area] ?? item.area}
+    {item.data_inicio && <> · <time datetime={item.data_inicio}>{dataExtenso(item.data_inicio)}</time></>}
+  </p>
+  <h4 class="mt-1.5 text-base font-semibold leading-snug">{item.titulo}</h4>
+  <p class="mt-2 text-sm">{item.resumo}<Cites n={item.fontes.length} idPrefix={idp} /></p>
+  {item.resultado && <p class="mt-2 text-sm"><span class="font-semibold">Resultado medido:</span> {item.resultado}</p>}
+  {item.critica && <p class="mt-2 text-sm"><span class="font-semibold">Críticas registradas:</span> {item.critica}</p>}
+  {item.contestado && item.versoes_conflitantes && (
+    <p class="mt-2 rounded border border-line bg-surface-2 p-2 text-xs"><span class="font-semibold">Informação contestada:</span> {item.versoes_conflitantes}</p>
+  )}
+  <SourceFootnotes fontes={item.fontes} idPrefix={idp} />
+</article>

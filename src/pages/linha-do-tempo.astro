@@ -1,0 +1,112 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import { fatos, casos, dataAtualizacao } from '@/lib/data';
+import { NOME_CANDIDATO, ROTULO_CATEGORIA, dataCurta } from '@/lib/format';
+import type { Candidato } from '@/lib/schemas';
+
+type Ev = { id: string; data: string; candidato: Candidato; categoria: string; rotuloCat: string; titulo: string; href: string; fonte: { url: string; veiculo: string } };
+const cands: Candidato[] = ['flavio', 'lula'];
+const eventos: Ev[] = [];
+for (const c of cands) {
+  for (const f of fatos[c]) {
+    if (!f.data_inicio) continue;
+    eventos.push({
+      id: f.id,
+      data: f.data_inicio,
+      candidato: c,
+      categoria: f.categoria,
+      rotuloCat: ROTULO_CATEGORIA[f.categoria],
+      titulo: f.titulo,
+      href: `/${c === 'flavio' ? 'flavio-bolsonaro' : 'lula'}#fato-${f.id}`,
+      fonte: { url: f.fontes[0]!.url, veiculo: f.fontes[0]!.veiculo },
+    });
+  }
+  for (const k of casos[c].filter((x) => x.escopo === 'pessoal')) {
+    for (const [i, e] of k.linha_do_tempo.entries()) {
+      const fonte = k.fontes[e.fonte_idx] ?? k.fontes[0]!;
+      eventos.push({
+        id: `${k.id}-${i}`,
+        data: e.data,
+        candidato: c,
+        categoria: 'justica',
+        rotuloCat: 'Justiça',
+        titulo: `${k.nome}: ${e.evento}`,
+        href: `/justica#caso-${k.id}`,
+        fonte: { url: fonte.url, veiculo: fonte.veiculo },
+      });
+    }
+  }
+}
+eventos.sort((a, b) => a.data.localeCompare(b.data) || a.candidato.localeCompare(b.candidato));
+const categorias = [...new Set(eventos.map((e) => e.categoria))].map((c) => ({ id: c, rotulo: eventos.find((e) => e.categoria === c)!.rotuloCat }));
+const decadas = [...new Set(eventos.map((e) => `${e.data.slice(0, 3)}0`))];
+---
+<BaseLayout
+  title="Linha do tempo dos dois candidatos"
+  description="Linha do tempo unificada de Flávio Bolsonaro e Lula: biografia, carreira, realizações, votos, declarações e fatos processuais, com filtro por candidato e categoria e fonte em cada evento."
+  crumbs={[{ label: 'Linha do tempo' }]}
+  updatedAt={dataAtualizacao}
+>
+  <PageHeader eyebrow="Cronologia" title="Linha do tempo" lead="Eventos datados dos dois candidatos em uma só cronologia. Use os filtros para ver um candidato ou um tipo de evento. Cada item leva ao detalhe e à fonte." />
+  <div class="container-site">
+    <form id="filtros" class="card flex flex-col gap-4 p-4 md:flex-row md:items-end" aria-label="Filtros da linha do tempo">
+      <fieldset>
+        <legend class="text-sm font-semibold">Candidato</legend>
+        <div class="mt-1 flex flex-wrap gap-3 text-sm">
+          <label class="inline-flex items-center gap-1.5"><input type="radio" name="cand" value="todos" checked /> Ambos</label>
+          {cands.map((c) => (<label class="inline-flex items-center gap-1.5"><input type="radio" name="cand" value={c} /> <span class={c === 'flavio' ? 'dot-flavio' : 'dot-lula'} aria-hidden="true"></span>{NOME_CANDIDATO[c]}</label>))}
+        </div>
+      </fieldset>
+      <label class="text-sm">
+        <span class="block font-semibold">Categoria</span>
+        <select name="cat" class="mt-1 rounded border border-line bg-surface-1 px-2 py-1.5 text-ink-1">
+          <option value="todas">Todas</option>
+          {categorias.map((c) => <option value={c.id}>{c.rotulo}</option>)}
+        </select>
+      </label>
+      <p class="text-sm text-ink-2" aria-live="polite"><span id="contagem">{eventos.length}</span> eventos</p>
+    </form>
+
+    <nav aria-label="Décadas" class="mt-4">
+      <ul class="flex flex-wrap gap-2 text-sm">{decadas.map((d) => (<li><a href={`#dec-${d}`} class="inline-block rounded border border-line bg-surface-1 px-2 py-1 text-ink-1 no-underline hover:border-axis">Anos {d}</a></li>))}</ul>
+    </nav>
+
+    <ol id="timeline" class="relative mt-6 border-l-2 border-line pl-5">
+      {eventos.map((e, i) => {
+        const dec = `${e.data.slice(0, 3)}0`;
+        const primeiro = i === 0 || `${eventos[i - 1]!.data.slice(0, 3)}0` !== dec;
+        return (
+          <li class="tl-item relative pb-5" data-cand={e.candidato} data-cat={e.categoria} id={primeiro ? `dec-${dec}` : undefined}>
+            <span class:list={['absolute -left-[27px] top-1.5 h-3 w-3 rounded-full ring-4 ring-[var(--surface-0)]', e.candidato === 'flavio' ? 'bg-flavio' : 'bg-lula']} aria-hidden="true"></span>
+            <p class="text-xs text-ink-2">
+              <time datetime={e.data} class="font-semibold tabular-nums text-ink-1">{dataCurta(e.data)}</time> · {NOME_CANDIDATO[e.candidato]} · {e.rotuloCat}
+            </p>
+            <p class="mt-0.5 text-sm"><a href={e.href} class="text-ink-1">{e.titulo}</a></p>
+            <p class="text-xs text-ink-2">Fonte: <a href={e.fonte.url} rel="noopener nofollow" target="_blank">{e.fonte.veiculo}</a></p>
+          </li>
+        );
+      })}
+    </ol>
+  </div>
+  <script>
+    const form = document.getElementById('filtros') as HTMLFormElement | null;
+    const itens = Array.from(document.querySelectorAll<HTMLElement>('.tl-item'));
+    const cont = document.getElementById('contagem');
+    function aplicar() {
+      if (!form) return;
+      const fd = new FormData(form);
+      const cand = String(fd.get('cand') ?? 'todos');
+      const cat = String(fd.get('cat') ?? 'todas');
+      let n = 0;
+      for (const li of itens) {
+        const ok = (cand === 'todos' || li.dataset.cand === cand) && (cat === 'todas' || li.dataset.cat === cat);
+        li.hidden = !ok;
+        if (ok) n++;
+      }
+      if (cont) cont.textContent = String(n);
+    }
+    form?.addEventListener('change', aplicar);
+    form?.addEventListener('submit', (e) => e.preventDefault());
+  </script>
+</BaseLayout>

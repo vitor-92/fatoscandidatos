@@ -1,0 +1,13 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CandidatePage from '@/components/CandidatePage.astro';
+import { dataAtualizacao } from '@/lib/data';
+---
+<BaseLayout
+  title="Lula: trajetória, realizações, processos e propostas"
+  description="Perfil factual de Luiz Inácio Lula da Silva (PT), candidato ao 2º turno de 2026: biografia, governos, votos e declarações, situação na Justiça e plano de governo, com fontes."
+  crumbs={[{ label: 'Lula' }]}
+  updatedAt={dataAtualizacao}
+>
+  <CandidatePage candidato="lula" />
+</BaseLayout>

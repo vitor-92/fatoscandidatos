@@ -1,0 +1,24 @@
+---
+import { dataCurta } from '@/lib/format';
+import type { Fonte } from '@/lib/schemas';
+interface Props { fontes: Fonte[]; idPrefix: string; titulo?: string; compact?: boolean }
+const { fontes, idPrefix, titulo = 'Fontes', compact = true } = Astro.props;
+const tipo = { primaria: 'primária', secundaria: 'secundária', checagem: 'checagem' } as const;
+---
+<div class:list={['sources', compact ? 'mt-3 border-t border-line pt-2 text-xs' : 'text-sm']}>
+  <p class="sr-only">{titulo}</p>
+  <ol class="space-y-1 text-ink-2">
+    {fontes.map((f, i) => (
+      <li id={`${idPrefix}-f${i + 1}`} class="flex gap-1.5">
+        <span class="shrink-0 tabular-nums">[{i + 1}]</span>
+        <span>
+          <span class="font-medium text-ink-1">{f.veiculo}</span> ·{' '}
+          <a href={f.url} rel="noopener nofollow" target="_blank">{f.titulo}</a>
+          {f.data_publicacao && <> · publicado em {dataCurta(f.data_publicacao)}</>}
+          {' '}· acesso em {dataCurta(f.data_acesso)} · {tipo[f.tipo]}
+          {f.arquivo_url && <> · <a href={f.arquivo_url} rel="noopener nofollow" target="_blank">arquivo</a></>}
+        </span>
+      </li>
+    ))}
+  </ol>
+</div>

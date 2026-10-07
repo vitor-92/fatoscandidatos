@@ -49,8 +49,8 @@ const fmtData = (iso: string) =>
     <meta name="twitter:image" content={ogUrl} />
     <script is:inline>
       (function () {
-        var t = null;
-        try { t = localStorage.getItem('theme'); } catch (e) { /* sem armazenamento */ }
+        let t = null;
+        try { t = localStorage.getItem('theme'); } catch { /* sem armazenamento */ }
         if (t !== 'light' && t !== 'dark') {
           t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         }
@@ -130,6 +130,22 @@ const fmtData = (iso: string) =>
         </nav>
       </div>
     </footer>
+    <script>
+      // Ao seguir uma âncora (ex.: chamada de fonte [1]), abre os <details> que a contêm.
+      function abrirAlvo() {
+        const id = decodeURIComponent(location.hash.slice(1));
+        if (!id) return;
+        const el = document.getElementById(id);
+        let p = el?.parentElement;
+        while (p) {
+          if (p instanceof HTMLDetailsElement) p.open = true;
+          p = p.parentElement;
+        }
+        el?.scrollIntoView({ block: 'center' });
+      }
+      window.addEventListener('hashchange', abrirAlvo);
+      if (location.hash) abrirAlvo();
+    </script>
   </body>
 </html>
 <style>

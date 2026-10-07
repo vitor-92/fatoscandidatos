@@ -1,0 +1,25 @@
+---
+import SourceFootnotes from './SourceFootnotes.astro';
+import Cites from './Cites.astro';
+import { ROTULO_CATEGORIA, ROTULO_TEMA, dataExtenso } from '@/lib/format';
+import type { Fato } from '@/lib/schemas';
+interface Props { fato: Fato; headingLevel?: 'h3' | 'h4' }
+const { fato, headingLevel: H = 'h3' } = Astro.props;
+const idp = `fato-${fato.id}`;
+const data = fato.data_inicio ? dataExtenso(fato.data_inicio) + (fato.data_fim ? ` a ${dataExtenso(fato.data_fim)}` : '') : '';
+---
+<article class="card flex flex-col p-4" id={idp}>
+  <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-2">
+    <span class="font-semibold uppercase tracking-wide">{ROTULO_CATEGORIA[fato.categoria]}</span>
+    {fato.tema && <span>· {ROTULO_TEMA[fato.tema] ?? fato.tema}</span>}
+    {data && <span>· <time datetime={fato.data_inicio}>{data}</time></span>}
+  </p>
+  <H class="mt-1.5 text-base font-semibold leading-snug">{fato.titulo}</H>
+  <p class="mt-2 text-sm text-ink-1">{fato.resumo}<Cites n={fato.fontes.length} idPrefix={idp} /></p>
+  {fato.contestado && fato.versoes_conflitantes && (
+    <p class="mt-2 rounded border border-line bg-surface-2 p-2 text-xs text-ink-1">
+      <span class="font-semibold">Informação contestada:</span> {fato.versoes_conflitantes}
+    </p>
+  )}
+  <SourceFootnotes fontes={fato.fontes} idPrefix={idp} />
+</article>

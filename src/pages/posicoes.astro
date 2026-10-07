@@ -1,0 +1,72 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import CandidateLabel from '@/components/CandidateLabel.astro';
+import { posicoes, dataAtualizacao } from '@/lib/data';
+import { TEMAS_POSICAO } from '@/lib/schemas';
+import { dataCurta } from '@/lib/format';
+import type { Candidato } from '@/lib/schemas';
+const cands: Candidato[] = ['flavio', 'lula'];
+const tipoEv = { voto: 'Voto', ato_de_governo: 'Ato de governo', proposicao: 'Projeto de lei', declaracao: 'Declaração', plano_de_governo: 'Plano de governo' } as const;
+const temas = TEMAS_POSICAO.map(([id, nome]) => ({
+  id,
+  nome,
+  por: Object.fromEntries(cands.map((c) => [c, posicoes[c].find((p) => p.tema_id === id)])) as Record<Candidato, (typeof posicoes)['lula'][number] | undefined>,
+}));
+---
+<BaseLayout
+  title="Posições: o que pensa cada candidato"
+  description="As posições de Flávio Bolsonaro e de Lula em 20 pautas — economia, impostos, Banco Central, segurança, aborto, meio ambiente, STF, anistia, redes sociais e mais —, com votos, atos de governo, declarações e trechos dos planos."
+  crumbs={[{ label: 'Posições' }]}
+  updatedAt={dataAtualizacao}
+>
+  <PageHeader
+    eyebrow="O que pensa cada um"
+    title="Posições em 20 pautas"
+    lead="Para cada pauta, um resumo neutro da posição e as evidências: votos nominais no Senado, atos de governo (leis, vetos, decretos), projetos de lei, declarações públicas datadas e trechos dos planos de governo registrados no TSE."
+  >
+    <nav aria-label="Pautas" class="mt-4">
+      <ul class="flex flex-wrap gap-2 text-sm">
+        {temas.map((t) => (<li><a href={`#${t.id}`} class="inline-block rounded border border-line bg-surface-1 px-2 py-1 text-ink-1 no-underline hover:border-axis">{t.nome}</a></li>))}
+      </ul>
+    </nav>
+  </PageHeader>
+
+  <div class="container-site space-y-8">
+    {temas.map((t) => (
+      <section id={t.id} aria-labelledby={`h-${t.id}`} class="scroll-mt-4">
+        <h2 id={`h-${t.id}`} class="text-xl font-bold md:text-2xl">{t.nome}</h2>
+        <div class="mt-3 grid gap-4 md:grid-cols-2">
+          {cands.map((c) => {
+            const p = t.por[c];
+            const idp = `pos-${t.id}-${c}`;
+            return (
+              <article class="card p-4" aria-label={`${t.nome}: posição de ${c === 'flavio' ? 'Flávio Bolsonaro' : 'Lula'}`}>
+                <CandidateLabel candidato={c} as="h3" />
+                {p ? (
+                  <>
+                    <p class="mt-2 text-sm">{p.posicao_resumo}</p>
+                    {p.evidencias.length > 0 && (
+                      <ol class="mt-3 space-y-2 border-t border-line pt-2 text-xs text-ink-2">
+                        {p.evidencias.map((e, i) => (
+                          <li id={`${idp}-f${i + 1}`}>
+                            <span class="font-semibold text-ink-1">{tipoEv[e.tipo_evidencia]}</span>
+                            {e.data_publicacao && <> · {dataCurta(e.data_publicacao)}</>} ·{' '}
+                            <a href={e.url} rel="noopener nofollow" target="_blank">{e.titulo}</a> ({e.veiculo})
+                            <blockquote class="mt-1 border-l-2 border-line pl-2 text-ink-1">“{e.trecho}”</blockquote>
+                          </li>
+                        ))}
+                      </ol>
+                    )}
+                  </>
+                ) : (
+                  <p class="mt-2 text-sm text-ink-2">Sem posição pública documentada encontrada.</p>
+                )}
+              </article>
+            );
+          })}
+        </div>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

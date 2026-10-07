@@ -1,0 +1,59 @@
+---
+import { ORDEM_ESCOPOS, ORDEM_TIPOS, type Agregados } from '@/lib/agregados';
+import { ROTULO_ESCOPO, ROTULO_TIPO_VALOR, reais } from '@/lib/format';
+interface Props { agregados: Agregados; anoRef: number | null; idPrefix: string }
+const { agregados, anoRef, idPrefix } = Astro.props;
+const escopos = ORDEM_ESCOPOS.filter((e) => ORDEM_TIPOS.some((t) => agregados[e][t]));
+const descEscopo = {
+  pessoal: 'valores em casos em que o candidato foi pessoalmente investigado, denunciado ou réu',
+  governo: 'valores de casos de governos que o candidato chefiou ou que contextualizam sua candidatura; não atribuídos a ele',
+  partido: 'valores de casos envolvendo o partido; não atribuídos ao candidato',
+  familia_entorno: 'valores de casos de familiares e pessoas próximas; não atribuídos ao candidato',
+} as const;
+---
+<div class="space-y-4">
+  {escopos.length === 0 && <p class="text-sm text-ink-2">Nenhum valor monetário informado nas fontes dos casos.</p>}
+  {escopos.map((e) => (
+    <div class="card p-4">
+      <h4 class="font-semibold">Escopo: {ROTULO_ESCOPO[e]}</h4>
+      <p class="text-xs text-ink-2">Soma dos {descEscopo[e]}.</p>
+      <div class="table-wrap mt-2" role="region" aria-label={`Somatória — escopo ${ROTULO_ESCOPO[e]}`} tabindex="0">
+        <table class="data-table">
+          <caption class="sr-only">Somatória por tipo de valor — escopo {ROTULO_ESCOPO[e]}</caption>
+          <thead>
+            <tr><th scope="col">Tipo de valor</th><th scope="col">Nominal</th><th scope="col">Corrigido pelo IPCA{anoRef ? ` (dez/${anoRef})` : ''}</th><th scope="col">Parcelas</th></tr>
+          </thead>
+          <tbody>
+            {ORDEM_TIPOS.filter((t) => agregados[e][t]).map((t) => {
+              const c = agregados[e][t]!;
+              return (
+                <tr>
+                  <th scope="row">{ROTULO_TIPO_VALOR[t]}</th>
+                  <td>{reais(c.nominal)}</td>
+                  <td>{reais(c.corrigido)}</td>
+                  <td>{c.parcelas.length}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <details class="mt-2 text-sm">
+        <summary class="cursor-pointer font-semibold text-link">O que compõe cada total</summary>
+        <ul class="mt-2 space-y-2">
+          {ORDEM_TIPOS.filter((t) => agregados[e][t]).flatMap((t) =>
+            agregados[e][t]!.parcelas.map((p) => (
+              <li class="text-ink-1">
+                <span class="font-medium">{ROTULO_TIPO_VALOR[t]}</span> · <a href={`#caso-${p.caso_id}`}>{p.caso_nome}</a>: {reais(p.brl_nominal)} ({p.ano}). {p.descricao}{' '}
+                <span class="text-ink-2">Fonte: <a href={p.fonte_url} rel="noopener nofollow" target="_blank">{p.fonte_veiculo}</a>.</span>
+              </li>
+            )),
+          )}
+        </ul>
+      </details>
+    </div>
+  ))}
+  <p class="text-xs text-ink-2" id={`${idPrefix}-nota`}>
+    Os tipos de valor não são somados entre si: valor alegado pela acusação não é valor comprovado; valor de condenação anulada não tem efeito; valor bloqueado não é valor desviado. Correção pelo IPCA dezembro a dezembro, tratando cada valor como expresso em preços do fim do ano de referência informado pela fonte. Ver <a href="/metodologia#somatorias">metodologia</a>.
+  </p>
+</div>

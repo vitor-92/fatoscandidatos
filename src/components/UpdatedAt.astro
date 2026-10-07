@@ -1,0 +1,6 @@
+---
+import { dataExtenso } from '@/lib/format';
+interface Props { data: string; class?: string }
+const { data, class: cls = '' } = Astro.props;
+---
+<p class:list={['text-sm text-ink-2', cls]}>Dados atualizados em <time datetime={data}>{dataExtenso(data)}</time>.</p>

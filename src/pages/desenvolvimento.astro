@@ -1,0 +1,40 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import IndicatorBlock from '@/components/IndicatorBlock.astro';
+import { series, dataAtualizacao } from '@/lib/data';
+import { ORDEM_DESENVOLVIMENTO, GRUPO_NOME, ROTULO_CURTO } from '@/lib/ordem-series';
+const lista = ORDEM_DESENVOLVIMENTO.map((id) => series.find((s) => s.id === id)).filter((s) => !!s);
+const grupos = (['B', 'C', 'D'] as const).map((g) => ({ g, nome: GRUPO_NOME[g], itens: lista.filter((s) => s.grupo === g) })).filter((x) => x.itens.length);
+---
+<BaseLayout
+  title="Desenvolvimento: social, ambiente e segurança"
+  description="Indicadores sociais, ambientais e de segurança do Brasil de 1995 a 2026, com os mandatos de Lula e de Jair Bolsonaro destacados: pobreza, desigualdade, saúde, educação, desmatamento, homicídios."
+  crumbs={[{ label: 'Desenvolvimento' }]}
+  updatedAt={dataAtualizacao}
+>
+  <PageHeader
+    eyebrow="Governos comparados"
+    title="Desenvolvimento"
+    lead="Pobreza, desigualdade, saúde, educação, meio ambiente e segurança, em séries oficiais. Muitos desses indicadores mudam devagar e respondem a políticas de vários governos; as ressalvas de cada bloco explicam os limites da comparação."
+  >
+    <nav aria-label="Indicadores desta página" class="mt-4 space-y-2">
+      {grupos.map(({ nome, itens }) => (
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wide text-ink-2">{nome}</p>
+          <ul class="mt-1 flex flex-wrap gap-2 text-sm">
+            {itens.map((s) => (<li><a href={`#ind-${s.id}`} class="inline-block rounded border border-line bg-surface-1 px-2 py-1 no-underline text-ink-1 hover:border-axis">{ROTULO_CURTO[s.id] ?? s.nome}</a></li>))}
+          </ul>
+        </div>
+      ))}
+    </nav>
+  </PageHeader>
+  <div class="container-site space-y-10">
+    {grupos.map(({ g, nome, itens }) => (
+      <section aria-labelledby={`grupo-${g}`}>
+        <h2 id={`grupo-${g}`} class="mb-4 text-2xl font-bold">{nome}</h2>
+        <div class="space-y-6">{itens.map((s) => <IndicatorBlock serie={s} />)}</div>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

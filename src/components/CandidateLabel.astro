@@ -1,0 +1,10 @@
+---
+import { NOME_CANDIDATO } from '@/lib/format';
+import type { Candidato } from '@/lib/schemas';
+interface Props { candidato: Candidato; class?: string; as?: 'span' | 'h2' | 'h3' }
+const { candidato, class: cls = '', as: Tag = 'span' } = Astro.props;
+---
+<Tag class:list={['inline-flex items-center gap-2 font-semibold text-ink-1', cls]}>
+  <span class={candidato === 'flavio' ? 'dot-flavio' : 'dot-lula'} aria-hidden="true"></span>
+  {NOME_CANDIDATO[candidato]}
+</Tag>

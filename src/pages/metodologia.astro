@@ -1,0 +1,123 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import StatusBadge from '@/components/StatusBadge.astro';
+import { fatos, casos, posicoes, governos, series, mandatos, glossario, dataAtualizacao } from '@/lib/data';
+import { DEFINICAO_STATUS, NOME_CANDIDATO, ROTULO_CATEGORIA, dataCurta } from '@/lib/format';
+import type { StatusJuridico } from '@/lib/schemas';
+const status = Object.keys(DEFINICAO_STATUS) as StatusJuridico[];
+const cats = Object.keys(ROTULO_CATEGORIA) as (keyof typeof ROTULO_CATEGORIA)[];
+const contagem = (['flavio', 'lula'] as const).map((c) => ({
+  c,
+  porCat: cats.map((k) => fatos[c].filter((f) => f.categoria === k).length),
+  total: fatos[c].length,
+  casosPessoais: casos[c].filter((x) => x.escopo === 'pessoal').length,
+  casosContexto: casos[c].filter((x) => x.escopo !== 'pessoal').length,
+  pautas: posicoes[c].filter((p) => p.evidencias.length > 0).length,
+  primarias: fatos[c].flatMap((f) => f.fontes).filter((f) => f.tipo === 'primaria').length,
+}));
+const govCount = (['lula_1', 'lula_2', 'bolsonaro', 'lula_3'] as const).map((g) => [g, governos.filter((x) => x.governo === g).length] as const);
+---
+<BaseLayout
+  title="Metodologia"
+  description="Como o Fatos Candidatos coleta, verifica e apresenta informações: critérios de fonte, taxonomia jurídica, cálculo das somatórias, comparação de indicadores, simetria e limites."
+  crumbs={[{ label: 'Metodologia' }]}
+  updatedAt={dataAtualizacao}
+>
+  <PageHeader eyebrow="Transparência" title="Metodologia" lead="Critérios usados para coletar, verificar e apresentar cada informação, e os limites do que o site mostra." />
+  <div class="container-site prose-site space-y-10 text-[0.95rem]">
+    <section aria-labelledby="h-coleta">
+      <h2 id="h-coleta" class="text-2xl font-bold">Coleta e verificação</h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5">
+        <li><strong>Fonte acessada.</strong> Toda afirmação traz ao menos uma fonte aberta durante a apuração, com a data de acesso. Para cada fonte foi guardado um trecho literal que sustenta a afirmação.</li>
+        <li><strong>Hierarquia.</strong> Prioridade para documentos oficiais (leis, decisões judiciais, denúncias, Diário Oficial, registros do TSE, dados abertos do Senado) e dados estatísticos oficiais (IBGE, Banco Central, Ipea, INPE). Depois, agências públicas de notícias, imprensa de referência e agências de checagem.</li>
+        <li><strong>Limiar.</strong> Um fato entra com ao menos uma fonte primária ou duas fontes secundárias independentes. Itens apoiados em uma única fonte secundária de referência foram mantidos apenas quando não havia outra disponível e estão listados no relatório do projeto para revisão.</li>
+        <li><strong>Não usadas como fonte.</strong> Redes sociais (exceto para comprovar que uma declaração foi feita), sites partidários e de campanha (exceto para registrar o que o candidato afirma), Wikipédia e sites sem autoria.</li>
+        <li><strong>Informação contestada.</strong> Quando fontes divergem, o item é marcado como contestado e as versões são apresentadas com atribuição.</li>
+        <li><strong>Revisão.</strong> Uma amostra dos fatos foi reaberta por um revisor independente para conferir se o trecho existe e sustenta o texto.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="h-numeros">
+      <h2 id="h-numeros" class="text-2xl font-bold">O que há no site</h2>
+      <div class="table-wrap mt-3" role="region" aria-label="Contagens por candidato" tabindex="0">
+        <table class="data-table">
+          <caption class="sr-only">Volume de informação por candidato</caption>
+          <thead><tr><th scope="col">Item</th>{contagem.map((x) => <th scope="col">{NOME_CANDIDATO[x.c]}</th>)}</tr></thead>
+          <tbody>
+            {cats.map((k, i) => (<tr><th scope="row">Fatos — {ROTULO_CATEGORIA[k]}</th>{contagem.map((x) => <td>{x.porCat[i]}</td>)}</tr>))}
+            <tr><th scope="row">Fatos — total</th>{contagem.map((x) => <td>{x.total}</td>)}</tr>
+            <tr><th scope="row">Fontes primárias citadas em fatos</th>{contagem.map((x) => <td>{x.primarias}</td>)}</tr>
+            <tr><th scope="row">Casos na Justiça — pessoais</th>{contagem.map((x) => <td>{x.casosPessoais}</td>)}</tr>
+            <tr><th scope="row">Casos na Justiça — contexto</th>{contagem.map((x) => <td>{x.casosContexto}</td>)}</tr>
+            <tr><th scope="row">Pautas com posição documentada (de 20)</th>{contagem.map((x) => <td>{x.pautas}</td>)}</tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-3 text-sm">Diferenças de volume refletem trajetórias diferentes: Lula foi presidente por três mandatos, com atos de governo; Flávio Bolsonaro foi deputado estadual e senador, com votos e projetos. Itens de governo: {govCount.map(([g, n], i) => <>{i > 0 && ', '}{g === 'bolsonaro' ? 'Bolsonaro' : g.replace('lula_', 'Lula ').replace(' 1', ' I').replace(' 2', ' II').replace(' 3', ' III')} {n}</>)}. Séries de indicadores: {series.length}.</p>
+    </section>
+
+    <section aria-labelledby="h-tax">
+      <h2 id="h-tax" class="text-2xl font-bold">Situação jurídica</h2>
+      <p class="mt-2">Cada caso mostra a fase mais recente, com a data da última checagem. A história completa aparece na linha do tempo do caso. “Escopo pessoal” significa que o candidato foi investigado, denunciado ou réu; casos de governo, partido ou família aparecem separados e não são atribuídos ao candidato.</p>
+      <dl class="mt-3 grid gap-2">
+        {status.map((s) => (<div class="flex flex-col gap-1 sm:flex-row sm:items-start sm:gap-3"><dt class="shrink-0"><StatusBadge status={s} /></dt><dd class="text-sm">{DEFINICAO_STATUS[s]}</dd></div>))}
+      </dl>
+    </section>
+
+    <section id="somatorias" aria-labelledby="h-som" class="scroll-mt-4">
+      <h2 id="h-som" class="text-2xl font-bold">Somatórias de valores</h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5">
+        <li>Só entram valores informados explicitamente nas fontes de cada caso, com o ano a que se referem.</li>
+        <li>Os valores são classificados em cinco tipos que <strong>nunca se somam entre si</strong>: alegado pela acusação; fixado em condenação vigente; fixado em condenação depois anulada; efetivamente recuperado; bloqueado judicialmente.</li>
+        <li>Os totais são separados por escopo (pessoal, governo, partido, família e entorno). O total pessoal inclui só casos em que o candidato foi parte.</li>
+        <li>O valor total de um esquema nunca é atribuído a uma pessoa; quando a fonte só informa o total do esquema, ele aparece no escopo de governo ou partido.</li>
+        <li>Correção monetária pelo IPCA (variação de dezembro a dezembro), do ano de referência até dezembro do último ano completo, tratando cada valor como expresso em preços do fim do ano informado. É uma aproximação.</li>
+        <li>O mesmo valor repetido no mesmo caso conta uma vez.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="h-ind">
+      <h2 id="h-ind" class="text-2xl font-bold">Comparação de indicadores</h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5">
+        <li><strong>Série completa.</strong> Sempre de 1995 (ou do início disponível) até o dado mais recente, com todos os mandatos visíveis.</li>
+        <li><strong>Mandatos.</strong> {mandatos.map((m, i) => <>{i > 0 && '; '}{m.rotulo}: {m.anos_media[0]}–{m.anos_media[1]}</>)}. O ano de 2016 é atribuído a Dilma Rousseff (8 meses no cargo). Lula III é mandato em curso.</li>
+        <li><strong>Média e ponta a ponta.</strong> A tabela de cada indicador traz a média anual do mandato (ou, para estoques como dívida e reservas, o valor no fim do mandato) e a variação ponta a ponta: o último ano do mandato comparado com o último ano do mandato anterior, que mostra a herança recebida.</li>
+        <li><strong>Valores reais.</strong> Valores em reais são corrigidos pela inflação (IPCA) quando indicado na unidade.</li>
+        <li><strong>Quebras de série.</strong> Pesquisas que mudaram de metodologia (PME e PNAD Contínua; Caged e Novo Caged) aparecem em séries separadas, nunca emendadas.</li>
+        <li><strong>Contexto.</strong> Choques externos e internos (boom de commodities, crise de 2008, recessão de 2015–2016, pandemia, guerra na Ucrânia) são anotados nos gráficos.</li>
+        <li><strong>Limite.</strong> A evolução de um indicador durante um mandato não mede, isoladamente, o efeito das decisões daquele governo.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="h-sim">
+      <h2 id="h-sim" class="text-2xl font-bold">Simetria e linguagem</h2>
+      <p class="mt-2">Os dois candidatos têm as mesmas categorias, a mesma taxonomia, os mesmos critérios de fonte e o mesmo vocabulário. A ordem de apresentação (Flávio Bolsonaro primeiro, Lula depois) segue a ordem alfabética do nome de urna. As cores usadas para cada candidato (laranja e violeta) foram escolhidas por não coincidirem com cores de partidos e por serem distinguíveis por pessoas com daltonismo.</p>
+    </section>
+
+    <section aria-labelledby="h-lim">
+      <h2 id="h-lim" class="text-2xl font-bold">Limites e o que não entrou</h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5">
+        <li>O site não publica pesquisas de intenção de voto nem opinião.</li>
+        <li>Processos sob sigilo aparecem só com o que foi divulgado oficialmente ou por imprensa de referência.</li>
+        <li>Situações jurídicas podem mudar até a eleição; vale a data de atualização de cada caso.</li>
+        <li>Parte das páginas oficiais do governo federal fica fora do ar no período eleitoral, por exigência da legislação; nesses casos foram usadas cópias arquivadas ou reproduções com crédito.</li>
+        <li>Lacunas conhecidas estão registradas no repositório do projeto.</li>
+      </ul>
+    </section>
+
+    {glossario.length > 0 && (
+      <section id="glossario" aria-labelledby="h-glo" class="scroll-mt-4">
+        <h2 id="h-glo" class="text-2xl font-bold">Glossário</h2>
+        <dl class="mt-3 space-y-3">
+          {glossario.map((t) => (
+            <div id={`termo-${t.id}`}>
+              <dt class="font-semibold">{t.termo}</dt>
+              <dd class="text-sm">{t.definicao}{t.fonte && <span class="text-ink-2"> Fonte: <a href={t.fonte.url} rel="noopener nofollow" target="_blank">{t.fonte.veiculo}</a> (acesso em {dataCurta(t.fonte.data_acesso)}).</span>}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )}
+  </div>
+</BaseLayout>

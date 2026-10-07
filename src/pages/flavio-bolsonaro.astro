@@ -1,0 +1,13 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CandidatePage from '@/components/CandidatePage.astro';
+import { dataAtualizacao } from '@/lib/data';
+---
+<BaseLayout
+  title="Flávio Bolsonaro: trajetória, atuação, processos e propostas"
+  description="Perfil factual de Flávio Bolsonaro (PL), candidato ao 2º turno de 2026: biografia, atuação no Senado e na Alerj, votos e declarações, situação na Justiça e plano de governo, com fontes."
+  crumbs={[{ label: 'Flávio Bolsonaro' }]}
+  updatedAt={dataAtualizacao}
+>
+  <CandidatePage candidato="flavio" />
+</BaseLayout>

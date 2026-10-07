@@ -1,0 +1,7 @@
+---
+import { ROTULO_ESCOPO } from '@/lib/format';
+import type { Escopo } from '@/lib/schemas';
+interface Props { escopo: Escopo }
+const { escopo } = Astro.props;
+---
+<span class="inline-block rounded border border-line px-1.5 py-0.5 text-[11px] font-medium uppercase tracking-wide text-ink-2">{ROTULO_ESCOPO[escopo]}</span>

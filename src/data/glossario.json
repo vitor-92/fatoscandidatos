@@ -2,7 +2,7 @@
   {
     "id": "inquerito",
     "termo": "Inquérito",
-    "definicao": "Investigação conduzida pela polícia judiciária (ou, em casos de foro, sob supervisão de tribunal) para apurar uma infração penal e sua autoria. Antecede a eventual ação penal.",
+    "definicao": "Conjunto de atos e diligências conduzidos pela polícia judiciária para apurar uma infração penal e sua autoria. Antecede a eventual ação penal, que tramita em juízo.",
     "fonte": {
       "titulo": "Glossário Legislativo: Inquérito policial",
       "veiculo": "Senado Federal (Senado Notícias)",
@@ -137,7 +137,7 @@
   {
     "id": "prescricao",
     "termo": "Prescrição",
-    "definicao": "Perda do poder do Estado de punir (ou de executar a pena) pelo decurso do prazo previsto em lei. Na esfera penal, extingue a punibilidade; o prazo varia conforme a pena máxima do crime.",
+    "definicao": "Perda do poder do Estado de punir (ou de executar a pena) pelo decurso do prazo previsto em lei. Na esfera penal, extingue a punibilidade. Antes da condenação definitiva, o prazo é calculado pela pena máxima prevista para o crime; depois do trânsito em julgado, pela pena aplicada.",
     "fonte": {
       "titulo": "Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal)",
       "veiculo": "Planalto",
@@ -207,7 +207,7 @@
   {
     "id": "improbidade-administrativa",
     "termo": "Improbidade administrativa",
-    "definicao": "Ato ilícito de agente público que causa enriquecimento ilícito, dano ao erário ou viola princípios da administração pública. As sanções são civis, como perda da função e suspensão de direitos políticos, e não penais.",
+    "definicao": "Ato ilícito doloso de agente público que causa enriquecimento ilícito, dano ao erário ou viola princípios da administração pública. As sanções têm natureza civil, e não penal, e incluem perda da função pública e suspensão dos direitos políticos.",
     "fonte": {
       "titulo": "Glossário Legislativo: Improbidade administrativa",
       "veiculo": "Senado Federal (Senado Notícias)",
@@ -290,7 +290,7 @@
   {
     "id": "rachadinha",
     "termo": "“Rachadinha”",
-    "definicao": "Nome popular dado à prática em que servidores nomeados em gabinetes devolvem parte do salário ao parlamentar ou a pessoas ligadas a ele. Não é um tipo penal; os fatos costumam ser enquadrados como peculato, lavagem de dinheiro ou organização criminosa.",
+    "definicao": "Nome popular dado à prática em que funcionários nomeados para cargos comissionados devolvem parte do salário ao grupo responsável pelas nomeações. Em denúncia do MP-RJ sobre a Assembleia Legislativa do Rio, por exemplo, os fatos foram enquadrados como peculato, lavagem de dinheiro e organização criminosa.",
     "fonte": {
       "titulo": "MP-RJ detalha denúncia contra Flávio Bolsonaro por “rachadinha”",
       "veiculo": "IstoÉ",
@@ -370,7 +370,7 @@
   {
     "id": "selic",
     "termo": "Taxa Selic",
-    "definicao": "Taxa básica de juros da economia. O Comitê de Política Monetária (Copom) do Banco Central define a meta para a Selic, expressa em percentual ao ano.",
+    "definicao": "Taxa de juros cuja meta é definida pelo Comitê de Política Monetária (Copom) do Banco Central. A meta é expressa em percentual ao ano.",
     "fonte": {
       "titulo": "Taxa de juros – Meta Selic definida pelo Copom (SGS 432)",
       "veiculo": "Banco Central do Brasil",
@@ -383,7 +383,7 @@
   {
     "id": "taxa-de-desocupacao",
     "termo": "Taxa de desocupação",
-    "definicao": "Percentual de pessoas desocupadas (sem trabalho e procurando trabalho) em relação à força de trabalho. É a medida oficial de desemprego do IBGE, calculada pela PNAD Contínua.",
+    "definicao": "Percentual de pessoas desocupadas (que estavam procurando trabalho) em relação às pessoas na força de trabalho. É calculada pelo IBGE com base na Pesquisa Nacional por Amostra de Domicílios Contínua (PNAD Contínua).",
     "fonte": {
       "titulo": "Taxa de desemprego (desocupação) – metadados da série PNADC12_TDESOC12",
       "veiculo": "Ipeadata (Ipea)",
@@ -409,7 +409,7 @@
   {
     "id": "rendimento-medio-real",
     "termo": "Rendimento médio real",
-    "definicao": "Média do rendimento do trabalho das pessoas ocupadas, corrigida pela inflação para permitir comparação ao longo do tempo. Medido pela PNAD Contínua.",
+    "definicao": "Rendimento médio mensal real do trabalho das pessoas de 14 anos ou mais ocupadas na semana de referência, habitual e efetivamente recebido. Apurado pela PNAD Contínua do IBGE.",
     "fonte": {
       "titulo": "SIDRA, tabela 5436 (metadados): rendimento médio mensal real",
       "veiculo": "IBGE",
@@ -448,7 +448,7 @@
   {
     "id": "cambio",
     "termo": "Câmbio (taxa de câmbio)",
-    "definicao": "Preço de uma moeda estrangeira em reais. A política cambial define o regime da taxa de câmbio e a gestão das reservas internacionais.",
+    "definicao": "Termo ligado à taxa de câmbio entre moedas. Segundo o glossário do Senado, a política cambial é o conjunto de medidas que definem o regime da taxa de câmbio de um país e regulamentam as relações financeiras entre nacionais e estrangeiros.",
     "fonte": {
       "titulo": "Glossário Legislativo: Política cambial",
       "veiculo": "Senado Federal (Senado Notícias)",
@@ -500,7 +500,7 @@
   {
     "id": "fbcf",
     "termo": "Formação bruta de capital fixo (FBCF)",
-    "definicao": "Valor investido em bens de capital, como máquinas, equipamentos e construções, em um período. Costuma ser apresentada como percentual do PIB (taxa de investimento).",
+    "definicao": "Valor das aquisições, descontadas as alienações, de ativos fixos da economia em um período. Nesta série do Banco Mundial, é expressa como percentual do PIB.",
     "fonte": {
       "titulo": "Gross fixed capital formation (% of GDP) – NE.GDI.FTOT.ZS",
       "veiculo": "Banco Mundial (World Development Indicators)",
@@ -539,15 +539,14 @@
   {
     "id": "caged",
     "termo": "Caged",
-    "definicao": "Cadastro Geral de Empregados e Desempregados, registro oficial de admissões e desligamentos de trabalhadores com carteira assinada (CLT). O saldo é a diferença entre admissões e desligamentos.",
+    "definicao": "Cadastro Geral de Empregados e Desempregados, do Ministério do Trabalho, que registra admissões e desligamentos de empregados sob o regime da CLT. O saldo é a diferença entre o total de admissões e o de desligamentos.",
     "fonte": {
-      "titulo": "Lei nº 4.923, de 23 de dezembro de 1965",
-      "veiculo": "Planalto",
-      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4923.htm",
+      "titulo": "Metadados da série CAGED12_SALDO12 (Empregados - saldo)",
+      "veiculo": "Ipeadata (Ipea)",
+      "url": "http://www.ipeadata.gov.br/api/odata4/Metadados('CAGED12_SALDO12')",
       "tipo": "primaria",
-      "data_publicacao": "1965-12-23",
       "data_acesso": "2026-10-07",
-      "trecho": "Art. 1º - Fica instituído, em caráter permanente, no Ministério do Trabalho e Previdência Social, o registro das admissões e dispensas de empregados nas empresas abrangidas pelo sistema da Consolidação das Leis do Trabalho."
+      "trecho": "O saldo refere-se a diferença entre o total de admissões e dispensa de empregados, sob o regime da Consolidação das Leis do Trabalho - CLT."
     }
   },
   {
@@ -566,7 +565,7 @@
   {
     "id": "arcabouco-fiscal",
     "termo": "Arcabouço fiscal",
-    "definicao": "Regime fiscal instituído pela Lei Complementar 200/2023, que substituiu o teto de gastos e combina limite para o crescimento das despesas com metas de resultado primário.",
+    "definicao": "Regime fiscal sustentável instituído pela Lei Complementar 200/2023, com fundamento no art. 6º da Emenda Constitucional 126/2022. Estabelece limites individualizados para as despesas primárias e metas anuais de resultado primário.",
     "fonte": {
       "titulo": "Lei Complementar nº 200, de 30 de agosto de 2023",
       "veiculo": "Planalto",
@@ -580,7 +579,7 @@
   {
     "id": "teto-de-gastos",
     "termo": "Teto de gastos",
-    "definicao": "Novo Regime Fiscal criado pela Emenda Constitucional 95/2016, que limitou o crescimento das despesas primárias federais à inflação do ano anterior. Foi substituído pelo arcabouço fiscal em 2023.",
+    "definicao": "Novo Regime Fiscal criado pela Emenda Constitucional 95/2016, que fixou, por vinte exercícios, limites individualizados para as despesas primárias da União, corrigidos a cada ano pela variação do IPCA.",
     "fonte": {
       "titulo": "Emenda Constitucional nº 95, de 15 de dezembro de 2016",
       "veiculo": "Planalto",
@@ -596,12 +595,13 @@
     "termo": "Linha de pobreza",
     "definicao": "Valor de renda abaixo do qual uma pessoa é considerada pobre. O site usa linhas internacionais do Banco Mundial em paridade de poder de compra (PPC), como a de US$ 8,30 por dia.",
     "fonte": {
-      "titulo": "Proporção de pessoas abaixo da linha de pobreza de PPC$8,30 – metadados",
-      "veiculo": "Ipeadata (Ipea)",
-      "url": "http://www.ipeadata.gov.br/api/odata4/Metadados('PNADS_PERCPOBRE830')",
+      "titulo": "June 2025 Update to Global Poverty Lines",
+      "veiculo": "Banco Mundial",
+      "url": "https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines",
       "tipo": "primaria",
+      "data_publicacao": "2025-06-05",
       "data_acesso": "2026-10-07",
-      "trecho": "Percentual de pessoas na população total com renda domiciliar per capita inferior à linha internacional de $8,30 por dia em paridade de poder de compra (PPC) de 2021."
+      "trecho": "For lower-middle income countries, the updated poverty line is now $4.20, and for upper-middle-income countries it is $8.30."
     }
   },
   {
@@ -609,12 +609,13 @@
     "termo": "Extrema pobreza",
     "definicao": "Situação de quem vive com renda abaixo da linha internacional de extrema pobreza do Banco Mundial, de US$ 3,00 por dia em paridade de poder de compra (PPC de 2021).",
     "fonte": {
-      "titulo": "Proporção de pessoas abaixo da linha de pobreza de PPC$3,00 – metadados",
-      "veiculo": "Ipeadata (Ipea)",
-      "url": "http://www.ipeadata.gov.br/api/odata4/Metadados('PNADS_PERCPOBRE300')",
+      "titulo": "June 2025 Update to Global Poverty Lines",
+      "veiculo": "Banco Mundial",
+      "url": "https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines",
       "tipo": "primaria",
+      "data_publicacao": "2025-06-05",
       "data_acesso": "2026-10-07",
-      "trecho": "Percentual de pessoas na população total com renda domiciliar per capita inferior à linha internacional de $3,00 por dia em paridade de poder de compra (PPC) de 2021."
+      "trecho": "The new international poverty line is set at $3.00 using 2021 international dollars. Anyone living on less than $3.00 a day is considered to be living in extreme poverty."
     }
   },
   {
@@ -633,7 +634,7 @@
   {
     "id": "ideb",
     "termo": "Ideb",
-    "definicao": "Índice de Desenvolvimento da Educação Básica, criado em 2007 pelo Inep. Combina a aprovação escolar e o desempenho dos alunos no Saeb, em escala de 0 a 10.",
+    "definicao": "Índice de Desenvolvimento da Educação Básica, criado em 2007. Combina a aprovação escolar, obtida no Censo Escolar, e as médias de desempenho no Saeb, em escala de 0 a 10.",
     "fonte": {
       "titulo": "Índice de Desenvolvimento da Educação Básica (Ideb)",
       "veiculo": "Inep",
@@ -672,7 +673,7 @@
   {
     "id": "prodes",
     "termo": "PRODES",
-    "definicao": "Programa do Instituto Nacional de Pesquisas Espaciais (INPE) que calcula, com imagens de satélite, a taxa anual de desmatamento (supressão de vegetação nativa) na Amazônia Legal e em outros biomas.",
+    "definicao": "Projeto de monitoramento da vegetação nativa do Instituto Nacional de Pesquisas Espaciais (INPE) que divulga taxas anuais de desmatamento (supressão de vegetação nativa) na Amazônia Legal e em outros biomas brasileiros.",
     "fonte": {
       "titulo": "TerraBrasilis – Home Page",
       "veiculo": "INPE",
@@ -725,7 +726,7 @@
   {
     "id": "coligacao",
     "termo": "Coligação",
-    "definicao": "União de partidos para disputar uma eleição majoritária (presidente, governador, senador, prefeito) com uma mesma candidatura. Desde 2021, a lei só permite coligações em eleições majoritárias.",
+    "definicao": "União de partidos para disputar uma eleição majoritária (presidente, governador, senador, prefeito) com uma mesma candidatura. Pela redação atual da Lei das Eleições (dada pela Lei 14.211/2021), coligações só são permitidas em eleições majoritárias.",
     "fonte": {
       "titulo": "Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições)",
       "veiculo": "Planalto",

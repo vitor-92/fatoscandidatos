@@ -21,11 +21,11 @@ Formato: `- [ ] ID — tarefa`; ao concluir: `- [x] ID — tarefa (AAAA-MM-DD HH
 
 ## Fase 2 — Verificação
 - [x] F2.1 validate:data limpo (2026-10-07 05:58)
-- [ ] F2.2 re-verificação de 20%
-- [ ] F2.3 status jurídico confirmado em fonte de 2026
+- [x] F2.2 re-verificação de 20% (2026-10-07 06:25) (3 revisores: Flávio, Lula, contexto; amostra 20% com falha > 5% levou a revisão de 100% em fatos/jurídico Flávio, fatos/posições Lula, governos; todas as fontes reabertas; relatórios research/F22-*.md)
+- [x] F2.3 status jurídico confirmado em fonte de 2026 (2026-10-07 06:25) (status com data da fonte mais recente; casos em andamento confirmados em fontes de 2026; encerrados com data da decisão final; pendências em LACUNAS)
 - [x] F2.4 auditoria de simetria (2026-10-07 06:04) (tabela em docs/DECISOES.md)
 - [x] F2.5 somatórias + texto de metodologia (2026-10-07 05:30) (docs/AGREGADOS.md; página /justica)
-- [ ] F2.6 check:links >= 95%
+- [x] F2.6 check:links >= 95% (2026-10-07 06:06) (99,5% ok ou arquivadas; docs/LINKS.md)
 
 ## Fase 3 — Dados
 - [x] F3.1 schemas Zod (2026-10-07 05:10)

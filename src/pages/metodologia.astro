@@ -59,7 +59,7 @@ const govCount = (['lula_1', 'lula_2', 'bolsonaro', 'lula_3'] as const).map((g) 
 
     <section aria-labelledby="h-tax">
       <h2 id="h-tax" class="text-2xl font-bold">Situação jurídica</h2>
-      <p class="mt-2">Cada caso mostra a fase mais recente, com a data da última checagem. A história completa aparece na linha do tempo do caso. “Escopo pessoal” significa que o candidato foi investigado, denunciado ou réu; casos de governo, partido ou família aparecem separados e não são atribuídos ao candidato.</p>
+      <p class="mt-2">Cada caso mostra a fase mais recente e a data da fonte mais recente que a confirma. Em casos encerrados (arquivamento, prescrição, absolvição), essa data costuma ser a da decisão final; casos em andamento foram conferidos em fontes de 2026 sempre que disponíveis. A história completa aparece na linha do tempo do caso. “Escopo pessoal” significa que o candidato foi investigado, denunciado ou réu; casos de governo, partido ou família aparecem separados e não são atribuídos ao candidato.</p>
       <dl class="mt-3 grid gap-2">
         {status.map((s) => (<div class="flex flex-col gap-1 sm:flex-row sm:items-start sm:gap-3"><dt class="shrink-0"><StatusBadge status={s} /></dt><dd class="text-sm">{DEFINICAO_STATUS[s]}</dd></div>))}
       </dl>

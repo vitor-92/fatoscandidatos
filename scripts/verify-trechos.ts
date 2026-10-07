@@ -28,6 +28,18 @@ export function normalizar(s: string): string {
     .trim();
 }
 
+// Entidades HTML nomeadas comuns em páginas em português.
+const ENTIDADES: Record<string, string> = Object.fromEntries(
+  [
+    ...['a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'].flatMap((v) =>
+      (['acute', 'grave', 'circ', 'uml', 'tilde'] as const).map((k) => [`${v}${k}`, `${v}${{ acute: '́', grave: '̀', circ: '̂', uml: '̈', tilde: '̃' }[k]}`.normalize('NFC')]),
+    ),
+    ['ccedil', 'ç'], ['Ccedil', 'Ç'], ['ntilde', 'ñ'], ['Ntilde', 'Ñ'], ['ordm', 'º'], ['ordf', 'ª'], ['deg', '°'],
+    ['ldquo', '"'], ['rdquo', '"'], ['lsquo', "'"], ['rsquo', "'"], ['ndash', '-'], ['mdash', '-'], ['hellip', '...'],
+    ['nbsp', ' '], ['amp', '&'], ['quot', '"'], ['apos', "'"], ['lt', '<'], ['gt', '>'], ['sect', '§'], ['euro', '€'],
+  ].map(([k, v]) => [k, v]),
+);
+
 function textoDeHtml(html: string): string {
   return html
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
@@ -36,7 +48,8 @@ function textoDeHtml(html: string): string {
     .replace(/&quot;/g, '"')
     .replace(/&amp;/g, '&')
     .replace(/&#(\d+);/g, (_m, n) => String.fromCharCode(Number(n)))
-    .replace(/&[a-z]+;/g, ' ');
+    .replace(/&#x([0-9a-f]+);/gi, (_m, n) => String.fromCharCode(parseInt(n, 16)))
+    .replace(/&([a-zA-Z]+);/g, (m, nome: string) => ENTIDADES[nome] ?? ' ');
 }
 
 type Item = { arquivo: string; caminho: string; url: string; trecho: string };
@@ -101,10 +114,9 @@ async function pool<T, R>(xs: T[], n: number, fn: (x: T) => Promise<R>) {
 const res = await pool(itens, 8, async (it) => {
   const p = await baixar(it.url);
   if (!p.ok) return { ...it, resultado: 'inacessivel' as const, status: p.status };
-  const tn = normalizar(it.trecho.replace(/\[\.\.\.\]|…|\.\.\./g, ' '));
   // trecho pode ter elipses: confere cada pedaço com 25+ caracteres
-  const partes = tn.split(/\s{2,}/).filter((x) => x.length >= 25);
-  const pedacos = partes.length ? partes : [tn];
+  const partes = it.trecho.split(/\[\.\.\.\]|\(\.\.\.\)|…|\.\.\./).map(normalizar).filter((x) => x.length >= 25);
+  const pedacos = partes.length ? partes : [normalizar(it.trecho)];
   const achou = pedacos.every((q) => p.texto.includes(q) || p.texto.includes(q.slice(0, 120)));
   return { ...it, resultado: achou ? ('ok' as const) : ('nao_encontrado' as const), status: p.status };
 });

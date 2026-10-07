@@ -19,3 +19,7 @@ Formato: `- [área] descrição · tentativa · data`
 - [séries] Matrículas no ensino superior (Censo da Educação Superior) não coletadas; cobertura vacinal só até 2022; carga tributária bruta total sem API (usado governo central/Banco Mundial); EMBI+ só até 2024.
 - [eleição] Data de diplomação não confirmada (tse.jus.br 403); glossário sem "pontos percentuais" e "DivulgaCandContas".
 - [fontes únicas] Itens com uma só fonte secundária listados em research/T1..T8 e G-*.md (seção "fonte única").
+- [revisão humana] Pé-de-Meia (fatos/lula.json, lula-pe-de-meia-2024): o trecho literal do Estado de Minas traz valores de R$ 116,6 bilhões e R$ 102,14 bilhões, provavelmente erro do jornal; o resumo usa só o número de estudantes. Trocar por fonte do MEC.
+- [revisão humana] Juscelino Filho: situação parada em 08/04/2025 (recebimento da denúncia não confirmado).
+- [revisão humana] AP 2782 (Eduardo Bolsonaro): sem versão da defesa e sem confirmação de trânsito em julgado.
+- [verificador] noticias.stf.jus.br exige JavaScript (desafio AWS WAF) e alguns sites bloqueiam o fetch do Node; scripts/verify-trechos.ts marca essas fontes como inacessíveis (os revisores conferiram com Chrome headless e curl).

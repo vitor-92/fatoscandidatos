@@ -219,6 +219,16 @@
         "tipo_evidencia": "plano_de_governo",
         "data_acesso": "2026-10-07",
         "trecho": "Vamos aprimorar a legislação trabalhista, alterando regras que induzem a precarização das condições de trabalho"
+      },
+      {
+        "titulo": "PLP 12/2024 — autores (API de Dados Abertos da Câmara)",
+        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419243/autores",
+        "tipo": "primaria",
+        "data_publicacao": "2024-03-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"nome\":\"Poder Executivo\",\"codTipo\":30000,\"tipo\":\"Órgão do Poder Executivo\"",
+        "tipo_evidencia": "proposicao"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -227,7 +237,7 @@
     "tema_id": "seguranca-armas",
     "tema": "Segurança pública e armas",
     "candidato": "lula",
-    "posicao_resumo": "Editou em 2023 o Decreto 11.615, com regras mais restritivas para armas, e enviou ao Congresso em 2025 a PEC 18/2025 sobre competências na segurança pública. O plano propõe manter o controle de armas, criar o Ministério da Segurança Pública e fortalecer o combate ao crime organizado.",
+    "posicao_resumo": "Editou em 2023 o Decreto 11.615, que regulamenta aquisição, registro, posse, porte e comercialização de armas, e enviou ao Congresso em 2025 a PEC 18/2025 sobre competências na segurança pública. O plano propõe manter o controle de armas, criar o Ministério da Segurança Pública e fortalecer o combate ao crime organizado.",
     "evidencias": [
       {
         "titulo": "Decreto nº 11.615, de 21 de julho de 2023 (armas de fogo)",
@@ -387,7 +397,7 @@
         "tipo_evidencia": "ato_de_governo",
         "data_publicacao": "2023-10-20",
         "data_acesso": "2026-10-07",
-        "trecho": "Seção II Das Terras Indígenas Tradicionalmente Ocupadas Art. 4º (VETADO): I - (VETADO); II - (VETADO); III - (VETADO); IV - (VETADO)."
+        "trecho": "IV - (VETADO). § 1º (VETADO). § 2º (VETADO). § 3º (VETADO). § 4º (VETADO). Art. 4º São terras tradicionalmente ocupadas pelos indígenas brasileiros aquelas que, na data da promulgação da Constituição Federal , eram, simultaneamente: (Promulgação partes vetadas)"
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 20",
@@ -451,7 +461,7 @@
     "tema_id": "saude-sus",
     "tema": "Saúde e SUS",
     "candidato": "lula",
-    "posicao_resumo": "Sancionou em 2023 a lei que reestruturou o Mais Médicos com estratégia de formação de especialistas. O plano propõe ampliar o Agora Tem Especialistas, criar fila única digital por risco clínico e incluir exames no Farmácia Popular.",
+    "posicao_resumo": "Sancionou em 2023 a Lei 14.621, que criou a Estratégia Nacional de Formação de Especialistas no Mais Médicos e novos incentivos ao programa. O plano propõe ampliar o Agora Tem Especialistas, criar fila única digital por risco clínico e incluir exames no Farmácia Popular.",
     "evidencias": [
       {
         "titulo": "Lei nº 14.621, de 14 de julho de 2023 (Mais Médicos)",
@@ -462,6 +472,16 @@
         "data_publicacao": "2023-07-14",
         "data_acesso": "2026-10-07",
         "trecho": "Institui a Estratégia Nacional de Formação de Especialistas para a Saúde no âmbito do Programa Mais Médicos"
+      },
+      {
+        "titulo": "Lei nº 14.621, de 14 de julho de 2023 (Mais Médicos)",
+        "veiculo": "Planalto (Presidência da República)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14621.htm",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-07-14",
+        "data_acesso": "2026-10-07",
+        "trecho": "e altera as Leis nºs 12.871, de 22 de outubro de 2013, 13.959, de 18 de dezembro de 2019, e 13.958, de 18 de dezembro de 2019, para criar novos incentivos e regras no âmbito do Projeto Mais Médicos para o Brasil"
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 37",
@@ -661,7 +681,7 @@
     "tema_id": "reforma-politica-voto",
     "tema": "Reforma política e voto",
     "candidato": "lula",
-    "posicao_resumo": "Sancionou em 2009 a Lei 12.034 (minirreforma eleitoral), que previa voto impresso a partir de 2014, dispositivo questionado no STF (ADI 4543). O plano de 2026 defende reforma política e eleitoral e propõe debater com a sociedade o sistema de emendas parlamentares.",
+    "posicao_resumo": "Sancionou em 2009 a Lei 12.034 (minirreforma eleitoral), que previa voto impresso a partir de 2014; em 6 de novembro de 2013, o STF declarou o dispositivo inconstitucional por unanimidade (ADI 4543). O plano de 2026 defende reforma política e eleitoral e propõe debater com a sociedade o sistema de emendas parlamentares.",
     "evidencias": [
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 15",
@@ -690,6 +710,16 @@
         "data_acesso": "2026-10-07",
         "trecho": "Art. 5 o Fica criado, a partir das eleições de 2014, inclusive, o voto impresso conferido pelo eleitor, garantido o total sigilo do voto e observadas as seguintes regras: (Vide ADIN 4543)",
         "tipo_evidencia": "ato_de_governo"
+      },
+      {
+        "titulo": "ADI 4543 — andamentos (julgamento do art. 5º da Lei 12.034/2009)",
+        "veiculo": "STF",
+        "url": "https://portal.stf.jus.br/processos/abaAndamentos.asp?incidente=4019347",
+        "tipo": "primaria",
+        "data_publicacao": "2013-11-06",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Tribunal, por unanimidade e nos termos do voto da Relatora, julgou procedente a ação direta para declarar a inconstitucionalidade do art. 5º da Lei nº 12.034, de 29 de setembro de 2009.",
+        "tipo_evidencia": "decisao_judicial"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -754,7 +784,7 @@
     "tema_id": "previdencia",
     "tema": "Previdência",
     "candidato": "lula",
-    "posicao_resumo": "Sancionou em 2023 a lei do Programa de Enfrentamento à Fila da Previdência Social. O plano propõe reestruturar o financiamento da Previdência com fontes diversificadas, contribuições mais flexíveis e cobertura para trabalhadores de plataformas; critica a reforma de 2019.",
+    "posicao_resumo": "Sancionou em 2023 a lei do Programa de Enfrentamento à Fila da Previdência Social. O plano propõe reestruturar o financiamento da Previdência com fontes diversificadas, contribuições mais flexíveis e cobertura para trabalhadores de plataformas; critica a reforma previdenciária do governo Bolsonaro.",
     "evidencias": [
       {
         "titulo": "Lei nº 14.724, de 14 de novembro de 2023 (Programa de Enfrentamento à Fila da Previdência Social)",

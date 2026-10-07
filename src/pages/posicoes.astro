@@ -7,7 +7,7 @@ import { TEMAS_POSICAO } from '@/lib/schemas';
 import { dataCurta } from '@/lib/format';
 import type { Candidato } from '@/lib/schemas';
 const cands: Candidato[] = ['flavio', 'lula'];
-const tipoEv = { voto: 'Voto', ato_de_governo: 'Ato de governo', proposicao: 'Projeto de lei', declaracao: 'Declaração', plano_de_governo: 'Plano de governo' } as const;
+const tipoEv = { voto: 'Voto', ato_de_governo: 'Ato de governo', proposicao: 'Projeto de lei', decisao_judicial: 'Decisão judicial', declaracao: 'Declaração', plano_de_governo: 'Plano de governo' } as const;
 const temas = TEMAS_POSICAO.map(([id, nome]) => ({
   id,
   nome,

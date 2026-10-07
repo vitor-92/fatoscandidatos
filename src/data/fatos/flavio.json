@@ -65,7 +65,7 @@
     "escopo": "pessoal",
     "categoria": "biografia",
     "titulo": "Filho mais velho do ex-presidente Jair Bolsonaro",
-    "resumo": "Flávio é o filho mais velho do ex-presidente Jair Bolsonaro (2019–2022). É casado com a cirurgiã-dentista Fernanda Bolsonaro, que discursou na convenção do PL que oficializou sua candidatura em 25 de julho de 2026.",
+    "resumo": "Flávio é o filho mais velho do ex-presidente Jair Bolsonaro. É casado com a cirurgiã-dentista Fernanda Bolsonaro, que discursou na convenção do PL que oficializou sua candidatura em 25 de julho de 2026.",
     "contestado": false,
     "fontes": [
       {
@@ -1511,6 +1511,15 @@
         "data_publicacao": "2024-02-20",
         "data_acesso": "2026-10-07",
         "trecho": "\"DescricaoVotacao\":\"Votação nominal do Projeto de Lei nº 2.253, de 2022, nos termos do parecer, ressalvados os destaques.\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Sim\""
+      },
+      {
+        "titulo": "PL 2253/2022 — Dados Abertos do Senado (processo 8294609)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8294609",
+        "tipo": "primaria",
+        "data_publicacao": "2023-05-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Distribuído ao Senador Flávio Bolsonaro, para emitir relatório."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1686,8 +1695,8 @@
     "escopo": "pessoal",
     "categoria": "posicao",
     "tema": "instituicoes",
-    "titulo": "Votou Não no aumento do número de deputados federais",
-    "resumo": "Em 25 de junho de 2025, Flávio Bolsonaro (PL-RJ) votou Não na votação nominal do Senado sobre o PLP 177/2023, que fixa o número de deputados federais e amplia as cadeiras da Câmara. O Senado aprovou a matéria; a lista nominal registra 41 votos Sim e 33 Não.",
+    "titulo": "Votou Não no PLP 177/2023, sobre o número de deputados federais",
+    "resumo": "Em 25 de junho de 2025, Flávio Bolsonaro (PL-RJ) votou Não na votação nominal do Senado sobre o PLP 177/2023, que fixa o número de deputados federais e a distribuição das vagas entre os estados. O Senado aprovou a matéria; a lista nominal registra 41 votos Sim e 33 Não. O projeto foi depois vetado integralmente.",
     "detalhes": "Votação: \"Votação nominal do Projeto de Lei Complementar nº 177, de 2023, nos termos do parecer, ressalvado o destaque\" (código da sessão de votação 6951).",
     "data_inicio": "2025-06-25",
     "contestado": false,
@@ -1709,6 +1718,15 @@
         "data_publicacao": "2025-06-25",
         "data_acesso": "2026-10-07",
         "trecho": "\"DescricaoVotacao\":\"Votação nominal do Projeto de Lei Complementar nº 177, de 2023, nos termos do parecer, ressalvado o destaque\",\"DescricaoResultado\":\"Aprovado\",\"SiglaDescricaoVoto\":\"Não\""
+      },
+      {
+        "titulo": "PLP 177/2023 — Dados Abertos do Senado (processo 8826229)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8826229",
+        "tipo": "primaria",
+        "data_publicacao": "2025-07-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "Vetada integralmente. (vide mensagem nº 961, de 16/07/2025, publicada no DOU de 17/07/2025, pág. 6, coluna 2)."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2071,7 +2089,7 @@
     "contestado": false,
     "fontes": [
       {
-        "titulo": "Pronunciamento de Flávio Bolsonaro no Plenário do Senado — Veto 3/2026",
+        "titulo": "Pronunciamento de Flávio Bolsonaro na sessão conjunta do Congresso Nacional — Veto 3/2026",
         "veiculo": "Senado Federal",
         "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/522002",
         "tipo": "primaria",
@@ -2080,7 +2098,7 @@
         "trecho": "Presidente, pela liberdade, pelo primeiro passo para começar a fazer justiça neste País a tantos perseguidos políticos nesta grande farsa"
       },
       {
-        "titulo": "Pronunciamento de Flávio Bolsonaro no Plenário do Senado — Veto 3/2026",
+        "titulo": "Pronunciamento de Flávio Bolsonaro na sessão conjunta do Congresso Nacional — Veto 3/2026",
         "veiculo": "Senado Federal",
         "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/522002",
         "tipo": "primaria",
@@ -2098,7 +2116,7 @@
     "categoria": "posicao",
     "tema": "instituicoes",
     "titulo": "Pediu investigação de Alexandre de Moraes no caso Banco Master",
-    "resumo": "Em 1º de setembro de 2026, Flávio Bolsonaro afirmou no Plenário que mensagens reveladas na investigação do Banco Master indicariam irregularidades do ministro Alexandre de Moraes e defendeu que o Senado investigasse sua conduta. As alegações são do senador.",
+    "resumo": "Em 1º de setembro de 2026, Flávio Bolsonaro afirmou no Plenário que mensagens reveladas na investigação do Banco Master indicariam irregularidades do ministro Alexandre de Moraes e defendeu a abertura de investigações sobre sua conduta. As alegações são do senador.",
     "data_inicio": "2026-09-01",
     "contestado": false,
     "fontes": [
@@ -2110,6 +2128,15 @@
         "data_publicacao": "2026-09-01",
         "data_acesso": "2026-10-07",
         "trecho": "Se o Brasil chegou ao ponto em que um Ministro da Suprema Corte é flagrado – não tem outro nome para falar, Damares: é flagrado – trabalhando, advogando para um banqueiro, negociando proteção"
+      },
+      {
+        "titulo": "Pronunciamento de Flávio Bolsonaro no Plenário do Senado — caso Banco Master",
+        "veiculo": "Senado Federal",
+        "url": "https://www25.senado.leg.br/web/atividade/pronunciamentos/-/p/texto/524016",
+        "tipo": "primaria",
+        "data_publicacao": "2026-09-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Acusações contra o Ministro Alexandre de Moraes, sustentando que mensagens divulgadas apontariam possíveis irregularidades e defendendo a abertura de investigações sobre sua conduta."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2198,7 +2225,7 @@
     "categoria": "posicao",
     "tema": "seguranca",
     "titulo": "Propôs sustar o decreto de armas do governo Lula (2023)",
-    "resumo": "Em 25 de julho de 2023, Flávio Bolsonaro apresentou, como primeiro signatário, o PDL 193/2023, para sustar o Decreto 11.615/2023, que regulamentou o Estatuto do Desarmamento no governo Lula. O projeto aguardava designação de relator.",
+    "resumo": "Em 25 de julho de 2023, Flávio Bolsonaro apresentou, como primeiro signatário, o PDL 193/2023, para sustar o Decreto 11.615/2023, que regulamentou o Estatuto do Desarmamento no governo Lula. Em 24 de fevereiro de 2026, a CSP aprovou parecer pela prejudicialidade do PDL 193 e favorável ao PDL 190/2023, que tramita em conjunto.",
     "data_inicio": "2023-07-25",
     "contestado": false,
     "fontes": [
@@ -2209,6 +2236,15 @@
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
         "trecho": "\"ementa\":\"Susta os efeitos do Decreto nº 11.615, de 21 de julho de 2023, que regulamenta a Lei nº 10.826, de 22 de dezembro de 2003"
+      },
+      {
+        "titulo": "PDL 193/2023 — Dados Abertos do Senado (processo 8498642)",
+        "veiculo": "Senado Federal",
+        "url": "https://legis.senado.leg.br/dadosabertos/processo/8498642",
+        "tipo": "primaria",
+        "data_publicacao": "2026-02-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "é aprovado o relatório, que passa a constituir parecer da Comissão, favorável ao Projeto de Decreto Legislativo nº 190 de 2023 e pela prejudicialidade dos Projetos de Decreto Legislativo nºs 193 e 213, ambos de 2023."
       }
     ],
     "verificado_em": "2026-10-07"

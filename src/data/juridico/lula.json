@@ -1087,7 +1087,7 @@
       }
     ],
     "status": "arquivado",
-    "status_motivo": "Ação penal trancada pelo TRF3 por invalidade das provas, derivadas de atos de Sergio Moro após a declaração de suspeição. Não houve julgamento de mérito.",
+    "status_motivo": "Ação penal trancada pelo TRF3 por invalidade das provas: a investigação se baseou em e-mails apreendidos no Instituto Lula em 2016 por ordem de Sergio Moro, declarado suspeito pelo STF. Não houve julgamento de mérito.",
     "status_atualizado_em": "2021-08-09",
     "valores": [
       {
@@ -1811,7 +1811,7 @@
       },
       {
         "data": "2026-08-21",
-        "evento": "A PGR pede que os inquéritos sejam enviados à 1ª instância; afirma não ver materialidade em uma das apurações.",
+        "evento": "A PGR pede que os inquéritos sejam enviados à 1ª instância e afirma não ver materialidade em uma das apurações (notícia de 21/08/2026; o pedido é anterior).",
         "fonte_idx": 1
       }
     ],

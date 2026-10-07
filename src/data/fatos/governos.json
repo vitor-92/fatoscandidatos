@@ -80,7 +80,7 @@
     "tipo": "programa",
     "titulo": "Decreto 4.873/2003 instituiu o programa Luz para Todos",
     "resumo": "O Decreto 4.873, de 11 de novembro de 2003, instituiu o Programa Nacional de Universalização do Acesso e Uso da Energia Elétrica, \"Luz para Todos\". O decreto foi revogado em 2019 pelo Decreto 10.087.",
-    "resultado": "Segundo o Ministério de Minas e Energia, citado pela Agência Brasil em abril de 2018, mais de 16 milhões de pessoas foram beneficiadas pelo programa até dezembro de 2017. O número inclui os governos Dilma e Temer; não foi encontrado em fonte aberta o total até 2010.",
+    "resultado": "Segundo a Agência Brasil, em abril de 2018, mais de 16 milhões de pessoas haviam sido beneficiadas pelo programa até dezembro de 2017. O número inclui os governos Dilma e Temer; não foi encontrado em fonte aberta o total até 2010.",
     "data_inicio": "2003-11-11",
     "contestado": false,
     "fontes": [
@@ -110,8 +110,8 @@
     "governo": "lula_1",
     "area": "economia",
     "tipo": "lei",
-    "titulo": "Lei 10.820/2003 autorizou o crédito consignado em folha",
-    "resumo": "A Lei 10.820, de 17 de dezembro de 2003 (conversão da MP 130/2003), autorizou o desconto de prestações de empréstimos em folha de pagamento, modalidade conhecida como crédito consignado.",
+    "titulo": "Lei 10.820/2003 regulou o crédito consignado para CLT e aposentados do INSS",
+    "resumo": "A Lei 10.820, de 17 de dezembro de 2003 (conversão da MP 130/2003), permitiu que empregados regidos pela CLT e titulares de aposentadoria e pensão do Regime Geral de Previdência Social autorizassem o desconto em folha de prestações de empréstimos, modalidade conhecida como crédito consignado.",
     "critica": "Em 2020, as reclamações sobre crédito consignado na plataforma consumidor.gov.br, da Secretaria Nacional do Consumidor, aumentaram 683%, o maior salto entre os setores, segundo a Agência Brasil.",
     "data_inicio": "2003-12-17",
     "contestado": false,
@@ -144,7 +144,7 @@
     "tipo": "lei",
     "titulo": "EC 41/2003 reformou a Previdência dos servidores públicos",
     "resumo": "A Emenda Constitucional 41, de 19 de dezembro de 2003, alterou o regime previdenciário dos servidores públicos e passou a prever contribuição de servidores ativos, inativos e pensionistas.",
-    "critica": "A oposição à reforma dentro do PT levou à expulsão dos parlamentares Luciana Genro, Heloísa Helena, João Batista (Babá) e João Fontes, que depois fundaram o PSOL, segundo O Globo.",
+    "critica": "Segundo O Globo, a oposição dentro do PT ao projeto do governo Lula de alterar as regras previdenciárias levou à expulsão de Luciana Genro, Heloísa Helena, João Batista e João Fontes; Heloísa Helena e Luciana Genro fundaram depois o PSOL.",
     "data_inicio": "2003-12-19",
     "contestado": false,
     "fontes": [
@@ -238,7 +238,7 @@
     "governo": "lula_1",
     "area": "economia",
     "tipo": "lei",
-    "titulo": "Lei 11.101/2005 criou a recuperação judicial de empresas",
+    "titulo": "Lei 11.101/2005 regulou recuperação judicial, extrajudicial e falência",
     "resumo": "A Lei 11.101, de 9 de fevereiro de 2005, passou a regular a recuperação judicial, a recuperação extrajudicial e a falência de empresários e sociedades empresárias.",
     "data_inicio": "2005-02-09",
     "contestado": false,
@@ -294,7 +294,7 @@
     "tipo": "lei",
     "titulo": "Lei 11.340/2006 (Maria da Penha) contra violência doméstica",
     "resumo": "A Lei 11.340, de 7 de agosto de 2006, conhecida como Lei Maria da Penha, criou mecanismos para coibir a violência doméstica e familiar contra a mulher.",
-    "critica": "Em agosto de 2016, participantes da 10ª Jornada Maria da Penha, do CNJ, apontaram que a lei completou dez anos sem a instalação de delegacias 24 horas para atendimento às mulheres, uma de suas principais metas; a atribuição é dos governos estaduais, segundo a Agência Brasil.",
+    "critica": "Segundo a Agência Brasil, em agosto de 2016 a lei completou dez anos sem a instalação de delegacias 24 horas para atendimento às mulheres, uma de suas principais metas; participantes da 10ª Jornada Maria da Penha, do CNJ, relataram que as delegacias existentes funcionavam só em horário comercial. A instalação é atribuição dos governos estaduais, segundo a reportagem.",
     "data_inicio": "2006-08-07",
     "contestado": false,
     "fontes": [
@@ -359,6 +359,15 @@
         "data_publicacao": "2004-04-13",
         "data_acesso": "2026-10-07",
         "trecho": "Autoriza a Fundação Oswaldo Cruz - Fiocruz a disponibilizar medicamentos, mediante ressarcimento, e dá outras providências."
+      },
+      {
+        "titulo": "Decreto nº 5.090, de 20 de maio de 2004",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5090.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2004-05-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "Regulamenta a Lei n o 10.858, de 13 de abril de 2004, e institui o programa \"Farmácia Popular do Brasil\", e dá outras providências."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -505,7 +514,7 @@
     "area": "instituicoes",
     "tipo": "crise",
     "titulo": "Crise do mensalão (2005) resultou em 25 condenações no STF",
-    "resumo": "Em 2005, denúncias de pagamentos a parlamentares da base aliada originaram a Ação Penal 470 (mensalão), julgada pelo STF. O detalhamento jurídico fica na trilha de casos jurídicos.",
+    "resumo": "Segundo a BBC, o STF julgou acusações de que, entre 2003 e 2005, políticos e autoridades desviaram recursos públicos para comprar apoio político ao governo Lula, esquema conhecido como mensalão (Ação Penal 470). O detalhamento jurídico fica na trilha de casos jurídicos.",
     "resultado": "O STF concluiu o julgamento em 17 de dezembro de 2012, após 53 sessões, com a condenação de 25 réus, entre eles ex-dirigentes do PT, segundo Migalhas e BBC. As primeiras prisões ocorreram em novembro de 2013.",
     "data_inicio": "2005",
     "contestado": false,
@@ -538,7 +547,7 @@
     "tipo": "ato",
     "titulo": "Brasil assumiu o comando militar da missão da ONU no Haiti",
     "resumo": "Em 2004, o Brasil assumiu o comando militar da Missão das Nações Unidas para Estabilização do Haiti (Minustah), após a renúncia do presidente Jean-Bertrand Aristide. A operação durou 13 anos.",
-    "resultado": "Segundo a Agência Brasil, com dados do Ministério da Defesa, cerca de 37 mil militares passaram pela missão em 13 anos (30.359 do Exército, 6.299 da Marinha e 350 da Aeronáutica). A ONU encerrou a Minustah em 15 de outubro de 2017.",
+    "resultado": "Segundo a Agência Brasil, em maio de 2017, cerca de 37 mil militares brasileiros teriam passado pela missão até outubro daquele ano (30.359 do Exército, 6.299 da Marinha e 350 da Aeronáutica). A ONU encerrou a Minustah em 15 de outubro de 2017.",
     "data_inicio": "2004",
     "data_fim": "2017",
     "contestado": false,
@@ -579,9 +588,9 @@
     "area": "infraestrutura",
     "tipo": "programa",
     "titulo": "Decreto 6.025/2007 instituiu o Programa de Aceleração do Crescimento",
-    "resumo": "O Decreto 6.025, de 22 de janeiro de 2007, instituiu o Programa de Aceleração do Crescimento (PAC) e seu Comitê Gestor, reunindo investimentos em infraestrutura, habitação e saneamento.",
-    "resultado": "Segundo o governo, empreendimentos concluídos somaram R$ 444 bilhões até 2010, 82% do previsto para o período 2007–2010 (Diário Online, dez/2010).",
-    "critica": "A coordenadora do programa, Miriam Belchior, admitiu que 18% dos projetos previstos para 2010, equivalentes a R$ 97,8 bilhões, ficariam para os anos seguintes.",
+    "resumo": "O Decreto 6.025, de 22 de janeiro de 2007, instituiu o Programa de Aceleração do Crescimento (PAC) e seu Comitê Gestor, com medidas de estímulo ao investimento privado, ampliação dos investimentos públicos em infraestrutura e controle da expansão dos gastos correntes.",
+    "resultado": "Segundo a coordenadora do PAC, Miriam Belchior, em dezembro de 2010, 82% dos projetos previstos para serem entregues em 2010 haviam sido finalizados, somando R$ 444 bilhões; o valor total do PAC para 2007–2010 era de R$ 657,4 bilhões, mas nem todos os projetos tinham como referência terminar em 2010 (Diário Online).",
+    "critica": "Segundo o Diário Online, em dezembro de 2010 a coordenadora do programa, Miriam Belchior, admitiu que 18% dos projetos previstos para serem entregues em 2010, equivalentes a R$ 97,8 bilhões, ficariam para os anos seguintes.",
     "data_inicio": "2007-01-22",
     "contestado": false,
     "fontes": [
@@ -613,7 +622,7 @@
     "tipo": "lei",
     "titulo": "Lei 11.977/2009 criou o Minha Casa, Minha Vida",
     "resumo": "A Lei 11.977, de 7 de julho de 2009 (conversão da MP 459/2009), criou o Programa Minha Casa, Minha Vida (PMCMV), de subsídio e financiamento habitacional, e regras de regularização fundiária urbana.",
-    "resultado": "Segundo a Caixa, o programa contratou 1 milhão de unidades entre 2009 e 2010, com R$ 51,31 bilhões em subsídios e financiamentos (Agência Estado, fev/2011).",
+    "resultado": "Segundo o vice-presidente da Caixa Jorge Hereda, em fevereiro de 2011 o programa somava a contratação de 1 milhão de unidades desde o lançamento, em 2009, com R$ 51,31 bilhões em subsídios e financiamentos; só em 2010 foram R$ 37,4 bilhões (Agência Estado).",
     "critica": "Em auditoria operacional citada pelo g1 em 2019, o TCU constatou que nove de dez empreendimentos analisados foram implantados em áreas carentes de serviços como escolas e postos de saúde.",
     "data_inicio": "2009-07-07",
     "contestado": false,
@@ -697,7 +706,7 @@
     "tipo": "lei",
     "titulo": "Lei 11.892/2008 criou os Institutos Federais",
     "resumo": "A Lei 11.892, de 29 de dezembro de 2008, instituiu a Rede Federal de Educação Profissional, Científica e Tecnológica e criou os Institutos Federais de Educação, Ciência e Tecnologia.",
-    "resultado": "Segundo o MEC, de 1909 a 2002 foram construídas 140 escolas técnicas federais; entre 2003 e 2016, mais de 500 novas unidades, totalizando 644 campi em funcionamento. O período inclui os governos Dilma e Temer.",
+    "resultado": "Segundo o MEC, em março de 2016, de 1909 a 2002 foram construídas 140 escolas técnicas no país; entre 2003 e 2016, mais de 500 novas unidades do plano de expansão da educação profissional, totalizando 644 campi em funcionamento. O período inclui o governo Dilma.",
     "data_inicio": "2008-12-29",
     "contestado": false,
     "fontes": [
@@ -810,7 +819,7 @@
     "area": "saude",
     "tipo": "ato",
     "titulo": "Decreto 6.108/2007 licenciou compulsoriamente patentes do Efavirenz",
-    "resumo": "O Decreto 6.108, de 4 de maio de 2007, concedeu licenciamento compulsório, por interesse público, das patentes do antirretroviral Efavirenz, usado no tratamento do HIV, para uso público não comercial.",
+    "resumo": "O Decreto 6.108, de 4 de maio de 2007, concedeu licenciamento compulsório, por interesse público e sem exclusividade, das patentes do Efavirenz, para uso público não comercial no âmbito do Programa Nacional de DST/Aids, com vigência de cinco anos prorrogável por igual período.",
     "data_inicio": "2007-05-04",
     "contestado": false,
     "fontes": [
@@ -906,7 +915,7 @@
     "tipo": "programa",
     "titulo": "Decreto 6.527/2008 criou o Fundo Amazônia no BNDES",
     "resumo": "O Decreto 6.527, de 1º de agosto de 2008, autorizou o BNDES a estabelecer e gerir o Fundo Amazônia, destinado a captar doações para ações de prevenção, monitoramento e combate ao desmatamento.",
-    "resultado": "Segundo a revista Pesquisa Fapesp, o desmatamento na Amazônia caiu de 27,7 mil km² em 2004 para cerca de 4,5 mil km² em 2012 (dados PRODES/Inpe); o período abrange Lula I, Lula II e o início do governo Dilma.",
+    "resultado": "Segundo a revista Pesquisa Fapesp, o desmatamento na Amazônia caiu de 27,7 mil km² em 2004 para cerca de 4,5 mil km² em 2012; o período abrange Lula I, Lula II e o início do governo Dilma.",
     "data_inicio": "2008-08-01",
     "contestado": false,
     "fontes": [
@@ -1036,7 +1045,7 @@
     "area": "social",
     "tipo": "lei",
     "titulo": "Lei 12.288/2010 instituiu o Estatuto da Igualdade Racial",
-    "resumo": "A Lei 12.288, de 20 de julho de 2010, instituiu o Estatuto da Igualdade Racial e alterou leis sobre discriminação.",
+    "resumo": "A Lei 12.288, de 20 de julho de 2010, instituiu o Estatuto da Igualdade Racial e alterou as Leis 7.716/1989, 9.029/1995, 7.347/1985 e 10.778/2003.",
     "data_inicio": "2010-07-20",
     "contestado": false,
     "fontes": [
@@ -1059,7 +1068,7 @@
     "tipo": "lei",
     "titulo": "Lei 11.887/2008 criou o Fundo Soberano do Brasil",
     "resumo": "A Lei 11.887, de 24 de dezembro de 2008, criou o Fundo Soberano do Brasil (FSB), vinculado ao Ministério da Fazenda. A lei foi revogada em 2019 pela Lei 13.874.",
-    "resultado": "Segundo a Agência Brasil, até o fim de 2012 o Tesouro havia sacado R$ 12 bilhões do fundo para cumprir a meta de superávit primário; em 2014 sacou mais R$ 3,5 bilhões. Em maio de 2018, medida provisória do governo Temer extinguiu o fundo e destinou os recursos ao pagamento da dívida pública.",
+    "resultado": "Segundo a Agência Brasil, até o fim de 2012 o Tesouro havia sacado R$ 12 bilhões do fundo para cumprir a meta de superávit primário; em 2014 sacou mais R$ 3,5 bilhões. Em maio de 2018, o governo Temer editou medida provisória para extinguir o fundo e destinar os recursos ao pagamento da dívida pública; a lei de criação foi revogada em 2019 pela Lei 13.874.",
     "data_inicio": "2008-12-24",
     "contestado": false,
     "fontes": [
@@ -1122,7 +1131,7 @@
     "tipo": "lei",
     "titulo": "Lei 12.254/2010: reajuste de 7,7% e veto ao fim do fator previdenciário",
     "resumo": "Em 15 de junho de 2010, Lula sancionou a Lei 12.254 (conversão da MP 475/2009) com reajuste de 7,7% para aposentadorias acima do salário mínimo, aprovado pelo Congresso, e vetou o fim do fator previdenciário incluído no texto.",
-    "critica": "O fim do fator previdenciário havia sido aprovado pelo Congresso; o veto manteve o redutor criado em 1999 para desestimular aposentadorias precoces.",
+    "critica": "Segundo o Congresso em Foco, os ministros Guido Mantega (Fazenda) e Paulo Bernardo (Planejamento) haviam recomendado o veto ao reajuste, que Lula sancionou em ano eleitoral. O fim do fator previdenciário, índice que reduz o benefício de quem se aposenta antes da idade prevista em lei, havia sido aprovado pelo Congresso e foi vetado.",
     "data_inicio": "2010-06-15",
     "contestado": false,
     "fontes": [
@@ -1143,6 +1152,24 @@
         "data_publicacao": "2010-06-15",
         "data_acesso": "2026-10-07",
         "trecho": "vetar o fim do chamado fator previdenciário. As duas mudanças foram feitas pelo Congresso durante a votação da Medida Provisória 475/09, que previa aumento de 6,14% para as aposentadorias."
+      },
+      {
+        "titulo": "Lula mantém reajuste de 7,7% para aposentados",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/77138/lula-mantem-reajuste-de-7-7-para-aposentados",
+        "tipo": "secundaria",
+        "data_publicacao": "2010-06-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Guido Mantega, e o ministro do Planejamento, Paulo Bernardo, recomendaram o veto . No entanto, Lula acabou aprovando o reajuste em ano eleitoral."
+      },
+      {
+        "titulo": "Lula mantém reajuste de 7,7% para aposentados",
+        "veiculo": "Congresso em Foco",
+        "url": "https://www.congressoemfoco.com.br/noticia/77138/lula-mantem-reajuste-de-7-7-para-aposentados",
+        "tipo": "secundaria",
+        "data_publicacao": "2010-06-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "acabou com o índice que reduz o valor do benefício de quem se aposenta antes da idade prevista em lei"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1184,9 +1211,8 @@
     "governo": "lula_2",
     "area": "economia",
     "tipo": "ato",
-    "titulo": "Decreto 6.687/2008 reduziu IPI de veículos na crise financeira",
-    "resumo": "Em resposta à crise financeira global, o Decreto 6.687, de 11 de dezembro de 2008, alterou a tabela do IPI e reduziu alíquotas sobre veículos, medida depois prorrogada.",
-    "resultado": "Segundo o IBGE, o PIB cresceu 7,5% em 2010, maior taxa desde 1986, após retração em 2009 (Agência Brasil, mar/2011).",
+    "titulo": "Decreto 6.687/2008 alterou alíquotas de IPI sobre veículos",
+    "resumo": "O Decreto 6.687, de 11 de dezembro de 2008, alterou a Tabela de Incidência do IPI (TIPI) e fixou novas alíquotas para automóveis de passageiros e outros veículos. Foi alterado por decretos de 2008 e 2009 e revogado pelo Decreto 7.660, de 2011.",
     "data_inicio": "2008-12-11",
     "contestado": false,
     "fontes": [
@@ -1198,15 +1224,6 @@
         "data_publicacao": "2008-12-11",
         "data_acesso": "2026-10-07",
         "trecho": "DECRETO Nº 6.687, DE 11 DE DEZEMBRO DE 2008. Revogado pelo Decreto nº 7.660, de 2011. Texto para impressão. Produção de efeito Altera a Tabela de Incidência do Imposto sobre Produtos Industrializados - TIPI"
-      },
-      {
-        "titulo": "Economia brasileira cresceu 7,5% em 2010, maior taxa desde 1986",
-        "veiculo": "Sinduscon-PR (Agência Brasil)",
-        "url": "https://sindusconpr.com.br/economia-brasileira-cresceu-75-em-2010-maior-taxa-desde-1986/",
-        "tipo": "secundaria",
-        "data_publicacao": "2011-03-03",
-        "data_acesso": "2026-10-07",
-        "trecho": "O Produto Interno Bruto (PIB), que é a soma de todos os bens e serviços produzidos no país, fechou 2010 com crescimento de 7,5 % em relação ao ano anterior. De acordo com o Instituto Brasileiro de Geografia e Estatística (IBGE), que divulgou hoje (3) os dados, esse é o maior resultado desde 1986"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1220,7 +1237,7 @@
     "resumo": "Em maio de 2010, Brasil e Turquia firmaram com o Irã a Declaração de Teerã, acordo sobre o programa nuclear iraniano que previa o envio de urânio enriquecido à Turquia.",
     "resultado": "Em 9 de junho de 2010, o Conselho de Segurança da ONU aprovou a Resolução 1929, com novas sanções ao Irã, por 12 votos a 2 e uma abstenção; Brasil e Turquia votaram contra, segundo The Guardian e BBC.",
     "critica": "Segundo The Guardian, Estados Unidos, Reino Unido e outros países ocidentais afirmaram que o acordo negociado por Brasil e Turquia não era sério e não interrompia o enriquecimento de urânio. O Poder360 registrou que o acordo foi rejeitado pelos Estados Unidos.",
-    "data_inicio": "2010-05-17",
+    "data_inicio": "2010-05",
     "contestado": false,
     "fontes": [
       {
@@ -1554,7 +1571,7 @@
     "titulo": "Decretos de 2019 flexibilizaram a compra e o porte de armas",
     "resumo": "A partir do Decreto 9.785, de 7 de maio de 2019 (depois revogado e substituído por outros decretos no mesmo ano), o governo alterou a regulamentação do Estatuto do Desarmamento sobre aquisição, registro, posse, porte e comercialização de armas e munições.",
     "resultado": "Segundo o Anuário Brasileiro de Segurança Pública, as armas com registro ativo no Sinarm chegaram a 1,5 milhão em 2022 (+47,5% sobre 2019); as de cidadãos comuns somaram 803 mil (+116%).",
-    "critica": "O Anuário atribuiu o crescimento à série de flexibilizações normativas e ao incentivo do governo; em 2023, o governo seguinte revogou os decretos.",
+    "critica": "Segundo reportagem do ABC do ABC (jul/2023) sobre o Anuário Brasileiro de Segurança Pública, os números refletem a série de flexibilizações normativas e o incentivo sistemático do governo anterior. Em 21 de julho de 2023, o Decreto 11.615, do governo Lula, estabeleceu nova regulamentação do Estatuto do Desarmamento e revogou dispositivos dos Decretos 9.847/2019 e 10.030/2019 e a íntegra do Decreto 9.981/2019.",
     "data_inicio": "2019-05-07",
     "contestado": false,
     "fontes": [
@@ -1584,6 +1601,15 @@
         "data_publicacao": "2023-07-20",
         "data_acesso": "2026-10-07",
         "trecho": "Os números refletem a série de flexibilizações normativas nos últimos anos e o incentivo sistemático por parte do governo passado."
+      },
+      {
+        "titulo": "Decreto nº 11.615, de 21 de julho de 2023",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11615.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-07-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "II - os seguintes dispositivos do Decreto nº 9.847, de 2019"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1596,7 +1622,7 @@
     "titulo": "Pandemia de Covid-19: 691 mil mortes registradas até dezembro de 2022",
     "resumo": "A pandemia de Covid-19 atingiu o Brasil a partir de 2020. A gestão federal da crise foi investigada pela CPI da Pandemia do Senado em 2021 (item próprio).",
     "resultado": "Segundo dados do Ministério da Saúde divulgados pela Agência Brasil, o país havia registrado 691 mil mortes pela doença até 12 de dezembro de 2022. A série da OMS registra 690.677 mortes acumuladas no Brasil em 11 de dezembro de 2022.",
-    "critica": "Em abril de 2021, às vésperas da CPI, o colunista Octavio Guedes, do g1, publicou que o governo havia recusado onze ofertas formais de fornecimento de vacinas, com base em documentos que seriam entregues aos senadores.",
+    "critica": "Em abril de 2021, o colunista Octavio Guedes, do g1, publicou que o governo havia recusado onze ofertas formais de fornecimento de vacinas, contando apenas episódios com comprovação documental, já conhecidos dos senadores que comporiam a CPI.",
     "data_inicio": "2020-02",
     "contestado": false,
     "fontes": [
@@ -1638,7 +1664,7 @@
     "titulo": "CPI da Covid aprovou relatório pedindo indiciamento de Bolsonaro",
     "resumo": "Em 2021, a CPI da Pandemia do Senado investigou ações e omissões do governo federal no enfrentamento da Covid-19.",
     "resultado": "Em 26 de outubro de 2021, a CPI aprovou, por 7 votos a 4, relatório final que recomenda o indiciamento de 78 pessoas e duas empresas, entre elas o presidente Jair Bolsonaro.",
-    "critica": "Senadores governistas votaram contra o relatório; o desdobramento judicial das recomendações fica na trilha de casos jurídicos.",
+    "critica": "Segundo a Rádio Senado, senadores aliados ao governo argumentaram que a comissão perseguiu o presidente e se omitiu sobre casos de corrupção em estados e municípios; o líder do governo, Fernando Bezerra Coelho (MDB-PE), lembrou que a Justiça Federal já havia arquivado pedidos contra Bolsonaro pelos mesmos motivos apontados pela CPI.",
     "data_inicio": "2021-10-26",
     "contestado": false,
     "fontes": [
@@ -1748,7 +1774,7 @@
     "area": "social",
     "tipo": "lei",
     "titulo": "EC 123/2022 criou estado de emergência e ampliou benefícios em ano eleitoral",
-    "resumo": "A Emenda Constitucional 123, de 14 de julho de 2022, reconheceu estado de emergência pela alta dos combustíveis e previu R$ 41,25 bilhões até o fim de 2022 para ampliar o Auxílio Brasil e o vale-gás e criar auxílios a caminhoneiros e taxistas.",
+    "resumo": "A Emenda Constitucional 123, de 14 de julho de 2022, reconheceu estado de emergência pela alta dos preços do petróleo e dos combustíveis. Segundo a Agência Senado, a proposta previa R$ 41,25 bilhões até o fim de 2022 para ampliar o Auxílio Brasil e o vale-gás, criar auxílios a caminhoneiros e taxistas, financiar a gratuidade do transporte coletivo para idosos, compensar estados que concedessem créditos tributários ao etanol e reforçar o Alimenta Brasil.",
     "critica": "Segundo a Agência Senado, o estado de emergência servia para que os pagamentos não violassem a legislação eleitoral, que proíbe criar benefícios a pessoas físicas em ano de eleição.",
     "data_inicio": "2022-07-14",
     "contestado": false,
@@ -1867,6 +1893,15 @@
         "data_publicacao": "2020-01-16",
         "data_acesso": "2026-10-07",
         "trecho": "O ministro das Relações Exteriores, Ernesto Araújo, anunciou por sua conta no Twitter que o Brasil decidiu suspender sua participação da Comunidade dos Estados Latinoamericanos e Caribenhos (Celac)."
+      },
+      {
+        "titulo": "Brasil volta a integrar a Celac",
+        "veiculo": "IstoÉ (AFP)",
+        "url": "https://istoe.com.br/brasil-volta-a-integrar-a-celac",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-01-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "O recém-empossado governo de Luiz Inácio Lula da Silva anunciou, nesta quinta-feira (5), o retorno do Brasil à Comunidade dos Estados Latino-Americanos e Caribenhos (Celac), da qual o país se afastou há três anos por ordem do então presidente Jair Bolsonaro."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1958,8 +1993,8 @@
     "governo": "bolsonaro",
     "area": "educacao",
     "tipo": "lei",
-    "titulo": "Lei 14.113/2020 regulamentou o Fundeb permanente",
-    "resumo": "A Lei 14.113, de 25 de dezembro de 2020, regulamentou o Fundeb previsto no art. 212-A da Constituição, tornado permanente por emenda constitucional aprovada pelo Congresso em 2020.",
+    "titulo": "Lei 14.113/2020 regulamentou o Fundeb previsto na Constituição",
+    "resumo": "A Lei 14.113, de 25 de dezembro de 2020, regulamentou o Fundeb de que trata o art. 212-A da Constituição, dispositivo incluído pela Emenda Constitucional 108, de 26 de agosto de 2020.",
     "data_inicio": "2020-12-25",
     "contestado": false,
     "fontes": [
@@ -1971,6 +2006,15 @@
         "data_publicacao": "2020-12-25",
         "data_acesso": "2026-10-07",
         "trecho": "Regulamenta o Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), de que trata o art. 212-A da Constituição Federal"
+      },
+      {
+        "titulo": "Emenda Constitucional nº 108, de 26 de agosto de 2020",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc108.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2020-08-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "a instituição, no âmbito de cada Estado e do Distrito Federal, de um Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb), de natureza contábil"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2079,7 +2123,7 @@
     "tipo": "lei",
     "titulo": "Lei 14.273/2021 estabeleceu a Lei das Ferrovias",
     "resumo": "A Lei 14.273, de 23 de dezembro de 2021, estabeleceu a Lei das Ferrovias, com novas regras para exploração do transporte ferroviário, incluindo o regime de autorização.",
-    "resultado": "Em dezembro de 2021, o Ministério da Infraestrutura autorizou seis grupos empresariais a construir nove ferrovias, com investimento previsto de cerca de R$ 50 bilhões e 3,5 mil km de trilhos, segundo a Agência Brasil. Os valores são previsões, não obras concluídas.",
+    "resultado": "Em 9 de dezembro de 2021, antes da sanção da lei, o Ministério da Infraestrutura assinou autorizações para que seis grupos empresariais construíssem nove ferrovias, no âmbito do programa Pró Trilhos, com investimento previsto de cerca de R$ 50 bilhões e 3,5 mil km de trilhos, segundo a Agência Brasil. Os valores são previsões, não obras concluídas.",
     "data_inicio": "2021-12-23",
     "contestado": false,
     "fontes": [
@@ -2111,18 +2155,27 @@
     "tipo": "evento",
     "titulo": "Leilão do 5G movimentou R$ 47 bilhões em novembro de 2021",
     "resumo": "Em novembro de 2021, a Anatel realizou o leilão de frequências para a quinta geração de telefonia móvel (5G).",
-    "resultado": "O leilão movimentou R$ 46,79 bilhões e levou seis novas operadoras ao mercado, segundo a Agência Brasil.",
+    "resultado": "Segundo a Agência Brasil, o leilão movimentou R$ 47,2 bilhões (valor corrigido; a Anatel informara inicialmente R$ 46,79 bilhões), e seis novas operadoras entrariam no mercado de telefonia móvel.",
     "data_inicio": "2021-11-05",
     "contestado": false,
     "fontes": [
       {
-        "titulo": "Primeiro leilão do 5G movimenta R$ 46,79 bilhões",
+        "titulo": "Primeiro leilão do 5G movimenta R$ 47 bilhões",
         "veiculo": "Agência Brasil",
         "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2021-11/primeiro-leilao-do-5g-movimenta-r-4679-bilhoes",
         "tipo": "secundaria",
         "data_publicacao": "2021-11-05",
         "data_acesso": "2026-10-07",
         "trecho": "Primeiro leilão do 5G movimenta R$ 47 bilhões Seis novas operadoras entrarão no mercado de telefonia móvel"
+      },
+      {
+        "titulo": "Primeiro leilão do 5G movimenta R$ 47 bilhões",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2021-11/primeiro-leilao-do-5g-movimenta-r-4679-bilhoes",
+        "tipo": "secundaria",
+        "data_publicacao": "2021-11-05",
+        "data_acesso": "2026-10-07",
+        "trecho": "O leilão movimentou R$ 47,2 bilhões e não R$ 46,79 bilhões como informado inicialmente pela Anatel"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2177,7 +2230,7 @@
     "area": "social",
     "tipo": "lei",
     "titulo": "Lei 14.118/2021 criou o Casa Verde e Amarela",
-    "resumo": "A Lei 14.118, de 12 de janeiro de 2021 (conversão da MP 996/2020), instituiu o Programa Casa Verde e Amarela, programa habitacional que sucedeu o Minha Casa, Minha Vida.",
+    "resumo": "A Lei 14.118, de 12 de janeiro de 2021 (conversão da MP 996/2020), instituiu o Programa Casa Verde e Amarela. A lei também alterou regras do Programa Minha Casa, Minha Vida (Lei 11.977/2009).",
     "data_inicio": "2021-01-12",
     "contestado": false,
     "fontes": [
@@ -2198,8 +2251,8 @@
     "governo": "bolsonaro",
     "area": "ambiente",
     "tipo": "ato",
-    "titulo": "Fundo Amazônia ficou paralisado após extinção de colegiados em 2019",
-    "resumo": "O Decreto 9.759, de 11 de abril de 2019, extinguiu colegiados da administração federal, entre eles os comitês de governança do Fundo Amazônia, que deixou de financiar novos projetos. Em 3 de novembro de 2022, o STF determinou a reativação do fundo em 60 dias.",
+    "titulo": "Fundo Amazônia parou de financiar novos projetos após extinção de comitês",
+    "resumo": "O Fundo Amazônia deixou de financiar novos projetos após a extinção de dois de seus órgãos, o Comitê Técnico e o Comitê Orientador, segundo a ação julgada pelo STF (ADO 59), noticiada pelo Migalhas. O Decreto 9.759, de 11 de abril de 2019, extinguiu colegiados da administração pública federal. Em 3 de novembro de 2022, o STF determinou que a União reativasse o fundo em 60 dias.",
     "critica": "Segundo o STF, são inconstitucionais os decretos que alteraram o formato do fundo e impediram o financiamento de novos projetos (ADO 59).",
     "data_inicio": "2019-04-11",
     "data_fim": "2022-11-03",
@@ -2222,6 +2275,15 @@
         "data_publicacao": "2022-11-03",
         "data_acesso": "2026-10-07",
         "trecho": "o STF, por maioria, determinou que a União providencie , em 60 dias, a reativação do Fundo Amazônia . De acordo com o Supremo, é inconstitucional os decretos que alteraram seu formato e impediram o financiamento de novos projetos."
+      },
+      {
+        "titulo": "STF finaliza julgamento e Fundo Amazônia deve ser reativado em 60 dias",
+        "veiculo": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/376500/stf-finaliza-julgamento-e-fundo-amazonia-deve-ser-reativado-em-60-dias",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-11-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "A ação foi ajuizada para questionar a interrupção de novas ações em razão da extinção de dois órgãos do fundo: o comitê técnico e o comitê orientador."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2232,8 +2294,8 @@
     "area": "politica_externa",
     "tipo": "ato",
     "titulo": "Mercosul e União Europeia fecharam acordo político de comércio",
-    "resumo": "Em 28 de junho de 2019, após cerca de 20 anos de negociação, Mercosul e União Europeia anunciaram acordo político para um tratado de livre comércio, segundo a Comissão Europeia. O texto ainda dependia de revisão, assinatura e ratificação.",
-    "critica": "Em agosto de 2019, durante os incêndios na Amazônia, França e Irlanda disseram que votariam contra o acordo se o Brasil não agisse para proteger a floresta; um assessor do presidente Emmanuel Macron afirmou que Bolsonaro havia mentido sobre compromissos climáticos (Al Jazeera). Em setembro, o Parlamento da Áustria votou pela rejeição (The Guardian).",
+    "resumo": "Em 28 de junho de 2019, Mercosul e União Europeia anunciaram acordo político para um tratado de comércio, segundo a Comissão Europeia; a negociação levou 20 anos, segundo a Al Jazeera. Pela Comissão, o texto ainda passaria por revisão jurídica e seria submetido aos Estados-membros e ao Parlamento Europeu.",
+    "critica": "Em agosto de 2019, durante os incêndios na Amazônia, o primeiro-ministro da Irlanda e o presidente da França disseram que votariam contra o acordo se o Brasil não agisse para proteger a floresta; um assessor de Emmanuel Macron afirmou que Bolsonaro havia mentido a ele sobre compromissos climáticos (Al Jazeera). Em setembro, a subcomissão de assuntos da UE do Parlamento da Áustria votou pela rejeição do acordo, o que obriga o governo austríaco a vetá-lo na UE (The Guardian).",
     "data_inicio": "2019-06-28",
     "contestado": false,
     "fontes": [
@@ -2282,8 +2344,8 @@
     "area": "economia",
     "tipo": "lei",
     "titulo": "LC 200/2023 instituiu o novo arcabouço fiscal",
-    "resumo": "A Lei Complementar 200, de 30 de agosto de 2023, instituiu o regime fiscal sustentável que substituiu o teto de gastos. O crescimento real da despesa fica limitado a uma proporção (70% ou 50%) do crescimento real da receita, conforme o cumprimento da meta de resultado primário.",
-    "resultado": "Em 2023, o governo central registrou déficit primário de R$ 230,5 bilhões (2,1% do PIB), valor que inclui o pagamento de estoque de precatórios, segundo o Tesouro Nacional (B3 Bora Investir).",
+    "resumo": "A Lei Complementar 200, de 30 de agosto de 2023, instituiu o regime fiscal sustentável, com limites para as despesas primárias a partir de 2024. O crescimento real desses limites fica restrito a 70% ou 50% do crescimento real da receita primária, conforme o cumprimento da meta de resultado primário.",
+    "resultado": "Em 2023, ano anterior à aplicação dos limites da lei, o governo central registrou déficit primário de R$ 230,5 bilhões (2,1% do PIB); sem o pagamento de precatórios feito pelo Executivo, o déficit seria de R$ 138,1 bilhões, segundo a B3 Bora Investir.",
     "data_inicio": "2023-08-30",
     "contestado": false,
     "fontes": [
@@ -2323,7 +2385,7 @@
     "area": "tributacao",
     "tipo": "lei",
     "titulo": "EC 132/2023 aprovou a reforma tributária sobre o consumo",
-    "resumo": "A Emenda Constitucional 132, promulgada em 20 de dezembro de 2023, alterou o Sistema Tributário Nacional, prevendo a substituição de tributos sobre consumo por um imposto sobre valor agregado dual (IBS e CBS) e um Imposto Seletivo.",
+    "resumo": "A Emenda Constitucional 132, de 20 de dezembro de 2023, alterou o Sistema Tributário Nacional. Previu um imposto sobre bens e serviços de competência compartilhada entre estados, Distrito Federal e municípios, uma contribuição federal sobre bens e serviços e um imposto sobre bens e serviços prejudiciais à saúde ou ao meio ambiente, com a extinção gradual de tributos atuais até 2033.",
     "data_inicio": "2023-12-20",
     "contestado": false,
     "fontes": [
@@ -2368,7 +2430,7 @@
     "tipo": "lei",
     "titulo": "Lei 15.270/2025 isentou do IR quem ganha até R$ 5 mil",
     "resumo": "A Lei 15.270, de 26 de novembro de 2025, reduziu o Imposto de Renda devido por quem ganha até R$ 5 mil mensais e criou tributação mínima para altas rendas. As novas regras entraram em vigor em 1º de janeiro de 2026.",
-    "resultado": "Segundo a Agência Brasil, a faixa de isenção alcança cerca de 15 milhões de pessoas; quem ganha a partir de R$ 50 mil por mês passou a pagar mais imposto.",
+    "resultado": "Segundo estimativas do governo citadas pela Agência Brasil, a isenção alcança cerca de 15 milhões de pessoas, e cerca de 141 mil contribuintes, entre eles quem ganha a partir de R$ 50 mil por mês, passam a pagar mais imposto.",
     "data_inicio": "2025-11-26",
     "contestado": false,
     "fontes": [
@@ -2389,6 +2451,24 @@
         "data_publicacao": "2026-01-01",
         "data_acesso": "2026-10-07",
         "trecho": "Sancionada em novembro, a reforma do Imposto de Renda (IR) entra em vigor nesta quinta-feira (1º)."
+      },
+      {
+        "titulo": "Isenção de IR para quem ganha até R$ 5 mil entra em vigor",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-12/isencao-de-ir-para-quem-ganha-ate-r-5-mil-entra-em-vigor",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Segundo o governo, cerca de 15 milhões de brasileiros ficam totalmente isentos com a nova regra, o que representa uma renúncia fiscal de R$ 25,4 bilhões."
+      },
+      {
+        "titulo": "Isenção de IR para quem ganha até R$ 5 mil entra em vigor",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-12/isencao-de-ir-para-quem-ganha-ate-r-5-mil-entra-em-vigor",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Ao todo, 141 mil brasileiros, segundo o governo, passarão a pagar mais IR."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2399,7 +2479,7 @@
     "area": "infraestrutura",
     "tipo": "programa",
     "titulo": "Decreto 11.632/2023 instituiu o Novo PAC",
-    "resumo": "O Decreto 11.632, de 11 de agosto de 2023, instituiu o Programa de Aceleração do Crescimento – Novo PAC, com comitê gestor e grupo executivo, e revogou o decreto do PAC de 2007.",
+    "resumo": "O Decreto 11.632, de 11 de agosto de 2023, instituiu o Programa de Aceleração do Crescimento – Novo PAC, com comitê gestor e grupo executivo, e revogou os Decretos 6.025, de 22 de janeiro de 2007, e 10.526, de 20 de outubro de 2020.",
     "critica": "Em setembro de 2025, o TCU apontou necessidade de melhorias em critérios de seleção de projetos e clareza das informações e deu 180 dias para a Casa Civil detalhar dados do programa.",
     "data_inicio": "2023-08-11",
     "contestado": false,
@@ -2474,7 +2554,7 @@
     "titulo": "Lei 14.818/2024 criou o Pé-de-Meia para alunos do ensino médio",
     "resumo": "A Lei 14.818, de 16 de janeiro de 2024, instituiu incentivo financeiro-educacional, na modalidade de poupança, para estudantes do ensino médio público, programa conhecido como Pé-de-Meia.",
     "resultado": "O Ministério da Educação estima que o programa alcançou 6 milhões de estudantes desde 2024, segundo a Agência Brasil (setembro de 2026).",
-    "critica": "Em janeiro de 2025, o TCU bloqueou recursos do programa por considerar que os valores, por não passarem pela conta única do Tesouro, estavam fora do Orçamento e burlavam o limite do arcabouço fiscal. Em fevereiro, liberou os pagamentos e deu 120 dias para a regularização.",
+    "critica": "Em janeiro de 2025, o ministro do TCU Augusto Nardes determinou o bloqueio de R$ 6 bilhões dos R$ 13 bilhões previstos para o programa, ao acolher o argumento do Ministério Público junto ao TCU de que os valores, por não passarem pela conta única do Tesouro, estavam fora do Orçamento e burlavam o limite do arcabouço fiscal; o plenário manteve a decisão. Em 12 de fevereiro, o plenário liberou os pagamentos e deu 120 dias para a regularização, segundo a Agência Brasil.",
     "data_inicio": "2024-01-16",
     "contestado": false,
     "fontes": [
@@ -2524,7 +2604,7 @@
     "tipo": "lei",
     "titulo": "Lei 14.601/2023 recriou o Bolsa Família",
     "resumo": "A Lei 14.601, de 19 de junho de 2023 (conversão da MP 1.164/2023), instituiu novamente o Programa Bolsa Família, em substituição ao Auxílio Brasil.",
-    "resultado": "Segundo o IBGE, citado pela Agência Brasil, 8,6 milhões de pessoas saíram da pobreza em 2024 e a proporção caiu de 27,3% (2023) para 23,1%, o menor nível desde 2012. O Ipea associou o resultado à retomada do trabalho e da assistência.",
+    "resultado": "Segundo o IBGE, citado pela Agência Brasil, 8,6 milhões de pessoas saíram da pobreza em 2024 e a proporção caiu de 27,3% (2023) para 23,1%, o menor nível desde 2012. Segundo nota técnica do Ipea, mercado de trabalho e transferências de renda explicam quase metade da queda da extrema pobreza entre 2021 e 2024; o efeito das transferências perdeu força em 2023 e 2024.",
     "data_inicio": "2023-06-19",
     "contestado": false,
     "fontes": [
@@ -2554,6 +2634,24 @@
         "data_publicacao": "2025-11-25",
         "data_acesso": "2026-10-07",
         "trecho": "Ipea aponta avanço após crises e retomada do trabalho e da assistência"
+      },
+      {
+        "titulo": "Brasil tem melhor renda, menor pobreza e desigualdade desde 1995",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-11/brasil-tem-melhor-renda-menor-pobreza-e-desigualdade-desde-1995",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-11-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Os pesquisadores atribuem a melhora recente ao aquecimento do mercado de trabalho e à expansão das transferências de renda, ambos responsáveis por quase metade da redução da desigualdade e da queda da extrema pobreza entre 2021 e 2024"
+      },
+      {
+        "titulo": "Brasil tem melhor renda, menor pobreza e desigualdade desde 1995",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-11/brasil-tem-melhor-renda-menor-pobreza-e-desigualdade-desde-1995",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-11-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "No entanto, o efeito das transferências perdeu força em 2023 e 2024 com o fim do ciclo de expansão, enquanto o mercado de trabalho manteve forte influência sobre os indicadores sociais."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2598,7 +2696,7 @@
     "titulo": "Farmácia Popular passou a oferecer todos os itens gratuitamente",
     "resumo": "A partir de 14 de fevereiro de 2025, todos os itens oferecidos pelo Programa Farmácia Popular passaram a ser distribuídos gratuitamente em estabelecimentos credenciados, segundo anúncio do Ministério da Saúde. Em julho de 2024, a gratuidade havia sido ampliada para 95% dos itens.",
     "resultado": "Segundo o Ministério da Saúde, citado pela Agência Brasil, quase 22 milhões de pessoas foram beneficiadas no primeiro semestre de 2025, com 41 itens fornecidos gratuitamente.",
-    "critica": "Em agosto de 2025, o Ministério da Saúde descredenciou 9.180 estabelecimentos após retomar a renovação anual obrigatória do credenciamento, interrompida em 2018, e suspendeu outros 5 mil para \"coibir irregularidades\", segundo a Agência Brasil.",
+    "critica": "Em agosto de 2025, o Ministério da Saúde anunciou o descredenciamento de 9.180 estabelecimentos, após retomar a renovação anual obrigatória do credenciamento, interrompida em 2018; segundo a pasta, outros 5 mil tiveram as atividades suspensas pelo monitoramento do programa para \"coibir irregularidades\" (Agência Brasil).",
     "data_inicio": "2025-02-14",
     "contestado": false,
     "fontes": [
@@ -2648,7 +2746,7 @@
     "tipo": "lei",
     "titulo": "Lei 14.663/2023 retomou a política de valorização do salário mínimo",
     "resumo": "A Lei 14.663, de 28 de agosto de 2023 (conversão da MP 1.172/2023), definiu o salário mínimo a partir de maio de 2023 e estabeleceu política de valorização permanente a partir de 2024: inflação (INPC) mais o crescimento do PIB de dois anos antes.",
-    "resultado": "Com a regra, o salário mínimo passou de R$ 1.518 em 2025 para R$ 1.621 em janeiro de 2026, reajuste de 6,79%, segundo o Ministério do Planejamento e Orçamento, citado pela Agência Brasil.",
+    "resultado": "O salário mínimo passou de R$ 1.518 para R$ 1.621 em janeiro de 2026, reajuste de 6,79% confirmado pelo Ministério do Planejamento e Orçamento, segundo a Agência Brasil. O cálculo somou o INPC de 4,18% a um ganho real limitado a 2,5% pelo arcabouço fiscal, embora o PIB de 2024 tenha crescido 3,4%.",
     "data_inicio": "2023-08-28",
     "contestado": false,
     "fontes": [
@@ -2689,7 +2787,7 @@
     "tipo": "lei",
     "titulo": "Lei 15.077/2024 limitou o ganho real do salário mínimo a 2,5%",
     "resumo": "Como parte do pacote de corte de gastos obrigatórios, a Lei 15.077, de 27 de dezembro de 2024, limitou o reajuste do salário mínimo a 2,5% acima da inflação de 2025 a 2030, para adequá-lo aos limites do arcabouço fiscal, e alterou regras do BPC e do Bolsa Família.",
-    "critica": "A medida reduziu o ritmo de ganho real previsto na política de valorização aprovada em 2023, que passou a variar entre 0,6% e 2,5% acima da inflação.",
+    "critica": "Segundo a Agência Brasil, reproduzida pelo O Povo, o ganho real do salário mínimo passou a variar de 0,6% a 2,5% ao ano; pela regra anterior, o mínimo de 2025 ficaria em torno de R$ 1.528 e, com o teto, foi a R$ 1.518.",
     "data_inicio": "2024-12-27",
     "contestado": false,
     "fontes": [
@@ -2710,6 +2808,33 @@
         "data_publicacao": "2024-12-29",
         "data_acesso": "2026-10-07",
         "trecho": "O presidente Luiz Inácio Lula da Silva sancionou a lei que limita o reajuste do salário mínimo a 2,5% acima da inflação de 2025 a 2030. A medida faz parte do pacote de corte de gastos obrigatórios"
+      },
+      {
+        "titulo": "Lula sanciona regra que limita aumento do salário mínimo; veja valor",
+        "veiculo": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/economia/2024/12/29/lula-sanciona-regra-que-limita-aumento-do-salario-minimo-veja-valor.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-12-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "Pela regra anterior, o salário mínimo para 2025 ficaria em torno de R$ 1.528. Isso equivale à inflação pelo INPC de 4,84% nos 12 meses terminados em novembro, mais o crescimento de 3,2% do PIB em 2023."
+      },
+      {
+        "titulo": "Lula sanciona regra que limita aumento do salário mínimo; veja valor",
+        "veiculo": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/economia/2024/12/29/lula-sanciona-regra-que-limita-aumento-do-salario-minimo-veja-valor.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-12-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "Dessa forma, o salário mínimo crescerá de 0,6% a 2,5% ao ano acima da inflação."
+      },
+      {
+        "titulo": "Lula sanciona regra que limita aumento do salário mínimo; veja valor",
+        "veiculo": "O Povo",
+        "url": "https://www.opovo.com.br/noticias/economia/2024/12/29/lula-sanciona-regra-que-limita-aumento-do-salario-minimo-veja-valor.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-12-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "Com o novo teto, a parcela do crescimento do PIB estará limitada a 2,5%, levando ao novo valor de R$ 1.518."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2821,7 +2946,7 @@
     "area": "ambiente",
     "tipo": "ato",
     "titulo": "Decreto 11.368/2023 restabeleceu a governança do Fundo Amazônia",
-    "resumo": "No primeiro dia do governo, o Decreto 11.368, de 1º de janeiro de 2023, alterou o Decreto 6.527/2008 para dispor sobre a governança do Fundo Amazônia, cujos comitês haviam sido extintos em 2019.",
+    "resumo": "No primeiro dia do governo, o Decreto 11.368, de 1º de janeiro de 2023, alterou o Decreto 6.527/2008 para dispor sobre a governança do Fundo Amazônia e voltou a prever o Comitê Técnico (CTFA) e o Comitê Orientador (COFA). Segundo o Migalhas, a ação no STF sobre o fundo questionava a extinção desses dois comitês.",
     "data_inicio": "2023-01-01",
     "contestado": false,
     "fontes": [
@@ -2833,6 +2958,15 @@
         "data_publicacao": "2023-01-01",
         "data_acesso": "2026-10-07",
         "trecho": "Altera o Decreto nº 6.527, de 1º de agosto de 2008, para dispor sobre a governança do Fundo Amazônia."
+      },
+      {
+        "titulo": "STF finaliza julgamento e Fundo Amazônia deve ser reativado em 60 dias",
+        "veiculo": "Migalhas",
+        "url": "https://www.migalhas.com.br/quentes/376500/stf-finaliza-julgamento-e-fundo-amazonia-deve-ser-reativado-em-60-dias",
+        "tipo": "secundaria",
+        "data_publicacao": "2022-11-03",
+        "data_acesso": "2026-10-07",
+        "trecho": "A ação foi ajuizada para questionar a interrupção de novas ações em razão da extinção de dois órgãos do fundo: o comitê técnico e o comitê orientador."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2845,7 +2979,7 @@
     "titulo": "Brasil sediou a COP30 em Belém em novembro de 2025",
     "resumo": "O Brasil sediou em Belém, em novembro de 2025, a 30ª Conferência da ONU sobre Mudança do Clima (COP30).",
     "resultado": "O principal acordo aprovado foi o texto do \"mutirão\", junto com outros 17 acordos, segundo a ONU News; o número de NDCs entregues passou de 94 para 122 durante o evento, segundo a CNN Brasil.",
-    "critica": "O texto final não incluiu o \"mapa do caminho\" para a eliminação gradual dos combustíveis fósseis proposto pelo Brasil e apoiado por mais de 80 países, segundo a ONU News e a Agência Brasil.",
+    "critica": "O texto final não incluiu o \"mapa do caminho\" para a eliminação gradual dos combustíveis fósseis, proposto pelo Brasil e apoiado por mais de 80 países; o tema constava de versão anterior do texto do \"mutirão\", mas saiu no penúltimo dia, segundo a ONU News.",
     "data_inicio": "2025-11-10",
     "data_fim": "2025-11-22",
     "contestado": false,
@@ -2886,7 +3020,7 @@
     "area": "economia",
     "tipo": "politica",
     "titulo": "Nova Indústria Brasil previu R$ 300 bilhões para política industrial",
-    "resumo": "Em 22 de janeiro de 2024, o governo lançou a Nova Indústria Brasil, plano de estímulo à indústria com R$ 300 bilhões em financiamentos de BNDES, Finep e Embrapii, segundo a Agência Estado.",
+    "resumo": "Em 22 de janeiro de 2024, o governo lançou a Nova Indústria Brasil, plano de estímulo à indústria que prevê R$ 300 bilhões em financiamentos e subsídios ao setor até 2026, além de política de obras e compras públicas com incentivo ao conteúdo local, segundo a Agência Estado.",
     "resultado": "Segundo o BNDES, citado pela Agência Brasil, o banco havia investido R$ 205 bilhões no programa até maio de 2025, quando ampliou a previsão de R$ 259 bilhões para R$ 300 bilhões.",
     "critica": "Segundo a Agência Estado, economistas criticaram o formato do plano e apontaram a volta da política de estímulo à industrialização; o anúncio acentuou o receio com o quadro fiscal. No dia do lançamento, o dólar fechou a R$ 4,988, maior cotação do ano, e o Ibovespa caiu 0,81%; a Agência Brasil registrou que a política \"não teve boa recepção no mercado financeiro\".",
     "data_inicio": "2024-01-22",
@@ -2981,10 +3115,10 @@
     "governo": "lula_3",
     "area": "previdencia",
     "tipo": "crise",
-    "titulo": "Operação Sem Desconto revelou descontos indevidos em aposentadorias do INSS",
-    "resumo": "Em abril de 2025, a PF e a CGU deflagraram operação contra descontos associativos não autorizados em benefícios do INSS. Segundo a CGU, os prejuízos chegam a R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III. O presidente do INSS foi demitido.",
+    "titulo": "Operação Sem Desconto investigou descontos indevidos em aposentadorias do INSS",
+    "resumo": "Em 23 de abril de 2025, a PF e a CGU deflagraram a Operação Sem Desconto contra descontos associativos não autorizados em benefícios do INSS. Entidades e servidores investigados são acusados de causar prejuízos de até R$ 6,3 bilhões entre 2019 e 2024, período que abrange os governos Bolsonaro e Lula III. A operação levou ao afastamento do presidente do INSS, Alessandro Stefanutto, e de outros servidores.",
     "resultado": "Até 26 de dezembro de 2025, o governo havia ressarcido R$ 2,82 bilhões a vítimas dos descontos irregulares, em 4.137.951 solicitações de contestação, segundo balanço do INSS citado pela Agência Brasil.",
-    "critica": "Em depoimento à CPMI, uma diretora da CGU afirmou que o ex-presidente do INSS Alessandro Stefanutto resistiu a seguir recomendações para suspender os descontos automáticos.",
+    "critica": "Em depoimento à CPMI do INSS em setembro de 2025, a diretora de Auditoria de Previdência da CGU, Eliane Viegas Mota, afirmou que o ex-presidente do INSS Alessandro Stefanutto resistiu a seguir recomendações da CGU para suspender os descontos associativos automáticos (Agência Senado).",
     "data_inicio": "2025-04-23",
     "contestado": false,
     "fontes": [
@@ -3023,6 +3157,15 @@
         "data_publicacao": "2025-12-30",
         "data_acesso": "2026-10-07",
         "trecho": "O total ressarcido atende 4.137.951 solicitações de contestação apresentadas por aposentados e pensionistas que questionaram os descontos irregulares."
+      },
+      {
+        "titulo": "Descontos do INSS: confira as entidades que mais lucraram com esquema, segundo a CGU",
+        "veiculo": "Band",
+        "url": "https://www.band.com.br/noticias/descontos-do-inss-confira-as-entidades-que-mais-lucraram-com-esquema-segundo-a-cgu-202504241445",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-24",
+        "data_acesso": "2026-10-07",
+        "trecho": "A Operação Sem Desconto, deflagrada nesta quarta-feira (23), terminou com o afastamento do presidente do órgão, Alessandro Stefanutto e outros servidores."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -3033,7 +3176,7 @@
     "area": "instituicoes",
     "tipo": "ato",
     "titulo": "Decreto 11.377/2023 decretou intervenção federal no DF após o 8 de Janeiro",
-    "resumo": "Em 8 de janeiro de 2023, após a invasão das sedes dos Três Poderes em Brasília, o presidente editou o Decreto 11.377, que decretou intervenção federal na segurança pública do Distrito Federal para pôr termo ao grave comprometimento da ordem pública.",
+    "resumo": "Em 8 de janeiro de 2023, o presidente editou o Decreto 11.377, que decretou intervenção federal no Distrito Federal até 31 de janeiro de 2023, limitada à área de segurança pública, para pôr termo ao grave comprometimento da ordem pública, \"marcado por atos de violência e invasão de prédios públicos\". Foi nomeado interventor Ricardo Garcia Cappelli.",
     "data_inicio": "2023-01-08",
     "contestado": false,
     "fontes": [
@@ -3055,7 +3198,7 @@
     "area": "seguranca",
     "tipo": "ato",
     "titulo": "Decreto 11.615/2023 restringiu acesso a armas e registros de CACs",
-    "resumo": "Após suspender novos registros no primeiro dia de governo, o governo editou o Decreto 11.615, de 21 de julho de 2023, com novas regras para aquisição, registro, posse, porte e comercialização de armas e para atividades de caçadores, atiradores e colecionadores (CACs).",
+    "resumo": "Depois que o Decreto 11.366, de 1º de janeiro de 2023, suspendeu licenças para aquisição e transferência de armas e munições de uso restrito por CACs, segundo o Poder360, o governo editou o Decreto 11.615, de 21 de julho de 2023, com novas regras para aquisição, registro, posse, porte e comercialização de armas e para as atividades de caça, tiro desportivo e colecionamento (CACs).",
     "resultado": "Segundo o 19º Anuário Brasileiro de Segurança Pública, os certificados de registro concedidos a CACs caíram 79,4% de 2022 a 2024: foram 272 em 2023 e 67.859 em 2024 (Poder360).",
     "data_inicio": "2023-07-21",
     "contestado": false,
@@ -3128,7 +3271,7 @@
     "area": "educacao",
     "tipo": "lei",
     "titulo": "Lei 14.945/2024 redefiniu as diretrizes do ensino médio",
-    "resumo": "A Lei 14.945, de 31 de julho de 2024, alterou a Lei de Diretrizes e Bases da Educação para definir novas diretrizes para o ensino médio, revendo a reforma aprovada em 2017.",
+    "resumo": "A Lei 14.945, de 31 de julho de 2024, alterou a Lei de Diretrizes e Bases da Educação Nacional (Lei 9.394/1996) a fim de definir diretrizes para o ensino médio.",
     "data_inicio": "2024-07-31",
     "contestado": false,
     "fontes": [
@@ -3171,8 +3314,8 @@
     "governo": "lula_3",
     "area": "tributacao",
     "tipo": "lei",
-    "titulo": "Lei 14.754/2023 passou a tributar fundos exclusivos e offshores",
-    "resumo": "A Lei 14.754, de 12 de dezembro de 2023, dispôs sobre a tributação de aplicações em fundos de investimento no país, incluindo fundos exclusivos, e da renda de pessoas físicas residentes no Brasil em aplicações no exterior (offshores).",
+    "titulo": "Lei 14.754/2023 mudou a tributação de fundos e aplicações no exterior",
+    "resumo": "A Lei 14.754, de 12 de dezembro de 2023, dispôs sobre a tributação de aplicações em fundos de investimento no país e da renda de pessoas físicas residentes no Brasil em aplicações no exterior, inclusive lucros de entidades controladas no exterior.",
     "data_inicio": "2023-12-12",
     "contestado": false,
     "fontes": [
@@ -3489,6 +3632,15 @@
         "data_publicacao": "2026-01-08",
         "data_acesso": "2026-10-07",
         "trecho": "Agricultores franceses iniciaram um bloqueio antes do amanhecer desta quinta-feira (8) nas estradas que levam a Paris e em vários pontos turísticos da cidade, em protesto contra o acordo comercial que a União Europeia espera assinar em breve com o Mercosul"
+      },
+      {
+        "titulo": "EU-Mercosur deal takes effect — but the fight over it goes on",
+        "veiculo": "Politico Europe",
+        "url": "https://www.politico.eu/article/eu-mercosur-deal-takes-effect-but-the-fight-goes-on/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "President of the European Commission Ursula von der Leyen and Paraguay's President Santiago Peña, right, during the signing of the Mercosur trade agreement in Asunción, Paraguay on Jan. 17, 2026."
       }
     ],
     "verificado_em": "2026-10-07"

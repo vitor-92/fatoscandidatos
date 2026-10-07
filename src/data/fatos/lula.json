@@ -315,7 +315,7 @@
     "categoria": "carreira",
     "tema": "trabalho",
     "titulo": "Disputou o governo paulista em 1982 e ajudou a fundar a CUT",
-    "resumo": "Em 1982, Lula disputou o governo de São Paulo pelo PT, na primeira eleição para governadores desde 1964, sem ser eleito. Em agosto de 1983, participou da fundação da Central Única dos Trabalhadores (CUT). Em 1984, integrou a campanha das Diretas Já.",
+    "resumo": "Em 1982, Lula disputou o governo de São Paulo pelo PT, na primeira eleição para governadores desde 1964, e ficou em quarto lugar. Em agosto de 1983, participou da fundação da Central Única dos Trabalhadores (CUT). Em 1984, integrou a campanha das Diretas Já.",
     "data_inicio": "1982",
     "contestado": false,
     "fontes": [
@@ -334,6 +334,14 @@
         "tipo": "secundaria",
         "data_acesso": "2026-10-07",
         "trecho": "Em 1984, Lula e o PT se engajaram na campanha Diretas Já, que reivindicava a imediata realização de eleições diretas."
+      },
+      {
+        "titulo": "Lula: a história do sindicalista que virou presidente do Brasil",
+        "veiculo": "InfoMoney",
+        "url": "https://www.infomoney.com.br/?p=1751719",
+        "tipo": "secundaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula foi candidato a governador e ficou em quarto lugar, atrás de Franco Montoro (PMDB), Reynaldo de Barros (PDS) e Jânio Quadros (PTB)."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -807,6 +815,15 @@
         "data_publicacao": "2023-10-20",
         "data_acesso": "2026-10-07",
         "trecho": "O Bolsa Família, maior programa de transferência de renda na história do Brasil , completa 20 anos nesta 6ª feira (20.out.2023). Chega atualmente para 21,5 milhões de famílias . O benefício médio é R$ 687 ."
+      },
+      {
+        "titulo": "Medida Provisória nº 132, de 20 de outubro de 2003",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/mpv/antigas_2003/132.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2003-10-20",
+        "data_acesso": "2026-10-07",
+        "trecho": "MEDIDA PROVISÓRIA Nº 132, DE 20 DE OUTUBRO 2003. Convertida na Lei nº 10.836, de 2004 Texto para impressão Exposição de Motivos Cria o Programa Bolsa Família e dá outras providências."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1028,7 +1045,7 @@
         "tipo": "primaria",
         "data_publicacao": "2010-12-22",
         "data_acesso": "2026-10-07",
-        "trecho": "(Redação dada pela Lei nº 13.365, de 2016)"
+        "trecho": "Art. 4 o A Petrobras será a operadora de todos os blocos contratados sob o regime de partilha de produção, sendo-lhe assegurado, a este título, participação mínima no consórcio previsto no art. 20. Art. 4 o O Conselho Nacional de Política Energética (CNPE) [...] (Redação dada pela Lei nº 13.365"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1072,7 +1089,7 @@
     "categoria": "realizacao",
     "tema": "economia",
     "titulo": "Reservas internacionais passaram de US$ 37,8 bi a US$ 288,6 bi",
-    "resumo": "As reservas internacionais do Brasil passaram de US$ 37,8 bilhões em dezembro de 2002 para US$ 288,6 bilhões em dezembro de 2010, segundo a série 3546 do Banco Central. O período coincidiu com alta dos preços internacionais de commodities.",
+    "resumo": "As reservas internacionais do Brasil passaram de US$ 37,8 bilhões em dezembro de 2002 para US$ 288,6 bilhões em dezembro de 2010, segundo a série 3546 do Banco Central. O período coincidiu com alta dos preços internacionais de commodities: segundo estudo da ONU, os preços reais de energia e metais mais que dobraram de 2003 a 2008.",
     "data_inicio": "2002-12",
     "data_fim": "2010-12",
     "contestado": false,
@@ -1092,6 +1109,15 @@
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
         "trecho": "{\"data\":\"01/12/2010\",\"valor\":\"288575\"}]"
+      },
+      {
+        "titulo": "Super-cycles of commodity prices since the mid-nineteenth century (DESA Working Paper nº 110)",
+        "veiculo": "ONU – Departamento de Assuntos Econômicos e Sociais (DESA)",
+        "url": "https://www.un.org/esa/desa/papers/2012/wp110_2012.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2012-02",
+        "data_acesso": "2026-10-07",
+        "trecho": "The recent global economic crisis was preceded by a commodity price boom that was unprecedented in its magnitude and duration. The real prices of energy and metals more than doubled in five years from 2003 to 2008, while the real price of food commodities increased 75 percent."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1135,7 +1161,7 @@
     "categoria": "realizacao",
     "tema": "social",
     "titulo": "FAO apontou em 2014 a saída do Brasil do Mapa da Fome",
-    "resumo": "Relatório da FAO divulgado em 16 de setembro de 2014, no governo Dilma Rousseff, indicou que a população em subalimentação no Brasil caiu 82% de 2002 a 2013, período que inclui os dois mandatos de Lula, e ficou abaixo de 5%. O país voltou ao Mapa da Fome em relatórios posteriores.",
+    "resumo": "Relatório da FAO divulgado em 16 de setembro de 2014, no governo Dilma Rousseff, indicou que a população em subalimentação no Brasil caiu 82% de 2002 a 2013, período que inclui os dois mandatos de Lula, e ficou abaixo de 5%. O país voltou ao Mapa da Fome no triênio 2018–2020, segundo o Jornal do Brasil.",
     "data_inicio": "2014-09-16",
     "contestado": false,
     "fontes": [
@@ -1156,6 +1182,15 @@
         "data_publicacao": "2018-03-06",
         "data_acesso": "2026-10-07",
         "trecho": "O Brasil saiu do mapa em 2014. Isso não significa que a fome havia acabado, mas que pela primeira vez em sua história o país teve menos de 5% de sua população subalimentada."
+      },
+      {
+        "titulo": "Brasil sai do Mapa da Fome, indica relatório da ONU",
+        "veiculo": "Jornal do Brasil",
+        "url": "https://www.jb.com.br/brasil/direitos-humanos/2025/07/1056350-brasil-sai-do-mapa-da-fome-indica-relatorio-da-onu.html",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-07-28",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Brasil alcançou esse patamar em 2014, mas tinha retornado ao Mapa da Fome no triênio 2018/2020."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1425,7 +1460,7 @@
     "categoria": "realizacao",
     "tema": "trabalho",
     "titulo": "Lei 14.663/2023 restabeleceu a política de valorização do salário mínimo",
-    "resumo": "Em 28 de agosto de 2023, Lula sancionou a Lei 14.663, que fixou a política de valorização permanente do salário mínimo a partir de 2024: reajuste pela inflação do INPC mais o crescimento real do PIB de dois anos antes. Política semelhante vigorou nos governos petistas anteriores.",
+    "resumo": "Em 28 de agosto de 2023, Lula sancionou a Lei 14.663, que fixou a política de valorização permanente do salário mínimo a partir de 2024: reajuste pela inflação do INPC mais o crescimento real do PIB de dois anos antes. Regra semelhante (INPC mais PIB de dois anos antes) vigorou de 2012 a 2015 pela Lei 12.382/2011, sancionada por Dilma Rousseff.",
     "data_inicio": "2023-08-28",
     "contestado": false,
     "fontes": [
@@ -1446,6 +1481,24 @@
         "data_publicacao": "2023-08-28",
         "data_acesso": "2026-10-07",
         "trecho": "considerado que o valor decorrerá da soma do índice de medida da inflação do ano anterior, para a preservação do poder aquisitivo, com o índice correspondente ao crescimento real do Produto Interno Bruto (PIB) de 2 (dois) anos anteriores"
+      },
+      {
+        "titulo": "Lei nº 12.382, de 25 de fevereiro de 2011",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12382.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2011-02-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 2º Ficam estabelecidas as diretrizes para a política de valorização do salário mínimo a vigorar entre 2012 e 2015, inclusive, a serem aplicadas em 1º de janeiro do respectivo ano."
+      },
+      {
+        "titulo": "Lei nº 12.382, de 25 de fevereiro de 2011",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12382.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2011-02-25",
+        "data_acesso": "2026-10-07",
+        "trecho": "Brasília, 25 de fevereiro de 2011; 190º da Independência e 123º da República. DILMA ROUSSEFF"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1457,7 +1510,7 @@
     "categoria": "realizacao",
     "tema": "infraestrutura",
     "titulo": "Lei 14.620/2023 retomou o Minha Casa, Minha Vida",
-    "resumo": "Em 13 de julho de 2023, foi sancionada a Lei 14.620, conversão da MP 1.162/2023, que voltou a instituir o Programa Minha Casa, Minha Vida, substituído em 2021 pelo Casa Verde e Amarela, e alterou leis sobre desapropriação, registros públicos e FGTS.",
+    "resumo": "Em 13 de julho de 2023, foi sancionada a Lei 14.620, conversão da MP 1.162/2023, que voltou a dispor sobre o Programa Minha Casa, Minha Vida, revogou dispositivos da Lei 14.118/2021, que havia instituído o Programa Casa Verde e Amarela, e alterou leis sobre desapropriação, registros públicos e FGTS.",
     "data_inicio": "2023-07-13",
     "contestado": false,
     "fontes": [
@@ -1469,6 +1522,24 @@
         "data_publicacao": "2023-07-13",
         "data_acesso": "2026-10-07",
         "trecho": "LEI Nº 14.620, DE 13 DE JULHO DE 2023 Mensagem de veto Conversão da Medida Provisória nº 1.162, de 2023 Dispõe sobre o Programa Minha Casa, Minha Vida"
+      },
+      {
+        "titulo": "Lei nº 14.620, de 13 de julho de 2023",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14620.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2023-07-13",
+        "data_acesso": "2026-10-07",
+        "trecho": "a Lei nº 14.382, de 27 de junho de 2022, e revoga dispositivos da Lei nº 14.118, de 12 de janeiro de 2021."
+      },
+      {
+        "titulo": "Lei nº 14.118, de 12 de janeiro de 2021",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14118.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2021-01-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "LEI Nº 14.118, DE 12 DE JANEIRO DE 2021 Mensagem de veto Conversão da Medida Provisória nº 996, de 2020 Regulamento (Promulgação partes vetadas) (Vide Lei nº 14.312, de 2022) Institui o Programa Casa Verde e Amarela"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1480,7 +1551,7 @@
     "categoria": "realizacao",
     "tema": "economia",
     "titulo": "Lei Complementar 200/2023 instituiu o novo arcabouço fiscal",
-    "resumo": "Em 30 de agosto de 2023, Lula sancionou a Lei Complementar 200, que instituiu o regime fiscal sustentável (arcabouço fiscal) em substituição ao teto de gastos, com base no art. 6º da Emenda Constitucional 126/2022, e alterou a Lei de Responsabilidade Fiscal.",
+    "resumo": "Em 30 de agosto de 2023, Lula sancionou a Lei Complementar 200, que instituiu o regime fiscal sustentável (arcabouço fiscal), com base no art. 6º da Emenda Constitucional 126/2022, e alterou a Lei de Responsabilidade Fiscal. Pelo art. 9º da EC 126, a sanção revogou os artigos do ADCT que formavam o Novo Regime Fiscal da EC 95/2016, com limites às despesas primárias (o teto de gastos).",
     "data_inicio": "2023-08-30",
     "contestado": false,
     "fontes": [
@@ -1492,6 +1563,24 @@
         "data_publicacao": "2023-08-30",
         "data_acesso": "2026-10-07",
         "trecho": "LEI COMPLEMENTAR Nº 200, DE 30 DE AGOSTO DE 2023 Vigência Mensagem de veto (Promulgação partes vetadas) Institui regime fiscal sustentável para garantir a estabilidade macroeconômica do País"
+      },
+      {
+        "titulo": "Emenda Constitucional nº 126, de 21 de dezembro de 2022",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc126.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2022-12-21",
+        "data_acesso": "2026-10-07",
+        "trecho": "Art. 9º Ficam revogados os arts. 106 , 107 , 109 , 110 , 111 , 111-A , 112 e 114 do Ato das Disposições Constitucionais Transitórias após a sanção da lei complementar prevista no art. 6º desta Emenda Constitucional."
+      },
+      {
+        "titulo": "Emenda Constitucional nº 95, de 15 de dezembro de 2016",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2016-12-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "Fica instituído o Novo Regime Fiscal no âmbito dos Orçamentos Fiscal e da Seguridade Social da União, que vigorará por vinte exercícios financeiros, nos termos dos arts. 107 a 114 [...] Art. 107 . Ficam estabelecidos, para cada exercício, limites individualizados para as despesas primárias"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1503,7 +1592,7 @@
     "categoria": "realizacao",
     "tema": "tributacao",
     "titulo": "Reforma tributária: EC 132/2023 e regulamentação pela LC 214/2025",
-    "resumo": "Em 20 de dezembro de 2023, o Congresso promulgou a Emenda Constitucional 132, que alterou o Sistema Tributário Nacional e criou o IBS e a CBS sobre o consumo. Em 16 de janeiro de 2025, Lula sancionou a Lei Complementar 214, que regulamentou os novos tributos e o Imposto Seletivo.",
+    "resumo": "Em 20 de dezembro de 2023, o Congresso promulgou a Emenda Constitucional 132, que alterou o Sistema Tributário Nacional e previu o IBS e a CBS sobre o consumo, a serem instituídos por lei complementar. Em 16 de janeiro de 2025, Lula sancionou a Lei Complementar 214, que instituiu o IBS, a CBS e o Imposto Seletivo.",
     "data_inicio": "2023-12-20",
     "data_fim": "2025-01-16",
     "contestado": false,
@@ -1524,7 +1613,16 @@
         "tipo": "primaria",
         "data_publicacao": "2025-01-16",
         "data_acesso": "2026-10-07",
-        "trecho": "Art. 1º Ficam instituídos: I - o Imposto sobre Bens e Serviços (IBS), de competência compartilhada entre Estados, Municípios e Distrito Federal, de que trata o art. 156-A da Constituição Federal; e II - a Con"
+        "trecho": "Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária."
+      },
+      {
+        "titulo": "Lei Complementar nº 214, de 16 de janeiro de 2025",
+        "veiculo": "Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm",
+        "tipo": "primaria",
+        "data_publicacao": "2025-01-16",
+        "data_acesso": "2026-10-07",
+        "trecho": "Brasília, 16 de janeiro de 2025; 204 o da Independência e 137 o da República. LUIZ INÁCIO LULA DA SILVA"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -1930,7 +2028,7 @@
     "categoria": "controversia",
     "tema": "politica_externa",
     "titulo": "Comparou Gaza ao Holocausto e foi declarado persona non grata por Israel",
-    "resumo": "Em 18 de fevereiro de 2024, em Adis Abeba, Lula comparou a situação em Gaza ao extermínio de judeus por Hitler. No dia seguinte, o chanceler israelense, Israel Katz, declarou Lula persona non grata até que se retratasse. Lula não se retratou e, em 23 de fevereiro, classificou a ação israelense como genocídio.",
+    "resumo": "Em 18 de fevereiro de 2024, em Adis Abeba, Lula comparou a situação em Gaza ao extermínio de judeus por Hitler. No dia seguinte, o chanceler israelense, Israel Katz, declarou Lula persona non grata até que se retratasse. Em 23 de fevereiro, Lula rebateu as críticas e classificou a ação israelense como genocídio.",
     "data_inicio": "2024-02-18",
     "contestado": false,
     "fontes": [
@@ -1951,6 +2049,15 @@
         "data_publicacao": "2024-02-23",
         "data_acesso": "2026-10-07",
         "trecho": "Um dia depois, o ministro das Relações Exteriores de Israel, Israel Katz , afirmou que Lula é considerado persona non grata em Israel até que ele se desculpe pelas declarações. O anúncio foi feito no Museu do Holocausto, em Jerusalém, na presença do embaixador do Brasil em Israel, Frederico Meyer."
+      },
+      {
+        "titulo": "Lula reforça fala contra Israel e diz que Estado faz genocídio contra palestinos",
+        "veiculo": "Diário do Nordeste",
+        "url": "https://diariodonordeste.verdesmares.com.br/pontopoder/lula-reforca-fala-contra-israel-e-diz-que-estado-faz-genocidio-contra-palestinos-1.3482099",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-02-23",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente ainda rebateu as críticas que recebeu após comparar as ações do governo israelense com o holocausto"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2164,7 +2271,7 @@
     "categoria": "realizacao",
     "tema": "politica_externa",
     "titulo": "Acordo Mercosul–União Europeia foi assinado e entrou em vigor provisório",
-    "resumo": "O acordo comercial entre Mercosul e União Europeia, negociado desde 1999, foi assinado em 17 de janeiro de 2026 e passou a ter aplicação provisória em 1º de maio de 2026. Lula assinou decreto validando o acordo no Brasil. O Parlamento Europeu enviou o texto para revisão do tribunal da UE.",
+    "resumo": "O acordo comercial entre Mercosul e União Europeia, negociado por mais de 25 anos, segundo a AP, foi assinado em 17 de janeiro de 2026 e passou a ter aplicação provisória em 1º de maio de 2026. Lula assinou decreto validando o acordo no Brasil. O Parlamento Europeu enviou o texto para revisão do tribunal da UE.",
     "data_inicio": "2026-01-17",
     "contestado": false,
     "fontes": [
@@ -2194,6 +2301,15 @@
         "data_publicacao": "2026-05-01",
         "data_acesso": "2026-10-07",
         "trecho": "Final ratification of the agreement will take a while longer, however, after the European Parliament voted to send it for legal review to the EU’s highest court."
+      },
+      {
+        "titulo": "EU-Mercosur trade deal takes provisional effect, boosting hopes and concerns for millions",
+        "veiculo": "The Hill (Associated Press)",
+        "url": "https://thehill.com/homenews/ap/ap-international/ap-eu-mercosur-trade-deal-takes-provisional-effect-boosting-hopes-and-concerns-for-millions/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-05-01",
+        "data_acesso": "2026-10-07",
+        "trecho": "Lula said in a ceremony in the capital, Brasilia, to celebrate the milestone after more than 25 years of negotiations."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2400,7 +2516,7 @@
     "id": "lula-posicao-pec-seguranca-publica-2025",
     "tema": "seguranca",
     "titulo": "Enviou ao Congresso a PEC da Segurança Pública (PEC 18/2025)",
-    "resumo": "Em 24 de abril de 2025, o Poder Executivo apresentou à Câmara a PEC 18/2025, que altera artigos da Constituição sobre competências da União, estados, DF e municípios na segurança pública. Segundo os dados da Câmara, a proposta aguardava apreciação do Senado em março de 2026.",
+    "resumo": "Em 24 de abril de 2025, o Poder Executivo apresentou à Câmara a PEC 18/2025, que altera artigos da Constituição sobre competências da União, estados, DF e municípios na segurança pública. Em consulta de 7 de outubro de 2026, a Câmara registrava a proposta como \"Aguardando Apreciação pelo Senado Federal\", com última tramitação em 10 de março de 2026.",
     "data_inicio": "2025-04-24",
     "fontes": [
       {
@@ -2420,6 +2536,22 @@
         "data_publicacao": "2025-04-24",
         "data_acesso": "2026-10-07",
         "trecho": "\"nome\":\"Poder Executivo\",\"codTipo\":30000,\"tipo\":\"Órgão do Poder Executivo\""
+      },
+      {
+        "titulo": "PEC 18/2025 — situação da proposição (API de Dados Abertos da Câmara)",
+        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500080",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"descricaoTramitacao\":\"Expedição de Documento\",\"codTipoTramitacao\":\"190\",\"descricaoSituacao\":\"Aguardando Apreciação pelo Senado Federal\",\"codSituacao\":926"
+      },
+      {
+        "titulo": "PEC 18/2025 — situação da proposição (API de Dados Abertos da Câmara)",
+        "veiculo": "Câmara dos Deputados (Dados Abertos)",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2500080",
+        "tipo": "primaria",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"statusProposicao\":{\"dataHora\":\"2026-03-10T00:00\",\"sequencia\":354,\"siglaOrgao\":\"MESA\""
       }
     ]
   }

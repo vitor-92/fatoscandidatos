@@ -190,7 +190,7 @@ export const TEMAS_POSICAO = [
 export const TemaPosicaoId = z.enum(TEMAS_POSICAO.map(([id]) => id) as [string, ...string[]]);
 
 export const Evidencia = Fonte.extend({
-  tipo_evidencia: z.enum(['voto', 'ato_de_governo', 'proposicao', 'declaracao', 'plano_de_governo']),
+  tipo_evidencia: z.enum(['voto', 'ato_de_governo', 'proposicao', 'decisao_judicial', 'declaracao', 'plano_de_governo']),
 });
 export type Evidencia = z.infer<typeof Evidencia>;
 

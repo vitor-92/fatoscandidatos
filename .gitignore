@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+coverage/
+qa/screenshots/
+qa/lighthouse/
+research/raw/*.pdf
+!research/raw/plano-*.pdf

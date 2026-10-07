@@ -22,7 +22,6 @@ export interface ChartMandato {
 export interface ChartChoque {
   rotulo: string;
   inicio: number;
-  fim?: number;
 }
 interface Props {
   titulo: string;
@@ -156,7 +155,7 @@ export default function TermShadedChart({ titulo, dados, mandatos, choques = [],
               label={estreito ? undefined : { value: c.rotulo, position: 'insideBottomLeft', fill: tk['--ink-2'], fontSize: 10 }}
             />
           ))}
-          {zeroBaseline === false && yMin < 0 && yMax > 0 && <ReferenceLine y={0} stroke={tk['--axis']} strokeWidth={1} />}
+          {yMin < 0 && yMax > 0 && <ReferenceLine y={0} stroke={tk['--ink-3']} strokeWidth={1} />}
           <XAxis
             dataKey="ano"
             type="number"

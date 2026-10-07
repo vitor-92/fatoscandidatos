@@ -82,21 +82,6 @@ export function serie(id: string): SerieIndicador | undefined {
   return series.find((s) => s.id === id);
 }
 
-/** Agregados calculados por scripts/compute-aggregates.ts (opcional no build). */
-export const agregados = arquivo('agregados.json') as AgregadosJuridicos | undefined;
-
-export interface AgregadosJuridicos {
-  gerado_em: string;
-  ipca_ref: string;
-  por_candidato: Record<
-    Candidato,
-    Record<
-      string,
-      Record<string, { nominal: number; corrigido: number | null; parcelas: { caso_id: string; descricao: string; brl_nominal: number; ano: number; corrigido: number | null }[] }>
-    >
-  >;
-}
-
 /** Data mais recente de verificação em todos os dados (para "dados atualizados em"). */
 export const dataAtualizacao: string = (() => {
   const datas: string[] = [];

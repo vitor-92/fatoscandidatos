@@ -26,9 +26,12 @@ export const ORDEM_ESCOPOS: Escopo[] = ['pessoal', 'governo', 'partido', 'famili
  * Fator de correção pelo IPCA (dez/dez) de valores do ano `ano` para dezembro do último ano completo da série.
  * Aproximação documentada: trata o valor como expresso em preços de dezembro do ano de referência.
  */
-export function fatorIpca(ipca: SerieIndicador | undefined, ano: number): { fator: number | null; anoRef: number | null } {
-  if (!ipca) return { fator: null, anoRef: null };
-  const taxas = new Map(ipca.dados.filter((d) => d.valor !== null).map((d) => [Number(d.periodo), d.valor as number]));
+export function taxasIpca(ipca: SerieIndicador | undefined): Map<number, number> {
+  return new Map((ipca?.dados ?? []).filter((d) => d.valor !== null).map((d) => [Number(d.periodo), d.valor as number]));
+}
+
+export function fatorIpca(taxas: Map<number, number>, ano: number): { fator: number | null; anoRef: number | null } {
+  if (taxas.size === 0) return { fator: null, anoRef: null };
   const anoRef = Math.max(...taxas.keys());
   if (ano >= anoRef) return { fator: 1, anoRef };
   let f = 1;
@@ -41,19 +44,20 @@ export function fatorIpca(ipca: SerieIndicador | undefined, ano: number): { fato
 }
 
 /**
- * Soma os valores dos casos por escopo e tipo. Valores do mesmo caso, tipo e descrição idêntica não são duplicados.
+ * Soma os valores dos casos por escopo e tipo. Valor repetido no mesmo caso (mesmo tipo, valor, ano e descrição) conta uma vez.
  * Regra: nunca soma tipos diferentes; nunca mistura escopos.
  */
 export function agregar(casos: CasoJuridico[], ipca: SerieIndicador | undefined): { agregados: Agregados; anoRef: number | null } {
   const ag = Object.fromEntries(ORDEM_ESCOPOS.map((e) => [e, {}])) as Agregados;
+  const taxas = taxasIpca(ipca);
   let anoRef: number | null = null;
   for (const c of casos) {
     const vistos = new Set<string>();
     for (const v of c.valores) {
-      const chave = `${v.tipo}|${v.brl_nominal}|${v.ano_referencia}`;
+      const chave = `${v.tipo}|${v.brl_nominal}|${v.ano_referencia}|${v.descricao}`;
       if (vistos.has(chave)) continue;
       vistos.add(chave);
-      const { fator, anoRef: ref } = fatorIpca(ipca, v.ano_referencia);
+      const { fator, anoRef: ref } = fatorIpca(taxas, v.ano_referencia);
       anoRef = ref;
       const cel = (ag[c.escopo][v.tipo] ??= { nominal: 0, corrigido: 0, parcelas: [] });
       const corrigido = fator === null ? null : v.brl_nominal * fator;

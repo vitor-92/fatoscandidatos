@@ -51,17 +51,17 @@ export function sinal(v: number | null | undefined, casas = 1, sufixo = ''): str
 /** R$ compacto: 1.2e9 -> "R$ 1,2 bilhão"; 3.4e9 -> "R$ 3,4 bilhões". */
 export function reais(v: number | null | undefined): string {
   if (v === null || v === undefined || !Number.isFinite(v)) return '—';
-  const abs = Math.abs(v);
   const fmt = (n: number, c = 1) => n.toLocaleString('pt-BR', { minimumFractionDigits: 0, maximumFractionDigits: c });
-  if (abs >= 1e9) {
-    const n = v / 1e9;
+  const arred = (n: number) => Math.round(n * 10) / 10;
+  if (Math.abs(arred(v / 1e9)) >= 1) {
+    const n = arred(v / 1e9);
     return `R$ ${fmt(n)} ${Math.abs(n) < 2 ? 'bilhão' : 'bilhões'}`;
   }
-  if (abs >= 1e6) {
-    const n = v / 1e6;
+  if (Math.abs(arred(v / 1e6)) >= 1) {
+    const n = arred(v / 1e6);
     return `R$ ${fmt(n)} ${Math.abs(n) < 2 ? 'milhão' : 'milhões'}`;
   }
-  if (abs >= 1e3) return `R$ ${fmt(v / 1e3)} mil`;
+  if (Math.abs(v) >= 1e3) return `R$ ${fmt(v / 1e3)} mil`;
   return `R$ ${fmt(v, 2)}`;
 }
 

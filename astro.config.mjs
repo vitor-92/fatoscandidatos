@@ -4,7 +4,7 @@ import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
-const site = process.env.SITE_URL ?? 'https://fatoscandidatos.up.railway.app';
+const site = process.env.SITE_URL || 'https://fatoscandidatos.up.railway.app';
 
 export default defineConfig({
   site,

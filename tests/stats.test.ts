@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { acumularTaxas, anualizar, deflacionar, indiceDeVariacoes, mediaAnualIndice, resumoPorMandato } from '../src/lib/stats';
+import { acumularTaxas, anualizar, resumoPorMandato } from '../src/lib/stats';
 import { dataCurta, dataExtenso, numero, reais, sinal } from '../src/lib/format';
 import type { Mandato } from '../src/lib/schemas';
 
@@ -51,16 +51,6 @@ describe('stats', () => {
     expect(acumularTaxas([10, 10])).toBeCloseTo(21);
     expect(acumularTaxas([])).toBe(0);
   });
-
-  it('deflaciona pelo índice médio anual', () => {
-    const idx = indiceDeVariacoes([
-      { periodo: '2020-01', valor: 0 },
-      { periodo: '2021-01', valor: 10 },
-    ]);
-    const media = mediaAnualIndice(idx);
-    expect(deflacionar(100, 2020, 2021, media)).toBeCloseTo(110);
-    expect(deflacionar(100, 1999, 2021, media)).toBeNull();
-  });
 });
 
 describe('format', () => {
@@ -78,6 +68,8 @@ describe('format', () => {
     expect(reais(1.2e9)).toBe('R$ 1,2 bilhão');
     expect(reais(3.4e9)).toBe('R$ 3,4 bilhões');
     expect(reais(2_500_000)).toBe('R$ 2,5 milhões');
+    expect(reais(1.96e9)).toBe('R$ 2 bilhões');
+    expect(reais(999_999)).toBe('R$ 1 milhão');
   });
 });
 

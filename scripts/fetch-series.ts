@@ -11,6 +11,7 @@ import { SPECS, type Ponto, type Spec, type Src } from './series-specs';
 const OUT = join(import.meta.dirname, '..', 'src', 'data', 'series');
 const HOJE = new Date().toISOString().slice(0, 10);
 const MES_ATUAL = HOJE.slice(0, 7);
+const ANO_ATUAL = Number(HOJE.slice(0, 4));
 
 async function getJson(url: string, tentativas = 3): Promise<unknown> {
   let ultimo: unknown;
@@ -35,13 +36,13 @@ function brDateToIso(d: string): string {
 export function urlDe(src: Src): string {
   switch (src.kind) {
     case 'bcb':
-      return `https://api.bcb.gov.br/dados/serie/bcdata.sgs.${src.code}/dados?formato=json&dataInicial=01/01/1994&dataFinal=31/12/2026`;
+      return `https://api.bcb.gov.br/dados/serie/bcdata.sgs.${src.code}/dados?formato=json&dataInicial=01/01/1994&dataFinal=31/12/${ANO_ATUAL}`;
     case 'ipea':
       return `http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='${src.code}')`;
     case 'sidra':
       return `https://apisidra.ibge.gov.br/values/${src.path}`;
     case 'wb':
-      return `https://api.worldbank.org/v2/country/BR/indicator/${src.code}?format=json&per_page=200&date=1990:2026`;
+      return `https://api.worldbank.org/v2/country/BR/indicator/${src.code}?format=json&per_page=200&date=1990:${ANO_ATUAL}`;
   }
 }
 

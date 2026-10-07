@@ -9,7 +9,8 @@ interface Props { serie: SerieIndicador; nivel?: 'h2' | 'h3' }
 const { serie: s, nivel: H = 'h3' } = Astro.props;
 const { anual, linhas, ultimoAno, primeiroAno } = analisar(s, mandatos);
 const l = leitura(s, linhas, choques, ultimoAno);
-const zero = s.agregacao_mandato !== 'media' || /índice|Gini|anos|US\$|R\$|bilh|milh|mil |pontos|km/.test(s.unidade) ? false : undefined;
+// Barras de mandato e linhas não precisam começar em zero; a linha y=0 aparece quando a série cruza o zero.
+const zero = undefined;
 const dadosGrafico = anual.map((p) => ({ ano: Number(p.periodo), valor: p.valor }));
 const destaqueCls = { lula: 'row-lula', flavio: 'row-flavio', neutro: '' } as const;
 const titulo = s.nome;

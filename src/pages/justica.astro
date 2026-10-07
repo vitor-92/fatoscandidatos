@@ -6,7 +6,7 @@ import SumPanel from '@/components/SumPanel.astro';
 import StatusBadge from '@/components/StatusBadge.astro';
 import CandidateLabel from '@/components/CandidateLabel.astro';
 import { casos, serie, dataAtualizacao } from '@/lib/data';
-import { agregar } from '@/lib/agregados';
+import { agregar, contarStatus } from '@/lib/agregados';
 import { NOME_CANDIDATO, ROTULO_ESCOPO, ROTULO_STATUS, DEFINICAO_STATUS } from '@/lib/format';
 import type { Candidato, Escopo, StatusJuridico } from '@/lib/schemas';
 
@@ -21,12 +21,8 @@ const dados = cands.map((c) => {
   return { c, pessoais, contexto, ...agregar(lista, ipca) };
 });
 const statusUsados = [...new Set(cands.flatMap((c) => casos[c].map((x) => x.status)))] as StatusJuridico[];
-const resumoStatus = (c: Candidato) => {
-  const m = new Map<StatusJuridico, number>();
-  casos[c].filter((x) => x.escopo === 'pessoal').forEach((x) => m.set(x.status, (m.get(x.status) ?? 0) + 1));
-  return m;
-};
-const todosStatus = [...new Set(cands.flatMap((c) => [...resumoStatus(c).keys()]))];
+const contagens = Object.fromEntries(cands.map((c) => [c, contarStatus(casos[c])])) as Record<Candidato, Record<string, number>>;
+const todosStatus = [...new Set(cands.flatMap((c) => Object.keys(contagens[c])))] as StatusJuridico[];
 ---
 <BaseLayout
   title="Corrupção e Justiça: processos e investigações"
@@ -59,7 +55,7 @@ const todosStatus = [...new Set(cands.flatMap((c) => [...resumoStatus(c).keys()]
           <thead><tr><th scope="col">Situação atual</th>{cands.map((c) => <th scope="col">{NOME_CANDIDATO[c]}</th>)}</tr></thead>
           <tbody>
             {todosStatus.map((s) => (
-              <tr><th scope="row">{ROTULO_STATUS[s]}</th>{cands.map((c) => <td>{resumoStatus(c).get(s) ?? 0}</td>)}</tr>
+              <tr><th scope="row">{ROTULO_STATUS[s]}</th>{cands.map((c) => <td>{contagens[c][s] ?? 0}</td>)}</tr>
             ))}
             <tr><th scope="row">Total de casos pessoais</th>{dados.map((d) => <td class="font-semibold">{d.pessoais.length}</td>)}</tr>
           </tbody>

@@ -35,7 +35,6 @@ export function choquesParaGrafico(choques: Choque[]): ChartChoque[] {
   return choques.filter((c) => CHOQUES_GRAFICO.includes(c.id)).map((c) => ({
     rotulo: ROTULO_CURTO_CHOQUE[c.id] ?? c.rotulo,
     inicio: /^\d{4}$/.test(c.inicio) ? Number(c.inicio) : anoFrac(c.inicio.length === 7 ? `${c.inicio}-01` : c.inicio),
-    fim: c.fim ? (/^\d{4}$/.test(c.fim) ? Number(c.fim) + 1 : anoFrac(c.fim.length === 7 ? `${c.fim}-28` : c.fim)) : undefined,
   }));
 }
 

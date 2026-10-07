@@ -114,8 +114,18 @@
     "tema_id": "banco-central",
     "tema": "Autonomia do Banco Central",
     "candidato": "lula",
-    "posicao_resumo": "Declarou em 2023 que reavaliaria a autonomia do Banco Central conforme os resultados e, depois, que nunca foi favorável à independência do BC. O plano não trata da autonomia do BC; propõe condições para redução sustentada dos juros.",
+    "posicao_resumo": "Declarou em 2023 que reavaliaria a autonomia do Banco Central conforme os resultados e, depois, que nunca foi favorável à independência do BC. Indicou Gabriel Galípolo para presidir o BC (2025–2028), aprovado pelo Senado em 2024. O plano não trata da autonomia do BC.",
     "evidencias": [
+      {
+        "titulo": "Senado aprova Gabriel Galípolo para presidir Banco Central",
+        "veiculo": "Senado Federal",
+        "url": "https://www12.senado.leg.br/noticias/materias/2024/10/08/senado-aprova-gabriel-galipolo-para-presidir-banco-central",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2024-10-08",
+        "data_acesso": "2026-10-07",
+        "trecho": "Atual diretor de Política Monetária do BC, Gabriel Muricca Galípolo foi indicado pelo presidente da República, Luiz Inácio Lula da Silva, para substituir o atual presidente da autarquia, Roberto Campos Neto"
+      },
       {
         "titulo": "Lula fala em rever autonomia do BC se economia não melhorar",
         "veiculo": "Poder360",
@@ -125,6 +135,16 @@
         "data_publicacao": "2023-02-16",
         "data_acesso": "2026-10-07",
         "trecho": "O que eu quero saber é o resultado. Um Banco Central autônomo vai ser melhor? Vai melhorar a economia? Ótimo. Mas se não melhorar, vamos ter que mudar"
+      },
+      {
+        "titulo": "Lula diz que pretende reavaliar autonomia do Banco Central no fim do mandato de Campos Neto",
+        "veiculo": "Rádio Itatiaia",
+        "url": "https://www.itatiaia.com.br/politica/lula-diz-que-pretende-reavaliar-autonomia-do-banco-central-no-fim-do-mandato-de-campos-neto",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2023-02-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "“O que eu quero saber é o resultado (de um BC autônomo), o resultado vai ser melhor? Um Banco Central autônomo vai ser melhor? Vai melhorar a economia? Ótimo, mas se não melhorar, nós temos que mudar”, afirmou Lula."
       },
       {
         "titulo": "Lula confia em Galípolo, critica autonomia do BC e vê espaço para queda dos juros",
@@ -307,6 +327,16 @@
         "trecho": "Eu acho que deveria ser da ciência"
       },
       {
+        "titulo": "Debate da maconha é da ciência e STF podia não se meter, diz Lula",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/governo/debate-da-maconha-e-da-ciencia-e-stf-podia-nao-se-meter-diz-lula/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2024-06-26",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta 4ª feira (26.jun.2024) que o debate sobre a maconha é da ciência e sugeriu que o STF (Supremo Tribunal Federal) não deveria “se meter em tudo”"
+      },
+      {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 25",
         "veiculo": "TSE",
         "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/proposta_governo/proposta_governo_2026_BR.zip",
@@ -322,7 +352,7 @@
     "tema_id": "aborto",
     "tema": "Aborto",
     "candidato": "lula",
-    "posicao_resumo": "Em 2024, chamou de \"insanidade\" o projeto que equipara aborto a homicídio e declarou ser contra o aborto, mas defendeu tratá-lo como questão de saúde pública. O plano fala em garantir \"direitos sexuais e reprodutivos\", sem mencionar aborto.",
+    "posicao_resumo": "Em 2024, chamou de \"insanidade\" o projeto que equipara aborto a homicídio e declarou ser contra o aborto, mas defendeu tratá-lo como questão de saúde pública. Em 2023, o governo retirou o Brasil do Consenso de Genebra, declaração internacional contra o aborto. O plano fala em \"direitos sexuais e reprodutivos\", sem mencionar aborto.",
     "evidencias": [
       {
         "titulo": "Lula diz ser 'insanidade' projeto de lei que equipara aborto a homicídio",
@@ -333,6 +363,36 @@
         "data_publicacao": "2024-06-15",
         "data_acesso": "2026-10-07",
         "trecho": "Eu sou contra aborto, entretanto, como aborto é realidade, a gente precisa tratar aborto como questão de saúde pública"
+      },
+      {
+        "titulo": "Lula diz que é “insanidade” projeto sobre aborto que pune vítimas com mais rigor",
+        "veiculo": "InfoMoney (Reuters)",
+        "url": "https://www.infomoney.com.br/?p=2498529",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2024-06-15",
+        "data_acesso": "2026-10-07",
+        "trecho": "“Eu fui casado, tive cinco filho, oito netos e uma bisneta, sou contra o aborto. Entretanto, como o aborto é a realidade, a gente precisa tratar o aborto como uma questão de saúde pública”, acrescentou o presidente."
+      },
+      {
+        "titulo": "Brasil deixa aliança contra o aborto e “a favor da família”",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/governo/brasil-deixa-alianca-contra-o-aborto-e-a-favor-da-familia/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-01-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Brasil deixou nesta 3ª feira (17.jan.2023) o Consenso de Genebra, aliança internacional conservadora a favor do “papel da família” e contra o aborto."
+      },
+      {
+        "titulo": "Brasil deixa Consenso de Genebra, aliança internacional antiaborto",
+        "veiculo": "Diário do Nordeste",
+        "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/brasil-deixa-consenso-de-genebra-alianca-internacional-antiaborto-1.3324893",
+        "tipo": "secundaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2023-01-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "O Governo Federal anunciou nesta terça-feira (17) a saída do Brasil do Consenso de Genebra, uma aliança internacional contrária ao aborto. De acordo com nota, o documento possui um \"entendimento limitativo dos direitos sexuais e reprodutivos e do conceito de família\"."
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 21",
@@ -597,6 +657,16 @@
         "data_acesso": "2026-10-07",
         "trecho": "O presidente Luiz Inácio Lula da Silva afirmou, nesta sexta-feira, 14, em reunião fechada com o presidente da China, Xi Jinping, que “ninguém vai proibir que o Brasil aprimore suas relações” com o país asiático.",
         "tipo_evidencia": "declaracao"
+      },
+      {
+        "titulo": "\"Não se meta nas eleições no Brasil\", diz Lula a Trump",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-06/nao-se-meta-nas-eleicoes-no-brasil-diz-lula-trump",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-06-17",
+        "data_acesso": "2026-10-07",
+        "trecho": "“As eleições no Brasil são um problema do Brasil, como as eleições americanas são problema deles e não são um problema meu. A única coisa que eu quero é respeito pelo Brasil, assim como eu tenho pelos Estados Unidos”, completou."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -605,7 +675,7 @@
     "tema_id": "stf-instituicoes",
     "tema": "STF e instituições",
     "candidato": "lula",
-    "posicao_resumo": "Em 2024, ao comentar decisão do STF sobre maconha, disse que a Corte \"não tem que se meter em tudo\". O plano propõe diálogo com o Judiciário \"respeitada a autonomia dos Poderes\" e continuidade de medidas de integridade e combate à corrupção.",
+    "posicao_resumo": "Em 2024, disse que o STF \"não tem que se meter em tudo\". Em 2025, chamou de \"inaceitável\" a sanção dos EUA ao ministro Alexandre de Moraes e defendeu a independência do Judiciário. Indicou Jorge Messias ao STF; o Senado rejeitou a indicação em 2026. O plano propõe diálogo com o Judiciário \"respeitada a autonomia dos Poderes\".",
     "evidencias": [
       {
         "titulo": "\"Supremo não tem que se meter em tudo\", diz Lula sobre decisão do STF sobre maconha",
@@ -616,6 +686,46 @@
         "data_publicacao": "2024-06-26",
         "data_acesso": "2026-10-07",
         "trecho": "A Suprema Corte não tem que se meter em tudo"
+      },
+      {
+        "titulo": "Interferência dos EUA é “inaceitável”, diz Lula após sanção a Moraes",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-governo/interferencia-dos-eua-e-inaceitavel-diz-lula-apos-sancao-a-moraes/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2025-07-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "e do respeito aos direitos humanos no Brasil é a independência do Poder Judiciário e qualquer tentativa de enfraquecê-lo constitui ameaça ao próprio regime democrático. Justiça não se negocia”, escreveu o presidente."
+      },
+      {
+        "titulo": "Lula critica sanções a Moraes e diz que interferência dos EUA na Justiça é 'inaceitável'",
+        "veiculo": "Band",
+        "url": "https://www.band.com.br/noticias/nota-lula-sancao-moraes-202507302108",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2025-07-30",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"O governo brasileiro se solidariza com o ministro Alexandre de Moraes, do Supremo Tribunal Federal, alvo de sanções motivadas pela ação de políticos brasileiros que traem nossa pátria e nosso povo em defesa dos próprios interesses\", diz o texto."
+      },
+      {
+        "titulo": "Indicação de Jorge Messias ao STF é rejeitada pelo Senado",
+        "veiculo": "Senado Federal",
+        "url": "https://www12.senado.leg.br/noticias/materias/2026/04/29/indicacao-de-jorge-messias-ao-stf-e-rejeitada-pelo-senado",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2026-04-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "O atual advogado-geral da União foi indicado para o cargo pelo presidente Luiz Inácio Lula da Silva, na vaga decorrente da aposentadoria antecipada de Luís Roberto Barroso, que deixou o tribunal em outubro de 2025."
+      },
+      {
+        "titulo": "Lula diz que indicará Jorge Messias novamente ao STF",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/lula-diz-que-indicara-jorge-messias-novamente-ao-stf/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2026-05-29",
+        "data_acesso": "2026-10-07",
+        "trecho": "O presidente Luiz Inácio Lula da Silva afirmou nesta sexta-feira (29) que indicará, novamente, o advogado-geral da União Jorge Messias para o (Supremo Tribunal Federal)."
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 16",
@@ -644,6 +754,16 @@
         "data_publicacao": "2026-01-08",
         "data_acesso": "2026-10-07",
         "trecho": "O presidente Luiz Inácio Lula da Silva (PT) vetou na manhã desta quinta-feira (8) o texto do PL (projeto de lei) da Dosimetria, que promovia a redução de penas dos condenados por participarem dos atos criminosos do 8 de Janeiro."
+      },
+      {
+        "titulo": "Veto nº 3/2026 Total (Dosimetria de Penas)",
+        "veiculo": "Congresso Nacional",
+        "url": "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/17969",
+        "tipo": "primaria",
+        "tipo_evidencia": "ato_de_governo",
+        "data_publicacao": "2026-01-09",
+        "data_acesso": "2026-10-07",
+        "trecho": "Veto nº 3/2026 Total (Dosimetria de Penas) Mensagem nº 17/2026 Matéria vetada: PL 2162/2023 - Casa Iniciadora: Câmara dos Deputados PL 2162/2023 - Casa Revisora: Senado Federal Norma gerada: Lei nº 15.402 de 08/05/2026"
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 8",
@@ -756,7 +876,7 @@
     "tema_id": "redes-sociais-big-techs",
     "tema": "Regulação de redes sociais e big techs",
     "candidato": "lula",
-    "posicao_resumo": "Sancionou em 2025 o Estatuto Digital da Criança e do Adolescente (Lei 15.211). O plano defende \"regulação democrática das redes sociais e das plataformas digitais\" contra desinformação e discurso de ódio, e transparência algorítmica.",
+    "posicao_resumo": "Sancionou em 2025 o Estatuto Digital da Criança e do Adolescente (Lei 15.211) e enviou ao Congresso o PL 4.675/2025, sobre concorrência em mercados digitais. Em 2025, defendeu regular as redes e as big techs. O plano defende \"regulação democrática das redes sociais e das plataformas digitais\" e transparência algorítmica.",
     "evidencias": [
       {
         "titulo": "Lei nº 15.211, de 17 de setembro de 2025 (ECA Digital)",
@@ -767,6 +887,47 @@
         "data_publicacao": "2025-09-17",
         "data_acesso": "2026-10-07",
         "trecho": "Dispõe sobre a proteção de crianças e adolescentes em ambientes digitais (Estatuto Digital da Criança e do Adolescente)."
+      },
+      {
+        "titulo": "PL 4675/2025 — autor: Poder Executivo (Câmara dos Deputados, Dados Abertos)",
+        "veiculo": "Câmara dos Deputados",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&numero=4675&ano=2025",
+        "tipo": "primaria",
+        "tipo_evidencia": "proposicao",
+        "data_publicacao": "2025-09-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais"
+      },
+      {
+        "titulo": "PL 4675/2025 — autores (Câmara dos Deputados, Dados Abertos)",
+        "veiculo": "Câmara dos Deputados",
+        "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2562481/autores",
+        "tipo": "primaria",
+        "tipo_evidencia": "proposicao",
+        "data_publicacao": "2025-09-18",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"nome\":\"Poder Executivo\",\"codTipo\":30000,\"tipo\":\"Órgão do Poder Executivo\""
+      },
+      {
+        "titulo": "Lula anuncia projeto de lei para regular redes sociais: “É preciso criar o mínimo de procedimento”",
+        "veiculo": "Presidência da República (Planalto)",
+        "url": "https://web.archive.org/web/20250911043943/https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2025/08/lula-anuncia-projeto-de-lei-para-regular-redes-sociais-201ce-preciso-criar-o-minimo-de-procedimento201d",
+        "arquivo_url": "https://web.archive.org/web/20250911043943/https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2025/08/lula-anuncia-projeto-de-lei-para-regular-redes-sociais-201ce-preciso-criar-o-minimo-de-procedimento201d",
+        "tipo": "primaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2025-08-12",
+        "data_acesso": "2026-10-07",
+        "trecho": "vamos regulamentar, porque é preciso criar o mínimo de comportamento, o mínimo de procedimento no funcionamento de uma rede digital que fala com crianças e com adultos e que, muitas vezes, ninguém assume a responsabilidade pelo conteúdo"
+      },
+      {
+        "titulo": "Se não regularmos as redes sociais, estaremos vulneráveis, diz Lula",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/se-nao-regularmos-as-redes-sociais-estaremos-vulneraveis-diz-lula/",
+        "tipo": "secundaria",
+        "tipo_evidencia": "declaracao",
+        "data_publicacao": "2025-06-19",
+        "data_acesso": "2026-10-07",
+        "trecho": "\"Eu acho que se a gente não regular o comportamento das redes digitais, sobretudo depois da inteligência artificial, nós estamos totalmente vulneráveis\", disse o petista em entrevista ao rapper Mano Brown no podcast “Mano a Mano”"
       },
       {
         "titulo": "Programa de Governo — Diretrizes para o Programa de Transformação do Brasil (proposta registrada no TSE), p. 16",

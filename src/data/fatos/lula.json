@@ -601,11 +601,31 @@
     "escopo": "pessoal",
     "categoria": "carreira",
     "tema": "instituicoes",
-    "titulo": "TSE rejeitou a candidatura de 2018 com base na Ficha Limpa",
-    "resumo": "Em 2018, preso após condenação em 2ª instância, Lula teve o registro de candidatura à Presidência rejeitado pelo Tribunal Superior Eleitoral (TSE) com base na Lei da Ficha Limpa. Fernando Haddad (PT), registrado como vice, assumiu a cabeça de chapa e perdeu o 2º turno para Jair Bolsonaro.",
-    "data_inicio": "2018",
+    "titulo": "TSE indeferiu a candidatura de 2018 com base na Ficha Limpa",
+    "resumo": "Em sessão extraordinária iniciada em 31 de agosto de 2018, o Tribunal Superior Eleitoral (TSE) indeferiu, por 6 votos a 1, o registro de candidatura de Lula, preso após condenação em 2ª instância, com base na Lei da Ficha Limpa. Fernando Haddad (PT), registrado como vice, assumiu a cabeça de chapa e perdeu o 2º turno para Jair Bolsonaro.",
+    "data_inicio": "2018-08-31",
     "contestado": false,
     "fontes": [
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "TSE indefere pedido de registro de candidatura de Lula à Presidência da República",
+        "veiculo": "TSE",
+        "url": "https://web.archive.org/web/20191230040747/http://www.tse.jus.br/imprensa/noticias-tse/2018/Setembro/tse-indefere-pedido-de-registro-de-candidatura-de-lula-a-presidencia-da-republica",
+        "arquivo_url": "https://web.archive.org/web/20191230040747/http://www.tse.jus.br/imprensa/noticias-tse/2018/Setembro/tse-indefere-pedido-de-registro-de-candidatura-de-lula-a-presidencia-da-republica",
+        "tipo": "primaria",
+        "data_publicacao": "2018-09-01",
+        "trecho": "O Plenário do Tribunal Superior Eleitoral (TSE) indeferiu, por maioria de votos (6 a 1), o registro de candidatura do ex-presidente Luiz Inácio Lula da Silva para disputar as eleições à Presidência da República em outubro."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "TSE indefere pedido de registro de candidatura de Lula à Presidência da República",
+        "veiculo": "TSE",
+        "url": "https://web.archive.org/web/20191230040747/http://www.tse.jus.br/imprensa/noticias-tse/2018/Setembro/tse-indefere-pedido-de-registro-de-candidatura-de-lula-a-presidencia-da-republica",
+        "arquivo_url": "https://web.archive.org/web/20191230040747/http://www.tse.jus.br/imprensa/noticias-tse/2018/Setembro/tse-indefere-pedido-de-registro-de-candidatura-de-lula-a-presidencia-da-republica",
+        "tipo": "primaria",
+        "data_publicacao": "2018-09-01",
+        "trecho": "Antes de proferir seu voto, o ministro Luís Roberto Barroso esclareceu as razões que o levaram a pedir a convocação da sessão extraordinária dessa sexta-feira (31) e a realizar o julgamento do pedido de registro."
+      },
       {
         "titulo": "Aos 80 anos, Lula é candidato à Presidência pela 8ª vez",
         "veiculo": "Poder360",
@@ -948,7 +968,7 @@
     "categoria": "realizacao",
     "tema": "infraestrutura",
     "titulo": "Decreto 4.873/2003 instituiu o programa Luz para Todos",
-    "resumo": "Em 11 de novembro de 2003, Lula assinou o Decreto 4.873, que instituiu o programa Luz para Todos, com meta original de levar energia elétrica à população rural sem acesso até 2008, prazo depois estendido para 2010. Segundo o MME, com base no Censo 2000, havia dois milhões de domicílios rurais (cerca de dez milhões de pessoas) sem energia.",
+    "resumo": "Em 11 de novembro de 2003, Lula assinou o Decreto 4.873, que instituiu o Luz para Todos, com meta de levar energia elétrica à população rural sem acesso até 2008, prazo depois estendido. Segundo o MME, havia dois milhões de domicílios rurais sem energia em 2000. A meta inicial de 2 milhões de ligações foi atingida em maio de 2009, segundo artigo publicado pelo Ipea.",
     "data_inicio": "2003-11-11",
     "contestado": false,
     "fontes": [
@@ -968,9 +988,27 @@
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
         "trecho": "no ano 2000 existiam dois milhões de domicílios rurais não atendidos pela prestação dos serviços de energia elétrica. Portanto, aproximadamente dez milhões de brasileiros viviam, no meio rural, sem acesso a esse serviço público"
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Programa Luz para Todos: uma representação da teoria do programa por meio do modelo lógico (Planejamento e Políticas Públicas, n. 45, 2015)",
+        "veiculo": "Ipea",
+        "url": "https://repositorio.ipea.gov.br/bitstreams/2e9ab856-f25b-4f3b-990b-44d24a657bd9/download",
+        "tipo": "secundaria",
+        "data_publicacao": "2015",
+        "trecho": "Não se pode esquecer que a meta inicial do governo federal era de dois milhões de ligações, atendida em maio de 2009, beneficiando 10 milhões de pessoas."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Sobre o Programa — Programa Luz para Todos",
+        "veiculo": "Ministério de Minas e Energia",
+        "url": "https://www.gov.br/mme/pt-br/destaques/Programa%20Luz%20para%20Todos/sobre-o-programa",
+        "tipo": "primaria",
+        "trecho": "Os 20 anos do Programa Luz para Todos, celebrados em 11 de novembro de 2023, permitiram alcançar 3,6 milhões de domicílios, beneficiando 17,2 milhões de pessoas"
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "detalhes": "Resultado medido: segundo artigo publicado na revista Planejamento e Políticas Públicas, do Ipea (2015), a meta inicial de dois milhões de ligações foi atendida em maio de 2009, beneficiando 10 milhões de pessoas. Segundo o Ministério de Minas e Energia, até os 20 anos do programa (novembro de 2023), somando os governos que o mantiveram, 3,6 milhões de domicílios foram atendidos, com 17,2 milhões de pessoas beneficiadas."
   },
   {
     "id": "lula-pac-2007",
@@ -1401,7 +1439,7 @@
     "categoria": "realizacao",
     "tema": "infraestrutura",
     "titulo": "Lei 14.620/2023 retomou o Minha Casa, Minha Vida",
-    "resumo": "Em 13 de julho de 2023, foi sancionada a Lei 14.620, conversão da MP 1.162/2023, que voltou a dispor sobre o Programa Minha Casa, Minha Vida, revogou dispositivos da Lei 14.118/2021, que havia instituído o Programa Casa Verde e Amarela, e alterou leis sobre desapropriação, registros públicos e FGTS.",
+    "resumo": "Em 13 de julho de 2023, foi sancionada a Lei 14.620, conversão da MP 1.162/2023, que voltou a dispor sobre o Minha Casa, Minha Vida e revogou dispositivos da lei do Casa Verde e Amarela. Segundo o governo, a meta de 2 milhões de moradias contratadas foi atingida em dezembro de 2025, e 1,4 milhão de unidades foram entregues até o início de 2026.",
     "data_inicio": "2023-07-13",
     "contestado": false,
     "fontes": [
@@ -1431,9 +1469,47 @@
         "data_publicacao": "2021-01-12",
         "data_acesso": "2026-10-07",
         "trecho": "LEI Nº 14.118, DE 12 DE JANEIRO DE 2021 Mensagem de veto Conversão da Medida Provisória nº 996, de 2020 Regulamento (Promulgação partes vetadas) (Vide Lei nº 14.312, de 2022) Institui o Programa Casa Verde e Amarela"
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Novo PAC já executou 89,5% dos recursos previstos até 2026, afirma Miriam Belchior",
+        "veiculo": "Casa Civil",
+        "url": "https://web.archive.org/web/20260519211814/https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/maio/novo-pac-ja-executou-89-5-dos-recursos-previstos-ate-2026-afirma-miriam-belchior",
+        "arquivo_url": "https://web.archive.org/web/20260519211814/https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/maio/novo-pac-ja-executou-89-5-dos-recursos-previstos-ate-2026-afirma-miriam-belchior",
+        "tipo": "primaria",
+        "data_publicacao": "2026-05-19",
+        "trecho": "Na habitação, por exemplo, em apenas três anos alcançamos a marca de 2 milhões de unidades habitacionais contratadas, uma meta prevista para os quatro anos de governo."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Minha Casa, Minha Vida entrega 25,8 mil moradias no Maranhão entre 2023 e 2026",
+        "veiculo": "O Imparcial",
+        "url": "https://oimparcial.com.br/noticias/2026/03/minha-casa-minha-vida-entrega-258-mil-moradias-no-maranhao-entre-2023-e-2026/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-30",
+        "trecho": "No cenário nacional, o programa soma 1,4 milhão de unidades entregues no mesmo período."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Minha Casa, Minha Vida entrega 25,8 mil moradias no Maranhão entre 2023 e 2026",
+        "veiculo": "O Imparcial",
+        "url": "https://oimparcial.com.br/noticias/2026/03/minha-casa-minha-vida-entrega-258-mil-moradias-no-maranhao-entre-2023-e-2026/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-03-30",
+        "trecho": "O objetivo foi alcançado com um ano de antecedência, em dezembro de 2025, o que levou à ampliação do horizonte para 3 milhões de contratações até o encerramento de 2026."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Ministro Jader Filho exalta Minha Casa, Minha Vida como maior investimento em habitação",
+        "veiculo": "Jornal de Brasília",
+        "url": "https://jornaldebrasilia.com.br/noticias/economia/ministro-jader-filho-exalta-minha-casa-minha-vida-como-maior-investimento-em-habitacao/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-02-24",
+        "trecho": "Até o momento, mais de 1,3 milhão de unidades já foram entregues desde 2023, com outras 1,1 milhão em obras."
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "detalhes": "Números informados pelo governo federal: a ministra da Casa Civil, Miriam Belchior, disse em maio de 2026 que o programa alcançou 2 milhões de unidades contratadas em três anos; segundo dados do Ministério das Cidades publicados pelo O Imparcial, foram 1,4 milhão de unidades entregues entre 2023 e o início de 2026 (em fevereiro de 2026, o ministro Jader Filho citou mais de 1,3 milhão entregues e 1,1 milhão em obras). A página da Casa Civil está fora do ar no período eleitoral; usou-se cópia do Internet Archive."
   },
   {
     "id": "lula-arcabouco-fiscal-2023",
@@ -1590,7 +1666,7 @@
     "categoria": "realizacao",
     "tema": "infraestrutura",
     "titulo": "Decreto 11.632/2023 instituiu o Novo PAC",
-    "resumo": "Em 11 de agosto de 2023, Lula assinou o Decreto 11.632, que instituiu o Programa de Aceleração do Crescimento – Novo PAC, com comitê gestor e grupo executivo, e revogou o decreto de 2007 que criara o PAC original.",
+    "resumo": "Em 11 de agosto de 2023, Lula assinou o Decreto 11.632, que instituiu o Novo PAC e revogou o decreto de 2007 do PAC original. Segundo a Casa Civil, até março de 2026 foram executados 89,5% dos recursos previstos para 2023–2026, somando fontes públicas e privadas. Até dezembro de 2024, 16,6% das obras e projetos estavam concluídos, segundo a Exame.",
     "data_inicio": "2023-08-11",
     "contestado": false,
     "fontes": [
@@ -1610,9 +1686,47 @@
         "tipo": "primaria",
         "data_acesso": "2026-10-07",
         "trecho": "Revogado pelo Decreto nº 11.632, de 2023"
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Novo PAC já executou 89,5% dos recursos previstos até 2026, afirma Miriam Belchior",
+        "veiculo": "Casa Civil",
+        "url": "https://web.archive.org/web/20260519211814/https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/maio/novo-pac-ja-executou-89-5-dos-recursos-previstos-ate-2026-afirma-miriam-belchior",
+        "arquivo_url": "https://web.archive.org/web/20260519211814/https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/maio/novo-pac-ja-executou-89-5-dos-recursos-previstos-ate-2026-afirma-miriam-belchior",
+        "tipo": "primaria",
+        "data_publicacao": "2026-05-19",
+        "trecho": "Até março de 2026, já foram executados 89,5% do total de recursos previstos no Novo PAC para o período de 2023 a 2026"
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Novo PAC executa mais da metade dos investimentos previstos, mas só 16,6% das obras foram concluídas",
+        "veiculo": "Exame",
+        "url": "https://exame.com/brasil/novo-pac-executa-mais-da-metade-dos-investimentos-previstos-mas-so-166-das-obras-foram-concluidas/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-10",
+        "trecho": "teve apenas 16,6% das obras e projetos concluídos até dezembro de 2024, mas já executou metade do investimento previsto até 2026. Os dados foram atualizados pela Casa Civil nesta quinta-feira, 10."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Novo PAC executa mais da metade dos investimentos previstos, mas só 16,6% das obras foram concluídas",
+        "veiculo": "Exame",
+        "url": "https://exame.com/brasil/novo-pac-executa-mais-da-metade-dos-investimentos-previstos-mas-so-166-das-obras-foram-concluidas/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-04-10",
+        "trecho": "Do total executado até o momento, R$ 345,7 bilhões tiveram como origem recursos privados, R$ 183,1 bilhões são oriundos de financiamentos e R$ 106 bilhões de empresas estatais com projetos incluídos no Programa."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "O Que Lula Quer Manter e Mudar na Economia em um Novo Mandato",
+        "veiculo": "Forbes Brasil",
+        "url": "https://forbes.com.br/forbes-money/2026/10/o-que-lula-quer-manter-e-mudar-na-economia-em-um-novo-mandato/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10",
+        "trecho": "Em atualização divulgada em maio, a Casa Civil informou que a execução havia alcançado 89,5% dos recursos previstos para o ciclo até março. Esse percentual financeiro não equivale ao percentual de obras concluídas."
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "detalhes": "O valor executado informado pelo governo inclui recursos privados, financiamentos, estatais e Orçamento Geral da União (OGU); em abril de 2025, dos R$ 711 bilhões executados, R$ 345,7 bilhões eram privados e R$ 71,3 bilhões do OGU, segundo a Exame. A Forbes Brasil registrou que o percentual financeiro não equivale ao percentual de obras concluídas. A página da Casa Civil está fora do ar no período eleitoral; usou-se cópia do Internet Archive."
   },
   {
     "id": "lula-isencao-ir-5-mil-2025",
@@ -2035,6 +2149,24 @@
         "data_publicacao": "2026-08-08",
         "data_acesso": "2026-10-07",
         "trecho": "Lula tenta conquistar um 4º mandato como presidente da República. Ele governou o país de 2003 a 2010 e voltou ao Planalto em 2023."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "PT oficializa Lula como candidato à reeleição em evento em São Paulo",
+        "veiculo": "Band (BandNews FM)",
+        "url": "https://www.band.com.br/bandnews-fm/noticias/pt-oficializa-lula-como-candidato-a-reeleicao-em-evento-em-sao-paulo-202608021056",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-02",
+        "trecho": "O PT realiza na manhã deste domingo (2), no Expo Center Norte, na zona norte de São Paulo, a convenção nacional que oficializa a candidatura do presidente Luiz Inácio Lula da Silva à reeleição."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "PT oficializa candidatura de Lula à reeleição durante convenção nacional em São Paulo",
+        "veiculo": "Correio (Salvador)",
+        "url": "https://www.correio24horas.com.br/brasil/pt-oficializa-candidatura-de-lula-a-reeleicao-durante-convencao-nacional-em-sao-paulo-0826",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-08-02",
+        "trecho": "O Partido dos Trabalhadores oficializou neste domingo (2) a candidatura do presidente Luiz Inácio Lula da Silva à reeleição durante uma convenção partidária realizada em São Paulo. O evento ocorreu no Expo Center Norte, na Zona Norte da capital paulista"
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2046,7 +2178,7 @@
     "categoria": "eleicao_2026",
     "tema": "instituicoes",
     "titulo": "Após o 1º turno, disse que esperava vencer na primeira votação",
-    "resumo": "Em discurso em São Paulo na noite de 4 de outubro de 2026, Lula agradeceu os votos, reconheceu que esperava vencer no 1º turno e disse que o 2º turno seria a hora de mostrar à população quem é o melhor candidato, segundo a Agência Brasil.",
+    "resumo": "Em discurso em São Paulo na noite de 4 de outubro de 2026, Lula agradeceu os votos e disse que estava convencido de que venceria no 1º turno. Afirmou que o 2º turno seria a hora de mostrar à população quem é o melhor candidato, segundo a Agência Brasil, a Band e O Tempo.",
     "data_inicio": "2026-10-04",
     "contestado": false,
     "fontes": [
@@ -2067,6 +2199,24 @@
         "data_publicacao": "2026-10-04",
         "data_acesso": "2026-10-07",
         "trecho": "“Nós acabamos de ter uma lição da democracia no Brasil com a votação do povo brasileiro”, afirmou Lula, logo no início de sua fala."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Lula sobre 2º turno: ‘É hora de mostrar a fotografia do Brasil que queremos’",
+        "veiculo": "Band",
+        "url": "https://www.band.com.br/politica/eleicoes/lula-sobre-2o-turno-e-hora-de-mostrar-a-fotografia-do-brasil-que-queremos",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "trecho": "O presidente e candidato à reeleição Luiz Inácio Lula da Silva (PT) afirmou neste domingo (4), que esperava vencer a eleição presidencial no primeiro turno"
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Lula diz que esperava vitória no 1º turno, mas que agora começa 'nova campanha'",
+        "veiculo": "O Tempo",
+        "url": "https://www.otempo.com.br/eleicoes/2026/presidentes/2026/10/4/lula-diz-que-esperava-vitoria-no-1-turno-mas-que-agora-comeca-nova-campanha",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-10-04",
+        "trecho": "Eu confesso que estava convencido de que eu ia ganhar as eleições no primeiro turno, mas eu já pensei isso outras vezes."
       }
     ],
     "verificado_em": "2026-10-07"
@@ -2078,7 +2228,7 @@
     "categoria": "realizacao",
     "tema": "educacao",
     "titulo": "Lei 12.202/2010 alterou as regras do Fies",
-    "resumo": "Em 14 de janeiro de 2010, Lula sancionou a Lei 12.202, que alterou a lei do Fies (criado em 2001). A lei permitiu abater o saldo devedor de professores da rede pública e de médicos de programas de saúde da família. Resultados medidos (contratos, inadimplência) não foram localizados em fonte aberta.",
+    "resumo": "Em 14 de janeiro de 2010, Lula sancionou a Lei 12.202, que alterou a lei do Fies (criado em 2001) e permitiu abater o saldo devedor de professores da rede pública e médicos de programas de saúde da família. Segundo auditoria do TCU de 2016, o Fies teve \"expansão bastante expressiva\" de 2010 a 2014, \"dissociada de instrumentos prévios de planejamento\".",
     "data_inicio": "2010-01-14",
     "contestado": false,
     "fontes": [
@@ -2090,9 +2240,46 @@
         "data_publicacao": "2010-01-14",
         "data_acesso": "2026-10-07",
         "trecho": "Altera a Lei n o 10.260, de 12 de julho de 2001, que dispõe sobre o Fundo de Financiamento ao Estudante do Ensino Superior - FIES (permite abatimento de saldo devedor do FIES aos profissionais do magistério público e médicos dos programas de saúde da família"
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "TC 011.884/2016-9 — Relatório de auditoria no Fundo de Financiamento Estudantil (Fies)",
+        "veiculo": "Tribunal de Contas da União (TCU)",
+        "url": "https://portal.tcu.gov.br/data/files/08/43/F7/B1/51B98510784389852A2818A8/011.884-2016-9%20_FIES_.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2016",
+        "trecho": "O Fies passou por expansão bastante expressiva no período de 2010 a 2014, sendo acompanhado, naturalmente, por crescimento da dotação orçamentária necessária para fazer frente às demandas do programa."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "TC 011.884/2016-9 — Relatório de auditoria no Fundo de Financiamento Estudantil (Fies)",
+        "veiculo": "Tribunal de Contas da União (TCU)",
+        "url": "https://portal.tcu.gov.br/data/files/08/43/F7/B1/51B98510784389852A2818A8/011.884-2016-9%20_FIES_.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2016",
+        "trecho": "FORTE EXPANSÃO DO PROGRAMA, DISSOCIADA DE INSTRUMENTOS PRÉVIOS DE PLANEJAMENTO."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "TC 011.884/2016-9 — Relatório de auditoria no Fundo de Financiamento Estudantil (Fies)",
+        "veiculo": "Tribunal de Contas da União (TCU)",
+        "url": "https://portal.tcu.gov.br/data/files/08/43/F7/B1/51B98510784389852A2818A8/011.884-2016-9%20_FIES_.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2016",
+        "trecho": "Em 2015, o programa apresentou diminuição do número de contratos firmados em relação ao ano imediatamente anterior; entretanto, o estoque de contratos de financiamento estudantil cresceu, chegando ao patamar de 2,1 milhões."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "TC 011.884/2016-9 — Relatório de auditoria no Fundo de Financiamento Estudantil (Fies)",
+        "veiculo": "Tribunal de Contas da União (TCU)",
+        "url": "https://portal.tcu.gov.br/data/files/08/43/F7/B1/51B98510784389852A2818A8/011.884-2016-9%20_FIES_.pdf",
+        "tipo": "primaria",
+        "data_publicacao": "2016",
+        "trecho": "não seria possível ao FNDE aferir a inadimplência da carteira do Fies, pois as informações dos financiamentos de uma carteira de 2,1 milhões de beneficiários estariam sendo monitoradas apenas mediante planilha eletrônica (planilha Excel)."
       }
     ],
-    "verificado_em": "2026-10-07"
+    "verificado_em": "2026-10-07",
+    "detalhes": "Resultado medido: no Gráfico 3 da auditoria do TCU (dados do FNDE), os contratos firmados passaram de 32.654 em 2009 para 76.039 em 2010 e chegaram a 732.593 em 2014, já no governo Dilma Rousseff; em 2015 caíram para 287.451. O estoque chegou a 2,1 milhões de contratos. Segundo o relatório, servidores do FNDE informaram que não era possível aferir a inadimplência da carteira, monitorada apenas em planilhas eletrônicas."
   },
   {
     "id": "lula-brics-presidencia-2025",
@@ -2204,7 +2391,7 @@
     "id": "lula-posicao-venezuela-ataque-eua-2026",
     "tema": "politica_externa",
     "titulo": "Condenou o ataque dos EUA à Venezuela e a captura de Maduro",
-    "resumo": "Em 3 de janeiro de 2026, Lula condenou o ataque dos Estados Unidos à Venezuela. Disse que os bombardeios e a captura de Nicolás Maduro \"ultrapassam uma linha inaceitável\" e representam \"afronta gravíssima à soberania da Venezuela\" e \"precedente extremamente perigoso\", segundo o g1.",
+    "resumo": "Em 3 de janeiro de 2026, em publicação nas redes sociais, Lula condenou o ataque dos Estados Unidos à Venezuela. Disse que os bombardeios e a captura de Nicolás Maduro \"ultrapassam uma linha inaceitável\" e representam \"afronta gravíssima à soberania da Venezuela\" e \"precedente extremamente perigoso\", segundo o g1 e a Bloomberg Línea.",
     "data_inicio": "2026-01-03",
     "fontes": [
       {
@@ -2215,6 +2402,24 @@
         "data_publicacao": "2026-01-03",
         "data_acesso": "2026-10-07",
         "trecho": "\"Os bombardeios em território venezuelano e a captura do seu presidente ultrapassam uma linha inaceitável. Esses atos representam uma afronta gravíssima à soberania da Venezuela e mais um precedente extremamente perigoso para toda a comunidade internacional.\""
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Ataque dos EUA à Venezuela e captura de Maduro são ‘inaceitáveis’, diz Lula",
+        "veiculo": "Bloomberg Línea",
+        "url": "https://www.bloomberglinea.com.br/internacional/ataque-dos-eua-a-venezuela-e-captura-de-maduro-ultrapassam-o-inaceitavel-diz-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-03",
+        "trecho": "“Os bombardeios em território venezuelano e a captura de seu presidente ultrapassam uma linha inaceitável”, escreveu o presidente brasileiro em sua conta no X."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Lula diz que ataque à Venezuela é inaceitável: ‘Flagrante violação do direito internacional’",
+        "veiculo": "Jovem Pan",
+        "url": "https://jovempan.com.br/brasil/lula-diz-que-ataque-a-venezuela-e-inaceitavel-flagrante-violacao-do-direito-internacional/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-01-03",
+        "trecho": "“Os bombardeios em território venezuelano e a captura do seu presidente ultrapassam uma linha inaceitável. Esses atos representam uma afronta gravíssima à soberania da Venezuela e mais um precedente extremamente perigoso para toda a comunidade internacional”"
       }
     ]
   },
@@ -2227,7 +2432,7 @@
     "id": "lula-posicao-eleicoes-interferencia-eua-2026",
     "tema": "politica_externa",
     "titulo": "Pediu que Trump não interfira na eleição brasileira de 2026",
-    "resumo": "Em 17 de junho de 2026, após a cúpula do G7 na França, Lula disse que Donald Trump pode continuar gostando da família Bolsonaro, mas não deve interferir na eleição brasileira, porque ela é assunto do Brasil, segundo a Al Jazeera. A fala foi publicada em inglês (\"don't meddle in the Brazilian elections\"; em tradução livre, \"não se metam nas eleições brasileiras\").",
+    "resumo": "Em 17 de junho de 2026, em entrevista coletiva após a Cúpula do G7, Lula disse que Donald Trump pode continuar gostando da família Bolsonaro, mas pediu: \"não se meta nas eleições no Brasil\". Afirmou que as eleições brasileiras são \"um problema do Brasil\", segundo a Agência Brasil, a CNN Brasil e a Al Jazeera.",
     "data_inicio": "2026-06-17",
     "fontes": [
       {
@@ -2238,6 +2443,24 @@
         "data_publicacao": "2026-06-17",
         "data_acesso": "2026-10-07",
         "trecho": "“Now, don’t meddle in the Brazilian elections, because the Brazilian elections are a Brazilian problem, just as American elections are their business, not mine,” Lula continued. “All I want is the same respect for Brazil that I have for the United States. That’s it.”"
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "\"Não se meta nas eleições no Brasil\", diz Lula a Trump",
+        "veiculo": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-06/nao-se-meta-nas-eleicoes-no-brasil-diz-lula-trump",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-17",
+        "trecho": "“As eleições no Brasil são um problema do Brasil, como as eleições americanas são problema deles e não são um problema meu. A única coisa que eu quero é respeito pelo Brasil, assim como eu tenho pelos Estados Unidos”, completou."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "No G7, Lula diz que Trump não pode \"se meter nas eleições do Brasil\"",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/politica/no-g7-lula-diz-que-trump-nao-pode-se-meter-nas-eleicoes-do-brasil/",
+        "tipo": "secundaria",
+        "data_publicacao": "2026-06-17",
+        "trecho": "O presidente Luiz Inácio Lula da Silva (PT) pediu, nesta quarta-feira (17), que Donald Trump “não se meta nas eleições do Brasil”."
       }
     ]
   },
@@ -2250,7 +2473,7 @@
     "id": "lula-posicao-gaza-genocidio-2025",
     "tema": "politica_externa",
     "titulo": "Voltou a chamar de genocídio a guerra de Israel em Gaza",
-    "resumo": "Em 3 de junho de 2025, em entrevista no Palácio do Planalto, Lula disse que em Gaza não há \"guerra normal\", mas \"um exército matando mulheres e crianças\", chamou a ação de Israel de \"genocídio\" e disse que o país \"precisa parar com esse vitimismo\", segundo a BBC News Brasil.",
+    "resumo": "Em 3 de junho de 2025, em entrevista a jornalistas no Palácio do Planalto, Lula disse que em Gaza não há \"guerra\", mas \"um exército matando mulheres e crianças\", chamou a ação de Israel de \"genocídio\" e disse que o país \"precisa parar com esse vitimismo\", segundo a BBC News Brasil, o Poder360 e o Metrópoles.",
     "data_inicio": "2025-06-03",
     "fontes": [
       {
@@ -2261,6 +2484,24 @@
         "data_publicacao": "2025-06-03",
         "data_acesso": "2026-10-07",
         "trecho": "Lula disse que não se trata de uma \"guerra normal\", mas de \"um exército matando mulheres e crianças\". \"E vem dizer que é antissemitismo? Precisa parar com esse vitimismo."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Israel deve parar com “vitimismo” e dizer que há genocídio em Gaza, diz Lula",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/poder-governo/israel-deve-parar-com-vitimismo-e-dizer-que-ha-genocidio-em-gaza-diz-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-06-03",
+        "trecho": "“Em vez de dizer que é antissemitismo, precisa parar com esse vitimismo. Precisa parar com esse vitimismo. O que está acontecendo na Faixa de Gaza é um genocídio. É a morte de mulheres e crianças que não estão participando de guerra."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Lula diz que Israel \"precisa parar com vitimismo\" na guerra em Gaza",
+        "veiculo": "Metrópoles",
+        "url": "https://www.metropoles.com/brasil/lula-diz-que-israel-precisa-parar-com-vitimismo-na-guerra-em-gaza",
+        "tipo": "secundaria",
+        "data_publicacao": "2025-06-03",
+        "trecho": "reafirmou que o que está acontecendo na Faixa de Gaza “não é uma guerra. É um exército matando mulheres e crianças”."
       }
     ]
   },
@@ -2273,7 +2514,7 @@
     "id": "lula-posicao-china-relacoes-2023",
     "tema": "politica_externa",
     "titulo": "Disse a Xi Jinping que ninguém proibirá relações Brasil–China",
-    "resumo": "Em 14 de abril de 2023, em reunião com Xi Jinping em Pequim, Lula afirmou que \"ninguém vai proibir que o Brasil aprimore suas relações\" com a China. Segundo o Estadão, ele disse ainda que a visita à Huawei mostrava que o Brasil \"não tem preconceito\" nas relações comerciais.",
+    "resumo": "Em 14 de abril de 2023, em reunião com Xi Jinping em Pequim, Lula afirmou que \"ninguém vai proibir que o Brasil aprimore\" suas relações com a China. Segundo o Estadão e a CNN Brasil, ele disse ainda que a visita à Huawei mostrava que o Brasil não tem preconceito com o povo chinês.",
     "data_inicio": "2023-04-14",
     "fontes": [
       {
@@ -2284,6 +2525,15 @@
         "data_publicacao": "2023-04-14",
         "data_acesso": "2026-10-07",
         "trecho": "O presidente Luiz Inácio Lula da Silva afirmou, nesta sexta-feira, 14, em reunião fechada com o presidente da China, Xi Jinping, que “ninguém vai proibir que o Brasil aprimore suas relações” com o país asiático."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "“Não temos preconceito com o povo chinês”, diz Lula a Xi Jinping",
+        "veiculo": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/internacional/nao-temos-preconceito-com-o-povo-chines-diz-lula-a-xi-jinping/",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-04-14",
+        "trecho": "Ontem fizemos visita à Huawei em uma demonstração que queremos dizer ao mundo que não temos preconceito com o povo chinês. E que ninguém vai proibir que o Brasil aprimore sua relação com a China."
       }
     ]
   },
@@ -2316,6 +2566,15 @@
         "data_publicacao": "2026-05-08",
         "data_acesso": "2026-10-07",
         "trecho": "A nova legislação foi assinada depois de o Congresso derrubar, na semana passada, o veto presidencial ao projeto."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Veto nº 3/2026 Total (Dosimetria de Penas)",
+        "veiculo": "Congresso Nacional",
+        "url": "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/17969",
+        "tipo": "primaria",
+        "data_publicacao": "2026-01-09",
+        "trecho": "Veto nº 3/2026 Total (Dosimetria de Penas) Mensagem nº 17/2026 Matéria vetada: PL 2162/2023 - Casa Iniciadora: Câmara dos Deputados PL 2162/2023 - Casa Revisora: Senado Federal Norma gerada: Lei nº 15.402 de 08/05/2026"
       }
     ]
   },
@@ -2328,7 +2587,7 @@
     "id": "lula-posicao-drogas-stf-2024",
     "tema": "costumes",
     "titulo": "Criticou decisão do STF sobre porte de maconha",
-    "resumo": "Em junho de 2024, após o STF decidir sobre o porte de maconha para uso pessoal, Lula disse que a Corte \"não tem que se meter em tudo\" e que o tema deveria ser tratado pela ciência e como questão de saúde pública, segundo a CNN Brasil.",
+    "resumo": "Em 26 de junho de 2024, após o STF decidir sobre o porte de maconha para uso pessoal, Lula disse que a Corte \"não tem que se meter em tudo\" e que o tema deveria ser tratado pela ciência e como questão de saúde pública, segundo a CNN Brasil e o Poder360.",
     "data_inicio": "2024-06-26",
     "fontes": [
       {
@@ -2339,6 +2598,15 @@
         "data_publicacao": "2024-06-26",
         "data_acesso": "2026-10-07",
         "trecho": "“Eu acho que deveria ser da ciência. Cadê a comunidade psiquiátrica desse país que não se manifesta? E que não é ouvida”, questionou."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Debate da maconha é da ciência e STF podia não se meter, diz Lula",
+        "veiculo": "Poder360",
+        "url": "https://www.poder360.com.br/governo/debate-da-maconha-e-da-ciencia-e-stf-podia-nao-se-meter-diz-lula/",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-06-26",
+        "trecho": "O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta 4ª feira (26.jun.2024) que o debate sobre a maconha é da ciência e sugeriu que o STF (Supremo Tribunal Federal) não deveria “se meter em tudo”"
       }
     ]
   },
@@ -2351,7 +2619,7 @@
     "id": "lula-posicao-aborto-2024",
     "tema": "costumes",
     "titulo": "Declarou ser contra o aborto, mas defendeu tratá-lo como saúde pública",
-    "resumo": "Em 15 de junho de 2024, na cúpula do G7 na Itália, Lula chamou de \"insanidade\" o projeto que equipara o aborto após 22 semanas a homicídio. Disse ser contra o aborto, mas que, \"como aborto é realidade\", deve ser tratado como questão de saúde pública, segundo o Diário do Nordeste.",
+    "resumo": "Em 15 de junho de 2024, na cúpula do G7 na Itália, Lula chamou de \"insanidade\" o projeto que equipara o aborto após 22 semanas a homicídio. Disse ser contra o aborto, mas que, \"como aborto é realidade\", deve ser tratado como questão de saúde pública, segundo o Diário do Nordeste, a Reuters e a Band.",
     "data_inicio": "2024-06-15",
     "fontes": [
       {
@@ -2362,6 +2630,24 @@
         "data_publicacao": "2024-06-15",
         "data_acesso": "2026-10-07",
         "trecho": "Eu sou contra aborto, entretanto, como aborto é realidade, a gente precisa tratar aborto como questão de saúde pública"
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Lula diz que é “insanidade” projeto sobre aborto que pune vítimas com mais rigor",
+        "veiculo": "InfoMoney (Reuters)",
+        "url": "https://www.infomoney.com.br/?p=2498529",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-06-15",
+        "trecho": "“Eu fui casado, tive cinco filho, oito netos e uma bisneta, sou contra o aborto. Entretanto, como o aborto é a realidade, a gente precisa tratar o aborto como uma questão de saúde pública”, acrescentou o presidente."
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Lula se diz contra o aborto, critica projeto e defende que lei atual seja mantida",
+        "veiculo": "Band",
+        "url": "https://www.band.com.br/noticias/lula-se-diz-contra-o-aborto-mas-critica-pl-e-defende-que-lei-atual-seja-mantida-202406151240",
+        "tipo": "secundaria",
+        "data_publicacao": "2024-06-15",
+        "trecho": "O presidente Lula (PT) ressaltou que tem uma posição contrário ao aborto. Entretanto, ele classificou o PL que tramita atualmente no Congresso Nacional como uma “insanidade”, e defendeu que a lei atual seja mantida."
       }
     ]
   },
@@ -2374,7 +2660,7 @@
     "id": "lula-posicao-autonomia-banco-central-2023",
     "tema": "economia",
     "titulo": "Disse que reavaliaria a autonomia do Banco Central pelos resultados",
-    "resumo": "Em entrevista à CNN Brasil divulgada em 16 de fevereiro de 2023, Lula disse que a autonomia do Banco Central \"nunca foi uma coisa de princípio\" para ele e que, se a economia não melhorar, \"vamos ter que mudar\", segundo o Poder360.",
+    "resumo": "Em entrevista à CNN Brasil em 16 de fevereiro de 2023, Lula disse que a autonomia do Banco Central \"nunca foi uma coisa de princípio\" para ele e que, se a economia não melhorar, a autonomia teria de mudar, segundo o Poder360 e a Rádio Itatiaia.",
     "data_inicio": "2023-02-16",
     "fontes": [
       {
@@ -2385,6 +2671,15 @@
         "data_publicacao": "2023-02-16",
         "data_acesso": "2026-10-07",
         "trecho": "O que eu quero saber é o resultado. Um Banco Central autônomo vai ser melhor? Vai melhorar a economia? Ótimo. Mas se não melhorar, vamos ter que mudar"
+      },
+      {
+        "data_acesso": "2026-10-07",
+        "titulo": "Lula diz que pretende reavaliar autonomia do Banco Central no fim do mandato de Campos Neto",
+        "veiculo": "Rádio Itatiaia",
+        "url": "https://www.itatiaia.com.br/politica/lula-diz-que-pretende-reavaliar-autonomia-do-banco-central-no-fim-do-mandato-de-campos-neto",
+        "tipo": "secundaria",
+        "data_publicacao": "2023-02-17",
+        "trecho": "“O que eu quero saber é o resultado (de um BC autônomo), o resultado vai ser melhor? Um Banco Central autônomo vai ser melhor? Vai melhorar a economia? Ótimo, mas se não melhorar, nós temos que mudar”, afirmou Lula."
       }
     ]
   },

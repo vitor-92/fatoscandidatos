@@ -1,12 +1,12 @@
 ---
 import SourceFootnotes from './SourceFootnotes.astro';
 import Cites from './Cites.astro';
-import { ROTULO_CATEGORIA, ROTULO_TEMA, dataExtenso, refsFonte } from '@/lib/format';
+import { ROTULO_CATEGORIA, ROTULO_TEMA, intervaloExtenso, refsFonte } from '@/lib/format';
 import type { Fato } from '@/lib/schemas';
 interface Props { fato: Fato; headingLevel?: 'h3' | 'h4' }
 const { fato, headingLevel: H = 'h3' } = Astro.props;
 const idp = `fato-${fato.id}`;
-const data = fato.data_inicio ? dataExtenso(fato.data_inicio) + (fato.data_fim ? ` a ${dataExtenso(fato.data_fim)}` : '') : '';
+const data = intervaloExtenso(fato.data_inicio, fato.data_fim);
 ---
 <article class="card flex flex-col p-4" id={idp}>
   <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-2">

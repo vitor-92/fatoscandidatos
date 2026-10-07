@@ -57,10 +57,10 @@ const resultados = r1 ? [...r1.resultados].sort((a, b) => b.votos - a.votos) : [
               </table>
             </div>
             <dl class="mt-3 grid gap-x-6 gap-y-1 text-sm sm:grid-cols-2">
-              {r1.comparecimento !== undefined && (<div><dt class="inline text-ink-2">Comparecimento: </dt><dd class="inline tabular-nums">{inteiro(r1.comparecimento)}</dd></div>)}
-              {r1.abstencao !== undefined && (<div><dt class="inline text-ink-2">Abstenção: </dt><dd class="inline tabular-nums">{inteiro(r1.abstencao)}</dd></div>)}
-              {r1.votos_brancos !== undefined && (<div><dt class="inline text-ink-2">Votos em branco: </dt><dd class="inline tabular-nums">{inteiro(r1.votos_brancos)}</dd></div>)}
-              {r1.votos_nulos !== undefined && (<div><dt class="inline text-ink-2">Votos nulos: </dt><dd class="inline tabular-nums">{inteiro(r1.votos_nulos)}</dd></div>)}
+              {r1.comparecimento !== undefined && (<div><dt class="inline text-ink-2">Comparecimento: </dt><dd class="inline tabular-nums">{inteiro(r1.comparecimento)} eleitores</dd></div>)}
+              {r1.abstencao !== undefined && (<div><dt class="inline text-ink-2">Abstenção: </dt><dd class="inline tabular-nums">{inteiro(r1.abstencao)} eleitores</dd></div>)}
+              {r1.votos_brancos !== undefined && (<div><dt class="inline text-ink-2">Votos em branco: </dt><dd class="inline tabular-nums">{inteiro(r1.votos_brancos)} votos</dd></div>)}
+              {r1.votos_nulos !== undefined && (<div><dt class="inline text-ink-2">Votos nulos: </dt><dd class="inline tabular-nums">{inteiro(r1.votos_nulos)} votos</dd></div>)}
             </dl>
           </section>
         )}

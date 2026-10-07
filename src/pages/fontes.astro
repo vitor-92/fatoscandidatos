@@ -18,7 +18,7 @@ const tipo = { primaria: 'primária', secundaria: 'secundária', checagem: 'chec
   <PageHeader
     eyebrow="Transparência"
     title="Fontes"
-    lead={`${total} endereços distintos, dos quais ${primarias} são documentos oficiais, decisões, dados estatísticos ou páginas de órgãos públicos. Cada fonte foi aberta durante a apuração; a data de acesso está indicada.`}
+    lead={`${total} endereços distintos, dos quais ${primarias} são documentos oficiais, decisões, dados estatísticos ou páginas de órgãos públicos. Cada fonte foi aberta durante a apuração; a data de acesso está indicada. As contagens por candidato incluem fatos, casos, posições e plano de governo (os perfis contam só fatos e casos).`}
   >
     <nav aria-label="Grupos de fontes" class="mt-4"><ul class="flex flex-wrap gap-2 text-sm">
       {grupos.map((g) => (<li><a href={`#${g.id}`} class="inline-block rounded border border-line bg-surface-1 px-2 py-1 text-ink-1 no-underline hover:border-axis">{g.nome} ({g.fontes.length})</a></li>))}
@@ -33,7 +33,7 @@ const tipo = { primaria: 'primária', secundaria: 'secundária', checagem: 'chec
             <li class="border-b border-line pb-3">
               <p><span class="font-semibold">{f.veiculo}</span> · <a href={f.url} rel="noopener nofollow" target="_blank">{f.titulo}</a></p>
               <p class="text-xs text-ink-2">
-                {tipo[f.tipo]}{f.data_publicacao && <> · publicado em {dataCurta(f.data_publicacao)}</>} · acesso em {dataCurta(f.data_acesso)}
+                {tipo[f.tipo]}{f.data_publicacao ? <> · publicado em {dataCurta(f.data_publicacao)}</> : <> · sem data de publicação na fonte</>} · acesso em {dataCurta(f.data_acesso)}
                 {f.arquivo_url && <> · <a href={f.arquivo_url} rel="noopener nofollow" target="_blank">cópia arquivada</a></>}
               </p>
               <p class="text-xs text-ink-2">Usada em: {f.usos.slice(0, 6).map((u, i) => <>{i > 0 && '; '}<a href={u.href}>{u.rotulo}</a></>)}{f.usos.length > 6 && ` e mais ${f.usos.length - 6}`}.</p>

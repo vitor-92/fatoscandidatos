@@ -52,7 +52,7 @@ const temas = TEMAS_POSICAO.map(([id, nome]) => ({
                           <li id={`${idp}-f${i + 1}`}>
                             <span class="font-semibold text-ink-1">{tipoEv[e.tipo_evidencia]}</span>
                             {e.data_publicacao && <> · {dataCurta(e.data_publicacao)}</>} ·{' '}
-                            <a href={e.url} rel="noopener nofollow" target="_blank">{e.titulo}</a> ({e.veiculo})
+                            <a href={e.url} rel="noopener nofollow" target="_blank">{e.titulo}</a> — {e.veiculo}
                             <blockquote class="mt-1 border-l-2 border-line pl-2 text-ink-1">“{e.trecho}”</blockquote>
                           </li>
                         ))}

@@ -38,7 +38,7 @@ const secoes = [
 <div class="container-site pt-6">
   <CandidateHeader candidato={candidato} headingLevel="h1" />
   <p class="mt-4 text-sm text-ink-2">
-    {fatos[candidato].length} fatos verificados · {casos[candidato].length} casos na Justiça (pessoais e de contexto) · {nPos} pautas com posição documentada · {nFontes} fontes distintas.
+    {fatos[candidato].length} fatos verificados · {pessoais.length} casos na Justiça em que foi parte + {casos[candidato].length - pessoais.length} casos de contexto (governo, partido, família) · {nPos} pautas com posição documentada · {nFontes} fontes distintas citadas nos fatos e casos.
   </p>
   <nav aria-label={`Seções do perfil de ${nome}`} class="mt-4">
     <ul class="flex flex-wrap gap-2 text-sm">
@@ -64,7 +64,7 @@ const secoes = [
       <p class="mt-1 text-sm text-ink-2">
         {candidato === 'lula'
           ? 'Leis, programas e políticas dos governos de Lula, por área, com resultado medido quando a fonte informa. A comparação com o governo de Jair Bolsonaro está em Comparar e em Economia.'
-          : 'Leis e projetos de autoria, relatorias e cargos no Senado e na Assembleia Legislativa do Rio de Janeiro.'}
+          : 'Leis, projetos e relatorias como parlamentar, com cargos ocupados. Os votos nominais estão em Votos e declarações.'}
       </p>
       {temasReal.map((t) => (
         <div class="mt-6">

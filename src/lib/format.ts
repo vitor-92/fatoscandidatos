@@ -20,7 +20,17 @@ export function dataExtenso(iso: string | undefined | null): string {
   if (!m) return a ?? '';
   const mes = MESES[Number(m) - 1] ?? m;
   if (!d) return `${mes} de ${a}`;
-  return `${Number(d)} de ${mes} de ${a}`;
+  return `${Number(d) === 1 ? '1º' : Number(d)} de ${mes} de ${a}`;
+}
+
+/** Intervalo de datas por extenso, sem repetir mês/ano iguais: "10 a 22 de novembro de 2025". */
+export function intervaloExtenso(ini: string | undefined, fim: string | undefined): string {
+  if (!ini) return '';
+  if (!fim) return dataExtenso(ini);
+  const [a1, m1, d1] = ini.split('-');
+  const [a2, m2, d2] = fim.split('-');
+  if (d1 && d2 && a1 === a2 && m1 === m2) return `${Number(d1) === 1 ? '1º' : Number(d1)} a ${dataExtenso(fim)}`;
+  return `${dataExtenso(ini)} a ${dataExtenso(fim)}`;
 }
 
 /** "2021-03-08" -> "08/03/2021"; parciais preservados ("03/2021", "2021"). */
@@ -34,7 +44,7 @@ export function dataCurta(iso: string | undefined | null): string {
 
 export function numero(v: number | null | undefined, casas = 1): string {
   if (v === null || v === undefined || !Number.isFinite(v)) return '—';
-  return v.toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas });
+  return v.toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas }).replace(/^-/, '−');
 }
 
 export function inteiro(v: number | null | undefined): string {
@@ -92,7 +102,7 @@ export const ROTULO_STATUS = {
 } as const;
 
 export const DEFINICAO_STATUS = {
-  investigado: 'Inquérito em curso; sem denúncia.',
+  investigado: 'Inquérito em curso; sem denúncia até a data da fonte mais recente.',
   denunciado: 'O Ministério Público ofereceu denúncia; ainda não recebida pela Justiça.',
   reu: 'Denúncia recebida; ação penal em curso.',
   condenado_1a_instancia: 'Condenação em 1ª instância; cabe recurso.',
@@ -100,7 +110,7 @@ export const DEFINICAO_STATUS = {
   condenado_transito_em_julgado: 'Condenação definitiva, sem possibilidade de recurso.',
   condenacao_anulada: 'Condenação anulada por tribunal superior.',
   absolvido: 'Absolvição por decisão de mérito.',
-  arquivado: 'Inquérito ou ação arquivada.',
+  arquivado: 'Inquérito ou ação encerrada sem condenação nem absolvição de mérito: arquivamento, rejeição da denúncia ou trancamento da ação por decisão judicial (o motivo aparece em cada caso).',
   prescrito: 'Punibilidade extinta por prescrição.',
   acordo: 'Colaboração premiada, leniência ou acordo de não persecução.',
   improcedente: 'Ação cível ou eleitoral julgada improcedente.',

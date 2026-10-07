@@ -9,7 +9,8 @@ import { ROTULO_CURTO } from '@/lib/ordem-series';
 import type { Candidato } from '@/lib/schemas';
 
 const cands: Candidato[] = ['flavio', 'lula'];
-const DESTAQUES = ['pib_crescimento', 'ipca_anual', 'desocupacao_pnadc', 'extrema_pobreza', 'prodes_amazonia', 'homicidios'];
+// Pares por área (crescimento e dívida; inflação e contas públicas; emprego e pobreza; ambiente e segurança).
+const DESTAQUES = ['pib_crescimento', 'divida_bruta', 'ipca_anual', 'resultado_primario', 'desocupacao_pnadc', 'extrema_pobreza', 'prodes_amazonia', 'homicidios'];
 const alvo = ['lula_1', 'lula_2', 'bolsonaro', 'lula_3'] as const;
 const rot = { lula_1: 'Lula I', lula_2: 'Lula II', bolsonaro: 'Bolsonaro', lula_3: 'Lula III' } as const;
 const destaques = DESTAQUES.map((id) => series.find((s) => s.id === id))
@@ -45,7 +46,7 @@ const r1 = eleicao?.primeiro_turno;
               <CandidateHeader candidato={c} compact headingLevel="h2" />
               <ul class="mt-4 space-y-1 text-sm text-ink-2">
                 <li>{fatos[c].length} fatos verificados sobre trajetória, atuação e posições</li>
-                <li>{pessoais.length} casos na Justiça em que foi investigado, denunciado ou réu</li>
+                <li>{pessoais.length} casos na Justiça em que foi investigado, denunciado ou réu (e {casos[c].length - pessoais.length} casos de contexto)</li>
                 <li>{posicoes[c].filter((p) => p.evidencias.length).length} pautas com posição documentada</li>
                 {r && <li>1º turno: {numero(r.percentual_validos, 2)}% dos votos válidos</li>}
               </ul>
@@ -54,17 +55,18 @@ const r1 = eleicao?.primeiro_turno;
           );
         })}
       </div>
+      <p class="mt-3 text-xs text-ink-2">Partido, número, vice e votação do 1º turno: Tribunal Superior Eleitoral (resultados oficiais com 100% das seções). Detalhes e fontes em <a href="/eleicao-2026">Eleição 2026</a>.</p>
     </div>
   </section>
 
   <section class="container-site py-10" aria-labelledby="h-dest">
     <h2 id="h-dest" class="text-2xl font-bold">Destaques: governos comparados</h2>
-    <p class="prose-site mt-1 text-sm text-ink-2">Média anual de cada mandato. Jair Bolsonaro, pai de Flávio, governou de 2019 a 2022; Lula, de 2003 a 2010 e desde 2023. Séries completas, contexto e ressalvas nas páginas de cada indicador.</p>
-    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <p class="prose-site mt-1 text-sm text-ink-2">Média anual de cada mandato (dívida: valor no fim do mandato). Jair Bolsonaro, pai de Flávio, governou de 2019 a 2022; Lula, de 2003 a 2010 e desde 2023. Os oito indicadores formam pares por área: crescimento e dívida, inflação e contas públicas, emprego e pobreza, ambiente e segurança. Séries completas, contexto e ressalvas nas páginas de cada indicador; outros indicadores em <a href="/comparar">Comparar</a>.</p>
+    <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       {destaques.map(({ s, vals }) => (
         <a href={`/${s.grupo === 'A' ? 'economia' : 'desenvolvimento'}#ind-${s.id}`} class="card block p-4 text-ink-1 no-underline hover:border-axis">
           <p class="font-semibold">{ROTULO_CURTO[s.id] ?? s.nome}</p>
-          <p class="text-xs text-ink-2">{s.unidade} · média anual</p>
+          <p class="text-xs text-ink-2">{s.unidade} · {s.agregacao_mandato === 'ultimo' ? 'fim do mandato' : 'média anual'}</p>
           <dl class="mt-3 grid grid-cols-2 gap-2">
             {vals.map(({ g, l }) => (
               <div class:list={['rounded border-l-4 bg-surface-2 px-2 py-1.5', g === 'bolsonaro' ? 'border-flavio' : 'border-lula']}>
@@ -91,7 +93,7 @@ const r1 = eleicao?.primeiro_turno;
             {casos[c].filter((x) => x.escopo === 'pessoal').map((x) => (
               <li class="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
                 <a href={`/justica#caso-${x.id}`}>{x.nome}</a>
-                <StatusBadge status={x.status} />
+                <StatusBadge status={x.status} data={x.status_atualizado_em} />
               </li>
             ))}
           </ul>

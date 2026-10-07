@@ -85,7 +85,7 @@ export function leitura(s: SerieIndicador, linhas: LinhaTabela[], choques: Choqu
     .filter((l): l is LinhaTabela => !!l && l.principal !== null)
     .map((l) => {
       const anos = l.anosComDado;
-      const periodo = `${anos[0]}–${anos[anos.length - 1]}`;
+      const periodo = anos.length === 1 ? `só ${anos[0]}` : `${anos[0]}–${anos[anos.length - 1]}`;
       const parcial = l.mandato === 'lula_3' ? '; mandato em curso' : '';
       return `${l.rotulo} (${periodo}${parcial}): ${numero(l.principal, casas)}`;
     });
